@@ -1,0 +1,104 @@
+---
+title: "Cars per Household in West Easton, PA: 3.6% Have No Car"
+description: "In West Easton, PA, 3.6% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 46.3%, against 36.6%"
+---
+
+# Cars per Household in West Easton, PA: 3.6% Have No Car
+
+In West Easton, PA, 3.6% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 46.3%, against 36.6%…
+
+## Cars per Household in West Easton, PA
+
+In West Easton, PA, 3.6% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “2 cars”: 46.3%, against 36.6% nationwide.
+
+West Easton has the 247th lowest share of 896 Pennsylvania cities and towns.
+
+## How it compares
+
+West Easton 3.6% Northampton County 6.5% Pennsylvania 10.4% United States 8.4%
+
+## The full picture in West Easton
+
+The dark line marks the U.S. share.
+
+No car 3.6% 1 car 27.7% 2 cars 46.3% 3 cars 14.1% 4 or more 8.3% Group Households Share Pennsylvania U.S.
+
+No car 18 3.6% 10.4% 8.4%
+
+1 car 140 27.7% 35.1% 33.1%
+
+2 cars 234 46.3% 35.9% 36.6%
+
+3 cars 71 14.1% 12.8% 14.5%
+
+4 or more 42 8.3% 5.8% 7.4%
+
+## Where West Easton falls among Pennsylvania cities and towns
+
+Each bar counts Pennsylvania cities and towns. The purple bar is where West Easton falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 986 Pennsylvania cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.57). West Easton's share of households that rent is 11.9%. Going by that alone, you would expect its share of households without a car to be about 3.4%. It is 3.6%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 29.2%) Share of households that rent (0.4% to 66.9%) → Each dot is one of the Pennsylvania cities and towns; 247 of 986 are drawn. The purple dot is West Easton. Two things moving together does not mean one causes the other.
+
+## West Easton's statistical twins
+
+We compared West Easton with 996 other Pennsylvania cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is West Wyomissing.
+
+City or town Residents Share of households without a car
+
+West Easton 1,245 3.6%
+
+West Wyomissing 3,289 5.9%
+
+West Kittanning 1,284 4.3%
+
+Simpson 1,475 4.4%
+
+Topton 2,215 2.9%
+
+Osceola Mills 1,325 5.1%
+
+## What else is unusual about West Easton
+
+Measure West Easton Against U.S. cities and towns
+
+Income gap between owners and renters 0.86 times lower than about 98%
+
+Share of households without internet 0.6% lower than about 96%
+
+## Highest and lowest in Northampton County
+
+City or town Share of households without a car
+
+Nazareth 12.9%
+
+North Catasauqua 12.0%
+
+Hellertown 11.5%
+
+Easton 10.8%
+
+Bethlehem 10.7%
+
+Palmer Heights 2.6%
+
+Old Orchard 1.7%
+
+Eastlawn Gardens 1.5%
+
+Walnutport 1.5%
+
+Morgan Hill 0.0%
+
+20 cities and towns in Northampton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/west-easton-pa](https://www.aptologia.com/us/studies/cars-per-household/west-easton-pa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

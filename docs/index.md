@@ -11001,3 +11001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in Warwick, NY: 11.7% Have No Car](cars-per-household-warwick-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warwick-ny>
 - [Cars per Household in Wasco, CA: 3.1% Have No Car](cars-per-household-wasco-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wasco-ca>
 - [Cars per Household in Waseca, MN: 8.0% Have No Car](cars-per-household-waseca-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waseca-mn>
+- [Cars per Household in Washburn, ND: 0.4% Have No Car](cars-per-household-washburn-nd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washburn-nd>
+- [Cars per Household in Washburn, WI: 10.7% Have No Car](cars-per-household-washburn-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washburn-wi>
+- [Cars per Household in Washington County, IN: 4.3% Have No Car](cars-per-household-washington-county-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-county-in>
+- [Cars per Household in Washington County, NE: 3.0% Have No Car](cars-per-household-washington-county-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-county-ne>
+- [Cars per Household in Washington County, OH: 5.5% Have No Car](cars-per-household-washington-county-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-county-oh>
+- [Cars per Household in Washington Court House, OH: 6.5% Have No Car](cars-per-household-washington-court-house-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-court-house-oh>
+- [Cars per Household in Washington, GA: 10.5% Have No Car](cars-per-household-washington-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-ga>
+- [Cars per Household in Washington Heights, NY: 4.6% Have No Car](cars-per-household-washington-heights-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-heights-ny>
+- [Cars per Household in Washington, IL: 5.4% Have No Car](cars-per-household-washington-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-il>
+- [Cars per Household in Washington, IN: 8.1% Have No Car](cars-per-household-washington-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-in>
+- [Cars per Household in Washington, KS: 2.2% Have No Car](cars-per-household-washington-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-ks>
+- [Cars per Household in Washington Mills, NY: 12.7% Have No Car](cars-per-household-washington-mills-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-mills-ny>
+- [Cars per Household in Washington, MO: 5.8% Have No Car](cars-per-household-washington-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-mo>
+- [Cars per Household in Washington, NC: 12.4% Have No Car](cars-per-household-washington-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-nc>
+- [Cars per Household in Washington, NJ: 6.8% Have No Car](cars-per-household-washington-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-nj>
+- [Cars per Household in Washington Park, FL: 0.0% Have No Car](cars-per-household-washington-park-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-park-fl>
+- [Cars per Household in Washington, WV: 2.2% Have No Car](cars-per-household-washington-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-wv>
+- [Cars per Household in Washingtonville, NY: 4.1% Have No Car](cars-per-household-washingtonville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washingtonville-ny>
+- [Cars per Household in Washougal, WA: 4.1% Have No Car](cars-per-household-washougal-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washougal-wa>
+- [Cars per Household in Waskom, TX: 15.2% Have No Car](cars-per-household-waskom-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waskom-tx>
+- [Cars per Household in Watauga, TX: 1.7% Have No Car](cars-per-household-watauga-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watauga-tx>
+- [Cars per Household in Watchung, NJ: 4.5% Have No Car](cars-per-household-watchung-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watchung-nj>
+- [Cars per Household in Water Mill, NY: 11.5% Have No Car](cars-per-household-water-mill-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/water-mill-ny>
+- [Cars per Household in Waterbury, VT: 14.8% Have No Car](cars-per-household-waterbury-vt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterbury-vt>
+- [Cars per Household in Waterford, CA: 3.8% Have No Car](cars-per-household-waterford-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterford-ca>
+- [Cars per Household in Waterford, NY: 12.8% Have No Car](cars-per-household-waterford-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterford-ny>
+- [Cars per Household in Waterford, PA: 8.0% Have No Car](cars-per-household-waterford-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterford-pa>
+- [Cars per Household in Waterford, WI: 1.3% Have No Car](cars-per-household-waterford-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterford-wi>
+- [Cars per Household in Waterloo, IL: 6.3% Have No Car](cars-per-household-waterloo-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterloo-il>
+- [Cars per Household in Waterloo, IN: 2.7% Have No Car](cars-per-household-waterloo-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterloo-in>
+- [Cars per Household in Waterloo, NY: 5.0% Have No Car](cars-per-household-waterloo-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterloo-ny>
+- [Cars per Household in Waterloo, WI: 4.5% Have No Car](cars-per-household-waterloo-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterloo-wi>
+- [Cars per Household in Watertown, MN: 3.2% Have No Car](cars-per-household-watertown-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watertown-mn>
+- [Cars per Household in Watertown, NY: 19.8% Have No Car](cars-per-household-watertown-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watertown-ny>
+- [Cars per Household in Watertown, TN: 1.3% Have No Car](cars-per-household-watertown-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watertown-tn>
+- [Cars per Household in Waterville, MN: 4.4% Have No Car](cars-per-household-waterville-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterville-mn>
+- [Cars per Household in Waterville, NY: 10.8% Have No Car](cars-per-household-waterville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterville-ny>
+- [Cars per Household in Waterville, OH: 2.7% Have No Car](cars-per-household-waterville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterville-oh>
+- [Cars per Household in Watervliet, MI: 9.6% Have No Car](cars-per-household-watervliet-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watervliet-mi>
+- [Cars per Household in Watervliet, NY: 15.1% Have No Car](cars-per-household-watervliet-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watervliet-ny>
+- [Cars per Household in Wathena, KS: 2.8% Have No Car](cars-per-household-wathena-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wathena-ks>
+- [Cars per Household in Watkins Glen, NY: 13.7% Have No Car](cars-per-household-watkins-glen-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watkins-glen-ny>
+- [Cars per Household in Watkinsville, GA: 0.4% Have No Car](cars-per-household-watkinsville-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watkinsville-ga>
+- [Cars per Household in Watonga, OK: 6.1% Have No Car](cars-per-household-watonga-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watonga-ok>
+- [Cars per Household in Watseka, IL: 6.7% Have No Car](cars-per-household-watseka-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watseka-il>
+- [Cars per Household in Watsessing, NJ: 12.3% Have No Car](cars-per-household-watsessing-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watsessing-nj>
+- [Cars per Household in Watsontown, PA: 6.6% Have No Car](cars-per-household-watsontown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watsontown-pa>
+- [Cars per Household in Watsonville, CA: 7.0% Have No Car](cars-per-household-watsonville-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watsonville-ca>
+- [Cars per Household in Watts Mills, SC: 16.9% Have No Car](cars-per-household-watts-mills-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watts-mills-sc>
+- [Cars per Household in Wattsville, VA: 4.1% Have No Car](cars-per-household-wattsville-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wattsville-va>
+- [Cars per Household in Wauchula, FL: 8.3% Have No Car](cars-per-household-wauchula-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wauchula-fl>
+- [Cars per Household in Wauconda, IL: 3.6% Have No Car](cars-per-household-wauconda-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wauconda-il>
+- [Cars per Household in Waukesha, WI: 2.3% Have No Car](cars-per-household-waukesha-wi-5584275.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waukesha-wi-5584275>
+- [Cars per Household in Waukon, IA: 4.5% Have No Car](cars-per-household-waukon-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waukon-ia>
+- [Cars per Household in Wauna, WA: 1.0% Have No Car](cars-per-household-wauna-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wauna-wa>
+- [Cars per Household in Waupaca, WI: 10.3% Have No Car](cars-per-household-waupaca-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waupaca-wi>
+- [Cars per Household in Waupun, WI: 6.9% Have No Car](cars-per-household-waupun-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waupun-wi>
+- [Cars per Household in Waurika, OK: 16.5% Have No Car](cars-per-household-waurika-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waurika-ok>
+- [Cars per Household in Wauseon, OH: 4.1% Have No Car](cars-per-household-wauseon-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wauseon-oh>
+- [Cars per Household in Wautoma, WI: 17.5% Have No Car](cars-per-household-wautoma-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wautoma-wi>
+- [Cars per Household in Waverly, IL: 5.1% Have No Car](cars-per-household-waverly-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waverly-il>
+- [Cars per Household in Waverly, MN: 0.3% Have No Car](cars-per-household-waverly-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waverly-mn>
+- [Cars per Household in Waverly, NY: 10.6% Have No Car](cars-per-household-waverly-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waverly-ny>
+- [Cars per Household in Waverly, OH: 6.6% Have No Car](cars-per-household-waverly-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waverly-oh>
+- [Cars per Household in Waverly, TN: 5.0% Have No Car](cars-per-household-waverly-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waverly-tn>
+- [Cars per Household in Waverly, VA: 18.7% Have No Car](cars-per-household-waverly-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waverly-va>
+- [Cars per Household in Waxahachie, TX: 5.0% Have No Car](cars-per-household-waxahachie-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waxahachie-tx>
+- [Cars per Household in Waycross, GA: 26.7% Have No Car](cars-per-household-waycross-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waycross-ga>
+- [Cars per Household in Wayland, NY: 6.0% Have No Car](cars-per-household-wayland-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wayland-ny>
+- [Cars per Household in Wayne Heights, PA: 2.9% Have No Car](cars-per-household-wayne-heights-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wayne-heights-pa>
+- [Cars per Household in Wayne, IL: 1.2% Have No Car](cars-per-household-wayne-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wayne-il>
+- [Cars per Household in Wayne, MI: 10.6% Have No Car](cars-per-household-wayne-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wayne-mi>
+- [Cars per Household in Wayne, PA: 6.1% Have No Car](cars-per-household-wayne-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wayne-pa>
+- [Cars per Household in Wayne, WV: 17.0% Have No Car](cars-per-household-wayne-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wayne-wv>
+- [Cars per Household in Waynesboro, GA: 16.0% Have No Car](cars-per-household-waynesboro-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waynesboro-ga>
+- [Cars per Household in Waynesboro, MS: 8.8% Have No Car](cars-per-household-waynesboro-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waynesboro-ms>
+- [Cars per Household in Waynesboro, PA: 6.9% Have No Car](cars-per-household-waynesboro-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waynesboro-pa>
+- [Cars per Household in Waynesburg, PA: 13.8% Have No Car](cars-per-household-waynesburg-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waynesburg-pa>
+- [Cars per Household in Waynesville, MO: 3.7% Have No Car](cars-per-household-waynesville-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waynesville-mo>
+- [Cars per Household in Waynesville, NC: 7.8% Have No Car](cars-per-household-waynesville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waynesville-nc>
+- [Cars per Household in Waynesville, OH: 5.1% Have No Car](cars-per-household-waynesville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waynesville-oh>
+- [Cars per Household in Wayzata, MN: 9.2% Have No Car](cars-per-household-wayzata-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wayzata-mn>
+- [Cars per Household in Weatherby Lake, MO: 0.6% Have No Car](cars-per-household-weatherby-lake-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weatherby-lake-mo>
+- [Cars per Household in Weatherford, TX: 6.0% Have No Car](cars-per-household-weatherford-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weatherford-tx>
+- [Cars per Household in Weatherly, PA: 6.5% Have No Car](cars-per-household-weatherly-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weatherly-pa>
+- [Cars per Household in Weatogue, CT: 4.9% Have No Car](cars-per-household-weatogue-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weatogue-ct>
+- [Cars per Household in Weaver, AL: 6.2% Have No Car](cars-per-household-weaver-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weaver-al>
+- [Cars per Household in Weaverville, CA: 2.5% Have No Car](cars-per-household-weaverville-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weaverville-ca>
+- [Cars per Household in Webb, AL: 1.1% Have No Car](cars-per-household-webb-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webb-al>
+- [Cars per Household in Webb City, MO: 6.9% Have No Car](cars-per-household-webb-city-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webb-city-mo>
+- [Cars per Household in Webberville, MI: 12.5% Have No Car](cars-per-household-webberville-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webberville-mi>
+- [Cars per Household in Weber City, VA: 9.1% Have No Car](cars-per-household-weber-city-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weber-city-va>
+- [Cars per Household in Webster County, GA: 7.7% Have No Car](cars-per-household-webster-county-ga-1381128.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webster-county-ga-1381128>
+- [Cars per Household in Webster, FL: 9.6% Have No Car](cars-per-household-webster-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webster-fl>
+- [Cars per Household in Webster, MA: 13.5% Have No Car](cars-per-household-webster-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webster-ma>
+- [Cars per Household in Webster, NY: 10.1% Have No Car](cars-per-household-webster-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webster-ny>
+- [Cars per Household in Webster, SD: 11.6% Have No Car](cars-per-household-webster-sd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webster-sd>
+- [Cars per Household in Webster, TX: 8.3% Have No Car](cars-per-household-webster-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webster-tx>
+- [Cars per Household in Weddington, NC: 0.4% Have No Car](cars-per-household-weddington-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weddington-nc>
+- [Cars per Household in Wedgefield, SC: 2.0% Have No Car](cars-per-household-wedgefield-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wedgefield-sc>
+- [Cars per Household in Weed, CA: 9.8% Have No Car](cars-per-household-weed-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weed-ca>
+- [Cars per Household in Weedpatch, CA: 26.8% Have No Car](cars-per-household-weedpatch-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weedpatch-ca>
+- [Cars per Household in Weedsport, NY: 13.9% Have No Car](cars-per-household-weedsport-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weedsport-ny>
+- [Cars per Household in Weimar, TX: 11.5% Have No Car](cars-per-household-weimar-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weimar-tx>
+- [Cars per Household in Weissport East, PA: 2.4% Have No Car](cars-per-household-weissport-east-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weissport-east-pa>
+- [Cars per Household in Wekiwa Springs, FL: 2.6% Have No Car](cars-per-household-wekiwa-springs-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wekiwa-springs-fl>
+- [Cars per Household in Welaka, FL: 33.0% Have No Car](cars-per-household-welaka-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/welaka-fl>
+- [Cars per Household in Welch, WV: 16.7% Have No Car](cars-per-household-welch-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/welch-wv>
+- [Cars per Household in Welcome, NC: 7.1% Have No Car](cars-per-household-welcome-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/welcome-nc>
+- [Cars per Household in Welcome, SC: 4.6% Have No Car](cars-per-household-welcome-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/welcome-sc>
+- [Cars per Household in Weldon, CA: 5.9% Have No Car](cars-per-household-weldon-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weldon-ca>
+- [Cars per Household in Weldon, NC: 15.6% Have No Car](cars-per-household-weldon-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weldon-nc>
+- [Cars per Household in Weldon Spring, MO: 6.0% Have No Car](cars-per-household-weldon-spring-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weldon-spring-mo>
+- [Cars per Household in Wellford, SC: 10.7% Have No Car](cars-per-household-wellford-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellford-sc>
+- [Cars per Household in Wellington, CO: 3.4% Have No Car](cars-per-household-wellington-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellington-co>
+- [Cars per Household in Wellington, FL: 3.3% Have No Car](cars-per-household-wellington-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellington-fl>
+- [Cars per Household in Wellington, OH: 12.8% Have No Car](cars-per-household-wellington-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellington-oh>
+- [Cars per Household in Wellington, TX: 2.1% Have No Car](cars-per-household-wellington-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellington-tx>
+- [Cars per Household in Wellington, UT: 4.6% Have No Car](cars-per-household-wellington-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellington-ut>
+- [Cars per Household in Wellman, IA: 3.4% Have No Car](cars-per-household-wellman-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellman-ia>
+- [Cars per Household in Wells Branch, TX: 6.7% Have No Car](cars-per-household-wells-branch-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wells-branch-tx>
+- [Cars per Household in Wells, MN: 5.3% Have No Car](cars-per-household-wells-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wells-mn>
+- [Cars per Household in Wellsboro, PA: 9.8% Have No Car](cars-per-household-wellsboro-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellsboro-pa>
+- [Cars per Household in Wellsburg, WV: 7.9% Have No Car](cars-per-household-wellsburg-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellsburg-wv>
+- [Cars per Household in Wellston, MO: 20.5% Have No Car](cars-per-household-wellston-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellston-mo>
+- [Cars per Household in Wellston, OH: 3.1% Have No Car](cars-per-household-wellston-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellston-oh>
+- [Cars per Household in Wellsville, KS: 3.8% Have No Car](cars-per-household-wellsville-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellsville-ks>
+- [Cars per Household in Wellsville, NY: 16.2% Have No Car](cars-per-household-wellsville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellsville-ny>
+- [Cars per Household in Wellton, AZ: 5.6% Have No Car](cars-per-household-wellton-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wellton-az>
+- [Cars per Household in Welsh, LA: 6.3% Have No Car](cars-per-household-welsh-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/welsh-la>
+- [Cars per Household in Wendell, NC: 5.7% Have No Car](cars-per-household-wendell-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wendell-nc>
+- [Cars per Household in Wenona, IL: 2.0% Have No Car](cars-per-household-wenona-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wenona-il>
+- [Cars per Household in Wenonah, NJ: 0.0% Have No Car](cars-per-household-wenonah-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wenonah-nj>
+- [Cars per Household in Wentworth, NC: 2.1% Have No Car](cars-per-household-wentworth-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wentworth-nc>
+- [Cars per Household in Wernersville, PA: 12.3% Have No Car](cars-per-household-wernersville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wernersville-pa>
+- [Cars per Household in Wescosville, PA: 2.0% Have No Car](cars-per-household-wescosville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wescosville-pa>
+- [Cars per Household in Weslaco, TX: 9.6% Have No Car](cars-per-household-weslaco-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weslaco-tx>
+- [Cars per Household in Wesley Chapel, NC: 0.5% Have No Car](cars-per-household-wesley-chapel-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wesley-chapel-nc>
+- [Cars per Household in Wesley Hills, NY: 1.5% Have No Car](cars-per-household-wesley-hills-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wesley-hills-ny>
+- [Cars per Household in Wesleyville, PA: 5.2% Have No Car](cars-per-household-wesleyville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wesleyville-pa>
+- [Cars per Household in Wesson, MS: 3.2% Have No Car](cars-per-household-wesson-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wesson-ms>
+- [Cars per Household in West Alexandria, OH: 3.5% Have No Car](cars-per-household-west-alexandria-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-alexandria-oh>
+- [Cars per Household in West Baraboo, WI: 2.3% Have No Car](cars-per-household-west-baraboo-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-baraboo-wi>
+- [Cars per Household in West Bay Shore, NY: 4.6% Have No Car](cars-per-household-west-bay-shore-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-bay-shore-ny>
+- [Cars per Household in West Berlin, NJ: 7.4% Have No Car](cars-per-household-west-berlin-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-berlin-nj>
+- [Cars per Household in West Bishop, CA: 4.5% Have No Car](cars-per-household-west-bishop-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-bishop-ca>
+- [Cars per Household in West Bradenton, FL: 2.8% Have No Car](cars-per-household-west-bradenton-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-bradenton-fl>
+- [Cars per Household in West Brookfield, MA: 2.7% Have No Car](cars-per-household-west-brookfield-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-brookfield-ma>
+- [Cars per Household in West Buechel, KY: 11.5% Have No Car](cars-per-household-west-buechel-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-buechel-ky>
+- [Cars per Household in West Burlington, IA: 9.8% Have No Car](cars-per-household-west-burlington-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-burlington-ia>
+- [Cars per Household in West Canton, NC: 4.3% Have No Car](cars-per-household-west-canton-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-canton-nc>
+- [Cars per Household in West Carrollton, OH: 7.0% Have No Car](cars-per-household-west-carrollton-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-carrollton-oh>
+- [Cars per Household in West Carson, CA: 7.6% Have No Car](cars-per-household-west-carson-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-carson-ca>
+- [Cars per Household in West Carthage, NY: 18.0% Have No Car](cars-per-household-west-carthage-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-carthage-ny>
+- [Cars per Household in West Chatham, MA: 3.1% Have No Car](cars-per-household-west-chatham-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-chatham-ma>
+- [Cars per Household in West Chicago, IL: 6.3% Have No Car](cars-per-household-west-chicago-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-chicago-il>
+- [Cars per Household in West Clarkston-Highland, WA: 4.0% Have No Car](cars-per-household-west-clarkston-highland-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-clarkston-highland-wa>
+- [Cars per Household in West Columbia, TX: 3.8% Have No Car](cars-per-household-west-columbia-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-columbia-tx>
+- [Cars per Household in West Concord, MA: 3.0% Have No Car](cars-per-household-west-concord-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-concord-ma>
+- [Cars per Household in West Conshohocken, PA: 3.3% Have No Car](cars-per-household-west-conshohocken-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-conshohocken-pa>
+- [Cars per Household in West Covina, CA: 5.4% Have No Car](cars-per-household-west-covina-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-covina-ca>
+- [Cars per Household in West DeLand, FL: 1.5% Have No Car](cars-per-household-west-deland-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-deland-fl>
+- [Cars per Household in West Dennis, MA: 4.0% Have No Car](cars-per-household-west-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-dennis-ma>
+- [Cars per Household in West Dundee, IL: 2.7% Have No Car](cars-per-household-west-dundee-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-dundee-il>
+- [Cars per Household in West Easton, PA: 3.6% Have No Car](cars-per-household-west-easton-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-easton-pa>
+- [Cars per Household in West Elmira, NY: 1.9% Have No Car](cars-per-household-west-elmira-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-elmira-ny>
+- [Cars per Household in West End-Cobb Town, AL: 8.9% Have No Car](cars-per-household-west-end-cobb-town-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-end-cobb-town-al>
+- [Cars per Household in West End, NY: 3.9% Have No Car](cars-per-household-west-end-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-end-ny>
+- [Cars per Household in West Fairview, PA: 2.3% Have No Car](cars-per-household-west-fairview-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-fairview-pa>
+- [Cars per Household in West Falmouth, MA: 0.0% Have No Car](cars-per-household-west-falmouth-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-falmouth-ma>
+- [Cars per Household in West Fork, AR: 2.4% Have No Car](cars-per-household-west-fork-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-fork-ar>
+- [Cars per Household in West Frankfort, IL: 12.8% Have No Car](cars-per-household-west-frankfort-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-frankfort-il>
+- [Cars per Household in West Freehold, NJ: 5.1% Have No Car](cars-per-household-west-freehold-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-freehold-nj>
+- [Cars per Household in West Glendive, MT: 0.8% Have No Car](cars-per-household-west-glendive-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-glendive-mt>
+- [Cars per Household in West Glens Falls, NY: 2.5% Have No Car](cars-per-household-west-glens-falls-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-glens-falls-ny>
+- [Cars per Household in West Grove, PA: 4.3% Have No Car](cars-per-household-west-grove-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-grove-pa>
+- [Cars per Household in West Hamburg, PA: 4.0% Have No Car](cars-per-household-west-hamburg-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hamburg-pa>
+- [Cars per Household in West Hammond, NM: 0.7% Have No Car](cars-per-household-west-hammond-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hammond-nm>
+- [Cars per Household in West Haven-Sylvan, OR: 2.0% Have No Car](cars-per-household-west-haven-sylvan-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-haven-sylvan-or>
+- [Cars per Household in West Haverstraw, NY: 15.0% Have No Car](cars-per-household-west-haverstraw-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-haverstraw-ny>
+- [Cars per Household in West Hazleton, PA: 14.4% Have No Car](cars-per-household-west-hazleton-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hazleton-pa>
+- [Cars per Household in West Hempstead, NY: 6.3% Have No Car](cars-per-household-west-hempstead-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hempstead-ny>
+- [Cars per Household in West Hill, OH: 3.2% Have No Car](cars-per-household-west-hill-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hill-oh>
+- [Cars per Household in West Hills, NY: 2.8% Have No Car](cars-per-household-west-hills-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hills-ny>
+- [Cars per Household in West Hills, PA: 18.4% Have No Car](cars-per-household-west-hills-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hills-pa>
+- [Cars per Household in West Hollywood, CA: 13.6% Have No Car](cars-per-household-west-hollywood-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hollywood-ca>
+- [Cars per Household in West Homestead, PA: 8.5% Have No Car](cars-per-household-west-homestead-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-homestead-pa>
+- [Cars per Household in West Hurley, NY: 1.0% Have No Car](cars-per-household-west-hurley-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-hurley-ny>
+- [Cars per Household in West Ishpeming, MI: 2.7% Have No Car](cars-per-household-west-ishpeming-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-ishpeming-mi>
+- [Cars per Household in West Jefferson, NC: 10.1% Have No Car](cars-per-household-west-jefferson-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-jefferson-nc>
+- [Cars per Household in West Jefferson, OH: 4.0% Have No Car](cars-per-household-west-jefferson-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-jefferson-oh>
+- [Cars per Household in West Kennebunk, ME: 5.6% Have No Car](cars-per-household-west-kennebunk-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-kennebunk-me>
+- [Cars per Household in West Kittanning, PA: 4.3% Have No Car](cars-per-household-west-kittanning-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-kittanning-pa>
+- [Cars per Household in West Lafayette, OH: 5.8% Have No Car](cars-per-household-west-lafayette-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-lafayette-oh>
+- [Cars per Household in West Lake Hills, TX: 7.0% Have No Car](cars-per-household-west-lake-hills-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-lake-hills-tx>
+- [Cars per Household in West Laurel, MD: 1.3% Have No Car](cars-per-household-west-laurel-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-laurel-md>
+- [Cars per Household in West Lawn, PA: 5.1% Have No Car](cars-per-household-west-lawn-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-lawn-pa>
+- [Cars per Household in West Lealman, FL: 9.2% Have No Car](cars-per-household-west-lealman-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-lealman-fl>
+- [Cars per Household in West Leechburg, PA: 3.8% Have No Car](cars-per-household-west-leechburg-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-leechburg-pa>
+- [Cars per Household in West Liberty, IA: 6.0% Have No Car](cars-per-household-west-liberty-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-liberty-ia>
+- [Cars per Household in West Liberty, KY: 8.2% Have No Car](cars-per-household-west-liberty-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-liberty-ky>
+- [Cars per Household in West Liberty, OH: 10.7% Have No Car](cars-per-household-west-liberty-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-liberty-oh>
+- [Cars per Household in West Little River, FL: 12.2% Have No Car](cars-per-household-west-little-river-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-little-river-fl>
+- [Cars per Household in West Livingston, TX: 4.0% Have No Car](cars-per-household-west-livingston-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-livingston-tx>
+- [Cars per Household in West Long Branch, NJ: 4.2% Have No Car](cars-per-household-west-long-branch-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-long-branch-nj>
+- [Cars per Household in West Marion, NC: 1.3% Have No Car](cars-per-household-west-marion-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-marion-nc>
+- [Cars per Household in West Mayfield, PA: 4.8% Have No Car](cars-per-household-west-mayfield-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-mayfield-pa>
+- [Cars per Household in West Melbourne, FL: 4.1% Have No Car](cars-per-household-west-melbourne-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-melbourne-fl>
+- [Cars per Household in West Menlo Park, CA: 3.6% Have No Car](cars-per-household-west-menlo-park-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-menlo-park-ca>
+- [Cars per Household in West Miami, FL: 4.0% Have No Car](cars-per-household-west-miami-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-miami-fl>
+- [Cars per Household in West Milton, OH: 2.7% Have No Car](cars-per-household-west-milton-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-milton-oh>
+- [Cars per Household in West Modesto, CA: 5.6% Have No Car](cars-per-household-west-modesto-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-modesto-ca>
+- [Cars per Household in West Monroe, MI: 3.1% Have No Car](cars-per-household-west-monroe-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-monroe-mi>
+- [Cars per Household in West Myerstown, PA: 0.0% Have No Car](cars-per-household-west-myerstown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-myerstown-pa>
+- [Cars per Household in West Newton, PA: 10.6% Have No Car](cars-per-household-west-newton-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-newton-pa>
+- [Cars per Household in West Nyack, NY: 2.2% Have No Car](cars-per-household-west-nyack-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-nyack-ny>
+- [Cars per Household in West Ocean City, MD: 2.5% Have No Car](cars-per-household-west-ocean-city-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-ocean-city-md>
+- [Cars per Household in West Odessa, TX: 3.9% Have No Car](cars-per-household-west-odessa-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-odessa-tx>
+- [Cars per Household in West Orange, TX: 5.2% Have No Car](cars-per-household-west-orange-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-orange-tx>
+- [Cars per Household in West Park, FL: 6.2% Have No Car](cars-per-household-west-park-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-park-fl>
+- [Cars per Household in West Park, NJ: 0.2% Have No Car](cars-per-household-west-park-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-park-nj>
+- [Cars per Household in West Pelzer, SC: 3.5% Have No Car](cars-per-household-west-pelzer-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-pelzer-sc>
+- [Cars per Household in West Pensacola, FL: 12.7% Have No Car](cars-per-household-west-pensacola-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-pensacola-fl>
+- [Cars per Household in West Peoria, IL: 3.8% Have No Car](cars-per-household-west-peoria-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-peoria-il>
+- [Cars per Household in West Perrine, FL: 7.8% Have No Car](cars-per-household-west-perrine-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-perrine-fl>
+- [Cars per Household in West Pittston, PA: 8.0% Have No Car](cars-per-household-west-pittston-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-pittston-pa>
+- [Cars per Household in West Plains, MO: 9.2% Have No Car](cars-per-household-west-plains-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-plains-mo>
+- [Cars per Household in West Pleasant View, CO: 5.1% Have No Car](cars-per-household-west-pleasant-view-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-pleasant-view-co>
+- [Cars per Household in West Point, NY: 2.6% Have No Car](cars-per-household-west-point-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-point-ny>
+- [Cars per Household in West Point, VA: 6.0% Have No Car](cars-per-household-west-point-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-point-va>
+- [Cars per Household in West Portsmouth, OH: 2.4% Have No Car](cars-per-household-west-portsmouth-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-portsmouth-oh>
+- [Cars per Household in West Puente Valley, CA: 8.2% Have No Car](cars-per-household-west-puente-valley-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-puente-valley-ca>
+- [Cars per Household in West Rancho Dominguez, CA: 8.8% Have No Car](cars-per-household-west-rancho-dominguez-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-rancho-dominguez-ca>
+- [Cars per Household in West Reading, PA: 9.2% Have No Car](cars-per-household-west-reading-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-reading-pa>
+- [Cars per Household in West Richland, WA: 3.5% Have No Car](cars-per-household-west-richland-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-richland-wa>
+- [Cars per Household in West Rutland, VT: 6.0% Have No Car](cars-per-household-west-rutland-vt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-rutland-vt>
+- [Cars per Household in West Sacramento, CA: 7.7% Have No Car](cars-per-household-west-sacramento-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-sacramento-ca>
+- [Cars per Household in West Salem, WI: 4.9% Have No Car](cars-per-household-west-salem-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-salem-wi>
+- [Cars per Household in West Samoset, FL: 10.5% Have No Car](cars-per-household-west-samoset-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-samoset-fl>
+- [Cars per Household in West Sand Lake, NY: 1.6% Have No Car](cars-per-household-west-sand-lake-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-sand-lake-ny>
+- [Cars per Household in West Sayville, NY: 1.2% Have No Car](cars-per-household-west-sayville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-sayville-ny>
+- [Cars per Household in West Sharyland, TX: 10.0% Have No Car](cars-per-household-west-sharyland-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-sharyland-tx>
+- [Cars per Household in West Simsbury, CT: 4.7% Have No Car](cars-per-household-west-simsbury-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-simsbury-ct>
+- [Cars per Household in West Slope, OR: 2.1% Have No Car](cars-per-household-west-slope-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-slope-or>
+- [Cars per Household in West Swanzey, NH: 1.7% Have No Car](cars-per-household-west-swanzey-nh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-swanzey-nh>
+- [Cars per Household in West Tawakoni, TX: 0.9% Have No Car](cars-per-household-west-tawakoni-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-tawakoni-tx>
+- [Cars per Household in West Terre Haute, IN: 11.2% Have No Car](cars-per-household-west-terre-haute-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-terre-haute-in>
+- [Cars per Household in West, TX: 5.6% Have No Car](cars-per-household-west-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-tx>
+- [Cars per Household in West Unity, OH: 6.0% Have No Car](cars-per-household-west-unity-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-unity-oh>
+- [Cars per Household in West University Place, TX: 1.5% Have No Car](cars-per-household-west-university-place-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-university-place-tx>
+- [Cars per Household in West Vero Corridor, FL: 5.5% Have No Car](cars-per-household-west-vero-corridor-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-vero-corridor-fl>
+- [Cars per Household in West View, PA: 7.7% Have No Car](cars-per-household-west-view-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-view-pa>
+- [Cars per Household in West Whittier-Los Nietos, CA: 4.1% Have No Car](cars-per-household-west-whittier-los-nietos-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-whittier-los-nietos-ca>
+- [Cars per Household in West Wyoming, PA: 4.8% Have No Car](cars-per-household-west-wyoming-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-wyoming-pa>
+- [Cars per Household in West Wyomissing, PA: 5.9% Have No Car](cars-per-household-west-wyomissing-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-wyomissing-pa>
+- [Cars per Household in West Yarmouth, MA: 8.7% Have No Car](cars-per-household-west-yarmouth-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-yarmouth-ma>
+- [Cars per Household in West York, PA: 11.6% Have No Car](cars-per-household-west-york-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-york-pa>
+- [Cars per Household in Westborough, MA: 5.0% Have No Car](cars-per-household-westborough-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westborough-ma>
+- [Cars per Household in Westbrook Center, CT: 13.0% Have No Car](cars-per-household-westbrook-center-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westbrook-center-ct>
+- [Cars per Household in Westbury, NY: 11.9% Have No Car](cars-per-household-westbury-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westbury-ny>
+- [Cars per Household in Westby, WI: 4.4% Have No Car](cars-per-household-westby-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westby-wi>
+- [Cars per Household in Westchase, FL: 4.7% Have No Car](cars-per-household-westchase-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westchase-fl>
+- [Cars per Household in Westchester, FL: 6.9% Have No Car](cars-per-household-westchester-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westchester-fl>
+- [Cars per Household in Westchester, IL: 5.5% Have No Car](cars-per-household-westchester-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westchester-il>
+- [Cars per Household in Western Springs, IL: 2.3% Have No Car](cars-per-household-western-springs-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/western-springs-il>
+- [Cars per Household in Westernport, MD: 7.9% Have No Car](cars-per-household-westernport-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westernport-md>
+- [Cars per Household in Westfield, NY: 13.5% Have No Car](cars-per-household-westfield-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westfield-ny>
+- [Cars per Household in Westfield, WI: 12.9% Have No Car](cars-per-household-westfield-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westfield-wi>
+- [Cars per Household in Westgate, FL: 12.8% Have No Car](cars-per-household-westgate-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westgate-fl>
+- [Cars per Household in Westhampton, NY: 3.9% Have No Car](cars-per-household-westhampton-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westhampton-ny>
+- [Cars per Household in Westhaven-Moonstone, CA: 0.6% Have No Car](cars-per-household-westhaven-moonstone-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westhaven-moonstone-ca>
+- [Cars per Household in Westlake Corner, VA: 0.0% Have No Car](cars-per-household-westlake-corner-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westlake-corner-va>
+- [Cars per Household in Westlake, FL: 0.1% Have No Car](cars-per-household-westlake-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westlake-fl>
+- [Cars per Household in Westlake, LA: 9.2% Have No Car](cars-per-household-westlake-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westlake-la>
+- [Cars per Household in Westlake, TX: 3.7% Have No Car](cars-per-household-westlake-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westlake-tx>
+- [Cars per Household in Westlake Village, CA: 3.9% Have No Car](cars-per-household-westlake-village-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westlake-village-ca>
+- [Cars per Household in Westlake Village, IL: 0.0% Have No Car](cars-per-household-westlake-village-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westlake-village-il>
+- [Cars per Household in Westmere, NY: 13.7% Have No Car](cars-per-household-westmere-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westmere-ny>
+- [Cars per Household in Westminster, CA: 7.6% Have No Car](cars-per-household-westminster-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westminster-ca>
+- [Cars per Household in Westminster, LA: 7.7% Have No Car](cars-per-household-westminster-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westminster-la>
+- [Cars per Household in Westminster, MD: 11.7% Have No Car](cars-per-household-westminster-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westminster-md>
+- [Cars per Household in Westminster, SC: 7.2% Have No Car](cars-per-household-westminster-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westminster-sc>
+- [Cars per Household in Westmont, IL: 5.9% Have No Car](cars-per-household-westmont-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westmont-il>
+- [Cars per Household in Westmont, NJ: 9.3% Have No Car](cars-per-household-westmont-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westmont-nj>
+- [Cars per Household in Westmont, PA: 1.0% Have No Car](cars-per-household-westmont-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westmont-pa>
+- [Cars per Household in Westmoreland, TN: 10.7% Have No Car](cars-per-household-westmoreland-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westmoreland-tn>
+- [Cars per Household in Westmorland, CA: 5.1% Have No Car](cars-per-household-westmorland-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westmorland-ca>
+- [Cars per Household in Weston Mills, NY: 14.0% Have No Car](cars-per-household-weston-mills-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weston-mills-ny>
+- [Cars per Household in Weston, MO: 3.4% Have No Car](cars-per-household-weston-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weston-mo>
+- [Cars per Household in Weston, OH: 3.7% Have No Car](cars-per-household-weston-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weston-oh>
+- [Cars per Household in Westover, AL: 2.0% Have No Car](cars-per-household-westover-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westover-al>
+- [Cars per Household in Westphalia, MD: 2.9% Have No Car](cars-per-household-westphalia-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westphalia-md>
+- [Cars per Household in Westport, IN: 6.9% Have No Car](cars-per-household-westport-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westport-in>
+- [Cars per Household in Westport Village, CT: 3.7% Have No Car](cars-per-household-westport-village-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westport-village-ct>
+- [Cars per Household in Westport, WA: 7.6% Have No Car](cars-per-household-westport-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westport-wa>
+- [Cars per Household in Westvale, NY: 2.7% Have No Car](cars-per-household-westvale-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westvale-ny>
+- [Cars per Household in Westview, FL: 16.4% Have No Car](cars-per-household-westview-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westview-fl>
+- [Cars per Household in Westville, IL: 4.3% Have No Car](cars-per-household-westville-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westville-il>
+- [Cars per Household in Westville, IN: 3.3% Have No Car](cars-per-household-westville-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westville-in>
+- [Cars per Household in Westville, NJ: 11.7% Have No Car](cars-per-household-westville-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westville-nj>
+- [Cars per Household in Westville, OK: 13.5% Have No Car](cars-per-household-westville-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westville-ok>
+- [Cars per Household in Westway, TX: 3.5% Have No Car](cars-per-household-westway-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westway-tx>
+- [Cars per Household in Westwego, LA: 14.1% Have No Car](cars-per-household-westwego-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westwego-la>
+- [Cars per Household in Westwood CDP (Cambria County), PA: 16.7% Have No Car](cars-per-household-westwood-cdp-cambria-county-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westwood-cdp-cambria-county-pa>
+- [Cars per Household in Westwood, KS: 0.0% Have No Car](cars-per-household-westwood-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westwood-ks>
+- [Cars per Household in Westwood, KY: 4.4% Have No Car](cars-per-household-westwood-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westwood-ky>
+- [Cars per Household in Westwood Lakes, FL: 5.2% Have No Car](cars-per-household-westwood-lakes-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westwood-lakes-fl>
+- [Cars per Household in Westwood, MI: 4.7% Have No Car](cars-per-household-westwood-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westwood-mi>
+- [Cars per Household in Westwood, NJ: 4.4% Have No Car](cars-per-household-westwood-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westwood-nj>
+- [Cars per Household in Westwood Shores, TX: 0.0% Have No Car](cars-per-household-westwood-shores-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westwood-shores-tx>
+- [Cars per Household in Westworth Village, TX: 4.7% Have No Car](cars-per-household-westworth-village-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westworth-village-tx>
+- [Cars per Household in Wetherington, OH: 0.0% Have No Car](cars-per-household-wetherington-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wetherington-oh>
+- [Cars per Household in Wetumpka, AL: 6.3% Have No Car](cars-per-household-wetumpka-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wetumpka-al>
+- [Cars per Household in Wewahitchka, FL: 0.7% Have No Car](cars-per-household-wewahitchka-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wewahitchka-fl>
+- [Cars per Household in Weweantic, MA: 2.3% Have No Car](cars-per-household-weweantic-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weweantic-ma>
+- [Cars per Household in Wewoka, OK: 8.4% Have No Car](cars-per-household-wewoka-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wewoka-ok>
+- [Cars per Household in Weyauwega, WI: 4.8% Have No Car](cars-per-household-weyauwega-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weyauwega-wi>
+- [Cars per Household in Weyers Cave, VA: 0.0% Have No Car](cars-per-household-weyers-cave-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weyers-cave-va>
+- [Cars per Household in Wharton, NJ: 3.2% Have No Car](cars-per-household-wharton-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wharton-nj>
+- [Cars per Household in Wharton, TX: 11.2% Have No Car](cars-per-household-wharton-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wharton-tx>
+- [Cars per Household in Wheatland, CA: 7.0% Have No Car](cars-per-household-wheatland-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wheatland-ca>
+- [Cars per Household in Wheatley Heights, NY: 17.9% Have No Car](cars-per-household-wheatley-heights-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wheatley-heights-ny>
+- [Cars per Household in Wheaton, MN: 5.1% Have No Car](cars-per-household-wheaton-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wheaton-mn>
+- [Cars per Household in Wheeler AFB, HI: 1.3% Have No Car](cars-per-household-wheeler-afb-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wheeler-afb-hi>
+- [Cars per Household in Wheeler County, GA: 9.3% Have No Car](cars-per-household-wheeler-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wheeler-county-ga>
+- [Cars per Household in Wheelersburg, OH: 9.9% Have No Car](cars-per-household-wheelersburg-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wheelersburg-oh>
+- [Cars per Household in Whippany, NJ: 4.3% Have No Car](cars-per-household-whippany-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whippany-nj>
+- [Cars per Household in Whiskey Creek, FL: 5.2% Have No Car](cars-per-household-whiskey-creek-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whiskey-creek-fl>
+- [Cars per Household in Whitaker, PA: 14.0% Have No Car](cars-per-household-whitaker-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitaker-pa>
+- [Cars per Household in White Bluff, TN: 6.7% Have No Car](cars-per-household-white-bluff-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-bluff-tn>
+- [Cars per Household in White Castle, LA: 27.4% Have No Car](cars-per-household-white-castle-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-castle-la>
+- [Cars per Household in White City, FL: 1.0% Have No Car](cars-per-household-white-city-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-city-fl>
+- [Cars per Household in White City metro township, UT: 2.0% Have No Car](cars-per-household-white-city-metro-township-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-city-metro-township-ut>
+- [Cars per Household in White Hall, IL: 13.1% Have No Car](cars-per-household-white-hall-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-hall-il>
+- [Cars per Household in White Horse, NJ: 3.4% Have No Car](cars-per-household-white-horse-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-horse-nj>
+- [Cars per Household in White House Station, NJ: 4.1% Have No Car](cars-per-household-white-house-station-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-house-station-nj>
+- [Cars per Household in White Island Shores, MA: 0.0% Have No Car](cars-per-household-white-island-shores-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-island-shores-ma>
+- [Cars per Household in White Knoll, SC: 2.2% Have No Car](cars-per-household-white-knoll-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-knoll-sc>
+- [Cars per Household in White Marsh, MD: 2.8% Have No Car](cars-per-household-white-marsh-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-marsh-md>
+- [Cars per Household in White Meadow Lake, NJ: 1.1% Have No Car](cars-per-household-white-meadow-lake-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-meadow-lake-nj>
+- [Cars per Household in White Mountain Lake, AZ: 2.0% Have No Car](cars-per-household-white-mountain-lake-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-mountain-lake-az>
+- [Cars per Household in White Oak, MD: 14.6% Have No Car](cars-per-household-white-oak-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-oak-md>
+- [Cars per Household in White Oak, OH: 4.0% Have No Car](cars-per-household-white-oak-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-oak-oh>
+- [Cars per Household in White Oak, PA: 4.4% Have No Car](cars-per-household-white-oak-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-oak-pa>
+- [Cars per Household in White Oak, TX: 1.6% Have No Car](cars-per-household-white-oak-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-oak-tx>
+- [Cars per Household in White Pigeon, MI: 10.7% Have No Car](cars-per-household-white-pigeon-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-pigeon-mi>
+- [Cars per Household in White Pine, TN: 8.1% Have No Car](cars-per-household-white-pine-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-pine-tn>
+- [Cars per Household in White Salmon, WA: 4.8% Have No Car](cars-per-household-white-salmon-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-salmon-wa>
+- [Cars per Household in White Settlement, TX: 3.1% Have No Car](cars-per-household-white-settlement-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-settlement-tx>
+- [Cars per Household in White Sulphur Springs, WV: 7.1% Have No Car](cars-per-household-white-sulphur-springs-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-sulphur-springs-wv>
+- [Cars per Household in Whitefield, NH: 19.8% Have No Car](cars-per-household-whitefield-nh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitefield-nh>
+- [Cars per Household in Whitefish Bay, WI: 2.5% Have No Car](cars-per-household-whitefish-bay-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitefish-bay-wi>
+- [Cars per Household in Whitehall, MI: 5.2% Have No Car](cars-per-household-whitehall-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitehall-mi>
+- [Cars per Household in Whitehall, NY: 9.2% Have No Car](cars-per-household-whitehall-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitehall-ny>
+- [Cars per Household in Whitehall, OH: 15.6% Have No Car](cars-per-household-whitehall-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitehall-oh>
+- [Cars per Household in Whitehall, WI: 5.4% Have No Car](cars-per-household-whitehall-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitehall-wi>
+- [Cars per Household in Whitehorn Cove, OK: 0.0% Have No Car](cars-per-household-whitehorn-cove-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitehorn-cove-ok>
+- [Cars per Household in Whitehouse, OH: 1.6% Have No Car](cars-per-household-whitehouse-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitehouse-oh>
+- [Cars per Household in Whitehouse, TX: 4.9% Have No Car](cars-per-household-whitehouse-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitehouse-tx>
+- [Cars per Household in Whiteland, IN: 1.8% Have No Car](cars-per-household-whiteland-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whiteland-in>
+- [Cars per Household in Whiteman AFB, MO: 0.6% Have No Car](cars-per-household-whiteman-afb-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whiteman-afb-mo>
+- [Cars per Household in Whitemarsh Island, GA: 2.2% Have No Car](cars-per-household-whitemarsh-island-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitemarsh-island-ga>
+- [Cars per Household in Whitesboro, AL: 0.0% Have No Car](cars-per-household-whitesboro-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitesboro-al>
+- [Cars per Household in Whitesboro, NY: 8.7% Have No Car](cars-per-household-whitesboro-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitesboro-ny>
+- [Cars per Household in Whitesboro, TX: 5.0% Have No Car](cars-per-household-whitesboro-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitesboro-tx>
+- [Cars per Household in Whitesburg, KY: 6.8% Have No Car](cars-per-household-whitesburg-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitesburg-ky>
+- [Cars per Household in Whiteville, NC: 14.2% Have No Car](cars-per-household-whiteville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whiteville-nc>
+- [Cars per Household in Whitewright, TX: 6.6% Have No Car](cars-per-household-whitewright-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitewright-tx>
+- [Cars per Household in Whitfield, PA: 4.1% Have No Car](cars-per-household-whitfield-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitfield-pa>
+- [Cars per Household in Whiting, IN: 10.1% Have No Car](cars-per-household-whiting-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whiting-in>
+- [Cars per Household in Whiting, WI: 11.3% Have No Car](cars-per-household-whiting-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whiting-wi>
+- [Cars per Household in Whitinsville, MA: 3.9% Have No Car](cars-per-household-whitinsville-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitinsville-ma>
+- [Cars per Household in Whitmire, SC: 20.6% Have No Car](cars-per-household-whitmire-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitmire-sc>
+- [Cars per Household in Whitmore Lake, MI: 2.6% Have No Car](cars-per-household-whitmore-lake-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitmore-lake-mi>
+- [Cars per Household in Whitmore Village, HI: 7.6% Have No Car](cars-per-household-whitmore-village-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitmore-village-hi>
+- [Cars per Household in Whitney, SC: 7.9% Have No Car](cars-per-household-whitney-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitney-sc>
+- [Cars per Household in Whitney, TX: 2.2% Have No Car](cars-per-household-whitney-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitney-tx>
+- [Cars per Household in Whittier, CA: 6.2% Have No Car](cars-per-household-whittier-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whittier-ca>
+- [Cars per Household in Whittingham, NJ: 5.7% Have No Car](cars-per-household-whittingham-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whittingham-nj>
+- [Cars per Household in Whitwell, TN: 8.1% Have No Car](cars-per-household-whitwell-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitwell-tn>
+- [Cars per Household in Wickenburg, AZ: 8.8% Have No Car](cars-per-household-wickenburg-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wickenburg-az>
+- [Cars per Household in Wickerham Manor-Fisher, PA: 8.2% Have No Car](cars-per-household-wickerham-manor-fisher-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wickerham-manor-fisher-pa>
+- [Cars per Household in Wickliffe, OH: 6.5% Have No Car](cars-per-household-wickliffe-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wickliffe-oh>
+- [Cars per Household in Wiggins, CO: 0.7% Have No Car](cars-per-household-wiggins-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wiggins-co>
+- [Cars per Household in Wilber, NE: 6.2% Have No Car](cars-per-household-wilber-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilber-ne>
+- [Cars per Household in Wilbraham, MA: 3.8% Have No Car](cars-per-household-wilbraham-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilbraham-ma>
+- [Cars per Household in Wilburton, OK: 5.3% Have No Car](cars-per-household-wilburton-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilburton-ok>
+- [Cars per Household in Wild Peach Village, TX: 2.3% Have No Car](cars-per-household-wild-peach-village-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wild-peach-village-tx>
+- [Cars per Household in Wilder, ID: 2.0% Have No Car](cars-per-household-wilder-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilder-id>
+- [Cars per Household in Wilder, KY: 3.5% Have No Car](cars-per-household-wilder-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilder-ky>
+- [Cars per Household in Wilderness Rim, WA: 1.8% Have No Car](cars-per-household-wilderness-rim-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilderness-rim-wa>
+- [Cars per Household in Wildewood, MD: 2.1% Have No Car](cars-per-household-wildewood-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wildewood-md>
+- [Cars per Household in Wildomar, CA: 3.7% Have No Car](cars-per-household-wildomar-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wildomar-ca>
+- [Cars per Household in Wildwood Crest, NJ: 5.1% Have No Car](cars-per-household-wildwood-crest-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wildwood-crest-nj>
+- [Cars per Household in Wildwood, FL: 4.8% Have No Car](cars-per-household-wildwood-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wildwood-fl>
+- [Cars per Household in Wildwood Lake, TN: 7.1% Have No Car](cars-per-household-wildwood-lake-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wildwood-lake-tn>
+- [Cars per Household in Wildwood, NJ: 16.8% Have No Car](cars-per-household-wildwood-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wildwood-nj>
+- [Cars per Household in Wilkesboro, NC: 13.2% Have No Car](cars-per-household-wilkesboro-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilkesboro-nc>
+- [Cars per Household in Wilkshire Hills, OH: 7.7% Have No Car](cars-per-household-wilkshire-hills-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilkshire-hills-oh>
+- [Cars per Household in Willacoochee, GA: 3.0% Have No Car](cars-per-household-willacoochee-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willacoochee-ga>
+- [Cars per Household in Willamina, OR: 8.0% Have No Car](cars-per-household-willamina-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willamina-or>
+- [Cars per Household in Willard, OH: 7.5% Have No Car](cars-per-household-willard-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willard-oh>
+- [Cars per Household in Willard, UT: 2.4% Have No Car](cars-per-household-willard-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willard-ut>
+- [Cars per Household in Willcox, AZ: 3.9% Have No Car](cars-per-household-willcox-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willcox-az>
+- [Cars per Household in Williams, AZ: 4.1% Have No Car](cars-per-household-williams-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williams-az>
+- [Cars per Household in Williams Bay, WI: 8.4% Have No Car](cars-per-household-williams-bay-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williams-bay-wi>
+- [Cars per Household in Williams, CA: 4.2% Have No Car](cars-per-household-williams-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williams-ca>
+- [Cars per Household in Williamsburg, FL: 3.6% Have No Car](cars-per-household-williamsburg-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamsburg-fl>
+- [Cars per Household in Williamsburg, KY: 13.2% Have No Car](cars-per-household-williamsburg-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamsburg-ky>
+- [Cars per Household in Williamsburg, OH: 3.6% Have No Car](cars-per-household-williamsburg-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamsburg-oh>
+- [Cars per Household in Williamsburg, VA: 6.5% Have No Car](cars-per-household-williamsburg-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamsburg-va>
+- [Cars per Household in Williamson, AZ: 1.6% Have No Car](cars-per-household-williamson-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamson-az>
+- [Cars per Household in Williamson, NY: 18.5% Have No Car](cars-per-household-williamson-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamson-ny>
+- [Cars per Household in Williamsport, IN: 3.5% Have No Car](cars-per-household-williamsport-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamsport-in>
+- [Cars per Household in Williamsport, MD: 7.1% Have No Car](cars-per-household-williamsport-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamsport-md>
+- [Cars per Household in Williamston, MI: 6.3% Have No Car](cars-per-household-williamston-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamston-mi>
+- [Cars per Household in Williamston, SC: 5.5% Have No Car](cars-per-household-williamston-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamston-sc>
+- [Cars per Household in Williamstown, KY: 2.7% Have No Car](cars-per-household-williamstown-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamstown-ky>
+- [Cars per Household in Williamstown, MA: 16.9% Have No Car](cars-per-household-williamstown-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamstown-ma>
+- [Cars per Household in Williamstown, NJ: 4.7% Have No Car](cars-per-household-williamstown-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamstown-nj>
+- [Cars per Household in Williamstown, PA: 10.5% Have No Car](cars-per-household-williamstown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamstown-pa>
+- [Cars per Household in Williamstown, VT: 11.8% Have No Car](cars-per-household-williamstown-vt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamstown-vt>
+- [Cars per Household in Williamsville, IL: 2.8% Have No Car](cars-per-household-williamsville-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamsville-il>
+- [Cars per Household in Williamsville, NY: 5.4% Have No Car](cars-per-household-williamsville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamsville-ny>
+- [Cars per Household in Willis, TX: 8.3% Have No Car](cars-per-household-willis-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willis-tx>
+- [Cars per Household in Williston, FL: 6.4% Have No Car](cars-per-household-williston-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williston-fl>
+- [Cars per Household in Williston Highlands, FL: 0.9% Have No Car](cars-per-household-williston-highlands-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williston-highlands-fl>
+- [Cars per Household in Williston Park, NY: 3.2% Have No Car](cars-per-household-williston-park-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williston-park-ny>
+- [Cars per Household in Williston, SC: 10.2% Have No Car](cars-per-household-williston-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williston-sc>
+- [Cars per Household in Willits, CA: 13.9% Have No Car](cars-per-household-willits-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willits-ca>
+- [Cars per Household in Willoughby Hills, OH: 4.9% Have No Car](cars-per-household-willoughby-hills-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willoughby-hills-oh>
+- [Cars per Household in Willoughby, OH: 6.9% Have No Car](cars-per-household-willoughby-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willoughby-oh>
+- [Cars per Household in Willow, AK: 3.6% Have No Car](cars-per-household-willow-ak.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willow-ak>
+- [Cars per Household in Willow Creek, CA: 3.4% Have No Car](cars-per-household-willow-creek-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willow-creek-ca>
+- [Cars per Household in Willow Grove, TX: 0.0% Have No Car](cars-per-household-willow-grove-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willow-grove-tx>
+- [Cars per Household in Willow Oak, FL: 6.3% Have No Car](cars-per-household-willow-oak-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willow-oak-fl>
+- [Cars per Household in Willow Springs, IL: 3.2% Have No Car](cars-per-household-willow-springs-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willow-springs-il>
+- [Cars per Household in Willow Springs, MO: 8.4% Have No Car](cars-per-household-willow-springs-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willow-springs-mo>
+- [Cars per Household in Willow Street, PA: 7.2% Have No Car](cars-per-household-willow-street-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willow-street-pa>
+- [Cars per Household in Willowbrook, CA: 13.3% Have No Car](cars-per-household-willowbrook-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willowbrook-ca>
+- [Cars per Household in Willowbrook, IL: 5.9% Have No Car](cars-per-household-willowbrook-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willowbrook-il>
+- [Cars per Household in Willowbrook, IL: 0.0% Have No Car](cars-per-household-willowbrook-il-1781938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willowbrook-il-1781938>
+- [Cars per Household in Willowick, OH: 5.8% Have No Car](cars-per-household-willowick-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willowick-oh>
+- [Cars per Household in Willows, CA: 3.4% Have No Car](cars-per-household-willows-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willows-ca>
+- [Cars per Household in Wills Point, TX: 8.2% Have No Car](cars-per-household-wills-point-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wills-point-tx>
+- [Cars per Household in Wilmer, TX: 0.7% Have No Car](cars-per-household-wilmer-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilmer-tx>
+- [Cars per Household in Wilmerding, PA: 30.1% Have No Car](cars-per-household-wilmerding-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilmerding-pa>
+- [Cars per Household in Wilmette, IL: 6.3% Have No Car](cars-per-household-wilmette-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilmette-il>
+- [Cars per Household in Wilmington, IL: 7.0% Have No Car](cars-per-household-wilmington-il-1782101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilmington-il-1782101>
+- [Cars per Household in Wilmington Island, GA: 4.1% Have No Car](cars-per-household-wilmington-island-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilmington-island-ga>
+- [Cars per Household in Wilmington, MA: 4.2% Have No Car](cars-per-household-wilmington-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilmington-ma>
+- [Cars per Household in Wilmington, OH: 7.5% Have No Car](cars-per-household-wilmington-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilmington-oh>
+- [Cars per Household in Wilmore, KY: 6.5% Have No Car](cars-per-household-wilmore-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilmore-ky>
+- [Cars per Household in Wilson-Conococheague, MD: 13.3% Have No Car](cars-per-household-wilson-conococheague-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilson-conococheague-md>
+- [Cars per Household in Wilson, NY: 3.9% Have No Car](cars-per-household-wilson-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilson-ny>
+- [Cars per Household in Wilson, OK: 5.7% Have No Car](cars-per-household-wilson-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilson-ok>
+- [Cars per Household in Wilson, PA: 10.5% Have No Car](cars-per-household-wilson-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilson-pa>
+- [Cars per Household in Wilson, WY: 0.0% Have No Car](cars-per-household-wilson-wy.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilson-wy>
+- [Cars per Household in Wilson's Mills, NC: 3.2% Have No Car](cars-per-household-wilsons-mills-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilsons-mills-nc>
+- [Cars per Household in Wilsonville, AL: 9.4% Have No Car](cars-per-household-wilsonville-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilsonville-al>
+- [Cars per Household in Wilton, CA: 3.2% Have No Car](cars-per-household-wilton-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilton-ca>
+- [Cars per Household in Wilton Center, CT: 17.2% Have No Car](cars-per-household-wilton-center-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilton-center-ct>
+- [Cars per Household in Wilton Manors, FL: 4.6% Have No Car](cars-per-household-wilton-manors-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilton-manors-fl>
+- [Cars per Household in Wilton, ME: 5.8% Have No Car](cars-per-household-wilton-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilton-me>
+- [Cars per Household in Wilton, NH: 4.7% Have No Car](cars-per-household-wilton-nh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilton-nh>
+- [Cars per Household in Wimauma, FL: 1.3% Have No Car](cars-per-household-wimauma-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wimauma-fl>
+- [Cars per Household in Wimberley, TX: 0.8% Have No Car](cars-per-household-wimberley-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wimberley-tx>
+- [Cars per Household in Winchendon, MA: 8.6% Have No Car](cars-per-household-winchendon-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchendon-ma>
+- [Cars per Household in Winchester, CA: 2.6% Have No Car](cars-per-household-winchester-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchester-ca>
+- [Cars per Household in Winchester, IL: 9.9% Have No Car](cars-per-household-winchester-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchester-il>
+- [Cars per Household in Winchester, IN: 4.7% Have No Car](cars-per-household-winchester-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchester-in>
+- [Cars per Household in Winchester, MA: 5.1% Have No Car](cars-per-household-winchester-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchester-ma>
+- [Cars per Household in Winchester, MO: 1.3% Have No Car](cars-per-household-winchester-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchester-mo>
+- [Cars per Household in Winchester, NH: 6.5% Have No Car](cars-per-household-winchester-nh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchester-nh>
+- [Cars per Household in Winchester, OH: 8.9% Have No Car](cars-per-household-winchester-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchester-oh>
+- [Cars per Household in Winchester, TN: 4.9% Have No Car](cars-per-household-winchester-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winchester-tn>
+- [Cars per Household in Wind Gap, PA: 7.0% Have No Car](cars-per-household-wind-gap-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wind-gap-pa>
+- [Cars per Household in Wind Lake, WI: 4.2% Have No Car](cars-per-household-wind-lake-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wind-lake-wi>
+- [Cars per Household in Wind Point, WI: 0.5% Have No Car](cars-per-household-wind-point-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wind-point-wi>
+- [Cars per Household in Windber, PA: 8.0% Have No Car](cars-per-household-windber-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windber-pa>
+- [Cars per Household in Windcrest, TX: 6.3% Have No Car](cars-per-household-windcrest-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windcrest-tx>
+- [Cars per Household in Windermere, FL: 1.1% Have No Car](cars-per-household-windermere-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windermere-fl>
+- [Cars per Household in Windham, OH: 6.5% Have No Car](cars-per-household-windham-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windham-oh>
+- [Cars per Household in Winding Cypress, FL: 0.0% Have No Car](cars-per-household-winding-cypress-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winding-cypress-fl>
+- [Cars per Household in Windom, MN: 9.7% Have No Car](cars-per-household-windom-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windom-mn>
+- [Cars per Household in Window Rock, AZ: 6.6% Have No Car](cars-per-household-window-rock-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/window-rock-az>
+- [Cars per Household in Windsor, CA: 4.5% Have No Car](cars-per-household-windsor-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windsor-ca>
+- [Cars per Household in Windsor, MO: 4.5% Have No Car](cars-per-household-windsor-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windsor-mo>
+- [Cars per Household in Windsor, NC: 10.5% Have No Car](cars-per-household-windsor-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windsor-nc>
+- [Cars per Household in Windsor, VA: 2.4% Have No Car](cars-per-household-windsor-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windsor-va>
+- [Cars per Household in Windsor, WI: 1.1% Have No Car](cars-per-household-windsor-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windsor-wi>
+- [Cars per Household in Windy Hills, KY: 2.2% Have No Car](cars-per-household-windy-hills-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windy-hills-ky>
+- [Cars per Household in Winfield, AL: 4.0% Have No Car](cars-per-household-winfield-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winfield-al>
+- [Cars per Household in Winfield, IL: 1.8% Have No Car](cars-per-household-winfield-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winfield-il>
+- [Cars per Household in Winfield, IN: 2.0% Have No Car](cars-per-household-winfield-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winfield-in>
+- [Cars per Household in Winfield, MO: 7.4% Have No Car](cars-per-household-winfield-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winfield-mo>
+- [Cars per Household in Wingate, NC: 5.2% Have No Car](cars-per-household-wingate-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wingate-nc>
+- [Cars per Household in Wingdale, NY: 0.0% Have No Car](cars-per-household-wingdale-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wingdale-ny>
+- [Cars per Household in Winlock, WA: 5.1% Have No Car](cars-per-household-winlock-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winlock-wa>
+- [Cars per Household in Winnebago County, WI: 5.5% Have No Car](cars-per-household-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnebago-county-wi>
+- [Cars per Household in Winnebago, IL: 3.2% Have No Car](cars-per-household-winnebago-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnebago-il>
+- [Cars per Household in Winnebago, MN: 6.9% Have No Car](cars-per-household-winnebago-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnebago-mn>
+- [Cars per Household in Winneconne, WI: 5.2% Have No Car](cars-per-household-winneconne-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winneconne-wi>
+- [Cars per Household in Winnetka, IL: 2.7% Have No Car](cars-per-household-winnetka-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnetka-il>
+- [Cars per Household in Winnfield, LA: 13.3% Have No Car](cars-per-household-winnfield-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnfield-la>
+- [Cars per Household in Winnie, TX: 2.3% Have No Car](cars-per-household-winnie-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnie-tx>
+- [Cars per Household in Winnsboro Mills, SC: 15.9% Have No Car](cars-per-household-winnsboro-mills-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnsboro-mills-sc>
+- [Cars per Household in Winnsboro, SC: 10.4% Have No Car](cars-per-household-winnsboro-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnsboro-sc>
+- [Cars per Household in Winnsboro, TX: 6.5% Have No Car](cars-per-household-winnsboro-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winnsboro-tx>
+- [Cars per Household in Winona, MS: 12.8% Have No Car](cars-per-household-winona-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winona-ms>
+- [Cars per Household in Winslow, AZ: 3.0% Have No Car](cars-per-household-winslow-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winslow-az>
+- [Cars per Household in Winsted, MN: 2.0% Have No Car](cars-per-household-winsted-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winsted-mn>
+- [Cars per Household in Winston, OR: 8.1% Have No Car](cars-per-household-winston-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winston-or>
+- [Cars per Household in Winter Beach, FL: 0.6% Have No Car](cars-per-household-winter-beach-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winter-beach-fl>
+- [Cars per Household in Winter Garden, FL: 3.7% Have No Car](cars-per-household-winter-garden-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winter-garden-fl>
+- [Cars per Household in Winter Gardens, CA: 6.4% Have No Car](cars-per-household-winter-gardens-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winter-gardens-ca>
+- [Cars per Household in Winter Haven, FL: 8.0% Have No Car](cars-per-household-winter-haven-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winter-haven-fl>
+- [Cars per Household in Winter Park, FL: 7.4% Have No Car](cars-per-household-winter-park-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winter-park-fl>
+- [Cars per Household in Winter Springs, FL: 2.6% Have No Car](cars-per-household-winter-springs-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winter-springs-fl>
+- [Cars per Household in Winterport, ME: 3.2% Have No Car](cars-per-household-winterport-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winterport-me>
+- [Cars per Household in Winters, CA: 6.3% Have No Car](cars-per-household-winters-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winters-ca>
+- [Cars per Household in Winters, TX: 6.7% Have No Car](cars-per-household-winters-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winters-tx>
+- [Cars per Household in Wintersville, OH: 5.0% Have No Car](cars-per-household-wintersville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wintersville-oh>
+- [Cars per Household in Winterville, GA: 1.7% Have No Car](cars-per-household-winterville-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winterville-ga>
+- [Cars per Household in Winterville, NC: 3.1% Have No Car](cars-per-household-winterville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winterville-nc>
+- [Cars per Household in Winthrop Harbor, IL: 5.1% Have No Car](cars-per-household-winthrop-harbor-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winthrop-harbor-il>
+- [Cars per Household in Winthrop, MN: 6.3% Have No Car](cars-per-household-winthrop-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winthrop-mn>
+- [Cars per Household in Winthrop Town, MA: 14.8% Have No Car](cars-per-household-winthrop-town-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winthrop-town-ma>
+- [Cars per Household in Winton, CA: 6.0% Have No Car](cars-per-household-winton-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winton-ca>
+- [Cars per Household in Wiscasset, ME: 2.7% Have No Car](cars-per-household-wiscasset-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wiscasset-me>
+- [Cars per Household in Wise, VA: 7.2% Have No Car](cars-per-household-wise-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wise-va>
+- [Cars per Household in Wisner, NE: 1.1% Have No Car](cars-per-household-wisner-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wisner-ne>
+- [Cars per Household in Withamsville, OH: 5.2% Have No Car](cars-per-household-withamsville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/withamsville-oh>
+- [Cars per Household in Wixom, MI: 4.8% Have No Car](cars-per-household-wixom-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wixom-mi>
+- [Cars per Household in Wofford Heights, CA: 6.0% Have No Car](cars-per-household-wofford-heights-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wofford-heights-ca>
+- [Cars per Household in Wolcott, NY: 17.9% Have No Car](cars-per-household-wolcott-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wolcott-ny>
+- [Cars per Household in Wolf Lake, MI: 1.5% Have No Car](cars-per-household-wolf-lake-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wolf-lake-mi>
+- [Cars per Household in Wolf Point, MT: 16.3% Have No Car](cars-per-household-wolf-point-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wolf-point-mt>
+- [Cars per Household in Wolf Trap, VA: 0.5% Have No Car](cars-per-household-wolf-trap-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wolf-trap-va>
+- [Cars per Household in Wolfdale, PA: 2.0% Have No Car](cars-per-household-wolfdale-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wolfdale-pa>
+- [Cars per Household in Wolfforth, TX: 1.0% Have No Car](cars-per-household-wolfforth-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wolfforth-tx>
+- [Cars per Household in Wolfhurst, OH: 14.9% Have No Car](cars-per-household-wolfhurst-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wolfhurst-oh>
+- [Cars per Household in Wollochet, WA: 2.9% Have No Car](cars-per-household-wollochet-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wollochet-wa>
+- [Cars per Household in Wolverine Lake, MI: 2.5% Have No Car](cars-per-household-wolverine-lake-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wolverine-lake-mi>
+- [Cars per Household in Womelsdorf, PA: 7.1% Have No Car](cars-per-household-womelsdorf-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/womelsdorf-pa>
+- [Cars per Household in Wonder Lake, IL: 5.6% Have No Car](cars-per-household-wonder-lake-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wonder-lake-il>
+- [Cars per Household in Wood Dale, IL: 3.2% Have No Car](cars-per-household-wood-dale-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wood-dale-il>
+- [Cars per Household in Wood-Ridge, NJ: 4.6% Have No Car](cars-per-household-wood-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wood-ridge-nj>
+- [Cars per Household in Wood River, IL: 7.4% Have No Car](cars-per-household-wood-river-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wood-river-il>
+- [Cars per Household in Wood River, NE: 2.2% Have No Car](cars-per-household-wood-river-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wood-river-ne>
+- [Cars per Household in Wood Village, OR: 4.5% Have No Car](cars-per-household-wood-village-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wood-village-or>
+- [Cars per Household in Woodacre, CA: 0.0% Have No Car](cars-per-household-woodacre-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodacre-ca>
+- [Cars per Household in Woodbine, GA: 11.4% Have No Car](cars-per-household-woodbine-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbine-ga>
+- [Cars per Household in Woodbine, IA: 10.8% Have No Car](cars-per-household-woodbine-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbine-ia>
+- [Cars per Household in Woodbine, NJ: 7.1% Have No Car](cars-per-household-woodbine-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbine-nj>
+- [Cars per Household in Woodbourne, PA: 2.3% Have No Car](cars-per-household-woodbourne-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbourne-pa>
+- [Cars per Household in Woodbranch, TX: 0.0% Have No Car](cars-per-household-woodbranch-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbranch-tx>
+- [Cars per Household in Woodbridge, CA: 1.4% Have No Car](cars-per-household-woodbridge-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbridge-ca>
+- [Cars per Household in Woodburn, VA: 1.5% Have No Car](cars-per-household-woodburn-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodburn-va>
+- [Cars per Household in Woodbury Center, CT: 17.0% Have No Car](cars-per-household-woodbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbury-center-ct>
+- [Cars per Household in Woodbury Heights, NJ: 1.3% Have No Car](cars-per-household-woodbury-heights-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbury-heights-nj>
+- [Cars per Household in Woodbury, NJ: 16.1% Have No Car](cars-per-household-woodbury-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbury-nj>
+- [Cars per Household in Woodbury, NY: 4.7% Have No Car](cars-per-household-woodbury-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbury-ny>
+- [Cars per Household in Woodbury, NY: 6.2% Have No Car](cars-per-household-woodbury-ny-3682750.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbury-ny-3682750>
+- [Cars per Household in Woodbury, TN: 10.4% Have No Car](cars-per-household-woodbury-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodbury-tn>
+- [Cars per Household in Woodcliff Lake, NJ: 8.1% Have No Car](cars-per-household-woodcliff-lake-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodcliff-lake-nj>
+- [Cars per Household in Woodcrest, CA: 2.7% Have No Car](cars-per-household-woodcrest-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodcrest-ca>
+- [Cars per Household in Woodfield, SC: 11.1% Have No Car](cars-per-household-woodfield-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodfield-sc>
+- [Cars per Household in Woodfin, NC: 2.3% Have No Car](cars-per-household-woodfin-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodfin-nc>
+- [Cars per Household in Woodhaven, MI: 2.6% Have No Car](cars-per-household-woodhaven-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodhaven-mi>
+- [Cars per Household in Woodinville, WA: 5.8% Have No Car](cars-per-household-woodinville-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodinville-wa>
+- [Cars per Household in Woodlake, CA: 6.9% Have No Car](cars-per-household-woodlake-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlake-ca>
+- [Cars per Household in Woodland Beach, MI: 3.7% Have No Car](cars-per-household-woodland-beach-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodland-beach-mi>
+- [Cars per Household in Woodland, CA: 7.0% Have No Car](cars-per-household-woodland-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodland-ca>
+- [Cars per Household in Woodland Heights, PA: 16.1% Have No Car](cars-per-household-woodland-heights-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodland-heights-pa>
+- [Cars per Household in Woodland Park, CO: 2.8% Have No Car](cars-per-household-woodland-park-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodland-park-co>
+- [Cars per Household in Woodland Park, NE: 0.0% Have No Car](cars-per-household-woodland-park-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodland-park-ne>
+- [Cars per Household in Woodland Park, NJ: 7.2% Have No Car](cars-per-household-woodland-park-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodland-park-nj>
+- [Cars per Household in Woodland, WA: 6.8% Have No Car](cars-per-household-woodland-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodland-wa>
+- [Cars per Household in Woodlands, CA: 1.3% Have No Car](cars-per-household-woodlands-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlands-ca>
+- [Cars per Household in Woodlawn CDP (Carroll County), VA: 13.0% Have No Car](cars-per-household-woodlawn-cdp-carroll-county-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlawn-cdp-carroll-county-va>
+- [Cars per Household in Woodlawn CDP (Prince George's County), MD](cars-per-household-woodlawn-cdp-prince-georges-county-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlawn-cdp-prince-georges-county-md>
+- [Cars per Household in Woodlawn, NC: 2.6% Have No Car](cars-per-household-woodlawn-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlawn-nc>
+- [Cars per Household in Woodlawn, OH: 4.5% Have No Car](cars-per-household-woodlawn-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlawn-oh>
+- [Cars per Household in Woodlyn, PA: 17.0% Have No Car](cars-per-household-woodlyn-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlyn-pa>
+- [Cars per Household in Woodlynne, NJ: 14.4% Have No Car](cars-per-household-woodlynne-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlynne-nj>
+- [Cars per Household in Woodmere, NY: 5.1% Have No Car](cars-per-household-woodmere-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodmere-ny>
+- [Cars per Household in Woodmont, CT: 1.5% Have No Car](cars-per-household-woodmont-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodmont-ct>
+- [Cars per Household in Woodmoor, CO: 3.2% Have No Car](cars-per-household-woodmoor-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodmoor-co>
+- [Cars per Household in Woodmore, MD: 1.2% Have No Car](cars-per-household-woodmore-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodmore-md>
+- [Cars per Household in Woodruff, SC: 9.8% Have No Car](cars-per-household-woodruff-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodruff-sc>
+- [Cars per Household in Woods Hole, MA: 1.1% Have No Car](cars-per-household-woods-hole-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woods-hole-ma>
+- [Cars per Household in Woodside, CA: 0.7% Have No Car](cars-per-household-woodside-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodside-ca>
+- [Cars per Household in Woodside East, DE: 0.0% Have No Car](cars-per-household-woodside-east-de.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodside-east-de>
+- [Cars per Household in Woodside, PA: 0.0% Have No Car](cars-per-household-woodside-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodside-pa>
+- [Cars per Household in Woodson Terrace, MO: 12.1% Have No Car](cars-per-household-woodson-terrace-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodson-terrace-mo>
+- [Cars per Household in Woodstock, IL: 6.8% Have No Car](cars-per-household-woodstock-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodstock-il>
+- [Cars per Household in Woodstock, NY: 4.9% Have No Car](cars-per-household-woodstock-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodstock-ny>
+- [Cars per Household in Woodstock, VA: 9.0% Have No Car](cars-per-household-woodstock-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodstock-va>
+- [Cars per Household in Woodstown, NJ: 5.1% Have No Car](cars-per-household-woodstown-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodstown-nj>
+- [Cars per Household in Woodsville, NH: 25.4% Have No Car](cars-per-household-woodsville-nh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodsville-nh>
+- [Cars per Household in Woodville, FL: 8.0% Have No Car](cars-per-household-woodville-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodville-fl>
+- [Cars per Household in Woodville, OH: 2.1% Have No Car](cars-per-household-woodville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodville-oh>
+- [Cars per Household in Woodville, TX: 7.4% Have No Car](cars-per-household-woodville-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodville-tx>
+- [Cars per Household in Woodville, WI: 5.0% Have No Car](cars-per-household-woodville-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodville-wi>
+- [Cars per Household in Woodway, TX: 2.6% Have No Car](cars-per-household-woodway-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodway-tx>
+- [Cars per Household in Woodworth, LA: 3.3% Have No Car](cars-per-household-woodworth-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodworth-la>
+- [Cars per Household in Woodworth, OH: 15.2% Have No Car](cars-per-household-woodworth-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodworth-oh>
+- [Cars per Household in World Golf Village, FL: 0.6% Have No Car](cars-per-household-world-golf-village-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/world-golf-village-fl>
+- [Cars per Household in Wormleysburg, PA: 2.3% Have No Car](cars-per-household-wormleysburg-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wormleysburg-pa>
+- [Cars per Household in Worth, IL: 8.3% Have No Car](cars-per-household-worth-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/worth-il>
+- [Cars per Household in Worthington Hills, KY: 0.3% Have No Car](cars-per-household-worthington-hills-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/worthington-hills-ky>
+- [Cars per Household in Worthington, IN: 8.0% Have No Car](cars-per-household-worthington-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/worthington-in>
+- [Cars per Household in Worthington, KY: 1.4% Have No Car](cars-per-household-worthington-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/worthington-ky>
+- [Cars per Household in Worthington, MN: 7.5% Have No Car](cars-per-household-worthington-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/worthington-mn>
+- [Cars per Household in Worthington, OH: 2.0% Have No Car](cars-per-household-worthington-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/worthington-oh>
+- [Cars per Household in Wrangell, AK: 8.7% Have No Car](cars-per-household-wrangell-ak.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wrangell-ak>
+- [Cars per Household in Wray, CO: 8.8% Have No Car](cars-per-household-wray-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wray-co>
+- [Cars per Household in Wrens, GA: 20.4% Have No Car](cars-per-household-wrens-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wrens-ga>
+- [Cars per Household in Wright, FL: 6.2% Have No Car](cars-per-household-wright-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wright-fl>
+- [Cars per Household in Wright, WY: 0.0% Have No Car](cars-per-household-wright-wy.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wright-wy>
+- [Cars per Household in Wrightsboro, NC: 4.5% Have No Car](cars-per-household-wrightsboro-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wrightsboro-nc>
+- [Cars per Household in Wrightstown, WI: 4.7% Have No Car](cars-per-household-wrightstown-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wrightstown-wi>
+- [Cars per Household in Wrightsville, GA: 11.1% Have No Car](cars-per-household-wrightsville-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wrightsville-ga>
+- [Cars per Household in Wrightsville, PA: 4.8% Have No Car](cars-per-household-wrightsville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wrightsville-pa>
+- [Cars per Household in Wrightwood, CA: 2.3% Have No Car](cars-per-household-wrightwood-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wrightwood-ca>
+- [Cars per Household in Wurtsboro Hills, NY: 0.0% Have No Car](cars-per-household-wurtsboro-hills-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wurtsboro-hills-ny>
+- [Cars per Household in Wurtsboro, NY: 6.3% Have No Car](cars-per-household-wurtsboro-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wurtsboro-ny>
+- [Cars per Household in Wyboo, SC: 2.1% Have No Car](cars-per-household-wyboo-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyboo-sc>
+- [Cars per Household in Wylie, TX: 1.3% Have No Car](cars-per-household-wylie-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wylie-tx>
+- [Cars per Household in Wymore, NE: 7.5% Have No Car](cars-per-household-wymore-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wymore-ne>
+- [Cars per Household in Wynantskill, NY: 1.2% Have No Car](cars-per-household-wynantskill-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wynantskill-ny>
+- [Cars per Household in Wyncote, PA: 5.0% Have No Car](cars-per-household-wyncote-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyncote-pa>
+- [Cars per Household in Wyndham, VA: 2.9% Have No Car](cars-per-household-wyndham-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyndham-va>
+- [Cars per Household in Wyndmoor, PA: 1.0% Have No Car](cars-per-household-wyndmoor-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyndmoor-pa>
+- [Cars per Household in Wynnewood, OK: 5.7% Have No Car](cars-per-household-wynnewood-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wynnewood-ok>
+- [Cars per Household in Wynnewood, PA: 3.2% Have No Car](cars-per-household-wynnewood-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wynnewood-pa>
+- [Cars per Household in Wyoming, DE: 2.2% Have No Car](cars-per-household-wyoming-de.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyoming-de>
+- [Cars per Household in Wyoming, IL: 1.4% Have No Car](cars-per-household-wyoming-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyoming-il>
+- [Cars per Household in Wyoming, MN: 3.3% Have No Car](cars-per-household-wyoming-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyoming-mn>
+- [Cars per Household in Wyoming, OH: 3.6% Have No Car](cars-per-household-wyoming-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyoming-oh>
+- [Cars per Household in Wyoming, PA: 11.0% Have No Car](cars-per-household-wyoming-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyoming-pa>
+- [Cars per Household in Wyomissing, PA: 7.4% Have No Car](cars-per-household-wyomissing-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyomissing-pa>
+- [Cars per Household in Yachats, OR: 19.6% Have No Car](cars-per-household-yachats-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yachats-or>
+- [Cars per Household in Yacolt, WA: 4.4% Have No Car](cars-per-household-yacolt-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yacolt-wa>
+- [Cars per Household in Yadkinville, NC: 5.0% Have No Car](cars-per-household-yadkinville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yadkinville-nc>
+- [Cars per Household in Yalaha, FL: 2.9% Have No Car](cars-per-household-yalaha-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yalaha-fl>
+- [Cars per Household in Yale, MI: 9.0% Have No Car](cars-per-household-yale-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yale-mi>
+- [Cars per Household in Yanceyville, NC: 26.5% Have No Car](cars-per-household-yanceyville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yanceyville-nc>
+- [Cars per Household in Yaphank, NY: 7.4% Have No Car](cars-per-household-yaphank-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yaphank-ny>
+- [Cars per Household in Yardley, PA: 5.7% Have No Car](cars-per-household-yardley-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yardley-pa>
+- [Cars per Household in Yardville, NJ: 4.9% Have No Car](cars-per-household-yardville-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yardville-nj>
+- [Cars per Household in Yarmouth Port, MA: 3.5% Have No Car](cars-per-household-yarmouth-port-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yarmouth-port-ma>
+- [Cars per Household in Yates Center, KS: 6.3% Have No Car](cars-per-household-yates-center-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yates-center-ks>
+- [Cars per Household in Yeadon, PA: 10.3% Have No Car](cars-per-household-yeadon-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yeadon-pa>
+- [Cars per Household in Yeagertown, PA: 1.1% Have No Car](cars-per-household-yeagertown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yeagertown-pa>
+- [Cars per Household in Yellow Springs, OH: 7.6% Have No Car](cars-per-household-yellow-springs-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yellow-springs-oh>
+- [Cars per Household in Yellville, AR: 5.5% Have No Car](cars-per-household-yellville-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yellville-ar>
+- [Cars per Household in Yelm, WA: 7.6% Have No Car](cars-per-household-yelm-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yelm-wa>
+- [Cars per Household in Yemassee, SC: 15.7% Have No Car](cars-per-household-yemassee-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yemassee-sc>
+- [Cars per Household in Yoakum, TX: 7.6% Have No Car](cars-per-household-yoakum-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yoakum-tx>
+- [Cars per Household in Yorba Linda, CA: 2.7% Have No Car](cars-per-household-yorba-linda-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorba-linda-ca>
+- [Cars per Household in York, AL: 3.9% Have No Car](cars-per-household-york-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/york-al>
+- [Cars per Household in York County, NE: 6.4% Have No Car](cars-per-household-york-county-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/york-county-ne>
+- [Cars per Household in York, SC: 7.2% Have No Car](cars-per-household-york-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/york-sc>
+- [Cars per Household in Yorketown, NJ: 3.3% Have No Car](cars-per-household-yorketown-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorketown-nj>
+- [Cars per Household in Yorklyn, PA: 3.7% Have No Car](cars-per-household-yorklyn-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorklyn-pa>
+- [Cars per Household in Yorkshire, NY: 8.9% Have No Car](cars-per-household-yorkshire-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorkshire-ny>
+- [Cars per Household in Yorkshire, VA: 2.9% Have No Car](cars-per-household-yorkshire-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorkshire-va>
+- [Cars per Household in Yorktown Heights, NY: 23.2% Have No Car](cars-per-household-yorktown-heights-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorktown-heights-ny>
+- [Cars per Household in Yorktown, IN: 1.9% Have No Car](cars-per-household-yorktown-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorktown-in>
+- [Cars per Household in Yorktown, TX: 1.3% Have No Car](cars-per-household-yorktown-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorktown-tx>
+- [Cars per Household in Yorkville, IL: 5.0% Have No Car](cars-per-household-yorkville-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorkville-il>
+- [Cars per Household in Yorkville, NY: 11.6% Have No Car](cars-per-household-yorkville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorkville-ny>
+- [Cars per Household in Yorkville, WI: 4.7% Have No Car](cars-per-household-yorkville-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yorkville-wi>
+- [Cars per Household in Youngstown, NY: 1.3% Have No Car](cars-per-household-youngstown-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/youngstown-ny>
+- [Cars per Household in Youngsville, NC: 0.1% Have No Car](cars-per-household-youngsville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/youngsville-nc>
+- [Cars per Household in Youngsville, PA: 7.8% Have No Car](cars-per-household-youngsville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/youngsville-pa>
+- [Cars per Household in Youngtown, AZ: 8.8% Have No Car](cars-per-household-youngtown-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/youngtown-az>
+- [Cars per Household in Youngwood, PA: 3.4% Have No Car](cars-per-household-youngwood-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/youngwood-pa>
+- [Cars per Household in Yountville, CA: 10.4% Have No Car](cars-per-household-yountville-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yountville-ca>
+- [Cars per Household in Yreka, CA: 9.3% Have No Car](cars-per-household-yreka-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yreka-ca>
+- [Cars per Household in Yuba City, CA: 5.6% Have No Car](cars-per-household-yuba-city-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yuba-city-ca>
+- [Cars per Household in Yucaipa, CA: 6.4% Have No Car](cars-per-household-yucaipa-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yucaipa-ca>
+- [Cars per Household in Yucca Valley, CA: 7.4% Have No Car](cars-per-household-yucca-valley-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yucca-valley-ca>
+- [Cars per Household in Yulee, FL: 2.0% Have No Car](cars-per-household-yulee-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yulee-fl>
+- [Cars per Household in Yuma, CO: 9.2% Have No Car](cars-per-household-yuma-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yuma-co>
+- [Cars per Household in Yutan, NE: 1.0% Have No Car](cars-per-household-yutan-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yutan-ne>
+- [Cars per Household in Zanesville, OH: 15.2% Have No Car](cars-per-household-zanesville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zanesville-oh>
+- [Cars per Household in Zapata, TX: 14.1% Have No Car](cars-per-household-zapata-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zapata-tx>
+- [Cars per Household in Zebulon, GA: 6.4% Have No Car](cars-per-household-zebulon-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zebulon-ga>
+- [Cars per Household in Zebulon, NC: 7.7% Have No Car](cars-per-household-zebulon-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zebulon-nc>
+- [Cars per Household in Zeeland, MI: 8.3% Have No Car](cars-per-household-zeeland-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zeeland-mi>
+- [Cars per Household in Zeigler, IL: 6.7% Have No Car](cars-per-household-zeigler-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zeigler-il>
+- [Cars per Household in Zelienople, PA: 11.5% Have No Car](cars-per-household-zelienople-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zelienople-pa>
+- [Cars per Household in Zellwood, FL: 3.8% Have No Car](cars-per-household-zellwood-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zellwood-fl>
+- [Cars per Household in Zephyrhills, FL: 7.8% Have No Car](cars-per-household-zephyrhills-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zephyrhills-fl>
+- [Cars per Household in Zephyrhills North, FL: 1.7% Have No Car](cars-per-household-zephyrhills-north-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zephyrhills-north-fl>
+- [Cars per Household in Zephyrhills South, FL: 6.5% Have No Car](cars-per-household-zephyrhills-south-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zephyrhills-south-fl>
+- [Cars per Household in Zephyrhills West, FL: 4.1% Have No Car](cars-per-household-zephyrhills-west-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zephyrhills-west-fl>
+- [Cars per Household in Zilwaukee, MI: 5.6% Have No Car](cars-per-household-zilwaukee-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zilwaukee-mi>
+- [Cars per Household in Zimmerman, MN: 3.5% Have No Car](cars-per-household-zimmerman-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zimmerman-mn>
+- [Cars per Household in Zion, IL: 8.4% Have No Car](cars-per-household-zion-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zion-il>
+- [Cars per Household in Zion, PA: 0.0% Have No Car](cars-per-household-zion-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zion-pa>
+- [Cars per Household in Zolfo Springs, FL: 7.4% Have No Car](cars-per-household-zolfo-springs-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zolfo-springs-fl>
+- [Cars per Household in Zumbrota, MN: 7.6% Have No Car](cars-per-household-zumbrota-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zumbrota-mn>
+- [Cars per Household in Zwolle, LA: 15.6% Have No Car](cars-per-household-zwolle-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zwolle-la>
+- [Commute Time in ZIP Code 01001 (Agawam, MA): 4.0% Travel an Hour or More](commute-time-01001.md) — source: <https://www.aptologia.com/us/studies/commute-time/01001>
+- [Commute Time in ZIP Code 01002 (Amherst, MA): 3.1% Travel an Hour or More](commute-time-01002.md) — source: <https://www.aptologia.com/us/studies/commute-time/01002>
+- [Commute Time in ZIP Code 01003 (Amherst, MA): 2.5% Travel an Hour or More](commute-time-01003.md) — source: <https://www.aptologia.com/us/studies/commute-time/01003>
+- [Commute Time in ZIP Code 01005 (Barre, MA): 21.4% Travel an Hour or More](commute-time-01005.md) — source: <https://www.aptologia.com/us/studies/commute-time/01005>
+- [Commute Time in ZIP Code 01007 (Belchertown, MA): 4.3% Travel an Hour or More](commute-time-01007.md) — source: <https://www.aptologia.com/us/studies/commute-time/01007>
+- [Commute Time in ZIP Code 01008 (Blandford, MA): 13.7% Travel an Hour or More](commute-time-01008.md) — source: <https://www.aptologia.com/us/studies/commute-time/01008>
+- [Commute Time in ZIP Code 01010 (Brimfield, MA): 16.7% Travel an Hour or More](commute-time-01010.md) — source: <https://www.aptologia.com/us/studies/commute-time/01010>
+- [Commute Time in ZIP Code 01011 (Chester, MA): 5.9% Travel an Hour or More](commute-time-01011.md) — source: <https://www.aptologia.com/us/studies/commute-time/01011>
+- [Commute Time in ZIP Code 01013 (Chicopee, MA): 5.1% Travel an Hour or More](commute-time-01013.md) — source: <https://www.aptologia.com/us/studies/commute-time/01013>
+- [Commute Time in ZIP Code 01022 (Chicopee, MA): 4.7% Travel an Hour or More](commute-time-01022.md) — source: <https://www.aptologia.com/us/studies/commute-time/01022>
+- [Commute Time in ZIP Code 01027 (Easthampton, MA): 3.4% Travel an Hour or More](commute-time-01027.md) — source: <https://www.aptologia.com/us/studies/commute-time/01027>
+- [Commute Time in ZIP Code 01028 (East Longmeadow, MA)](commute-time-01028.md) — source: <https://www.aptologia.com/us/studies/commute-time/01028>
+- [Commute Time in ZIP Code 01030 (Feeding Hills, MA)](commute-time-01030.md) — source: <https://www.aptologia.com/us/studies/commute-time/01030>
+- [Commute Time in ZIP Code 01031 (Gilbertville, MA): 5.9% Travel an Hour or More](commute-time-01031.md) — source: <https://www.aptologia.com/us/studies/commute-time/01031>
+- [Commute Time in ZIP Code 01033 (Granby, MA): 3.0% Travel an Hour or More](commute-time-01033.md) — source: <https://www.aptologia.com/us/studies/commute-time/01033>
+- [Commute Time in ZIP Code 01034 (Granville, MA): 16.1% Travel an Hour or More](commute-time-01034.md) — source: <https://www.aptologia.com/us/studies/commute-time/01034>
+- [Commute Time in ZIP Code 01035 (Hadley, MA): 4.5% Travel an Hour or More](commute-time-01035.md) — source: <https://www.aptologia.com/us/studies/commute-time/01035>
+- [Commute Time in ZIP Code 01036 (Hampden, MA): 2.6% Travel an Hour or More](commute-time-01036.md) — source: <https://www.aptologia.com/us/studies/commute-time/01036>
+- [Commute Time in ZIP Code 01038 (Hatfield, MA): 3.0% Travel an Hour or More](commute-time-01038.md) — source: <https://www.aptologia.com/us/studies/commute-time/01038>
+- [Commute Time in ZIP Code 01039 (Haydenville, MA): 2.8% Travel an Hour or More](commute-time-01039.md) — source: <https://www.aptologia.com/us/studies/commute-time/01039>
+- [Commute Time in ZIP Code 01050 (Huntington, MA): 4.4% Travel an Hour or More](commute-time-01050.md) — source: <https://www.aptologia.com/us/studies/commute-time/01050>
+- [Commute Time in ZIP Code 01053 (Leeds, MA): 4.5% Travel an Hour or More](commute-time-01053.md) — source: <https://www.aptologia.com/us/studies/commute-time/01053>
+- [Commute Time in ZIP Code 01054 (Leverett, MA): 6.1% Travel an Hour or More](commute-time-01054.md) — source: <https://www.aptologia.com/us/studies/commute-time/01054>
+- [Commute Time in ZIP Code 01056 (Ludlow, MA): 2.4% Travel an Hour or More](commute-time-01056.md) — source: <https://www.aptologia.com/us/studies/commute-time/01056>
+- [Commute Time in ZIP Code 01057 (Monson, MA): 13.2% Travel an Hour or More](commute-time-01057.md) — source: <https://www.aptologia.com/us/studies/commute-time/01057>
+- [Commute Time in ZIP Code 01060 (Northampton, MA): 5.1% Travel an Hour or More](commute-time-01060.md) — source: <https://www.aptologia.com/us/studies/commute-time/01060>
+- [Commute Time in ZIP Code 01062 (Florence, MA): 4.7% Travel an Hour or More](commute-time-01062.md) — source: <https://www.aptologia.com/us/studies/commute-time/01062>
+- [Commute Time in ZIP Code 01063 (Northampton, MA): 2.8% Travel an Hour or More](commute-time-01063.md) — source: <https://www.aptologia.com/us/studies/commute-time/01063>
+- [Commute Time in ZIP Code 01068 (Oakham, MA): 17.3% Travel an Hour or More](commute-time-01068.md) — source: <https://www.aptologia.com/us/studies/commute-time/01068>
+- [Commute Time in ZIP Code 01069 (Palmer, MA): 15.8% Travel an Hour or More](commute-time-01069.md) — source: <https://www.aptologia.com/us/studies/commute-time/01069>
+- [Commute Time in ZIP Code 01071 (Russell, MA): 12.1% Travel an Hour or More](commute-time-01071.md) — source: <https://www.aptologia.com/us/studies/commute-time/01071>
+- [Commute Time in ZIP Code 01072 (Shutesbury, MA): 14.5% Travel an Hour or More](commute-time-01072.md) — source: <https://www.aptologia.com/us/studies/commute-time/01072>
+- [Commute Time in ZIP Code 01073 (Southampton, MA): 2.2% Travel an Hour or More](commute-time-01073.md) — source: <https://www.aptologia.com/us/studies/commute-time/01073>
+- [Commute Time in ZIP Code 01075 (South Hadley, MA): 5.0% Travel an Hour or More](commute-time-01075.md) — source: <https://www.aptologia.com/us/studies/commute-time/01075>
+- [Commute Time in ZIP Code 01077 (Southwick, MA): 5.9% Travel an Hour or More](commute-time-01077.md) — source: <https://www.aptologia.com/us/studies/commute-time/01077>
+- [Commute Time in ZIP Code 01080 (Three Rivers, MA): 3.0% Travel an Hour or More](commute-time-01080.md) — source: <https://www.aptologia.com/us/studies/commute-time/01080>
+- [Commute Time in ZIP Code 01081 (Wales, MA): 15.6% Travel an Hour or More](commute-time-01081.md) — source: <https://www.aptologia.com/us/studies/commute-time/01081>
+- [Commute Time in ZIP Code 01082 (Ware, MA): 6.2% Travel an Hour or More](commute-time-01082.md) — source: <https://www.aptologia.com/us/studies/commute-time/01082>
+- [Commute Time in ZIP Code 01083 (Warren, MA): 9.9% Travel an Hour or More](commute-time-01083.md) — source: <https://www.aptologia.com/us/studies/commute-time/01083>
+- [Commute Time in ZIP Code 01092 (West Warren, MA): 7.5% Travel an Hour or More](commute-time-01092.md) — source: <https://www.aptologia.com/us/studies/commute-time/01092>
+- [Commute Time in ZIP Code 01095 (Wilbraham, MA): 6.9% Travel an Hour or More](commute-time-01095.md) — source: <https://www.aptologia.com/us/studies/commute-time/01095>
+- [Commute Time in ZIP Code 01096 (Williamsburg, MA): 6.8% Travel an Hour or More](commute-time-01096.md) — source: <https://www.aptologia.com/us/studies/commute-time/01096>
+- [Commute Time in ZIP Code 01103 (Springfield, MA): 0.0% Travel an Hour or More](commute-time-01103.md) — source: <https://www.aptologia.com/us/studies/commute-time/01103>
+- [Commute Time in ZIP Code 01104 (Springfield, MA): 1.1% Travel an Hour or More](commute-time-01104.md) — source: <https://www.aptologia.com/us/studies/commute-time/01104>
+- [Commute Time in ZIP Code 01105 (Springfield, MA): 5.7% Travel an Hour or More](commute-time-01105.md) — source: <https://www.aptologia.com/us/studies/commute-time/01105>
+- [Commute Time in ZIP Code 01106 (Longmeadow, MA): 7.2% Travel an Hour or More](commute-time-01106.md) — source: <https://www.aptologia.com/us/studies/commute-time/01106>
+- [Commute Time in ZIP Code 01107 (Springfield, MA): 4.2% Travel an Hour or More](commute-time-01107.md) — source: <https://www.aptologia.com/us/studies/commute-time/01107>
+- [Commute Time in ZIP Code 01118 (Springfield, MA): 2.5% Travel an Hour or More](commute-time-01118.md) — source: <https://www.aptologia.com/us/studies/commute-time/01118>
+- [Commute Time in ZIP Code 01119 (Springfield, MA): 3.0% Travel an Hour or More](commute-time-01119.md) — source: <https://www.aptologia.com/us/studies/commute-time/01119>
+- [Commute Time in ZIP Code 01128 (Springfield, MA): 2.8% Travel an Hour or More](commute-time-01128.md) — source: <https://www.aptologia.com/us/studies/commute-time/01128>
+- [Commute Time in ZIP Code 01129 (Springfield, MA): 8.2% Travel an Hour or More](commute-time-01129.md) — source: <https://www.aptologia.com/us/studies/commute-time/01129>
+- [Commute Time in ZIP Code 01151 (Indian Orchard, MA)](commute-time-01151.md) — source: <https://www.aptologia.com/us/studies/commute-time/01151>
+- [Commute Time in ZIP Code 01220 (Adams, MA): 5.4% Travel an Hour or More](commute-time-01220.md) — source: <https://www.aptologia.com/us/studies/commute-time/01220>
+- [Commute Time in ZIP Code 01223 (Becket, MA): 11.8% Travel an Hour or More](commute-time-01223.md) — source: <https://www.aptologia.com/us/studies/commute-time/01223>
+- [Commute Time in ZIP Code 01225 (Cheshire, MA): 10.8% Travel an Hour or More](commute-time-01225.md) — source: <https://www.aptologia.com/us/studies/commute-time/01225>
+- [Commute Time in ZIP Code 01226 (Dalton, MA): 4.0% Travel an Hour or More](commute-time-01226.md) — source: <https://www.aptologia.com/us/studies/commute-time/01226>
+- [Commute Time in ZIP Code 01230 (Great Barrington, MA)](commute-time-01230.md) — source: <https://www.aptologia.com/us/studies/commute-time/01230>
+- [Commute Time in ZIP Code 01235 (Hinsdale, MA): 5.7% Travel an Hour or More](commute-time-01235.md) — source: <https://www.aptologia.com/us/studies/commute-time/01235>
+- [Commute Time in ZIP Code 01236 (Housatonic, MA): 0.0% Travel an Hour or More](commute-time-01236.md) — source: <https://www.aptologia.com/us/studies/commute-time/01236>
+- [Commute Time in ZIP Code 01237 (Lanesborough, MA): 2.4% Travel an Hour or More](commute-time-01237.md) — source: <https://www.aptologia.com/us/studies/commute-time/01237>
+- [Commute Time in ZIP Code 01238 (Lee, MA): 3.3% Travel an Hour or More](commute-time-01238.md) — source: <https://www.aptologia.com/us/studies/commute-time/01238>
+- [Commute Time in ZIP Code 01240 (Lenox, MA): 11.7% Travel an Hour or More](commute-time-01240.md) — source: <https://www.aptologia.com/us/studies/commute-time/01240>
+- [Commute Time in ZIP Code 01247 (North Adams, MA): 3.7% Travel an Hour or More](commute-time-01247.md) — source: <https://www.aptologia.com/us/studies/commute-time/01247>
+- [Commute Time in ZIP Code 01257 (Sheffield, MA): 2.2% Travel an Hour or More](commute-time-01257.md) — source: <https://www.aptologia.com/us/studies/commute-time/01257>
+- [Commute Time in ZIP Code 01267 (Williamstown, MA): 3.0% Travel an Hour or More](commute-time-01267.md) — source: <https://www.aptologia.com/us/studies/commute-time/01267>
+- [Commute Time in ZIP Code 01301 (Greenfield, MA): 2.3% Travel an Hour or More](commute-time-01301.md) — source: <https://www.aptologia.com/us/studies/commute-time/01301>
+- [Commute Time in ZIP Code 01330 (Ashfield, MA): 14.5% Travel an Hour or More](commute-time-01330.md) — source: <https://www.aptologia.com/us/studies/commute-time/01330>
+- [Commute Time in ZIP Code 01331 (Athol, MA): 9.1% Travel an Hour or More](commute-time-01331.md) — source: <https://www.aptologia.com/us/studies/commute-time/01331>
+- [Commute Time in ZIP Code 01337 (Bernardston, MA): 3.6% Travel an Hour or More](commute-time-01337.md) — source: <https://www.aptologia.com/us/studies/commute-time/01337>
+- [Commute Time in ZIP Code 01340 (Colrain, MA): 12.8% Travel an Hour or More](commute-time-01340.md) — source: <https://www.aptologia.com/us/studies/commute-time/01340>
+- [Commute Time in ZIP Code 01341 (Conway, MA): 2.9% Travel an Hour or More](commute-time-01341.md) — source: <https://www.aptologia.com/us/studies/commute-time/01341>
+- [Commute Time in ZIP Code 01342 (Deerfield, MA): 17.2% Travel an Hour or More](commute-time-01342.md) — source: <https://www.aptologia.com/us/studies/commute-time/01342>
+- [Commute Time in ZIP Code 01344 (Erving, MA): 5.8% Travel an Hour or More](commute-time-01344.md) — source: <https://www.aptologia.com/us/studies/commute-time/01344>
+- [Commute Time in ZIP Code 01351 (Montague, MA): 4.6% Travel an Hour or More](commute-time-01351.md) — source: <https://www.aptologia.com/us/studies/commute-time/01351>
+- [Commute Time in ZIP Code 01354 (Gill, MA): 5.8% Travel an Hour or More](commute-time-01354.md) — source: <https://www.aptologia.com/us/studies/commute-time/01354>
+- [Commute Time in ZIP Code 01360 (Northfield, MA): 12.6% Travel an Hour or More](commute-time-01360.md) — source: <https://www.aptologia.com/us/studies/commute-time/01360>
+- [Commute Time in ZIP Code 01364 (Orange, MA): 12.8% Travel an Hour or More](commute-time-01364.md) — source: <https://www.aptologia.com/us/studies/commute-time/01364>
+- [Commute Time in ZIP Code 01368 (Royalston, MA): 21.6% Travel an Hour or More](commute-time-01368.md) — source: <https://www.aptologia.com/us/studies/commute-time/01368>
+- [Commute Time in ZIP Code 01370 (Shelburne Falls, MA)](commute-time-01370.md) — source: <https://www.aptologia.com/us/studies/commute-time/01370>
+- [Commute Time in ZIP Code 01373 (South Deerfield, MA)](commute-time-01373.md) — source: <https://www.aptologia.com/us/studies/commute-time/01373>
+- [Commute Time in ZIP Code 01375 (Sunderland, MA): 0.9% Travel an Hour or More](commute-time-01375.md) — source: <https://www.aptologia.com/us/studies/commute-time/01375>
+- [Commute Time in ZIP Code 01376 (Turners Falls, MA)](commute-time-01376.md) — source: <https://www.aptologia.com/us/studies/commute-time/01376>
+- [Commute Time in ZIP Code 01430 (Ashburnham, MA): 15.1% Travel an Hour or More](commute-time-01430.md) — source: <https://www.aptologia.com/us/studies/commute-time/01430>
+- [Commute Time in ZIP Code 01431 (Ashby, MA): 20.1% Travel an Hour or More](commute-time-01431.md) — source: <https://www.aptologia.com/us/studies/commute-time/01431>
+- [Commute Time in ZIP Code 01432 (Ayer, MA): 17.7% Travel an Hour or More](commute-time-01432.md) — source: <https://www.aptologia.com/us/studies/commute-time/01432>
+- [Commute Time in ZIP Code 01436 (Baldwinville, MA): 5.3% Travel an Hour or More](commute-time-01436.md) — source: <https://www.aptologia.com/us/studies/commute-time/01436>
+- [Commute Time in ZIP Code 01440 (Gardner, MA): 14.1% Travel an Hour or More](commute-time-01440.md) — source: <https://www.aptologia.com/us/studies/commute-time/01440>
+- [Commute Time in ZIP Code 01450 (Groton, MA): 12.3% Travel an Hour or More](commute-time-01450.md) — source: <https://www.aptologia.com/us/studies/commute-time/01450>
+- [Commute Time in ZIP Code 01451 (Harvard, MA): 16.3% Travel an Hour or More](commute-time-01451.md) — source: <https://www.aptologia.com/us/studies/commute-time/01451>
+- [Commute Time in ZIP Code 01452 (Hubbardston, MA): 15.0% Travel an Hour or More](commute-time-01452.md) — source: <https://www.aptologia.com/us/studies/commute-time/01452>
+- [Commute Time in ZIP Code 01460 (Littleton, MA): 12.9% Travel an Hour or More](commute-time-01460.md) — source: <https://www.aptologia.com/us/studies/commute-time/01460>
+- [Commute Time in ZIP Code 01462 (Lunenburg, MA): 18.8% Travel an Hour or More](commute-time-01462.md) — source: <https://www.aptologia.com/us/studies/commute-time/01462>
+- [Commute Time in ZIP Code 01463 (Pepperell, MA): 11.5% Travel an Hour or More](commute-time-01463.md) — source: <https://www.aptologia.com/us/studies/commute-time/01463>
+- [Commute Time in ZIP Code 01464 (Shirley, MA): 25.8% Travel an Hour or More](commute-time-01464.md) — source: <https://www.aptologia.com/us/studies/commute-time/01464>
+- [Commute Time in ZIP Code 01468 (Templeton, MA): 7.4% Travel an Hour or More](commute-time-01468.md) — source: <https://www.aptologia.com/us/studies/commute-time/01468>
+- [Commute Time in ZIP Code 01469 (Townsend, MA): 24.2% Travel an Hour or More](commute-time-01469.md) — source: <https://www.aptologia.com/us/studies/commute-time/01469>
+- [Commute Time in ZIP Code 01473 (Westminster, MA): 12.4% Travel an Hour or More](commute-time-01473.md) — source: <https://www.aptologia.com/us/studies/commute-time/01473>
+- [Commute Time in ZIP Code 01474 (West Townsend, MA)](commute-time-01474.md) — source: <https://www.aptologia.com/us/studies/commute-time/01474>
+- [Commute Time in ZIP Code 01475 (Winchendon, MA): 15.9% Travel an Hour or More](commute-time-01475.md) — source: <https://www.aptologia.com/us/studies/commute-time/01475>
+- [Commute Time in ZIP Code 01501 (Auburn, MA): 12.0% Travel an Hour or More](commute-time-01501.md) — source: <https://www.aptologia.com/us/studies/commute-time/01501>
+- [Commute Time in ZIP Code 01503 (Berlin, MA): 13.4% Travel an Hour or More](commute-time-01503.md) — source: <https://www.aptologia.com/us/studies/commute-time/01503>
+- [Commute Time in ZIP Code 01504 (Blackstone, MA): 15.6% Travel an Hour or More](commute-time-01504.md) — source: <https://www.aptologia.com/us/studies/commute-time/01504>
+- [Commute Time in ZIP Code 01505 (Boylston, MA): 6.8% Travel an Hour or More](commute-time-01505.md) — source: <https://www.aptologia.com/us/studies/commute-time/01505>
+- [Commute Time in ZIP Code 01506 (Brookfield, MA): 11.7% Travel an Hour or More](commute-time-01506.md) — source: <https://www.aptologia.com/us/studies/commute-time/01506>
+- [Commute Time in ZIP Code 01507 (Charlton, MA): 12.1% Travel an Hour or More](commute-time-01507.md) — source: <https://www.aptologia.com/us/studies/commute-time/01507>
+- [Commute Time in ZIP Code 01510 (Clinton, MA): 10.4% Travel an Hour or More](commute-time-01510.md) — source: <https://www.aptologia.com/us/studies/commute-time/01510>
+- [Commute Time in ZIP Code 01515 (East Brookfield, MA)](commute-time-01515.md) — source: <https://www.aptologia.com/us/studies/commute-time/01515>
+- [Commute Time in ZIP Code 01516 (Douglas, MA): 15.8% Travel an Hour or More](commute-time-01516.md) — source: <https://www.aptologia.com/us/studies/commute-time/01516>
+- [Commute Time in ZIP Code 01518 (Fiskdale, MA): 20.9% Travel an Hour or More](commute-time-01518.md) — source: <https://www.aptologia.com/us/studies/commute-time/01518>
+- [Commute Time in ZIP Code 01519 (Grafton, MA): 19.4% Travel an Hour or More](commute-time-01519.md) — source: <https://www.aptologia.com/us/studies/commute-time/01519>
+- [Commute Time in ZIP Code 01520 (Holden, MA): 11.3% Travel an Hour or More](commute-time-01520.md) — source: <https://www.aptologia.com/us/studies/commute-time/01520>
+- [Commute Time in ZIP Code 01521 (Holland, MA): 10.8% Travel an Hour or More](commute-time-01521.md) — source: <https://www.aptologia.com/us/studies/commute-time/01521>
+- [Commute Time in ZIP Code 01522 (Jefferson, MA): 11.3% Travel an Hour or More](commute-time-01522.md) — source: <https://www.aptologia.com/us/studies/commute-time/01522>
+- [Commute Time in ZIP Code 01523 (Lancaster, MA): 12.8% Travel an Hour or More](commute-time-01523.md) — source: <https://www.aptologia.com/us/studies/commute-time/01523>
+- [Commute Time in ZIP Code 01524 (Leicester, MA): 8.9% Travel an Hour or More](commute-time-01524.md) — source: <https://www.aptologia.com/us/studies/commute-time/01524>
+- [Commute Time in ZIP Code 01527 (Millbury, MA): 10.0% Travel an Hour or More](commute-time-01527.md) — source: <https://www.aptologia.com/us/studies/commute-time/01527>
+- [Commute Time in ZIP Code 01529 (Millville, MA): 15.0% Travel an Hour or More](commute-time-01529.md) — source: <https://www.aptologia.com/us/studies/commute-time/01529>
+- [Commute Time in ZIP Code 01532 (Northborough, MA)](commute-time-01532.md) — source: <https://www.aptologia.com/us/studies/commute-time/01532>
+- [Commute Time in ZIP Code 01534 (Northbridge, MA): 8.1% Travel an Hour or More](commute-time-01534.md) — source: <https://www.aptologia.com/us/studies/commute-time/01534>
+- [Commute Time in ZIP Code 01535 (North Brookfield, MA)](commute-time-01535.md) — source: <https://www.aptologia.com/us/studies/commute-time/01535>
+- [Commute Time in ZIP Code 01536 (North Grafton, MA)](commute-time-01536.md) — source: <https://www.aptologia.com/us/studies/commute-time/01536>
+- [Commute Time in ZIP Code 01537 (North Oxford, MA): 8.9% Travel an Hour or More](commute-time-01537.md) — source: <https://www.aptologia.com/us/studies/commute-time/01537>
+- [Commute Time in ZIP Code 01540 (Oxford, MA): 8.5% Travel an Hour or More](commute-time-01540.md) — source: <https://www.aptologia.com/us/studies/commute-time/01540>
+- [Commute Time in ZIP Code 01541 (Princeton, MA): 14.9% Travel an Hour or More](commute-time-01541.md) — source: <https://www.aptologia.com/us/studies/commute-time/01541>
+- [Commute Time in ZIP Code 01542 (Rochdale, MA): 21.5% Travel an Hour or More](commute-time-01542.md) — source: <https://www.aptologia.com/us/studies/commute-time/01542>
+- [Commute Time in ZIP Code 01543 (Rutland, MA): 15.2% Travel an Hour or More](commute-time-01543.md) — source: <https://www.aptologia.com/us/studies/commute-time/01543>
+- [Commute Time in ZIP Code 01550 (Southbridge, MA): 10.1% Travel an Hour or More](commute-time-01550.md) — source: <https://www.aptologia.com/us/studies/commute-time/01550>
+- [Commute Time in ZIP Code 01560 (South Grafton, MA)](commute-time-01560.md) — source: <https://www.aptologia.com/us/studies/commute-time/01560>
+- [Commute Time in ZIP Code 01562 (Spencer, MA): 12.4% Travel an Hour or More](commute-time-01562.md) — source: <https://www.aptologia.com/us/studies/commute-time/01562>
+- [Commute Time in ZIP Code 01564 (Sterling, MA): 15.0% Travel an Hour or More](commute-time-01564.md) — source: <https://www.aptologia.com/us/studies/commute-time/01564>
+- [Commute Time in ZIP Code 01566 (Sturbridge, MA): 13.3% Travel an Hour or More](commute-time-01566.md) — source: <https://www.aptologia.com/us/studies/commute-time/01566>
+- [Commute Time in ZIP Code 01568 (Upton, MA): 21.5% Travel an Hour or More](commute-time-01568.md) — source: <https://www.aptologia.com/us/studies/commute-time/01568>
+- [Commute Time in ZIP Code 01569 (Uxbridge, MA): 15.2% Travel an Hour or More](commute-time-01569.md) — source: <https://www.aptologia.com/us/studies/commute-time/01569>
+- [Commute Time in ZIP Code 01570 (Webster, MA): 13.8% Travel an Hour or More](commute-time-01570.md) — source: <https://www.aptologia.com/us/studies/commute-time/01570>
+- [Commute Time in ZIP Code 01571 (Dudley, MA): 9.3% Travel an Hour or More](commute-time-01571.md) — source: <https://www.aptologia.com/us/studies/commute-time/01571>
+- [Commute Time in ZIP Code 01581 (Westborough, MA): 12.1% Travel an Hour or More](commute-time-01581.md) — source: <https://www.aptologia.com/us/studies/commute-time/01581>
+- [Commute Time in ZIP Code 01583 (West Boylston, MA)](commute-time-01583.md) — source: <https://www.aptologia.com/us/studies/commute-time/01583>
+- [Commute Time in ZIP Code 01585 (West Brookfield, MA)](commute-time-01585.md) — source: <https://www.aptologia.com/us/studies/commute-time/01585>
+- [Commute Time in ZIP Code 01588 (Whitinsville, MA)](commute-time-01588.md) — source: <https://www.aptologia.com/us/studies/commute-time/01588>
+- [Commute Time in ZIP Code 01590 (Sutton, MA): 11.6% Travel an Hour or More](commute-time-01590.md) — source: <https://www.aptologia.com/us/studies/commute-time/01590>
+- [Commute Time in ZIP Code 01602 (Worcester, MA): 11.5% Travel an Hour or More](commute-time-01602.md) — source: <https://www.aptologia.com/us/studies/commute-time/01602>
+- [Commute Time in ZIP Code 01603 (Worcester, MA): 8.2% Travel an Hour or More](commute-time-01603.md) — source: <https://www.aptologia.com/us/studies/commute-time/01603>
+- [Commute Time in ZIP Code 01606 (Worcester, MA): 10.9% Travel an Hour or More](commute-time-01606.md) — source: <https://www.aptologia.com/us/studies/commute-time/01606>
+- [Commute Time in ZIP Code 01607 (Worcester, MA): 10.4% Travel an Hour or More](commute-time-01607.md) — source: <https://www.aptologia.com/us/studies/commute-time/01607>
+- [Commute Time in ZIP Code 01608 (Worcester, MA): 5.3% Travel an Hour or More](commute-time-01608.md) — source: <https://www.aptologia.com/us/studies/commute-time/01608>
+- [Commute Time in ZIP Code 01609 (Worcester, MA): 6.1% Travel an Hour or More](commute-time-01609.md) — source: <https://www.aptologia.com/us/studies/commute-time/01609>
+- [Commute Time in ZIP Code 01611 (Cherry Valley, MA)](commute-time-01611.md) — source: <https://www.aptologia.com/us/studies/commute-time/01611>
+- [Commute Time in ZIP Code 01612 (Paxton, MA): 17.3% Travel an Hour or More](commute-time-01612.md) — source: <https://www.aptologia.com/us/studies/commute-time/01612>
+- [Commute Time in ZIP Code 01719 (Boxborough, MA): 10.1% Travel an Hour or More](commute-time-01719.md) — source: <https://www.aptologia.com/us/studies/commute-time/01719>
+- [Commute Time in ZIP Code 01720 (Acton, MA): 16.2% Travel an Hour or More](commute-time-01720.md) — source: <https://www.aptologia.com/us/studies/commute-time/01720>
+- [Commute Time in ZIP Code 01721 (Ashland, MA): 20.2% Travel an Hour or More](commute-time-01721.md) — source: <https://www.aptologia.com/us/studies/commute-time/01721>
+- [Commute Time in ZIP Code 01730 (Bedford, MA): 6.9% Travel an Hour or More](commute-time-01730.md) — source: <https://www.aptologia.com/us/studies/commute-time/01730>
+- [Commute Time in ZIP Code 01731 (Hanscom Afb, MA): 10.7% Travel an Hour or More](commute-time-01731.md) — source: <https://www.aptologia.com/us/studies/commute-time/01731>
+- [Commute Time in ZIP Code 01740 (Bolton, MA): 17.1% Travel an Hour or More](commute-time-01740.md) — source: <https://www.aptologia.com/us/studies/commute-time/01740>
+- [Commute Time in ZIP Code 01741 (Carlisle, MA): 19.6% Travel an Hour or More](commute-time-01741.md) — source: <https://www.aptologia.com/us/studies/commute-time/01741>
+- [Commute Time in ZIP Code 01742 (Concord, MA): 19.5% Travel an Hour or More](commute-time-01742.md) — source: <https://www.aptologia.com/us/studies/commute-time/01742>
+- [Commute Time in ZIP Code 01746 (Holliston, MA): 19.7% Travel an Hour or More](commute-time-01746.md) — source: <https://www.aptologia.com/us/studies/commute-time/01746>
+- [Commute Time in ZIP Code 01747 (Hopedale, MA): 15.3% Travel an Hour or More](commute-time-01747.md) — source: <https://www.aptologia.com/us/studies/commute-time/01747>
+- [Commute Time in ZIP Code 01748 (Hopkinton, MA): 20.0% Travel an Hour or More](commute-time-01748.md) — source: <https://www.aptologia.com/us/studies/commute-time/01748>
+- [Commute Time in ZIP Code 01749 (Hudson, MA): 11.9% Travel an Hour or More](commute-time-01749.md) — source: <https://www.aptologia.com/us/studies/commute-time/01749>
+- [Commute Time in ZIP Code 01754 (Maynard, MA): 8.7% Travel an Hour or More](commute-time-01754.md) — source: <https://www.aptologia.com/us/studies/commute-time/01754>
+- [Commute Time in ZIP Code 01756 (Mendon, MA): 12.0% Travel an Hour or More](commute-time-01756.md) — source: <https://www.aptologia.com/us/studies/commute-time/01756>
+- [Commute Time in ZIP Code 01770 (Sherborn, MA): 26.2% Travel an Hour or More](commute-time-01770.md) — source: <https://www.aptologia.com/us/studies/commute-time/01770>
+- [Commute Time in ZIP Code 01772 (Southborough, MA)](commute-time-01772.md) — source: <https://www.aptologia.com/us/studies/commute-time/01772>
+- [Commute Time in ZIP Code 01773 (Lincoln, MA): 2.5% Travel an Hour or More](commute-time-01773.md) — source: <https://www.aptologia.com/us/studies/commute-time/01773>
+- [Commute Time in ZIP Code 01775 (Stow, MA): 18.0% Travel an Hour or More](commute-time-01775.md) — source: <https://www.aptologia.com/us/studies/commute-time/01775>
+- [Commute Time in ZIP Code 01776 (Sudbury, MA): 15.4% Travel an Hour or More](commute-time-01776.md) — source: <https://www.aptologia.com/us/studies/commute-time/01776>
+- [Commute Time in ZIP Code 01778 (Wayland, MA): 10.1% Travel an Hour or More](commute-time-01778.md) — source: <https://www.aptologia.com/us/studies/commute-time/01778>
+- [Commute Time in ZIP Code 01803 (Burlington, MA): 8.8% Travel an Hour or More](commute-time-01803.md) — source: <https://www.aptologia.com/us/studies/commute-time/01803>
+- [Commute Time in ZIP Code 01824 (Chelmsford, MA): 9.4% Travel an Hour or More](commute-time-01824.md) — source: <https://www.aptologia.com/us/studies/commute-time/01824>
+- [Commute Time in ZIP Code 01827 (Dunstable, MA): 17.7% Travel an Hour or More](commute-time-01827.md) — source: <https://www.aptologia.com/us/studies/commute-time/01827>
+- [Commute Time in ZIP Code 01830 (Haverhill, MA): 10.6% Travel an Hour or More](commute-time-01830.md) — source: <https://www.aptologia.com/us/studies/commute-time/01830>
+- [Commute Time in ZIP Code 01832 (Haverhill, MA): 5.9% Travel an Hour or More](commute-time-01832.md) — source: <https://www.aptologia.com/us/studies/commute-time/01832>
+- [Commute Time in ZIP Code 01833 (Georgetown, MA): 14.7% Travel an Hour or More](commute-time-01833.md) — source: <https://www.aptologia.com/us/studies/commute-time/01833>
+- [Commute Time in ZIP Code 01834 (Groveland, MA): 10.0% Travel an Hour or More](commute-time-01834.md) — source: <https://www.aptologia.com/us/studies/commute-time/01834>
+- [Commute Time in ZIP Code 01835 (Haverhill, MA): 9.9% Travel an Hour or More](commute-time-01835.md) — source: <https://www.aptologia.com/us/studies/commute-time/01835>
+- [Commute Time in ZIP Code 01840 (Lawrence, MA): 6.6% Travel an Hour or More](commute-time-01840.md) — source: <https://www.aptologia.com/us/studies/commute-time/01840>
+- [Commute Time in ZIP Code 01850 (Lowell, MA): 5.8% Travel an Hour or More](commute-time-01850.md) — source: <https://www.aptologia.com/us/studies/commute-time/01850>
+- [Commute Time in ZIP Code 01860 (Merrimac, MA): 19.7% Travel an Hour or More](commute-time-01860.md) — source: <https://www.aptologia.com/us/studies/commute-time/01860>
+- [Commute Time in ZIP Code 01862 (North Billerica, MA)](commute-time-01862.md) — source: <https://www.aptologia.com/us/studies/commute-time/01862>
+- [Commute Time in ZIP Code 01863 (North Chelmsford, MA)](commute-time-01863.md) — source: <https://www.aptologia.com/us/studies/commute-time/01863>
+- [Commute Time in ZIP Code 01864 (North Reading, MA)](commute-time-01864.md) — source: <https://www.aptologia.com/us/studies/commute-time/01864>
+- [Commute Time in ZIP Code 01867 (Reading, MA): 14.7% Travel an Hour or More](commute-time-01867.md) — source: <https://www.aptologia.com/us/studies/commute-time/01867>
+- [Commute Time in ZIP Code 01879 (Tyngsboro, MA): 4.5% Travel an Hour or More](commute-time-01879.md) — source: <https://www.aptologia.com/us/studies/commute-time/01879>
+- [Commute Time in ZIP Code 01886 (Westford, MA): 11.4% Travel an Hour or More](commute-time-01886.md) — source: <https://www.aptologia.com/us/studies/commute-time/01886>
+- [Commute Time in ZIP Code 01887 (Wilmington, MA): 11.7% Travel an Hour or More](commute-time-01887.md) — source: <https://www.aptologia.com/us/studies/commute-time/01887>
+- [Commute Time in ZIP Code 01890 (Winchester, MA): 10.8% Travel an Hour or More](commute-time-01890.md) — source: <https://www.aptologia.com/us/studies/commute-time/01890>
+- [Commute Time in ZIP Code 01901 (Lynn, MA): 15.4% Travel an Hour or More](commute-time-01901.md) — source: <https://www.aptologia.com/us/studies/commute-time/01901>
+- [Commute Time in ZIP Code 01904 (Lynn, MA): 10.3% Travel an Hour or More](commute-time-01904.md) — source: <https://www.aptologia.com/us/studies/commute-time/01904>
+- [Commute Time in ZIP Code 01907 (Swampscott, MA): 23.1% Travel an Hour or More](commute-time-01907.md) — source: <https://www.aptologia.com/us/studies/commute-time/01907>
+- [Commute Time in ZIP Code 01908 (Nahant, MA): 15.9% Travel an Hour or More](commute-time-01908.md) — source: <https://www.aptologia.com/us/studies/commute-time/01908>
+- [Commute Time in ZIP Code 01913 (Amesbury, MA): 11.4% Travel an Hour or More](commute-time-01913.md) — source: <https://www.aptologia.com/us/studies/commute-time/01913>
+- [Commute Time in ZIP Code 01921 (Boxford, MA): 16.2% Travel an Hour or More](commute-time-01921.md) — source: <https://www.aptologia.com/us/studies/commute-time/01921>
+- [Commute Time in ZIP Code 01922 (Byfield, MA): 9.1% Travel an Hour or More](commute-time-01922.md) — source: <https://www.aptologia.com/us/studies/commute-time/01922>
+- [Commute Time in ZIP Code 01929 (Essex, MA): 10.0% Travel an Hour or More](commute-time-01929.md) — source: <https://www.aptologia.com/us/studies/commute-time/01929>
+- [Commute Time in ZIP Code 01938 (Ipswich, MA): 16.1% Travel an Hour or More](commute-time-01938.md) — source: <https://www.aptologia.com/us/studies/commute-time/01938>
+- [Commute Time in ZIP Code 01940 (Lynnfield, MA): 12.5% Travel an Hour or More](commute-time-01940.md) — source: <https://www.aptologia.com/us/studies/commute-time/01940>
+- [Commute Time in ZIP Code 01944 (Manchester, MA): 19.3% Travel an Hour or More](commute-time-01944.md) — source: <https://www.aptologia.com/us/studies/commute-time/01944>
+- [Commute Time in ZIP Code 01945 (Marblehead, MA): 23.9% Travel an Hour or More](commute-time-01945.md) — source: <https://www.aptologia.com/us/studies/commute-time/01945>
+- [Commute Time in ZIP Code 01949 (Middleton, MA): 11.9% Travel an Hour or More](commute-time-01949.md) — source: <https://www.aptologia.com/us/studies/commute-time/01949>
+- [Commute Time in ZIP Code 01950 (Newburyport, MA): 16.3% Travel an Hour or More](commute-time-01950.md) — source: <https://www.aptologia.com/us/studies/commute-time/01950>
+- [Commute Time in ZIP Code 01951 (Newbury, MA): 6.4% Travel an Hour or More](commute-time-01951.md) — source: <https://www.aptologia.com/us/studies/commute-time/01951>
+- [Commute Time in ZIP Code 01952 (Salisbury, MA): 9.8% Travel an Hour or More](commute-time-01952.md) — source: <https://www.aptologia.com/us/studies/commute-time/01952>
+- [Commute Time in ZIP Code 01966 (Rockport, MA): 17.1% Travel an Hour or More](commute-time-01966.md) — source: <https://www.aptologia.com/us/studies/commute-time/01966>
+- [Commute Time in ZIP Code 01969 (Rowley, MA): 11.6% Travel an Hour or More](commute-time-01969.md) — source: <https://www.aptologia.com/us/studies/commute-time/01969>
+- [Commute Time in ZIP Code 01982 (South Hamilton, MA)](commute-time-01982.md) — source: <https://www.aptologia.com/us/studies/commute-time/01982>
+- [Commute Time in ZIP Code 01983 (Topsfield, MA): 13.6% Travel an Hour or More](commute-time-01983.md) — source: <https://www.aptologia.com/us/studies/commute-time/01983>
+- [Commute Time in ZIP Code 01984 (Wenham, MA): 15.9% Travel an Hour or More](commute-time-01984.md) — source: <https://www.aptologia.com/us/studies/commute-time/01984>
+- [Commute Time in ZIP Code 01985 (West Newbury, MA)](commute-time-01985.md) — source: <https://www.aptologia.com/us/studies/commute-time/01985>
+- [Commute Time in ZIP Code 02019 (Bellingham, MA): 18.0% Travel an Hour or More](commute-time-02019.md) — source: <https://www.aptologia.com/us/studies/commute-time/02019>
+- [Commute Time in ZIP Code 02021 (Canton, MA): 18.3% Travel an Hour or More](commute-time-02021.md) — source: <https://www.aptologia.com/us/studies/commute-time/02021>
+- [Commute Time in ZIP Code 02025 (Cohasset, MA): 32.4% Travel an Hour or More](commute-time-02025.md) — source: <https://www.aptologia.com/us/studies/commute-time/02025>
+- [Commute Time in ZIP Code 02026 (Dedham, MA): 8.5% Travel an Hour or More](commute-time-02026.md) — source: <https://www.aptologia.com/us/studies/commute-time/02026>
+- [Commute Time in ZIP Code 02030 (Dover, MA): 21.3% Travel an Hour or More](commute-time-02030.md) — source: <https://www.aptologia.com/us/studies/commute-time/02030>
+- [Commute Time in ZIP Code 02032 (East Walpole, MA)](commute-time-02032.md) — source: <https://www.aptologia.com/us/studies/commute-time/02032>
+- [Commute Time in ZIP Code 02035 (Foxboro, MA): 13.2% Travel an Hour or More](commute-time-02035.md) — source: <https://www.aptologia.com/us/studies/commute-time/02035>
+- [Commute Time in ZIP Code 02043 (Hingham, MA): 25.0% Travel an Hour or More](commute-time-02043.md) — source: <https://www.aptologia.com/us/studies/commute-time/02043>
+- [Commute Time in ZIP Code 02045 (Hull, MA): 21.1% Travel an Hour or More](commute-time-02045.md) — source: <https://www.aptologia.com/us/studies/commute-time/02045>
+- [Commute Time in ZIP Code 02048 (Mansfield, MA): 16.3% Travel an Hour or More](commute-time-02048.md) — source: <https://www.aptologia.com/us/studies/commute-time/02048>
+- [Commute Time in ZIP Code 02050 (Marshfield, MA): 21.0% Travel an Hour or More](commute-time-02050.md) — source: <https://www.aptologia.com/us/studies/commute-time/02050>
+- [Commute Time in ZIP Code 02052 (Medfield, MA): 19.1% Travel an Hour or More](commute-time-02052.md) — source: <https://www.aptologia.com/us/studies/commute-time/02052>
+- [Commute Time in ZIP Code 02053 (Medway, MA): 14.8% Travel an Hour or More](commute-time-02053.md) — source: <https://www.aptologia.com/us/studies/commute-time/02053>
+- [Commute Time in ZIP Code 02054 (Millis, MA): 11.1% Travel an Hour or More](commute-time-02054.md) — source: <https://www.aptologia.com/us/studies/commute-time/02054>
+- [Commute Time in ZIP Code 02056 (Norfolk, MA): 20.3% Travel an Hour or More](commute-time-02056.md) — source: <https://www.aptologia.com/us/studies/commute-time/02056>
+- [Commute Time in ZIP Code 02061 (Norwell, MA): 23.6% Travel an Hour or More](commute-time-02061.md) — source: <https://www.aptologia.com/us/studies/commute-time/02061>
+- [Commute Time in ZIP Code 02062 (Norwood, MA): 12.7% Travel an Hour or More](commute-time-02062.md) — source: <https://www.aptologia.com/us/studies/commute-time/02062>
+- [Commute Time in ZIP Code 02066 (Scituate, MA): 31.3% Travel an Hour or More](commute-time-02066.md) — source: <https://www.aptologia.com/us/studies/commute-time/02066>
+- [Commute Time in ZIP Code 02067 (Sharon, MA): 25.0% Travel an Hour or More](commute-time-02067.md) — source: <https://www.aptologia.com/us/studies/commute-time/02067>
+- [Commute Time in ZIP Code 02071 (South Walpole, MA)](commute-time-02071.md) — source: <https://www.aptologia.com/us/studies/commute-time/02071>
+- [Commute Time in ZIP Code 02081 (Walpole, MA): 17.1% Travel an Hour or More](commute-time-02081.md) — source: <https://www.aptologia.com/us/studies/commute-time/02081>
+- [Commute Time in ZIP Code 02090 (Westwood, MA): 12.2% Travel an Hour or More](commute-time-02090.md) — source: <https://www.aptologia.com/us/studies/commute-time/02090>
+- [Commute Time in ZIP Code 02093 (Wrentham, MA): 18.7% Travel an Hour or More](commute-time-02093.md) — source: <https://www.aptologia.com/us/studies/commute-time/02093>
+- [Commute Time in ZIP Code 02108 (Boston, MA): 3.4% Travel an Hour or More](commute-time-02108.md) — source: <https://www.aptologia.com/us/studies/commute-time/02108>
+- [Commute Time in ZIP Code 02109 (Boston, MA): 1.9% Travel an Hour or More](commute-time-02109.md) — source: <https://www.aptologia.com/us/studies/commute-time/02109>
+- [Commute Time in ZIP Code 02110 (Boston, MA): 8.1% Travel an Hour or More](commute-time-02110.md) — source: <https://www.aptologia.com/us/studies/commute-time/02110>
+- [Commute Time in ZIP Code 02111 (Boston, MA): 3.0% Travel an Hour or More](commute-time-02111.md) — source: <https://www.aptologia.com/us/studies/commute-time/02111>
+- [Commute Time in ZIP Code 02113 (Boston, MA): 3.5% Travel an Hour or More](commute-time-02113.md) — source: <https://www.aptologia.com/us/studies/commute-time/02113>
+- [Commute Time in ZIP Code 02114 (Boston, MA): 3.3% Travel an Hour or More](commute-time-02114.md) — source: <https://www.aptologia.com/us/studies/commute-time/02114>
+- [Commute Time in ZIP Code 02116 (Boston, MA): 4.1% Travel an Hour or More](commute-time-02116.md) — source: <https://www.aptologia.com/us/studies/commute-time/02116>
+- [Commute Time in ZIP Code 02120 (Roxbury Crossing, MA)](commute-time-02120.md) — source: <https://www.aptologia.com/us/studies/commute-time/02120>
+- [Commute Time in ZIP Code 02122 (Dorchester, MA): 13.6% Travel an Hour or More](commute-time-02122.md) — source: <https://www.aptologia.com/us/studies/commute-time/02122>
+- [Commute Time in ZIP Code 02126 (Mattapan, MA): 21.6% Travel an Hour or More](commute-time-02126.md) — source: <https://www.aptologia.com/us/studies/commute-time/02126>
+- [Commute Time in ZIP Code 02129 (Charlestown, MA): 6.4% Travel an Hour or More](commute-time-02129.md) — source: <https://www.aptologia.com/us/studies/commute-time/02129>
+- [Commute Time in ZIP Code 02132 (West Roxbury, MA): 8.5% Travel an Hour or More](commute-time-02132.md) — source: <https://www.aptologia.com/us/studies/commute-time/02132>
+- [Commute Time in ZIP Code 02134 (Allston, MA): 12.2% Travel an Hour or More](commute-time-02134.md) — source: <https://www.aptologia.com/us/studies/commute-time/02134>
+- [Commute Time in ZIP Code 02140 (Cambridge, MA): 7.3% Travel an Hour or More](commute-time-02140.md) — source: <https://www.aptologia.com/us/studies/commute-time/02140>
+- [Commute Time in ZIP Code 02141 (Cambridge, MA): 6.3% Travel an Hour or More](commute-time-02141.md) — source: <https://www.aptologia.com/us/studies/commute-time/02141>
+- [Commute Time in ZIP Code 02142 (Cambridge, MA): 5.6% Travel an Hour or More](commute-time-02142.md) — source: <https://www.aptologia.com/us/studies/commute-time/02142>
+- [Commute Time in ZIP Code 02143 (Somerville, MA): 6.0% Travel an Hour or More](commute-time-02143.md) — source: <https://www.aptologia.com/us/studies/commute-time/02143>
+- [Commute Time in ZIP Code 02144 (Somerville, MA): 8.2% Travel an Hour or More](commute-time-02144.md) — source: <https://www.aptologia.com/us/studies/commute-time/02144>
+- [Commute Time in ZIP Code 02152 (Winthrop, MA): 16.0% Travel an Hour or More](commute-time-02152.md) — source: <https://www.aptologia.com/us/studies/commute-time/02152>
+- [Commute Time in ZIP Code 02170 (Quincy, MA): 13.1% Travel an Hour or More](commute-time-02170.md) — source: <https://www.aptologia.com/us/studies/commute-time/02170>
+- [Commute Time in ZIP Code 02171 (Quincy, MA): 16.1% Travel an Hour or More](commute-time-02171.md) — source: <https://www.aptologia.com/us/studies/commute-time/02171>
+- [Commute Time in ZIP Code 02180 (Stoneham, MA): 11.4% Travel an Hour or More](commute-time-02180.md) — source: <https://www.aptologia.com/us/studies/commute-time/02180>
+- [Commute Time in ZIP Code 02188 (Weymouth, MA): 21.7% Travel an Hour or More](commute-time-02188.md) — source: <https://www.aptologia.com/us/studies/commute-time/02188>
+- [Commute Time in ZIP Code 02189 (East Weymouth, MA)](commute-time-02189.md) — source: <https://www.aptologia.com/us/studies/commute-time/02189>
+- [Commute Time in ZIP Code 02190 (South Weymouth, MA)](commute-time-02190.md) — source: <https://www.aptologia.com/us/studies/commute-time/02190>
+- [Commute Time in ZIP Code 02191 (North Weymouth, MA)](commute-time-02191.md) — source: <https://www.aptologia.com/us/studies/commute-time/02191>
+- [Commute Time in ZIP Code 02199 (Boston, MA): 0.9% Travel an Hour or More](commute-time-02199.md) — source: <https://www.aptologia.com/us/studies/commute-time/02199>
+- [Commute Time in ZIP Code 02210 (Boston, MA): 4.2% Travel an Hour or More](commute-time-02210.md) — source: <https://www.aptologia.com/us/studies/commute-time/02210>
+- [Commute Time in ZIP Code 02215 (Boston, MA): 2.4% Travel an Hour or More](commute-time-02215.md) — source: <https://www.aptologia.com/us/studies/commute-time/02215>
+- [Commute Time in ZIP Code 02322 (Avon, MA): 15.5% Travel an Hour or More](commute-time-02322.md) — source: <https://www.aptologia.com/us/studies/commute-time/02322>
+- [Commute Time in ZIP Code 02324 (Bridgewater, MA): 17.9% Travel an Hour or More](commute-time-02324.md) — source: <https://www.aptologia.com/us/studies/commute-time/02324>
+- [Commute Time in ZIP Code 02325 (Bridgewater, MA): 0.7% Travel an Hour or More](commute-time-02325.md) — source: <https://www.aptologia.com/us/studies/commute-time/02325>
+- [Commute Time in ZIP Code 02330 (Carver, MA): 20.0% Travel an Hour or More](commute-time-02330.md) — source: <https://www.aptologia.com/us/studies/commute-time/02330>
+- [Commute Time in ZIP Code 02332 (Duxbury, MA): 22.0% Travel an Hour or More](commute-time-02332.md) — source: <https://www.aptologia.com/us/studies/commute-time/02332>
+- [Commute Time in ZIP Code 02333 (East Bridgewater, MA)](commute-time-02333.md) — source: <https://www.aptologia.com/us/studies/commute-time/02333>
+- [Commute Time in ZIP Code 02338 (Halifax, MA): 18.3% Travel an Hour or More](commute-time-02338.md) — source: <https://www.aptologia.com/us/studies/commute-time/02338>
+- [Commute Time in ZIP Code 02339 (Hanover, MA): 20.2% Travel an Hour or More](commute-time-02339.md) — source: <https://www.aptologia.com/us/studies/commute-time/02339>
+- [Commute Time in ZIP Code 02341 (Hanson, MA): 15.6% Travel an Hour or More](commute-time-02341.md) — source: <https://www.aptologia.com/us/studies/commute-time/02341>
+- [Commute Time in ZIP Code 02343 (Holbrook, MA): 25.6% Travel an Hour or More](commute-time-02343.md) — source: <https://www.aptologia.com/us/studies/commute-time/02343>
+- [Commute Time in ZIP Code 02346 (Middleboro, MA): 11.0% Travel an Hour or More](commute-time-02346.md) — source: <https://www.aptologia.com/us/studies/commute-time/02346>
+- [Commute Time in ZIP Code 02347 (Lakeville, MA): 14.6% Travel an Hour or More](commute-time-02347.md) — source: <https://www.aptologia.com/us/studies/commute-time/02347>
+- [Commute Time in ZIP Code 02351 (Abington, MA): 14.7% Travel an Hour or More](commute-time-02351.md) — source: <https://www.aptologia.com/us/studies/commute-time/02351>
+- [Commute Time in ZIP Code 02356 (North Easton, MA)](commute-time-02356.md) — source: <https://www.aptologia.com/us/studies/commute-time/02356>
+- [Commute Time in ZIP Code 02359 (Pembroke, MA): 22.1% Travel an Hour or More](commute-time-02359.md) — source: <https://www.aptologia.com/us/studies/commute-time/02359>
+- [Commute Time in ZIP Code 02364 (Kingston, MA): 22.8% Travel an Hour or More](commute-time-02364.md) — source: <https://www.aptologia.com/us/studies/commute-time/02364>
+- [Commute Time in ZIP Code 02367 (Plympton, MA): 17.1% Travel an Hour or More](commute-time-02367.md) — source: <https://www.aptologia.com/us/studies/commute-time/02367>
+- [Commute Time in ZIP Code 02370 (Rockland, MA): 15.9% Travel an Hour or More](commute-time-02370.md) — source: <https://www.aptologia.com/us/studies/commute-time/02370>
+- [Commute Time in ZIP Code 02375 (South Easton, MA)](commute-time-02375.md) — source: <https://www.aptologia.com/us/studies/commute-time/02375>
+- [Commute Time in ZIP Code 02379 (West Bridgewater, MA)](commute-time-02379.md) — source: <https://www.aptologia.com/us/studies/commute-time/02379>
+- [Commute Time in ZIP Code 02382 (Whitman, MA): 19.5% Travel an Hour or More](commute-time-02382.md) — source: <https://www.aptologia.com/us/studies/commute-time/02382>
+- [Commute Time in ZIP Code 02420 (Lexington, MA): 11.1% Travel an Hour or More](commute-time-02420.md) — source: <https://www.aptologia.com/us/studies/commute-time/02420>
+- [Commute Time in ZIP Code 02421 (Lexington, MA): 10.5% Travel an Hour or More](commute-time-02421.md) — source: <https://www.aptologia.com/us/studies/commute-time/02421>
+- [Commute Time in ZIP Code 02445 (Brookline, MA): 7.1% Travel an Hour or More](commute-time-02445.md) — source: <https://www.aptologia.com/us/studies/commute-time/02445>
+- [Commute Time in ZIP Code 02451 (Waltham, MA): 7.0% Travel an Hour or More](commute-time-02451.md) — source: <https://www.aptologia.com/us/studies/commute-time/02451>
+- [Commute Time in ZIP Code 02452 (Waltham, MA): 7.6% Travel an Hour or More](commute-time-02452.md) — source: <https://www.aptologia.com/us/studies/commute-time/02452>
+- [Commute Time in ZIP Code 02457 (Babson Park, MA): 0.7% Travel an Hour or More](commute-time-02457.md) — source: <https://www.aptologia.com/us/studies/commute-time/02457>
+- [Commute Time in ZIP Code 02458 (Newton, MA): 12.4% Travel an Hour or More](commute-time-02458.md) — source: <https://www.aptologia.com/us/studies/commute-time/02458>
+- [Commute Time in ZIP Code 02459 (Newton Center, MA)](commute-time-02459.md) — source: <https://www.aptologia.com/us/studies/commute-time/02459>
+- [Commute Time in ZIP Code 02460 (Newtonville, MA): 4.9% Travel an Hour or More](commute-time-02460.md) — source: <https://www.aptologia.com/us/studies/commute-time/02460>
+- [Commute Time in ZIP Code 02461 (Newton Highlands, MA)](commute-time-02461.md) — source: <https://www.aptologia.com/us/studies/commute-time/02461>
+- [Commute Time in ZIP Code 02462 (Newton Lower Falls, MA)](commute-time-02462.md) — source: <https://www.aptologia.com/us/studies/commute-time/02462>
