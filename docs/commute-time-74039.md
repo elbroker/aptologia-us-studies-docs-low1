@@ -1,0 +1,102 @@
+---
+title: "Commute Time in ZIP Code 74039 (Kellyville, OK): 7.6% Travel an Hour or More"
+description: "In ZIP Code 74039 (Kellyville, OK), 7.6% of commuters travel an hour or more each way. That is 1.0 percentage points below the U.S. share (8.6%). It a"
+---
+
+# Commute Time in ZIP Code 74039 (Kellyville, OK): 7.6% Travel an Hour or More
+
+In ZIP Code 74039 (Kellyville, OK), 7.6% of commuters travel an hour or more each way. That is 1.0 percentage points below the U.S. share (8.6%). It also…
+
+## Commute Time in ZIP Code 74039 (Kellyville, OK)
+
+In ZIP Code 74039 (Kellyville, OK), 7.6% of commuters travel an hour or more each way. That is 1.0 percentage points below the U.S. share (8.6%).
+
+It also stands out on “30–44”: 35.6%, against 20.8% nationwide.
+
+ZIP 74039 has the 117th highest share of 353 Oklahoma ZIP codes.
+
+## How it compares
+
+ZIP 74039 7.6% Creek County 4.1% Oklahoma 5.0% United States 8.6%
+
+## The full picture in ZIP 74039
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 7.3% 10–19 15.1% 20–29 20.8% 30–44 35.6% 45–59 13.7% 60–89 2.8% 90 or more 4.8% Group Workers Share Oklahoma U.S.
+
+Under 10 minutes 107 7.3% 17.5% 12.7%
+
+10–19 222 15.1% 32.7% 28.7%
+
+20–29 305 20.8% 21.9% 21.3%
+
+30–44 522 35.6% 17.5% 20.8%
+
+45–59 201 13.7% 5.4% 8.0%
+
+60–89 41 2.8% 3.1% 5.8%
+
+90 or more 70 4.8% 1.9% 2.7%
+
+## Where ZIP 74039 falls among Oklahoma ZIP codes
+
+Each bar counts Oklahoma ZIP codes. The purple bar is where ZIP 74039 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 393 Oklahoma ZIP codes with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of commuters traveling an hour or more (correlation 0.42). ZIP 74039's share of homeowners with no mortgage is 53.1%. Going by that alone, you would expect its share of commuters traveling an hour or more to be about 6.8%. It is 7.6%, close to what you would expect.
+
+↑ Share of commuters traveling an hour or more (0.6% to 19.6%) Share of homeowners with no mortgage (26.5% to 81.6%) → Each dot is one of the Oklahoma ZIP codes; 197 of 393 are drawn. The purple dot is ZIP 74039. Two things moving together does not mean one causes the other.
+
+## ZIP 74039's statistical twins
+
+We compared ZIP 74039 with 399 other Oklahoma ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 74840.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 74039 3,826 7.6%
+
+ZIP 74840 1,827 9.2%
+
+ZIP 74873 10,924 6.6%
+
+ZIP 74864 4,833 12.7%
+
+ZIP 73054 4,702 6.7%
+
+ZIP 74851 11,489 5.2%
+
+## What else is unusual about ZIP 74039
+
+Measure ZIP 74039 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 25.5% lower than about 99%
+
+## Highest and lowest in Creek County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 74038 12.3%
+
+ZIP 74039 7.6%
+
+ZIP 74010 7.2%
+
+ZIP 74044 5.7%
+
+ZIP 74030 5.6%
+
+ZIP 74041 2.5%
+
+ZIP 74066 2.5%
+
+ZIP 74131 1.0%
+
+8 ZIP codes in Creek County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/74039](https://www.aptologia.com/us/studies/commute-time/74039)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
