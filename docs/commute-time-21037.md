@@ -1,0 +1,104 @@
+---
+title: "Commute Time in ZIP Code 21037 (Edgewater, MD): 16.4% Travel an Hour or More"
+description: "In ZIP Code 21037 (Edgewater, MD), 16.4% of commuters travel an hour or more each way. That is 7.9 percentage points above the U.S. share (8.6%). It a"
+---
+
+# Commute Time in ZIP Code 21037 (Edgewater, MD): 16.4% Travel an Hour or More
+
+In ZIP Code 21037 (Edgewater, MD), 16.4% of commuters travel an hour or more each way. That is 7.9 percentage points above the U.S. share (8.6%). It also…
+
+## Commute Time in ZIP Code 21037 (Edgewater, MD)
+
+In ZIP Code 21037 (Edgewater, MD), 16.4% of commuters travel an hour or more each way. That is 7.9 percentage points above the U.S. share (8.6%).
+
+It also stands out on “60–89”: 13.1%, against 5.8% nationwide.
+
+ZIP 21037 has the 102nd highest share of 333 Maryland ZIP codes.
+
+## How it compares
+
+ZIP 21037 16.4% Anne Arundel County 10.8% Maryland 12.7% United States 8.6%
+
+## The full picture in ZIP 21037
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 7.0% 10–19 16.3% 20–29 16.1% 30–44 30.7% 45–59 13.5% 60–89 13.1% 90 or more 3.3% Group Workers Share Maryland U.S.
+
+Under 10 minutes 561 7.0% 8.2% 12.7%
+
+10–19 1,303 16.3% 22.9% 28.7%
+
+20–29 1,288 16.1% 20.2% 21.3%
+
+30–44 2,452 30.7% 24.5% 20.8%
+
+45–59 1,076 13.5% 11.5% 8.0%
+
+60–89 1,047 13.1% 9.1% 5.8%
+
+90 or more 266 3.3% 3.6% 2.7%
+
+## Where ZIP 21037 falls among Maryland ZIP codes
+
+Each bar counts Maryland ZIP codes. The purple bar is where ZIP 21037 falls. The ends group the lowest and highest 1%.
+
+## ZIP 21037's statistical twins
+
+We compared ZIP 21037 with 348 other Maryland ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 20872.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 21037 20,854 16.4%
+
+ZIP 20872 13,983 19.7%
+
+ZIP 21771 33,031 19.1%
+
+ZIP 21773 5,826 19.9%
+
+ZIP 21012 22,570 8.6%
+
+ZIP 21028 3,103 12.3%
+
+## What else is unusual about ZIP 21037
+
+Measure ZIP 21037 Against U.S. ZIP codes
+
+Share of homes with nine or more rooms 32.2% higher than about 97%
+
+Share of households earning $200,000 or more 32.6% higher than about 95%
+
+Median rent $2,288 higher than about 94%
+
+## Highest and lowest in Anne Arundel County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 20751 42.6%
+
+ZIP 20733 26.5%
+
+ZIP 20764 22.6%
+
+ZIP 20714 22.4%
+
+ZIP 21403 17.1%
+
+ZIP 21061 7.9%
+
+ZIP 21032 5.7%
+
+ZIP 20755 5.4%
+
+ZIP 21090 3.5%
+
+ZIP 21402 1.2%
+
+30 ZIP codes in Anne Arundel County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/21037](https://www.aptologia.com/us/studies/commute-time/21037)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
