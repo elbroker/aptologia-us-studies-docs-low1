@@ -1,0 +1,92 @@
+---
+title: "Commute Time in ZIP Code 30563 (Mount Airy, GA): 8.6% Travel an Hour or More"
+description: "In ZIP Code 30563 (Mount Airy, GA), 8.6% of commuters travel an hour or more each way. That is about the same as the U.S. share (8.6%). It also stands"
+---
+
+# Commute Time in ZIP Code 30563 (Mount Airy, GA): 8.6% Travel an Hour or More
+
+In ZIP Code 30563 (Mount Airy, GA), 8.6% of commuters travel an hour or more each way. That is about the same as the U.S. share (8.6%). It also stands out
+
+In ZIP Code 30563 (Mount Airy, GA), 8.6% of commuters travel an hour or more each way. That is about the same as the U.S. share (8.6%). It also stands out on…
+
+## Commute Time in ZIP Code 30563 (Mount Airy, GA)
+
+In ZIP Code 30563 (Mount Airy, GA), 8.6% of commuters travel an hour or more each way. That is about the same as the U.S. share (8.6%).
+
+It also stands out on “10–19”: 43.2%, against 28.7% nationwide.
+
+ZIP 30563 has the 292nd lowest share of 597 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 30563 8.6% Habersham County 10.3% Georgia 10.0% United States 8.6%
+
+## The full picture in ZIP 30563
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 10.5% 10–19 43.2% 20–29 13.1% 30–44 15.0% 45–59 9.6% 60–89 5.7% 90 or more 2.9% Group Workers Share Georgia U.S.
+
+Under 10 minutes 281 10.5% 10.2% 12.7%
+
+10–19 1,154 43.2% 27.1% 28.7%
+
+20–29 349 13.1% 20.7% 21.3%
+
+30–44 401 15.0% 22.2% 20.8%
+
+45–59 255 9.6% 9.8% 8.0%
+
+60–89 152 5.7% 7.1% 5.8%
+
+90 or more 77 2.9% 2.9% 2.7%
+
+## Where ZIP 30563 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 30563 falls. The ends group the lowest and highest 1%.
+
+## ZIP 30563's statistical twins
+
+We compared ZIP 30563 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 30233.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 30563 6,310 8.6%
+
+ZIP 30233 24,730 14.0%
+
+ZIP 30705 33,726 5.6%
+
+ZIP 30728 18,790 11.6%
+
+ZIP 30701 44,691 9.3%
+
+ZIP 30103 14,612 9.4%
+
+## What else is unusual about ZIP 30563
+
+Measure ZIP 30563 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 24.6% lower than about 99%
+
+Share of remote workers aged 25 to 44 66.0% higher than about 95%
+
+## Highest and lowest in Habersham County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 30523 14.4%
+
+ZIP 30531 9.6%
+
+ZIP 30563 8.6%
+
+ZIP 30535 7.1%
+
+4 ZIP codes in Habersham County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/30563](https://www.aptologia.com/us/studies/commute-time/30563)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

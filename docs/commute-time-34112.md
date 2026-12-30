@@ -1,0 +1,108 @@
+---
+title: "Commute Time in ZIP Code 34112 (Naples, FL): 2.6% Travel an Hour or More"
+description: "In ZIP Code 34112 (Naples, FL), 2.6% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out on"
+---
+
+# Commute Time in ZIP Code 34112 (Naples, FL): 2.6% Travel an Hour or More
+
+In ZIP Code 34112 (Naples, FL), 2.6% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out on…
+
+## Commute Time in ZIP Code 34112 (Naples, FL)
+
+In ZIP Code 34112 (Naples, FL), 2.6% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%).
+
+It also stands out on “60–89”: 1.7%, against 5.8% nationwide.
+
+ZIP 34112 has the 64th lowest share of 891 Florida ZIP codes.
+
+## How it compares
+
+ZIP 34112 2.6% Collier County 7.1% Florida 8.7% United States 8.6%
+
+## The full picture in ZIP 34112
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 17.7% 10–19 37.8% 20–29 24.1% 30–44 13.9% 45–59 3.8% 60–89 1.7% 90 or more 0.9% Group Workers Share Florida U.S.
+
+Under 10 minutes 1,653 17.7% 8.9% 12.7%
+
+10–19 3,529 37.8% 26.0% 28.7%
+
+20–29 2,253 24.1% 22.4% 21.3%
+
+30–44 1,300 13.9% 24.6% 20.8%
+
+45–59 353 3.8% 9.4% 8.0%
+
+60–89 159 1.7% 6.2% 5.8%
+
+90 or more 87 0.9% 2.5% 2.7%
+
+## Where ZIP 34112 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 34112 falls. The ends group the lowest and highest 1%.
+
+## ZIP 34112's statistical twins
+
+We compared ZIP 34112 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 34235.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 34112 27,193 2.6%
+
+ZIP 34235 15,146 3.2%
+
+ZIP 34210 17,682 5.7%
+
+ZIP 34104 26,408 3.2%
+
+ZIP 34957 23,462 12.8%
+
+ZIP 32966 20,686 5.8%
+
+## What else is unusual about ZIP 34112
+
+Measure ZIP 34112 Against U.S. ZIP codes
+
+Median age 62.1 years higher than about 99%
+
+Share of homes with four or more bedrooms 3.4% lower than about 99%
+
+Share of remote workers aged 25 to 44 16.2% lower than about 99%
+
+Share of homes heated with electricity 92.1% higher than about 98%
+
+Share of homes in buildings with 10 or more units 31.2% higher than about 95%
+
+## Highest and lowest in Collier County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 34142 26.1%
+
+ZIP 34117 12.1%
+
+ZIP 34102 11.0%
+
+ZIP 34120 10.1%
+
+ZIP 34145 6.8%
+
+ZIP 34112 2.6%
+
+ZIP 34109 2.1%
+
+ZIP 34103 1.9%
+
+ZIP 34116 1.7%
+
+ZIP 34110 1.7%
+
+16 ZIP codes in Collier County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/34112](https://www.aptologia.com/us/studies/commute-time/34112)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
