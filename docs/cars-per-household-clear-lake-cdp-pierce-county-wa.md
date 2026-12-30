@@ -1,0 +1,86 @@
+---
+title: "Cars per Household in Clear Lake CDP (Pierce County), WA: 17.1% Have No Car"
+description: "In Clear Lake CDP (Pierce County), WA, 17.1% of households have no car. That is twice the U.S. share (8.4%). Clear Lake CDP (Pierce County) has the 3r"
+---
+
+# Cars per Household in Clear Lake CDP (Pierce County), WA: 17.1% Have No Car
+
+In Clear Lake CDP (Pierce County), WA, 17.1% of households have no car. That is twice the U.S. share (8.4%). Clear Lake CDP (Pierce County) has the 3rd…
+
+## Cars per Household in Clear Lake CDP (Pierce County), WA
+
+In Clear Lake CDP (Pierce County), WA, 17.1% of households have no car. That is twice the U.S. share (8.4%).
+
+Clear Lake CDP (Pierce County) has the 3rd highest share of 369 Washington cities and towns.
+
+It also stands out on “2 cars”: 12.4%, against 36.6% nationwide.
+
+It is higher than in about 96% of U.S. cities and towns.
+
+## How it compares
+
+Clear Lake CDP (Pierce County) 17.1% Washington 7.1% United States 8.4%
+
+## The full picture in Clear Lake CDP (Pierce County)
+
+The dark line marks the U.S. share.
+
+No car 17.1% 1 car 32.4% 2 cars 12.4% 3 cars 26.5% 4 or more 11.6% Group Households Share Washington U.S.
+
+No car 94 17.1% 7.1% 8.4%
+
+1 car 178 32.4% 30.5% 33.1%
+
+2 cars 68 12.4% 36.3% 36.6%
+
+3 cars 146 26.5% 16.6% 14.5%
+
+4 or more 64 11.6% 9.6% 7.4%
+
+## Where Clear Lake CDP (Pierce County) falls among Washington cities and towns
+
+Each bar counts Washington cities and towns. The purple bar is where Clear Lake CDP (Pierce County) falls. The ends group the lowest and highest 1%.
+
+## Clear Lake CDP (Pierce County) breaks a Washington pattern
+
+Across 394 Washington cities and towns with 1,000 or more residents, those with a higher share of one-person households tend to have a higher share of households without a car (correlation 0.49). Clear Lake CDP (Pierce County)'s share of one-person households is 25.3%. Going by that alone, you would expect its share of households without a car to be about 4.9%. It is 17.1%, much higher than expected.
+
+↑ Share of households without a car (0.0% to 17.1%) Share of one-person households (4.2% to 46.1%) → Each dot is one of the Washington cities and towns; 197 of 394 are drawn. The purple dot is Clear Lake CDP (Pierce County). Two things moving together does not mean one causes the other.
+
+## Clear Lake CDP (Pierce County)'s statistical twins
+
+We compared Clear Lake CDP (Pierce County) with 394 other Washington cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Lake Cassidy.
+
+City or town Residents Share of households without a car
+
+Clear Lake CDP (Pierce County) 1,271 17.1%
+
+Lake Cassidy 3,292 4.9%
+
+Stanwood 8,373 6.9%
+
+Suquamish 4,084 3.3%
+
+Gold Bar 2,390 3.3%
+
+Lake Goodwin 5,536 0.2%
+
+## What else is unusual about Clear Lake CDP (Pierce County)
+
+Measure Clear Lake CDP (Pierce County) Against U.S. cities and towns
+
+Share of homeowners spending 30% or more on housing 50.4% higher than about 99%
+
+Share of commuters who leave before 6 a.m. 42.5% higher than about 99%
+
+Share of homes with nine or more rooms 32.3% higher than about 95%
+
+Share of workers in education and health care 13.7% lower than about 94%
+
+Share of adults who are veterans 13.2% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/clear-lake-cdp-pierce-county-wa](https://www.aptologia.com/us/studies/cars-per-household/clear-lake-cdp-pierce-county-wa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
