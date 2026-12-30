@@ -10001,3 +10001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in Splendora, TX: 1.0% Have No Car](cars-per-household-splendora-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/splendora-tx>
 - [Cars per Household in Spooner, WI: 9.1% Have No Car](cars-per-household-spooner-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spooner-wi>
 - [Cars per Household in Spotswood, NJ: 9.1% Have No Car](cars-per-household-spotswood-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spotswood-nj>
+- [Cars per Household in Spotsylvania Courthouse, VA: 7.9% Have No Car](cars-per-household-spotsylvania-courthouse-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spotsylvania-courthouse-va>
+- [Cars per Household in Spout Springs, NC: 0.5% Have No Car](cars-per-household-spout-springs-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spout-springs-nc>
+- [Cars per Household in Spring Arbor, MI: 10.3% Have No Car](cars-per-household-spring-arbor-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-arbor-mi>
+- [Cars per Household in Spring City, PA: 7.6% Have No Car](cars-per-household-spring-city-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-city-pa>
+- [Cars per Household in Spring City, TN: 9.8% Have No Car](cars-per-household-spring-city-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-city-tn>
+- [Cars per Household in Spring Green, WI: 8.1% Have No Car](cars-per-household-spring-green-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-green-wi>
+- [Cars per Household in Spring Grove, MN: 14.5% Have No Car](cars-per-household-spring-grove-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-grove-mn>
+- [Cars per Household in Spring Grove, PA: 1.8% Have No Car](cars-per-household-spring-grove-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-grove-pa>
+- [Cars per Household in Spring Hope, NC: 9.6% Have No Car](cars-per-household-spring-hope-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-hope-nc>
+- [Cars per Household in Spring House, PA: 10.5% Have No Car](cars-per-household-spring-house-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-house-pa>
+- [Cars per Household in Spring Lake Heights, NJ: 6.1% Have No Car](cars-per-household-spring-lake-heights-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-lake-heights-nj>
+- [Cars per Household in Spring Lake, MI: 4.7% Have No Car](cars-per-household-spring-lake-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-lake-mi>
+- [Cars per Household in Spring Lake, NC: 6.6% Have No Car](cars-per-household-spring-lake-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-lake-nc>
+- [Cars per Household in Spring Lake, NJ: 4.5% Have No Car](cars-per-household-spring-lake-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-lake-nj>
+- [Cars per Household in Spring Lake Park, MN: 9.7% Have No Car](cars-per-household-spring-lake-park-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-lake-park-mn>
+- [Cars per Household in Spring Mount, PA: 2.4% Have No Car](cars-per-household-spring-mount-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-mount-pa>
+- [Cars per Household in Spring Ridge, MD: 5.3% Have No Car](cars-per-household-spring-ridge-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-ridge-md>
+- [Cars per Household in Spring, TX: 2.0% Have No Car](cars-per-household-spring-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-tx>
+- [Cars per Household in Spring Valley, AZ: 1.6% Have No Car](cars-per-household-spring-valley-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-valley-az>
+- [Cars per Household in Spring Valley CDP (San Diego County), CA](cars-per-household-spring-valley-cdp-san-diego-county-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-valley-cdp-san-diego-county-ca>
+- [Cars per Household in Spring Valley, IL: 8.2% Have No Car](cars-per-household-spring-valley-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-valley-il>
+- [Cars per Household in Spring Valley Lake, CA: 1.5% Have No Car](cars-per-household-spring-valley-lake-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-valley-lake-ca>
+- [Cars per Household in Spring Valley, MN: 4.2% Have No Car](cars-per-household-spring-valley-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-valley-mn>
+- [Cars per Household in Spring Valley Village, TX: 1.3% Have No Car](cars-per-household-spring-valley-village-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-valley-village-tx>
+- [Cars per Household in Spring Valley, WI: 4.4% Have No Car](cars-per-household-spring-valley-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-valley-wi>
+- [Cars per Household in Springboro, OH: 3.0% Have No Car](cars-per-household-springboro-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springboro-oh>
+- [Cars per Household in Springdale, MD: 1.9% Have No Car](cars-per-household-springdale-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springdale-md>
+- [Cars per Household in Springdale, NJ: 4.5% Have No Car](cars-per-household-springdale-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springdale-nj>
+- [Cars per Household in Springdale, OH: 12.4% Have No Car](cars-per-household-springdale-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springdale-oh>
+- [Cars per Household in Springdale, PA: 12.6% Have No Car](cars-per-household-springdale-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springdale-pa>
+- [Cars per Household in Springdale, SC: 11.0% Have No Car](cars-per-household-springdale-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springdale-sc>
+- [Cars per Household in Springdale, SC: 2.8% Have No Car](cars-per-household-springdale-sc-4568425.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springdale-sc-4568425>
+- [Cars per Household in Springerville, AZ: 6.0% Have No Car](cars-per-household-springerville-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springerville-az>
+- [Cars per Household in Springfield, CO: 3.2% Have No Car](cars-per-household-springfield-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springfield-co>
+- [Cars per Household in Springfield, FL: 10.5% Have No Car](cars-per-household-springfield-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springfield-fl>
+- [Cars per Household in Springfield, GA: 5.6% Have No Car](cars-per-household-springfield-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springfield-ga>
+- [Cars per Household in Springfield, KY: 8.3% Have No Car](cars-per-household-springfield-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springfield-ky>
+- [Cars per Household in Springfield, MI: 6.1% Have No Car](cars-per-household-springfield-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springfield-mi>
+- [Cars per Household in Springfield, MN: 7.3% Have No Car](cars-per-household-springfield-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springfield-mn>
+- [Cars per Household in Springfield, NE: 1.0% Have No Car](cars-per-household-springfield-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springfield-ne>
+- [Cars per Household in Springhill, LA: 16.0% Have No Car](cars-per-household-springhill-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springhill-la>
+- [Cars per Household in Springs, NY: 2.8% Have No Car](cars-per-household-springs-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springs-ny>
+- [Cars per Household in Springtown, TX: 3.6% Have No Car](cars-per-household-springtown-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springtown-tx>
+- [Cars per Household in Springville, AL: 3.9% Have No Car](cars-per-household-springville-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springville-al>
+- [Cars per Household in Springville, NY: 9.6% Have No Car](cars-per-household-springville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springville-ny>
+- [Cars per Household in Spruce Pine, NC: 9.5% Have No Car](cars-per-household-spruce-pine-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spruce-pine-nc>
+- [Cars per Household in Spry, PA: 4.1% Have No Car](cars-per-household-spry-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spry-pa>
+- [Cars per Household in Spurgeon, TN: 9.7% Have No Car](cars-per-household-spurgeon-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spurgeon-tn>
+- [Cars per Household in Squaw Valley, CA: 0.5% Have No Car](cars-per-household-squaw-valley-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/squaw-valley-ca>
+- [Cars per Household in St. Ann, MO: 11.2% Have No Car](cars-per-household-st-ann-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-ann-mo>
+- [Cars per Household in St. Ansgar, IA: 3.1% Have No Car](cars-per-household-st-ansgar-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-ansgar-ia>
+- [Cars per Household in St. Anthony city (Hennepin and Ramsey Counties), MN](cars-per-household-st-anthony-city-hennepin-and-ramsey-counties-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-anthony-city-hennepin-and-ramsey-counties-mn>
+- [Cars per Household in St. Augustine Beach, FL: 2.5% Have No Car](cars-per-household-st-augustine-beach-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-augustine-beach-fl>
+- [Cars per Household in St. Augustine, FL: 8.8% Have No Car](cars-per-household-st-augustine-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-augustine-fl>
+- [Cars per Household in St. Augustine Shores, FL: 2.0% Have No Car](cars-per-household-st-augustine-shores-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-augustine-shores-fl>
+- [Cars per Household in St. Bernard, OH: 7.9% Have No Car](cars-per-household-st-bernard-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-bernard-oh>
+- [Cars per Household in St. Bonifacius, MN: 2.1% Have No Car](cars-per-household-st-bonifacius-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-bonifacius-mn>
+- [Cars per Household in St. Charles, MI: 9.1% Have No Car](cars-per-household-st-charles-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-charles-mi>
+- [Cars per Household in St. Charles, MN: 2.3% Have No Car](cars-per-household-st-charles-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-charles-mn>
+- [Cars per Household in St. Clair, MI: 4.7% Have No Car](cars-per-household-st-clair-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-clair-mi>
+- [Cars per Household in St. Clair, MO: 7.6% Have No Car](cars-per-household-st-clair-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-clair-mo>
+- [Cars per Household in St. Clair, PA: 15.2% Have No Car](cars-per-household-st-clair-pa-4267224.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-clair-pa-4267224>
+- [Cars per Household in St. Clairsville, OH: 8.8% Have No Car](cars-per-household-st-clairsville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-clairsville-oh>
+- [Cars per Household in St. Croix Falls, WI: 4.0% Have No Car](cars-per-household-st-croix-falls-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-croix-falls-wi>
+- [Cars per Household in St. Davids, PA: 1.8% Have No Car](cars-per-household-st-davids-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-davids-pa>
+- [Cars per Household in St. Francis, KS: 3.1% Have No Car](cars-per-household-st-francis-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-francis-ks>
+- [Cars per Household in St. Francis, MN: 4.6% Have No Car](cars-per-household-st-francis-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-francis-mn>
+- [Cars per Household in St. Francisville, LA: 7.5% Have No Car](cars-per-household-st-francisville-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-francisville-la>
+- [Cars per Household in St. George Island, FL: 0.0% Have No Car](cars-per-household-st-george-island-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-george-island-fl>
+- [Cars per Household in St. George, MO: 4.7% Have No Car](cars-per-household-st-george-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-george-mo>
+- [Cars per Household in St. George, SC: 25.0% Have No Car](cars-per-household-st-george-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-george-sc>
+- [Cars per Household in St. Hedwig, TX: 3.0% Have No Car](cars-per-household-st-hedwig-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-hedwig-tx>
+- [Cars per Household in St. Helen, MI: 2.3% Have No Car](cars-per-household-st-helen-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-helen-mi>
+- [Cars per Household in St. Helena, CA: 4.4% Have No Car](cars-per-household-st-helena-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-helena-ca>
+- [Cars per Household in St. Henry, OH: 4.5% Have No Car](cars-per-household-st-henry-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-henry-oh>
+- [Cars per Household in St. Jacob, IL: 0.5% Have No Car](cars-per-household-st-jacob-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-jacob-il>
+- [Cars per Household in St. James City, FL: 1.6% Have No Car](cars-per-household-st-james-city-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-james-city-fl>
+- [Cars per Household in St. James, MD: 4.3% Have No Car](cars-per-household-st-james-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-james-md>
+- [Cars per Household in St. James, MN: 13.2% Have No Car](cars-per-household-st-james-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-james-mn>
+- [Cars per Household in St. James, MO: 9.0% Have No Car](cars-per-household-st-james-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-james-mo>
+- [Cars per Household in St. James, NY: 4.9% Have No Car](cars-per-household-st-james-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-james-ny>
+- [Cars per Household in St. John, MO: 2.2% Have No Car](cars-per-household-st-john-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-john-mo>
+- [Cars per Household in St. Johns, AZ: 4.3% Have No Car](cars-per-household-st-johns-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-johns-az>
+- [Cars per Household in St. Johns, MI: 7.2% Have No Car](cars-per-household-st-johns-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-johns-mi>
+- [Cars per Household in St. Johnsville, NY: 21.7% Have No Car](cars-per-household-st-johnsville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-johnsville-ny>
+- [Cars per Household in St. Joseph, IL: 2.8% Have No Car](cars-per-household-st-joseph-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-joseph-il>
+- [Cars per Household in St. Joseph, MI: 5.7% Have No Car](cars-per-household-st-joseph-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-joseph-mi>
+- [Cars per Household in St. Joseph, MN: 3.8% Have No Car](cars-per-household-st-joseph-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-joseph-mn>
+- [Cars per Household in St. Lawrence, PA: 5.7% Have No Car](cars-per-household-st-lawrence-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-lawrence-pa>
+- [Cars per Household in St. Louis, MI: 10.6% Have No Car](cars-per-household-st-louis-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-louis-mi>
+- [Cars per Household in St. Marys, GA: 6.1% Have No Car](cars-per-household-st-marys-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-marys-ga>
+- [Cars per Household in St. Marys, KS: 3.0% Have No Car](cars-per-household-st-marys-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-marys-ks>
+- [Cars per Household in St. Marys, OH: 3.8% Have No Car](cars-per-household-st-marys-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-marys-oh>
+- [Cars per Household in St. Marys, PA: 8.7% Have No Car](cars-per-household-st-marys-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-marys-pa>
+- [Cars per Household in St. Marys, WV: 3.2% Have No Car](cars-per-household-st-marys-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-marys-wv>
+- [Cars per Household in St. Matthews, SC: 7.3% Have No Car](cars-per-household-st-matthews-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-matthews-sc>
+- [Cars per Household in St. Michael, MN: 3.4% Have No Car](cars-per-household-st-michael-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-michael-mn>
+- [Cars per Household in St. Michaels, MD: 5.6% Have No Car](cars-per-household-st-michaels-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-michaels-md>
+- [Cars per Household in St. Nazianz, WI: 0.7% Have No Car](cars-per-household-st-nazianz-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-nazianz-wi>
+- [Cars per Household in St. Paris, OH: 5.7% Have No Car](cars-per-household-st-paris-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-paris-oh>
+- [Cars per Household in St. Paul, MO: 7.3% Have No Car](cars-per-household-st-paul-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-paul-mo>
+- [Cars per Household in St. Paul Park, MN: 3.1% Have No Car](cars-per-household-st-paul-park-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-paul-park-mn>
+- [Cars per Household in St. Pauls, NC: 12.1% Have No Car](cars-per-household-st-pauls-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-pauls-nc>
+- [Cars per Household in St. Pete Beach, FL: 5.2% Have No Car](cars-per-household-st-pete-beach-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-pete-beach-fl>
+- [Cars per Household in St. Peter, MN: 5.9% Have No Car](cars-per-household-st-peter-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-peter-mn>
+- [Cars per Household in St. Peter, WI: 2.7% Have No Car](cars-per-household-st-peter-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-peter-wi>
+- [Cars per Household in St. Regis Park, KY: 0.3% Have No Car](cars-per-household-st-regis-park-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-regis-park-ky>
+- [Cars per Household in St. Robert, MO: 3.3% Have No Car](cars-per-household-st-robert-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-robert-mo>
+- [Cars per Household in St. Rose, LA: 2.2% Have No Car](cars-per-household-st-rose-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-rose-la>
+- [Cars per Household in St. Simons, GA: 2.0% Have No Car](cars-per-household-st-simons-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-simons-ga>
+- [Cars per Household in St. Stephens, NC: 5.6% Have No Car](cars-per-household-st-stephens-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-stephens-nc>
+- [Cars per Household in Stacy, MN: 1.5% Have No Car](cars-per-household-stacy-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stacy-mn>
+- [Cars per Household in Stafford Courthouse, VA: 0.8% Have No Car](cars-per-household-stafford-courthouse-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stafford-courthouse-va>
+- [Cars per Household in Stafford, OR: 1.7% Have No Car](cars-per-household-stafford-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stafford-or>
+- [Cars per Household in Stafford Springs, CT: 6.0% Have No Car](cars-per-household-stafford-springs-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stafford-springs-ct>
+- [Cars per Household in Stafford, TX: 5.2% Have No Car](cars-per-household-stafford-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stafford-tx>
+- [Cars per Household in Stagecoach, NV: 1.1% Have No Car](cars-per-household-stagecoach-nv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stagecoach-nv>
+- [Cars per Household in Stallings, NC: 2.2% Have No Car](cars-per-household-stallings-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stallings-nc>
+- [Cars per Household in Stallion Springs, CA: 0.8% Have No Car](cars-per-household-stallion-springs-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stallion-springs-ca>
+- [Cars per Household in Stamford, TX: 13.2% Have No Car](cars-per-household-stamford-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stamford-tx>
+- [Cars per Household in Stamps, AR: 12.8% Have No Car](cars-per-household-stamps-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stamps-ar>
+- [Cars per Household in Stanaford, WV: 0.0% Have No Car](cars-per-household-stanaford-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanaford-wv>
+- [Cars per Household in Standish, MI: 21.1% Have No Car](cars-per-household-standish-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/standish-mi>
+- [Cars per Household in Stanfield, NC: 2.9% Have No Car](cars-per-household-stanfield-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanfield-nc>
+- [Cars per Household in Stanfield, OR: 8.0% Have No Car](cars-per-household-stanfield-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanfield-or>
+- [Cars per Household in Stanford, KY: 3.3% Have No Car](cars-per-household-stanford-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanford-ky>
+- [Cars per Household in Stanhope, NJ: 0.7% Have No Car](cars-per-household-stanhope-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanhope-nj>
+- [Cars per Household in Stanley, NC: 2.3% Have No Car](cars-per-household-stanley-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanley-nc>
+- [Cars per Household in Stanley, ND: 4.5% Have No Car](cars-per-household-stanley-nd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanley-nd>
+- [Cars per Household in Stanley, VA: 3.7% Have No Car](cars-per-household-stanley-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanley-va>
+- [Cars per Household in Stanley, WI: 10.8% Have No Car](cars-per-household-stanley-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanley-wi>
+- [Cars per Household in Stanleytown, VA: 6.3% Have No Car](cars-per-household-stanleytown-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanleytown-va>
+- [Cars per Household in Stansberry Lake, WA: 2.2% Have No Car](cars-per-household-stansberry-lake-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stansberry-lake-wa>
+- [Cars per Household in Stansbury Park, UT: 1.6% Have No Car](cars-per-household-stansbury-park-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stansbury-park-ut>
+- [Cars per Household in Stanton, CA: 6.5% Have No Car](cars-per-household-stanton-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanton-ca>
+- [Cars per Household in Stanton, NE: 5.5% Have No Car](cars-per-household-stanton-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanton-ne>
+- [Cars per Household in Stanton, TX: 0.0% Have No Car](cars-per-household-stanton-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanton-tx>
+- [Cars per Household in Stanwood, WA: 6.9% Have No Car](cars-per-household-stanwood-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stanwood-wa>
+- [Cars per Household in Staples, MN: 11.1% Have No Car](cars-per-household-staples-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/staples-mn>
+- [Cars per Household in Stapleton, AL: 2.5% Have No Car](cars-per-household-stapleton-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stapleton-al>
+- [Cars per Household in Star City, AR: 13.2% Have No Car](cars-per-household-star-city-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/star-city-ar>
+- [Cars per Household in Star City, WV: 6.9% Have No Car](cars-per-household-star-city-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/star-city-wv>
+- [Cars per Household in Star Valley Ranch, WY: 0.3% Have No Car](cars-per-household-star-valley-ranch-wy.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/star-valley-ranch-wy>
+- [Cars per Household in Starbuck, MN: 5.3% Have No Car](cars-per-household-starbuck-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/starbuck-mn>
+- [Cars per Household in Starke, FL: 8.7% Have No Car](cars-per-household-starke-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/starke-fl>
+- [Cars per Household in State Center, IA: 9.4% Have No Car](cars-per-household-state-center-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/state-center-ia>
+- [Cars per Household in State Line, PA: 3.1% Have No Car](cars-per-household-state-line-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/state-line-pa>
+- [Cars per Household in Stateburg, SC: 0.0% Have No Car](cars-per-household-stateburg-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stateburg-sc>
+- [Cars per Household in Statham, GA: 0.5% Have No Car](cars-per-household-statham-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/statham-ga>
+- [Cars per Household in Staunton, IL: 5.6% Have No Car](cars-per-household-staunton-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/staunton-il>
+- [Cars per Household in Stayton, OR: 5.1% Have No Car](cars-per-household-stayton-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stayton-or>
+- [Cars per Household in Ste. Genevieve, MO: 8.1% Have No Car](cars-per-household-ste-genevieve-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ste-genevieve-mo>
+- [Cars per Household in Stedman, NC: 1.2% Have No Car](cars-per-household-stedman-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stedman-nc>
+- [Cars per Household in Steele, MO: 7.4% Have No Car](cars-per-household-steele-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steele-mo>
+- [Cars per Household in Steeleville, IL: 2.8% Have No Car](cars-per-household-steeleville-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steeleville-il>
+- [Cars per Household in Steelton, PA: 18.0% Have No Car](cars-per-household-steelton-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steelton-pa>
+- [Cars per Household in Steelville, MO: 9.4% Have No Car](cars-per-household-steelville-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steelville-mo>
+- [Cars per Household in Steep Falls, ME: 0.0% Have No Car](cars-per-household-steep-falls-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steep-falls-me>
+- [Cars per Household in Steger, IL: 6.6% Have No Car](cars-per-household-steger-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steger-il>
+- [Cars per Household in Steilacoom, WA: 2.9% Have No Car](cars-per-household-steilacoom-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steilacoom-wa>
+- [Cars per Household in Steiner Ranch, TX: 5.0% Have No Car](cars-per-household-steiner-ranch-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steiner-ranch-tx>
+- [Cars per Household in Stephens City, VA: 1.1% Have No Car](cars-per-household-stephens-city-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stephens-city-va>
+- [Cars per Household in Stephenville, TX: 5.9% Have No Car](cars-per-household-stephenville-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stephenville-tx>
+- [Cars per Household in Stepney, CT: 4.6% Have No Car](cars-per-household-stepney-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stepney-ct>
+- [Cars per Household in Sterling, CO: 9.5% Have No Car](cars-per-household-sterling-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sterling-co>
+- [Cars per Household in Sterling, GA: 2.8% Have No Car](cars-per-household-sterling-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sterling-ga>
+- [Cars per Household in Sterling, IL: 9.2% Have No Car](cars-per-household-sterling-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sterling-il>
+- [Cars per Household in Sterling, KS: 4.1% Have No Car](cars-per-household-sterling-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sterling-ks>
+- [Cars per Household in Sterling Ranch, CO: 1.1% Have No Car](cars-per-household-sterling-ranch-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sterling-ranch-co>
+- [Cars per Household in Sterlington, LA: 8.5% Have No Car](cars-per-household-sterlington-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sterlington-la>
+- [Cars per Household in Steubenville, OH: 15.1% Have No Car](cars-per-household-steubenville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steubenville-oh>
+- [Cars per Household in Stevenson, AL: 8.2% Have No Car](cars-per-household-stevenson-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stevenson-al>
+- [Cars per Household in Stevenson Ranch, CA: 2.2% Have No Car](cars-per-household-stevenson-ranch-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stevenson-ranch-ca>
+- [Cars per Household in Stevenson, WA: 7.5% Have No Car](cars-per-household-stevenson-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stevenson-wa>
+- [Cars per Household in Stevensville, MD: 4.2% Have No Car](cars-per-household-stevensville-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stevensville-md>
+- [Cars per Household in Stevensville, MI: 3.1% Have No Car](cars-per-household-stevensville-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stevensville-mi>
+- [Cars per Household in Stevensville, MT: 0.8% Have No Car](cars-per-household-stevensville-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stevensville-mt>
+- [Cars per Household in Stewart Manor, NY: 2.3% Have No Car](cars-per-household-stewart-manor-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stewart-manor-ny>
+- [Cars per Household in Stewartstown, PA: 6.8% Have No Car](cars-per-household-stewartstown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stewartstown-pa>
+- [Cars per Household in Stewartville, AL: 7.0% Have No Car](cars-per-household-stewartville-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stewartville-al>
+- [Cars per Household in Stewartville, MN: 2.6% Have No Car](cars-per-household-stewartville-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stewartville-mn>
+- [Cars per Household in Stickney, IL: 9.4% Have No Car](cars-per-household-stickney-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stickney-il>
+- [Cars per Household in Stillwater, MN: 3.0% Have No Car](cars-per-household-stillwater-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stillwater-mn>
+- [Cars per Household in Stillwater, NY: 6.3% Have No Car](cars-per-household-stillwater-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stillwater-ny>
+- [Cars per Household in Stinnett, TX: 0.0% Have No Car](cars-per-household-stinnett-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stinnett-tx>
+- [Cars per Household in Stirling, NJ: 0.0% Have No Car](cars-per-household-stirling-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stirling-nj>
+- [Cars per Household in Stock Island, FL: 12.8% Have No Car](cars-per-household-stock-island-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stock-island-fl>
+- [Cars per Household in Stockbridge, MI: 7.5% Have No Car](cars-per-household-stockbridge-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stockbridge-mi>
+- [Cars per Household in Stockton, IL: 11.6% Have No Car](cars-per-household-stockton-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stockton-il>
+- [Cars per Household in Stockton, KS: 8.5% Have No Car](cars-per-household-stockton-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stockton-ks>
+- [Cars per Household in Stockton, MO: 5.4% Have No Car](cars-per-household-stockton-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stockton-mo>
+- [Cars per Household in Stokesdale, NC: 1.7% Have No Car](cars-per-household-stokesdale-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stokesdale-nc>
+- [Cars per Household in Stone Mountain, GA: 8.2% Have No Car](cars-per-household-stone-mountain-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stone-mountain-ga>
+- [Cars per Household in Stone Park, IL: 4.5% Have No Car](cars-per-household-stone-park-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stone-park-il>
+- [Cars per Household in Stone Ridge, NY: 2.3% Have No Car](cars-per-household-stone-ridge-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stone-ridge-ny>
+- [Cars per Household in Stone Ridge, VA: 0.6% Have No Car](cars-per-household-stone-ridge-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stone-ridge-va>
+- [Cars per Household in Stonegate, CO: 1.1% Have No Car](cars-per-household-stonegate-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stonegate-co>
+- [Cars per Household in Stoneham, MA: 3.9% Have No Car](cars-per-household-stoneham-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stoneham-ma>
+- [Cars per Household in Stoneville, NC: 9.1% Have No Car](cars-per-household-stoneville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stoneville-nc>
+- [Cars per Household in Stonewall, LA: 5.4% Have No Car](cars-per-household-stonewall-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stonewall-la>
+- [Cars per Household in Stonewood, WV: 8.7% Have No Car](cars-per-household-stonewood-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stonewood-wv>
+- [Cars per Household in Stonington, CT: 2.0% Have No Car](cars-per-household-stonington-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stonington-ct>
+- [Cars per Household in Stony Brook, NY: 4.9% Have No Car](cars-per-household-stony-brook-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stony-brook-ny>
+- [Cars per Household in Stony Point, MI: 2.9% Have No Car](cars-per-household-stony-point-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stony-point-mi>
+- [Cars per Household in Stony Point, NC: 0.0% Have No Car](cars-per-household-stony-point-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stony-point-nc>
+- [Cars per Household in Stony Point, NY: 3.8% Have No Car](cars-per-household-stony-point-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stony-point-ny>
+- [Cars per Household in Stony Prairie, OH: 3.9% Have No Car](cars-per-household-stony-prairie-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stony-prairie-oh>
+- [Cars per Household in Stonybrook, PA: 12.3% Have No Car](cars-per-household-stonybrook-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stonybrook-pa>
+- [Cars per Household in Stormstown, PA: 1.6% Have No Car](cars-per-household-stormstown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stormstown-pa>
+- [Cars per Household in Story City, IA: 5.4% Have No Car](cars-per-household-story-city-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/story-city-ia>
+- [Cars per Household in Stottville, NY: 2.6% Have No Car](cars-per-household-stottville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stottville-ny>
+- [Cars per Household in Stoughton, WI: 8.4% Have No Car](cars-per-household-stoughton-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stoughton-wi>
+- [Cars per Household in Stowe, PA: 6.1% Have No Car](cars-per-household-stowe-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stowe-pa>
+- [Cars per Household in Stowell, TX: 11.1% Have No Car](cars-per-household-stowell-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stowell-tx>
+- [Cars per Household in Strafford, MO: 1.4% Have No Car](cars-per-household-strafford-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strafford-mo>
+- [Cars per Household in Strasburg, OH: 5.7% Have No Car](cars-per-household-strasburg-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strasburg-oh>
+- [Cars per Household in Strasburg, PA: 4.1% Have No Car](cars-per-household-strasburg-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strasburg-pa>
+- [Cars per Household in Strasburg, VA: 9.6% Have No Car](cars-per-household-strasburg-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strasburg-va>
+- [Cars per Household in Stratford Downtown, CT: 4.7% Have No Car](cars-per-household-stratford-downtown-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stratford-downtown-ct>
+- [Cars per Household in Stratford, NJ: 9.9% Have No Car](cars-per-household-stratford-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stratford-nj>
+- [Cars per Household in Stratford, OK: 7.4% Have No Car](cars-per-household-stratford-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stratford-ok>
+- [Cars per Household in Stratford, WI: 11.5% Have No Car](cars-per-household-stratford-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stratford-wi>
+- [Cars per Household in Strathmore, CA: 0.0% Have No Car](cars-per-household-strathmore-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strathmore-ca>
+- [Cars per Household in Strathmore, NJ: 3.5% Have No Car](cars-per-household-strathmore-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strathmore-nj>
+- [Cars per Household in Stratmoor, CO: 7.5% Have No Car](cars-per-household-stratmoor-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stratmoor-co>
+- [Cars per Household in Strawberry, AZ: 0.0% Have No Car](cars-per-household-strawberry-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strawberry-az>
+- [Cars per Household in Strawberry CDP (Marin County), CA: 2.1% Have No Car](cars-per-household-strawberry-cdp-marin-county-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strawberry-cdp-marin-county-ca>
+- [Cars per Household in Strawberry Plains, TN: 2.7% Have No Car](cars-per-household-strawberry-plains-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strawberry-plains-tn>
+- [Cars per Household in Strawberry Point, IA: 6.4% Have No Car](cars-per-household-strawberry-point-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/strawberry-point-ia>
+- [Cars per Household in Streator, IL: 6.6% Have No Car](cars-per-household-streator-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/streator-il>
+- [Cars per Household in Streetsboro, OH: 6.0% Have No Car](cars-per-household-streetsboro-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/streetsboro-oh>
+- [Cars per Household in Stroud, OK: 7.7% Have No Car](cars-per-household-stroud-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stroud-ok>
+- [Cars per Household in Stroudsburg, PA: 20.7% Have No Car](cars-per-household-stroudsburg-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stroudsburg-pa>
+- [Cars per Household in Struthers, OH: 4.2% Have No Car](cars-per-household-struthers-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/struthers-oh>
+- [Cars per Household in Stuart, FL: 9.6% Have No Car](cars-per-household-stuart-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stuart-fl>
+- [Cars per Household in Stuart, IA: 9.0% Have No Car](cars-per-household-stuart-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stuart-ia>
+- [Cars per Household in Stuart, VA: 15.4% Have No Car](cars-per-household-stuart-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stuart-va>
+- [Cars per Household in Stuarts Draft, VA: 3.3% Have No Car](cars-per-household-stuarts-draft-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stuarts-draft-va>
+- [Cars per Household in Sturbridge, MA: 0.6% Have No Car](cars-per-household-sturbridge-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sturbridge-ma>
+- [Cars per Household in Sturgeon Bay, WI: 4.0% Have No Car](cars-per-household-sturgeon-bay-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sturgeon-bay-wi>
+- [Cars per Household in Sturgeon, PA: 5.6% Have No Car](cars-per-household-sturgeon-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sturgeon-pa>
+- [Cars per Household in Sturgis, KY: 9.3% Have No Car](cars-per-household-sturgis-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sturgis-ky>
+- [Cars per Household in Sturgis, MI: 13.4% Have No Car](cars-per-household-sturgis-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sturgis-mi>
+- [Cars per Household in Sturtevant, WI: 3.4% Have No Car](cars-per-household-sturtevant-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sturtevant-wi>
+- [Cars per Household in Suamico, WI: 1.4% Have No Car](cars-per-household-suamico-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/suamico-wi>
+- [Cars per Household in Sublette, KS: 1.2% Have No Car](cars-per-household-sublette-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sublette-ks>
+- [Cars per Household in Sublimity, OR: 7.4% Have No Car](cars-per-household-sublimity-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sublimity-or>
+- [Cars per Household in Succasunna, NJ: 0.5% Have No Car](cars-per-household-succasunna-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/succasunna-nj>
+- [Cars per Household in Sudden Valley, WA: 3.4% Have No Car](cars-per-household-sudden-valley-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sudden-valley-wa>
+- [Cars per Household in Sudley, VA: 3.4% Have No Car](cars-per-household-sudley-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sudley-va>
+- [Cars per Household in Suffern, NY: 7.8% Have No Car](cars-per-household-suffern-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/suffern-ny>
+- [Cars per Household in Suffield Depot, CT: 1.6% Have No Car](cars-per-household-suffield-depot-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/suffield-depot-ct>
+- [Cars per Household in Sugar City, ID: 1.6% Have No Car](cars-per-household-sugar-city-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sugar-city-id>
+- [Cars per Household in Sugar Creek, MO: 6.7% Have No Car](cars-per-household-sugar-creek-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sugar-creek-mo>
+- [Cars per Household in Sugar Grove, IL: 1.6% Have No Car](cars-per-household-sugar-grove-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sugar-grove-il>
+- [Cars per Household in Sugarcreek, OH: 10.7% Have No Car](cars-per-household-sugarcreek-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sugarcreek-oh>
+- [Cars per Household in Sugarcreek, PA: 3.1% Have No Car](cars-per-household-sugarcreek-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sugarcreek-pa>
+- [Cars per Household in Sugarland Run, VA: 0.8% Have No Car](cars-per-household-sugarland-run-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sugarland-run-va>
+- [Cars per Household in Sugarmill Woods, FL: 3.8% Have No Car](cars-per-household-sugarmill-woods-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sugarmill-woods-fl>
+- [Cars per Household in Suisun City, CA: 5.0% Have No Car](cars-per-household-suisun-city-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/suisun-city-ca>
+- [Cars per Household in Sulligent, AL: 8.4% Have No Car](cars-per-household-sulligent-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sulligent-al>
+- [Cars per Household in Sullivan City, TX: 5.1% Have No Car](cars-per-household-sullivan-city-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sullivan-city-tx>
+- [Cars per Household in Sullivan Gardens, TN: 4.6% Have No Car](cars-per-household-sullivan-gardens-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sullivan-gardens-tn>
+- [Cars per Household in Sullivan, IL: 12.6% Have No Car](cars-per-household-sullivan-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sullivan-il>
+- [Cars per Household in Sullivan, IN: 7.4% Have No Car](cars-per-household-sullivan-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sullivan-in>
+- [Cars per Household in Sullivan, MO: 3.1% Have No Car](cars-per-household-sullivan-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sullivan-mo>
+- [Cars per Household in Sullivan's Island, SC: 0.9% Have No Car](cars-per-household-sullivans-island-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sullivans-island-sc>
+- [Cars per Household in Sully Square, VA: 1.7% Have No Car](cars-per-household-sully-square-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sully-square-va>
+- [Cars per Household in Sulphur, OK: 6.4% Have No Car](cars-per-household-sulphur-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sulphur-ok>
+- [Cars per Household in Sulphur Springs, TX: 5.7% Have No Car](cars-per-household-sulphur-springs-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sulphur-springs-tx>
+- [Cars per Household in Sultan, WA: 0.8% Have No Car](cars-per-household-sultan-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sultan-wa>
+- [Cars per Household in Sumas, WA: 4.6% Have No Car](cars-per-household-sumas-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sumas-wa>
+- [Cars per Household in Sumiton, AL: 5.1% Have No Car](cars-per-household-sumiton-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sumiton-al>
+- [Cars per Household in Summer Set, MO: 1.5% Have No Car](cars-per-household-summer-set-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summer-set-mo>
+- [Cars per Household in Summerdale, AL: 2.4% Have No Car](cars-per-household-summerdale-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summerdale-al>
+- [Cars per Household in Summerfield, MD: 4.7% Have No Car](cars-per-household-summerfield-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summerfield-md>
+- [Cars per Household in Summerland, CA: 8.0% Have No Car](cars-per-household-summerland-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summerland-ca>
+- [Cars per Household in Summerside, OH: 9.5% Have No Car](cars-per-household-summerside-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summerside-oh>
+- [Cars per Household in Summerville, GA: 17.3% Have No Car](cars-per-household-summerville-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summerville-ga>
+- [Cars per Household in Summit, AZ: 2.5% Have No Car](cars-per-household-summit-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summit-az>
+- [Cars per Household in Summit Hill, PA: 2.7% Have No Car](cars-per-household-summit-hill-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summit-hill-pa>
+- [Cars per Household in Summit, IL: 8.8% Have No Car](cars-per-household-summit-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summit-il>
+- [Cars per Household in Summit, MS: 9.7% Have No Car](cars-per-household-summit-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summit-ms>
+- [Cars per Household in Summit View, WA: 0.7% Have No Car](cars-per-household-summit-view-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summit-view-wa>
+- [Cars per Household in Summit, WA: 2.3% Have No Car](cars-per-household-summit-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summit-wa>
+- [Cars per Household in Summitview, WA: 0.0% Have No Car](cars-per-household-summitview-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summitview-wa>
+- [Cars per Household in Sumner, IA: 5.4% Have No Car](cars-per-household-sumner-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sumner-ia>
+- [Cars per Household in Sumner, WA: 4.9% Have No Car](cars-per-household-sumner-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sumner-wa>
+- [Cars per Household in Sumrall, MS: 2.0% Have No Car](cars-per-household-sumrall-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sumrall-ms>
+- [Cars per Household in Sun City Center, FL: 7.8% Have No Car](cars-per-household-sun-city-center-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sun-city-center-fl>
+- [Cars per Household in Sun Prairie, MT: 0.0% Have No Car](cars-per-household-sun-prairie-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sun-prairie-mt>
+- [Cars per Household in Sun Valley, ID: 0.0% Have No Car](cars-per-household-sun-valley-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sun-valley-id>
+- [Cars per Household in Sun Valley, PA: 1.6% Have No Car](cars-per-household-sun-valley-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sun-valley-pa>
+- [Cars per Household in Sun Village, CA: 2.1% Have No Car](cars-per-household-sun-village-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sun-village-ca>
+- [Cars per Household in Sunbury, OH: 3.1% Have No Car](cars-per-household-sunbury-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunbury-oh>
+- [Cars per Household in Sunbury, PA: 16.1% Have No Car](cars-per-household-sunbury-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunbury-pa>
+- [Cars per Household in Suncrest, WA: 2.0% Have No Car](cars-per-household-suncrest-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/suncrest-wa>
+- [Cars per Household in Sunny Isles Beach, FL: 9.8% Have No Car](cars-per-household-sunny-isles-beach-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunny-isles-beach-fl>
+- [Cars per Household in Sunnyside, CA: 3.2% Have No Car](cars-per-household-sunnyside-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunnyside-ca>
+- [Cars per Household in Sunnyside-Tahoe City, CA: 0.0% Have No Car](cars-per-household-sunnyside-tahoe-city-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunnyside-tahoe-city-ca>
+- [Cars per Household in Sunnyside, WA: 9.4% Have No Car](cars-per-household-sunnyside-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunnyside-wa>
+- [Cars per Household in Sunnyslope, WA: 2.0% Have No Car](cars-per-household-sunnyslope-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunnyslope-wa>
+- [Cars per Household in Sunnyvale, TX: 7.4% Have No Car](cars-per-household-sunnyvale-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunnyvale-tx>
+- [Cars per Household in Sunray, TX: 5.8% Have No Car](cars-per-household-sunray-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunray-tx>
+- [Cars per Household in Sunrise Beach Village, TX: 4.9% Have No Car](cars-per-household-sunrise-beach-village-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunrise-beach-village-tx>
+- [Cars per Household in Sunrise Lake, PA: 0.0% Have No Car](cars-per-household-sunrise-lake-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunrise-lake-pa>
+- [Cars per Household in Sunriver, OR: 0.0% Have No Car](cars-per-household-sunriver-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunriver-or>
+- [Cars per Household in Sunset Beach, NC: 1.1% Have No Car](cars-per-household-sunset-beach-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunset-beach-nc>
+- [Cars per Household in Sunset, FL: 4.9% Have No Car](cars-per-household-sunset-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunset-fl>
+- [Cars per Household in Sunset Hills, MO: 7.9% Have No Car](cars-per-household-sunset-hills-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunset-hills-mo>
+- [Cars per Household in Sunset, LA: 13.9% Have No Car](cars-per-household-sunset-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunset-la>
+- [Cars per Household in Sunset, UT: 1.5% Have No Car](cars-per-household-sunset-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sunset-ut>
+- [Cars per Household in Superior, AZ: 5.3% Have No Car](cars-per-household-superior-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/superior-az>
+- [Cars per Household in Superior, NE: 5.9% Have No Car](cars-per-household-superior-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/superior-ne>
+- [Cars per Household in Suquamish, WA: 3.3% Have No Car](cars-per-household-suquamish-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/suquamish-wa>
+- [Cars per Household in Surf City, NC: 2.4% Have No Car](cars-per-household-surf-city-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/surf-city-nc>
+- [Cars per Household in Surf City, NJ: 4.1% Have No Car](cars-per-household-surf-city-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/surf-city-nj>
+- [Cars per Household in Surfside Beach, SC: 2.5% Have No Car](cars-per-household-surfside-beach-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/surfside-beach-sc>
+- [Cars per Household in Surfside, FL: 4.6% Have No Car](cars-per-household-surfside-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/surfside-fl>
+- [Cars per Household in Surgoinsville, TN: 7.0% Have No Car](cars-per-household-surgoinsville-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/surgoinsville-tn>
+- [Cars per Household in Surrey, ND: 0.0% Have No Car](cars-per-household-surrey-nd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/surrey-nd>
+- [Cars per Household in Susanville, CA: 10.7% Have No Car](cars-per-household-susanville-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/susanville-ca>
+- [Cars per Household in Susitna North, AK: 4.0% Have No Car](cars-per-household-susitna-north-ak.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/susitna-north-ak>
+- [Cars per Household in Susquehanna Trails, PA: 1.8% Have No Car](cars-per-household-susquehanna-trails-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/susquehanna-trails-pa>
+- [Cars per Household in Sussex, NJ: 8.3% Have No Car](cars-per-household-sussex-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sussex-nj>
+- [Cars per Household in Sussex, WI: 2.8% Have No Car](cars-per-household-sussex-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sussex-wi>
+- [Cars per Household in Sutherland, NE: 2.0% Have No Car](cars-per-household-sutherland-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sutherland-ne>
+- [Cars per Household in Sutherlin, OR: 7.0% Have No Car](cars-per-household-sutherlin-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sutherlin-or>
+- [Cars per Household in Sutter, CA: 1.1% Have No Car](cars-per-household-sutter-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sutter-ca>
+- [Cars per Household in Sutton, NE: 6.1% Have No Car](cars-per-household-sutton-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sutton-ne>
+- [Cars per Household in Swainsboro, GA: 15.2% Have No Car](cars-per-household-swainsboro-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swainsboro-ga>
+- [Cars per Household in Swampscott, MA: 5.6% Have No Car](cars-per-household-swampscott-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swampscott-ma>
+- [Cars per Household in Swannanoa, NC: 1.5% Have No Car](cars-per-household-swannanoa-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swannanoa-nc>
+- [Cars per Household in Swansboro, NC: 1.5% Have No Car](cars-per-household-swansboro-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swansboro-nc>
+- [Cars per Household in Swansea, IL: 4.9% Have No Car](cars-per-household-swansea-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swansea-il>
+- [Cars per Household in Swanton, OH: 1.4% Have No Car](cars-per-household-swanton-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swanton-oh>
+- [Cars per Household in Swanton, VT: 12.0% Have No Car](cars-per-household-swanton-vt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swanton-vt>
+- [Cars per Household in Swarthmore, PA: 5.4% Have No Car](cars-per-household-swarthmore-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swarthmore-pa>
+- [Cars per Household in Swartz Creek, MI: 3.8% Have No Car](cars-per-household-swartz-creek-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swartz-creek-mi>
+- [Cars per Household in Swartzville, PA: 0.0% Have No Car](cars-per-household-swartzville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swartzville-pa>
+- [Cars per Household in Swedeland, PA: 1.8% Have No Car](cars-per-household-swedeland-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swedeland-pa>
+- [Cars per Household in Swedesboro, NJ: 4.9% Have No Car](cars-per-household-swedesboro-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swedesboro-nj>
+- [Cars per Household in Sweeny, TX: 0.8% Have No Car](cars-per-household-sweeny-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sweeny-tx>
+- [Cars per Household in Sweet Home, OR: 7.0% Have No Car](cars-per-household-sweet-home-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sweet-home-or>
+- [Cars per Household in Sweetwater, FL: 6.7% Have No Car](cars-per-household-sweetwater-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sweetwater-fl>
+- [Cars per Household in Sweetwater, TN: 9.2% Have No Car](cars-per-household-sweetwater-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sweetwater-tn>
+- [Cars per Household in Sweetwater, TX: 11.4% Have No Car](cars-per-household-sweetwater-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sweetwater-tx>
+- [Cars per Household in Swepsonville, NC: 0.9% Have No Car](cars-per-household-swepsonville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swepsonville-nc>
+- [Cars per Household in Swift Trail Junction, AZ: 10.6% Have No Car](cars-per-household-swift-trail-junction-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swift-trail-junction-az>
+- [Cars per Household in Swissvale, PA: 17.5% Have No Car](cars-per-household-swissvale-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swissvale-pa>
+- [Cars per Household in Swoyersville, PA: 2.9% Have No Car](cars-per-household-swoyersville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/swoyersville-pa>
+- [Cars per Household in Sycamore, IL: 4.5% Have No Car](cars-per-household-sycamore-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sycamore-il>
+- [Cars per Household in Sylva, NC: 8.6% Have No Car](cars-per-household-sylva-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sylva-nc>
+- [Cars per Household in Sylvan Lake, MI: 1.7% Have No Car](cars-per-household-sylvan-lake-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sylvan-lake-mi>
+- [Cars per Household in Sylvan Springs, AL: 0.5% Have No Car](cars-per-household-sylvan-springs-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sylvan-springs-al>
+- [Cars per Household in Sylvania, AL: 4.3% Have No Car](cars-per-household-sylvania-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sylvania-al>
+- [Cars per Household in Sylvania, GA: 9.1% Have No Car](cars-per-household-sylvania-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sylvania-ga>
+- [Cars per Household in Sylvania, OH: 3.3% Have No Car](cars-per-household-sylvania-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sylvania-oh>
+- [Cars per Household in Sylvester, GA: 10.1% Have No Car](cars-per-household-sylvester-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sylvester-ga>
+- [Cars per Household in Syosset, NY: 1.2% Have No Car](cars-per-household-syosset-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/syosset-ny>
+- [Cars per Household in Syracuse, IN: 4.1% Have No Car](cars-per-household-syracuse-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/syracuse-in>
+- [Cars per Household in Syracuse, KS: 2.2% Have No Car](cars-per-household-syracuse-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/syracuse-ks>
+- [Cars per Household in Syracuse, NE: 7.1% Have No Car](cars-per-household-syracuse-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/syracuse-ne>
+- [Cars per Household in Tabor City, NC: 3.8% Have No Car](cars-per-household-tabor-city-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tabor-city-nc>
+- [Cars per Household in Taft, CA: 10.6% Have No Car](cars-per-household-taft-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taft-ca>
+- [Cars per Household in Taft, FL: 7.3% Have No Car](cars-per-household-taft-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taft-fl>
+- [Cars per Household in Taft Heights, CA: 2.9% Have No Car](cars-per-household-taft-heights-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taft-heights-ca>
+- [Cars per Household in Taft Southwest, TX: 6.9% Have No Car](cars-per-household-taft-southwest-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taft-southwest-tx>
+- [Cars per Household in Taft, TX: 4.3% Have No Car](cars-per-household-taft-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taft-tx>
+- [Cars per Household in Tahoka, TX: 5.1% Have No Car](cars-per-household-tahoka-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tahoka-tx>
+- [Cars per Household in Tainter Lake, WI: 0.2% Have No Car](cars-per-household-tainter-lake-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tainter-lake-wi>
+- [Cars per Household in Takoma Park, MD: 14.7% Have No Car](cars-per-household-takoma-park-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/takoma-park-md>
+- [Cars per Household in Talent, OR: 5.9% Have No Car](cars-per-household-talent-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/talent-or>
+- [Cars per Household in Tallapoosa, GA: 2.5% Have No Car](cars-per-household-tallapoosa-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tallapoosa-ga>
+- [Cars per Household in Tallassee, AL: 1.5% Have No Car](cars-per-household-tallassee-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tallassee-al>
+- [Cars per Household in Tallmadge, OH: 3.2% Have No Car](cars-per-household-tallmadge-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tallmadge-oh>
+- [Cars per Household in Talty, TX: 0.8% Have No Car](cars-per-household-talty-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/talty-tx>
+- [Cars per Household in Tama, IA: 4.3% Have No Car](cars-per-household-tama-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tama-ia>
+- [Cars per Household in Tamalpais-Homestead Valley, CA: 3.3% Have No Car](cars-per-household-tamalpais-homestead-valley-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tamalpais-homestead-valley-ca>
+- [Cars per Household in Tamaqua, PA: 12.1% Have No Car](cars-per-household-tamaqua-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tamaqua-pa>
+- [Cars per Household in Tamiami, FL: 4.4% Have No Car](cars-per-household-tamiami-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tamiami-fl>
+- [Cars per Household in Taneytown, MD: 0.9% Have No Car](cars-per-household-taneytown-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taneytown-md>
+- [Cars per Household in Tangelo Park, FL: 0.0% Have No Car](cars-per-household-tangelo-park-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tangelo-park-fl>
+- [Cars per Household in Tangerine, FL: 0.7% Have No Car](cars-per-household-tangerine-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tangerine-fl>
+- [Cars per Household in Tanglewilde, WA: 6.1% Have No Car](cars-per-household-tanglewilde-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tanglewilde-wa>
+- [Cars per Household in Tano Road, NM: 6.4% Have No Car](cars-per-household-tano-road-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tano-road-nm>
+- [Cars per Household in Tappahannock, VA: 14.9% Have No Car](cars-per-household-tappahannock-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tappahannock-va>
+- [Cars per Household in Tappan, NY: 2.9% Have No Car](cars-per-household-tappan-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tappan-ny>
+- [Cars per Household in Tara Hills, CA: 15.0% Have No Car](cars-per-household-tara-hills-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tara-hills-ca>
+- [Cars per Household in Tarboro, NC: 11.9% Have No Car](cars-per-household-tarboro-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tarboro-nc>
+- [Cars per Household in Tarentum, PA: 22.1% Have No Car](cars-per-household-tarentum-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tarentum-pa>
+- [Cars per Household in Tariffville, CT: 0.0% Have No Car](cars-per-household-tariffville-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tariffville-ct>
+- [Cars per Household in Tarkio, MO: 6.3% Have No Car](cars-per-household-tarkio-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tarkio-mo>
+- [Cars per Household in Tarpey Village, CA: 3.0% Have No Car](cars-per-household-tarpey-village-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tarpey-village-ca>
+- [Cars per Household in Tarpon Springs, FL: 6.4% Have No Car](cars-per-household-tarpon-springs-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tarpon-springs-fl>
+- [Cars per Household in Tarrytown, NY: 7.8% Have No Car](cars-per-household-tarrytown-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tarrytown-ny>
+- [Cars per Household in Tashua, CT: 2.4% Have No Car](cars-per-household-tashua-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tashua-ct>
+- [Cars per Household in Tatum, TX: 5.0% Have No Car](cars-per-household-tatum-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tatum-tx>
+- [Cars per Household in Tavares, FL: 5.1% Have No Car](cars-per-household-tavares-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tavares-fl>
+- [Cars per Household in Tavernier, FL: 4.1% Have No Car](cars-per-household-tavernier-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tavernier-fl>
+- [Cars per Household in Tawas City, MI: 7.9% Have No Car](cars-per-household-tawas-city-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tawas-city-mi>
+- [Cars per Household in Taylor, AL: 0.8% Have No Car](cars-per-household-taylor-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylor-al>
+- [Cars per Household in Taylor Creek, FL: 2.8% Have No Car](cars-per-household-taylor-creek-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylor-creek-fl>
+- [Cars per Household in Taylor Lake Village, TX: 1.2% Have No Car](cars-per-household-taylor-lake-village-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylor-lake-village-tx>
+- [Cars per Household in Taylor Mill, KY: 4.2% Have No Car](cars-per-household-taylor-mill-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylor-mill-ky>
+- [Cars per Household in Taylor, PA: 6.2% Have No Car](cars-per-household-taylor-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylor-pa>
+- [Cars per Household in Taylor, TX: 3.7% Have No Car](cars-per-household-taylor-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylor-tx>
+- [Cars per Household in Taylorsville, KY: 7.9% Have No Car](cars-per-household-taylorsville-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylorsville-ky>
+- [Cars per Household in Taylorsville, MS: 6.2% Have No Car](cars-per-household-taylorsville-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylorsville-ms>
+- [Cars per Household in Taylorsville, NC: 16.6% Have No Car](cars-per-household-taylorsville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylorsville-nc>
+- [Cars per Household in Taylorville, IL: 7.2% Have No Car](cars-per-household-taylorville-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylorville-il>
+- [Cars per Household in Tazewell, TN: 2.6% Have No Car](cars-per-household-tazewell-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tazewell-tn>
+- [Cars per Household in Tazewell, VA: 6.0% Have No Car](cars-per-household-tazewell-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tazewell-va>
+- [Cars per Household in Tchula, MS: 14.1% Have No Car](cars-per-household-tchula-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tchula-ms>
+- [Cars per Household in Teague, TX: 2.6% Have No Car](cars-per-household-teague-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/teague-tx>
+- [Cars per Household in Teaticket, MA: 2.3% Have No Car](cars-per-household-teaticket-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/teaticket-ma>
+- [Cars per Household in Tecumseh, MI: 7.5% Have No Car](cars-per-household-tecumseh-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tecumseh-mi>
+- [Cars per Household in Tecumseh, NE: 13.8% Have No Car](cars-per-household-tecumseh-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tecumseh-ne>
+- [Cars per Household in Tecumseh, OK: 5.2% Have No Car](cars-per-household-tecumseh-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tecumseh-ok>
+- [Cars per Household in Tehachapi, CA: 2.1% Have No Car](cars-per-household-tehachapi-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tehachapi-ca>
+- [Cars per Household in Tehaleh, WA: 1.2% Have No Car](cars-per-household-tehaleh-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tehaleh-wa>
+- [Cars per Household in Tekamah, NE: 5.1% Have No Car](cars-per-household-tekamah-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tekamah-ne>
+- [Cars per Household in Telford, PA: 6.4% Have No Car](cars-per-household-telford-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/telford-pa>
+- [Cars per Household in Tell City, IN: 9.4% Have No Car](cars-per-household-tell-city-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tell-city-in>
+- [Cars per Household in Telluride, CO: 8.6% Have No Car](cars-per-household-telluride-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/telluride-co>
+- [Cars per Household in Temescal Valley, CA: 4.5% Have No Car](cars-per-household-temescal-valley-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/temescal-valley-ca>
+- [Cars per Household in Temperance, MI: 4.1% Have No Car](cars-per-household-temperance-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/temperance-mi>
+- [Cars per Household in Temple City, CA: 3.2% Have No Car](cars-per-household-temple-city-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/temple-city-ca>
+- [Cars per Household in Temple, PA: 5.7% Have No Car](cars-per-household-temple-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/temple-pa>
+- [Cars per Household in Temple Terrace, FL: 3.7% Have No Car](cars-per-household-temple-terrace-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/temple-terrace-fl>
+- [Cars per Household in Templeton, CA: 2.0% Have No Car](cars-per-household-templeton-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/templeton-ca>
+- [Cars per Household in Ten Mile Run, NJ: 0.0% Have No Car](cars-per-household-ten-mile-run-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ten-mile-run-nj>
+- [Cars per Household in Tenafly, NJ: 2.1% Have No Car](cars-per-household-tenafly-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tenafly-nj>
+- [Cars per Household in Tenino, WA: 1.6% Have No Car](cars-per-household-tenino-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tenino-wa>
+- [Cars per Household in Tennessee Ridge, TN: 1.1% Have No Car](cars-per-household-tennessee-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tennessee-ridge-tn>
+- [Cars per Household in Tennille, GA: 16.5% Have No Car](cars-per-household-tennille-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tennille-ga>
+- [Cars per Household in Tequesta, FL: 2.0% Have No Car](cars-per-household-tequesta-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tequesta-fl>
+- [Cars per Household in Terra Alta, WV: 15.1% Have No Car](cars-per-household-terra-alta-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terra-alta-wv>
+- [Cars per Household in Terrace Heights, WA: 4.5% Have No Car](cars-per-household-terrace-heights-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terrace-heights-wa>
+- [Cars per Household in Terrace Park, OH: 0.0% Have No Car](cars-per-household-terrace-park-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terrace-park-oh>
+- [Cars per Household in Terre du Lac, MO: 1.3% Have No Car](cars-per-household-terre-du-lac-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terre-du-lac-mo>
+- [Cars per Household in Terrebonne, OR: 0.0% Have No Car](cars-per-household-terrebonne-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terrebonne-or>
+- [Cars per Household in Terrell Hills, TX: 0.5% Have No Car](cars-per-household-terrell-hills-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terrell-hills-tx>
+- [Cars per Household in Terrell, TX: 5.8% Have No Car](cars-per-household-terrell-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terrell-tx>
+- [Cars per Household in Terry, MS: 2.2% Have No Car](cars-per-household-terry-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terry-ms>
+- [Cars per Household in Terryville, CT: 3.5% Have No Car](cars-per-household-terryville-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terryville-ct>
+- [Cars per Household in Terryville, NY: 6.3% Have No Car](cars-per-household-terryville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/terryville-ny>
+- [Cars per Household in Tesuque, NM: 0.0% Have No Car](cars-per-household-tesuque-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tesuque-nm>
+- [Cars per Household in Teutopolis, IL: 5.3% Have No Car](cars-per-household-teutopolis-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/teutopolis-il>
+- [Cars per Household in Texanna, OK: 1.2% Have No Car](cars-per-household-texanna-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/texanna-ok>
+- [Cars per Household in Texarkana, TX: 11.3% Have No Car](cars-per-household-texarkana-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/texarkana-tx>
+- [Cars per Household in Texas City, TX: 7.0% Have No Car](cars-per-household-texas-city-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/texas-city-tx>
+- [Cars per Household in Thatcher, AZ: 3.1% Have No Car](cars-per-household-thatcher-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thatcher-az>
+- [Cars per Household in Thayer, MO: 9.0% Have No Car](cars-per-household-thayer-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thayer-mo>
+- [Cars per Household in The Acreage, FL: 2.5% Have No Car](cars-per-household-the-acreage-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-acreage-fl>
+- [Cars per Household in The Colony, TX: 3.6% Have No Car](cars-per-household-the-colony-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-colony-tx>
+- [Cars per Household in The Crossings, FL: 5.7% Have No Car](cars-per-household-the-crossings-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-crossings-fl>
+- [Cars per Household in The Galena Territory, IL: 0.6% Have No Car](cars-per-household-the-galena-territory-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-galena-territory-il>
+- [Cars per Household in The Hammocks, FL: 3.5% Have No Car](cars-per-household-the-hammocks-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-hammocks-fl>
+- [Cars per Household in The Hills, NJ: 2.5% Have No Car](cars-per-household-the-hills-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-hills-nj>
+- [Cars per Household in The Homesteads, TX: 2.0% Have No Car](cars-per-household-the-homesteads-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-homesteads-tx>
+- [Cars per Household in The Meadows, FL: 4.0% Have No Car](cars-per-household-the-meadows-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-meadows-fl>
+- [Cars per Household in The Pinehills, MA: 3.7% Have No Car](cars-per-household-the-pinehills-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-pinehills-ma>
+- [Cars per Household in The Plains, OH: 9.1% Have No Car](cars-per-household-the-plains-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-plains-oh>
+- [Cars per Household in The Ponds, NJ: 8.3% Have No Car](cars-per-household-the-ponds-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-ponds-nj>
+- [Cars per Household in The Village of Indian Hill, OH: 0.9% Have No Car](cars-per-household-the-village-of-indian-hill-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-village-of-indian-hill-oh>
+- [Cars per Household in The Village, OK: 4.3% Have No Car](cars-per-household-the-village-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-village-ok>
+- [Cars per Household in Theodore, AL: 2.0% Have No Car](cars-per-household-theodore-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/theodore-al>
+- [Cars per Household in Theresa, WI: 3.9% Have No Car](cars-per-household-theresa-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/theresa-wi>
+- [Cars per Household in Thermal, CA: 4.8% Have No Car](cars-per-household-thermal-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thermal-ca>
+- [Cars per Household in Thermalito, CA: 7.3% Have No Car](cars-per-household-thermalito-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thermalito-ca>
+- [Cars per Household in Thief River Falls, MN: 7.6% Have No Car](cars-per-household-thief-river-falls-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thief-river-falls-mn>
+- [Cars per Household in Thiells, NY: 4.5% Have No Car](cars-per-household-thiells-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thiells-ny>
+- [Cars per Household in Thiensville, WI: 4.3% Have No Car](cars-per-household-thiensville-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thiensville-wi>
+- [Cars per Household in Thomaston, NY: 6.5% Have No Car](cars-per-household-thomaston-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thomaston-ny>
+- [Cars per Household in Thomasville, AL: 9.0% Have No Car](cars-per-household-thomasville-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thomasville-al>
+- [Cars per Household in Thomasville, GA: 9.2% Have No Car](cars-per-household-thomasville-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thomasville-ga>
+- [Cars per Household in Thompson Falls, MT: 6.1% Have No Car](cars-per-household-thompson-falls-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thompson-falls-mt>
+- [Cars per Household in Thompson's Station, TN: 4.0% Have No Car](cars-per-household-thompsons-station-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thompsons-station-tn>
+- [Cars per Household in Thompsonville, PA: 1.9% Have No Car](cars-per-household-thompsonville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thompsonville-pa>
+- [Cars per Household in Thomson, GA: 8.8% Have No Car](cars-per-household-thomson-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thomson-ga>
+- [Cars per Household in Thonotosassa, FL: 5.3% Have No Car](cars-per-household-thonotosassa-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thonotosassa-fl>
+- [Cars per Household in Thoreau, NM: 13.1% Have No Car](cars-per-household-thoreau-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thoreau-nm>
+- [Cars per Household in Thorndale, PA: 6.1% Have No Car](cars-per-household-thorndale-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thorndale-pa>
+- [Cars per Household in Thorndale, TX: 9.5% Have No Car](cars-per-household-thorndale-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thorndale-tx>
+- [Cars per Household in Thornton, IL: 3.3% Have No Car](cars-per-household-thornton-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thornton-il>
+- [Cars per Household in Thornville, OH: 0.4% Have No Car](cars-per-household-thornville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thornville-oh>
+- [Cars per Household in Thornwood, NY: 6.5% Have No Car](cars-per-household-thornwood-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thornwood-ny>
+- [Cars per Household in Thorofare, NJ: 11.1% Have No Car](cars-per-household-thorofare-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thorofare-nj>
+- [Cars per Household in Thorp, WI: 6.1% Have No Car](cars-per-household-thorp-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thorp-wi>
+- [Cars per Household in Thorsby, AL: 2.7% Have No Car](cars-per-household-thorsby-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thorsby-al>
+- [Cars per Household in Thousand Palms, CA: 3.0% Have No Car](cars-per-household-thousand-palms-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thousand-palms-ca>
+- [Cars per Household in Three Forks, MT: 3.0% Have No Car](cars-per-household-three-forks-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-forks-mt>
+- [Cars per Household in Three Lakes, FL: 2.2% Have No Car](cars-per-household-three-lakes-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-lakes-fl>
+- [Cars per Household in Three Lakes, WA: 1.2% Have No Car](cars-per-household-three-lakes-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-lakes-wa>
+- [Cars per Household in Three Oaks, FL: 1.8% Have No Car](cars-per-household-three-oaks-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-oaks-fl>
+- [Cars per Household in Three Oaks, MI: 4.9% Have No Car](cars-per-household-three-oaks-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-oaks-mi>
+- [Cars per Household in Three Points, AZ: 3.0% Have No Car](cars-per-household-three-points-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-points-az>
+- [Cars per Household in Three Rivers, CA: 1.0% Have No Car](cars-per-household-three-rivers-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-rivers-ca>
+- [Cars per Household in Three Rivers, MI: 10.2% Have No Car](cars-per-household-three-rivers-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-rivers-mi>
+- [Cars per Household in Three Rivers, TX: 17.5% Have No Car](cars-per-household-three-rivers-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-rivers-tx>
+- [Cars per Household in Three Way, TN: 0.7% Have No Car](cars-per-household-three-way-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/three-way-tn>
+- [Cars per Household in Throop, PA: 4.3% Have No Car](cars-per-household-throop-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/throop-pa>
+- [Cars per Household in Thruston, KY: 11.8% Have No Car](cars-per-household-thruston-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thruston-ky>
+- [Cars per Household in Thunder Mountain, NM: 1.4% Have No Car](cars-per-household-thunder-mountain-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thunder-mountain-nm>
+- [Cars per Household in Thurmont, MD: 2.7% Have No Car](cars-per-household-thurmont-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thurmont-md>
+- [Cars per Household in Tiburon, CA: 1.1% Have No Car](cars-per-household-tiburon-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tiburon-ca>
+- [Cars per Household in Ticonderoga, NY: 8.4% Have No Car](cars-per-household-ticonderoga-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ticonderoga-ny>
+- [Cars per Household in Tierra Verde, FL: 0.5% Have No Car](cars-per-household-tierra-verde-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tierra-verde-fl>
+- [Cars per Household in Tieton, WA: 7.3% Have No Car](cars-per-household-tieton-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tieton-wa>
+- [Cars per Household in Tiffin, OH: 10.5% Have No Car](cars-per-household-tiffin-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tiffin-oh>
+- [Cars per Household in Tifton, GA: 10.6% Have No Car](cars-per-household-tifton-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tifton-ga>
+- [Cars per Household in Tiki Island, TX: 1.1% Have No Car](cars-per-household-tiki-island-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tiki-island-tx>
+- [Cars per Household in Tillson, NY: 0.0% Have No Car](cars-per-household-tillson-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tillson-ny>
+- [Cars per Household in Tilton, IL: 6.2% Have No Car](cars-per-household-tilton-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tilton-il>
+- [Cars per Household in Tiltonsville, OH: 10.6% Have No Car](cars-per-household-tiltonsville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tiltonsville-oh>
+- [Cars per Household in Timber Pines, FL: 5.0% Have No Car](cars-per-household-timber-pines-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/timber-pines-fl>
+- [Cars per Household in Timberlake, VA: 4.5% Have No Car](cars-per-household-timberlake-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/timberlake-va>
+- [Cars per Household in Timberline-Fernwood, AZ: 5.5% Have No Car](cars-per-household-timberline-fernwood-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/timberline-fernwood-az>
+- [Cars per Household in Timberville, VA: 10.6% Have No Car](cars-per-household-timberville-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/timberville-va>
+- [Cars per Household in Timberwood Park, TX: 0.6% Have No Car](cars-per-household-timberwood-park-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/timberwood-park-tx>
+- [Cars per Household in Timmonsville, SC: 12.9% Have No Car](cars-per-household-timmonsville-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/timmonsville-sc>
+- [Cars per Household in Timonium, MD: 6.0% Have No Car](cars-per-household-timonium-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/timonium-md>
+- [Cars per Household in Tinton Falls, NJ: 11.7% Have No Car](cars-per-household-tinton-falls-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tinton-falls-nj>
+- [Cars per Household in Tioga, ND: 12.6% Have No Car](cars-per-household-tioga-nd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tioga-nd>
+- [Cars per Household in Tioga Terrace, NY: 0.0% Have No Car](cars-per-household-tioga-terrace-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tioga-terrace-ny>
+- [Cars per Household in Tioga, TX: 1.2% Have No Car](cars-per-household-tioga-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tioga-tx>
+- [Cars per Household in Tipp City, OH: 3.1% Have No Car](cars-per-household-tipp-city-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tipp-city-oh>
+- [Cars per Household in Tipton, CA: 4.0% Have No Car](cars-per-household-tipton-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tipton-ca>
+- [Cars per Household in Tipton, IA: 6.3% Have No Car](cars-per-household-tipton-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tipton-ia>
+- [Cars per Household in Tipton, IN: 4.0% Have No Car](cars-per-household-tipton-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tipton-in>
+- [Cars per Household in Tipton, MO: 5.7% Have No Car](cars-per-household-tipton-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tipton-mo>
+- [Cars per Household in Tiptonville, TN: 20.7% Have No Car](cars-per-household-tiptonville-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tiptonville-tn>
+- [Cars per Household in Titusville, FL: 5.2% Have No Car](cars-per-household-titusville-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/titusville-fl>
+- [Cars per Household in Titusville, PA: 19.6% Have No Car](cars-per-household-titusville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/titusville-pa>
+- [Cars per Household in Tobaccoville, NC: 1.7% Have No Car](cars-per-household-tobaccoville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tobaccoville-nc>
+- [Cars per Household in Toccoa, GA: 9.3% Have No Car](cars-per-household-toccoa-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toccoa-ga>
+- [Cars per Household in Todd Creek, CO: 8.1% Have No Car](cars-per-household-todd-creek-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/todd-creek-co>
+- [Cars per Household in Toftrees, PA: 15.8% Have No Car](cars-per-household-toftrees-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toftrees-pa>
+- [Cars per Household in Tok, AK: 10.1% Have No Car](cars-per-household-tok-ak.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tok-ak>
+- [Cars per Household in Tokeneke, CT: 2.4% Have No Car](cars-per-household-tokeneke-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tokeneke-ct>
+- [Cars per Household in Toledo, IA: 2.2% Have No Car](cars-per-household-toledo-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toledo-ia>
+- [Cars per Household in Toledo, OR: 5.4% Have No Car](cars-per-household-toledo-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toledo-or>
+- [Cars per Household in Toluca, IL: 0.7% Have No Car](cars-per-household-toluca-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toluca-il>
+- [Cars per Household in Tomahawk, WI: 7.0% Have No Car](cars-per-household-tomahawk-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tomahawk-wi>
+- [Cars per Household in Tomball, TX: 6.6% Have No Car](cars-per-household-tomball-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tomball-tx>
+- [Cars per Household in Tombstone, AZ: 6.7% Have No Car](cars-per-household-tombstone-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tombstone-az>
+- [Cars per Household in Tome, NM: 1.3% Have No Car](cars-per-household-tome-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tome-nm>
+- [Cars per Household in Tompkinsville, KY: 12.6% Have No Car](cars-per-household-tompkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tompkinsville-ky>
+- [Cars per Household in Tonawanda, NY: 12.1% Have No Car](cars-per-household-tonawanda-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tonawanda-ny>
+- [Cars per Household in Tonka Bay, MN: 0.5% Have No Car](cars-per-household-tonka-bay-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tonka-bay-mn>
+- [Cars per Household in Tonkawa, OK: 3.9% Have No Car](cars-per-household-tonkawa-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tonkawa-ok>
+- [Cars per Household in Tonto Basin, AZ: 10.0% Have No Car](cars-per-household-tonto-basin-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tonto-basin-az>
+- [Cars per Household in Tool, TX: 3.3% Have No Car](cars-per-household-tool-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tool-tx>
+- [Cars per Household in Topanga, CA: 0.8% Have No Car](cars-per-household-topanga-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/topanga-ca>
+- [Cars per Household in Topaz Ranch Estates, NV: 3.8% Have No Car](cars-per-household-topaz-ranch-estates-nv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/topaz-ranch-estates-nv>
+- [Cars per Household in Toppenish, WA: 4.4% Have No Car](cars-per-household-toppenish-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toppenish-wa>
+- [Cars per Household in Topsfield, MA: 4.4% Have No Car](cars-per-household-topsfield-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/topsfield-ma>
+- [Cars per Household in Topton, PA: 2.9% Have No Car](cars-per-household-topton-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/topton-pa>
+- [Cars per Household in Toquerville, UT: 0.0% Have No Car](cars-per-household-toquerville-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toquerville-ut>
+- [Cars per Household in Toro Canyon, CA: 6.1% Have No Car](cars-per-household-toro-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toro-canyon-ca>
+- [Cars per Household in Toronto, OH: 12.3% Have No Car](cars-per-household-toronto-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toronto-oh>
+- [Cars per Household in Totowa, NJ: 3.8% Have No Car](cars-per-household-totowa-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/totowa-nj>
+- [Cars per Household in Toulon, IL: 3.1% Have No Car](cars-per-household-toulon-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toulon-il>
+- [Cars per Household in Towaco, NJ: 1.5% Have No Car](cars-per-household-towaco-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/towaco-nj>
+- [Cars per Household in Towamensing Trails, PA: 0.0% Have No Car](cars-per-household-towamensing-trails-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/towamensing-trails-pa>
+- [Cars per Household in Towanda, KS: 1.6% Have No Car](cars-per-household-towanda-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/towanda-ks>
+- [Cars per Household in Towanda, PA: 5.7% Have No Car](cars-per-household-towanda-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/towanda-pa>
+- [Cars per Household in Tower City, PA: 2.8% Have No Car](cars-per-household-tower-city-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tower-city-pa>
+- [Cars per Household in Town and Country, MO: 4.8% Have No Car](cars-per-household-town-and-country-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/town-and-country-mo>
+- [Cars per Household in Town and Country, WA: 1.4% Have No Car](cars-per-household-town-and-country-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/town-and-country-wa>
+- [Cars per Household in Town Line, NY: 2.0% Have No Car](cars-per-household-town-line-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/town-line-ny>
+- [Cars per Household in Town of Pecos, TX: 7.2% Have No Car](cars-per-household-town-of-pecos-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/town-of-pecos-tx>
+- [Cars per Household in Townsend, DE: 1.1% Have No Car](cars-per-household-townsend-de.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/townsend-de>
+- [Cars per Household in Townsend, MT: 5.2% Have No Car](cars-per-household-townsend-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/townsend-mt>
+- [Cars per Household in Tracy, CA: 3.4% Have No Car](cars-per-household-tracy-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tracy-ca>
+- [Cars per Household in Tracy City, TN: 12.6% Have No Car](cars-per-household-tracy-city-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tracy-city-tn>
+- [Cars per Household in Tracy, MN: 3.3% Have No Car](cars-per-household-tracy-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tracy-mn>
+- [Cars per Household in Tracyton, WA: 1.1% Have No Car](cars-per-household-tracyton-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tracyton-wa>
+- [Cars per Household in Traer, IA: 4.0% Have No Car](cars-per-household-traer-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/traer-ia>
+- [Cars per Household in Trafalgar, IN: 9.7% Have No Car](cars-per-household-trafalgar-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trafalgar-in>
+- [Cars per Household in Trafford, PA: 6.4% Have No Car](cars-per-household-trafford-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trafford-pa>
+- [Cars per Household in Trail Creek, IN: 1.1% Have No Car](cars-per-household-trail-creek-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trail-creek-in>
+- [Cars per Household in Trainer, PA: 10.8% Have No Car](cars-per-household-trainer-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trainer-pa>
+- [Cars per Household in Trappe, PA: 0.8% Have No Car](cars-per-household-trappe-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trappe-pa>
+- [Cars per Household in Travelers Rest, SC: 2.3% Have No Car](cars-per-household-travelers-rest-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/travelers-rest-sc>
+- [Cars per Household in Traverse City, MI: 8.6% Have No Car](cars-per-household-traverse-city-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/traverse-city-mi>
+- [Cars per Household in Travilah, MD: 1.6% Have No Car](cars-per-household-travilah-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/travilah-md>
+- [Cars per Household in Travis Ranch, TX: 2.6% Have No Car](cars-per-household-travis-ranch-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/travis-ranch-tx>
+- [Cars per Household in Treasure Island, FL: 5.2% Have No Car](cars-per-household-treasure-island-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/treasure-island-fl>
+- [Cars per Household in Treasure Lake, PA: 0.5% Have No Car](cars-per-household-treasure-lake-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/treasure-lake-pa>
+- [Cars per Household in Tremont, IL: 1.9% Have No Car](cars-per-household-tremont-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tremont-il>
+- [Cars per Household in Tremont, PA: 10.9% Have No Car](cars-per-household-tremont-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tremont-pa>
+- [Cars per Household in Trempealeau, WI: 12.6% Have No Car](cars-per-household-trempealeau-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trempealeau-wi>
+- [Cars per Household in Trent Woods, NC: 1.2% Have No Car](cars-per-household-trent-woods-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trent-woods-nc>
+- [Cars per Household in Trenton, FL: 8.6% Have No Car](cars-per-household-trenton-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trenton-fl>
+- [Cars per Household in Trenton, GA: 5.8% Have No Car](cars-per-household-trenton-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trenton-ga>
+- [Cars per Household in Trenton, IL: 6.2% Have No Car](cars-per-household-trenton-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trenton-il>
+- [Cars per Household in Trenton, MI: 5.4% Have No Car](cars-per-household-trenton-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trenton-mi>
+- [Cars per Household in Trenton, MO: 12.4% Have No Car](cars-per-household-trenton-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trenton-mo>
+- [Cars per Household in Trenton, OH: 3.8% Have No Car](cars-per-household-trenton-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trenton-oh>
+- [Cars per Household in Trevorton, PA: 6.0% Have No Car](cars-per-household-trevorton-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trevorton-pa>
+- [Cars per Household in Tri-City, OR: 2.9% Have No Car](cars-per-household-tri-city-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tri-city-or>
+- [Cars per Household in Triana, AL: 7.1% Have No Car](cars-per-household-triana-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/triana-al>
+- [Cars per Household in Triangle, VA: 2.0% Have No Car](cars-per-household-triangle-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/triangle-va>
+- [Cars per Household in Trinidad, CO: 8.7% Have No Car](cars-per-household-trinidad-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trinidad-co>
+- [Cars per Household in Trinity, AL: 0.4% Have No Car](cars-per-household-trinity-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trinity-al>
+- [Cars per Household in Trinity, FL: 0.7% Have No Car](cars-per-household-trinity-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trinity-fl>
+- [Cars per Household in Trinity, NC: 5.5% Have No Car](cars-per-household-trinity-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trinity-nc>
+- [Cars per Household in Trinity, TX: 24.0% Have No Car](cars-per-household-trinity-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trinity-tx>
+- [Cars per Household in Trion, GA: 13.2% Have No Car](cars-per-household-trion-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trion-ga>
+- [Cars per Household in Tripoli, IA: 2.3% Have No Car](cars-per-household-tripoli-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tripoli-ia>
+- [Cars per Household in Trophy Club, TX: 2.0% Have No Car](cars-per-household-trophy-club-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trophy-club-tx>
+- [Cars per Household in Tropical Park, FL: 6.3% Have No Car](cars-per-household-tropical-park-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tropical-park-fl>
+- [Cars per Household in Trotwood, OH: 8.8% Have No Car](cars-per-household-trotwood-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trotwood-oh>
+- [Cars per Household in Troup, TX: 6.2% Have No Car](cars-per-household-troup-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troup-tx>
+- [Cars per Household in Troutman, NC: 0.7% Have No Car](cars-per-household-troutman-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troutman-nc>
+- [Cars per Household in Troy Hills, NJ: 2.7% Have No Car](cars-per-household-troy-hills-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troy-hills-nj>
+- [Cars per Household in Troy, IL: 4.0% Have No Car](cars-per-household-troy-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troy-il>
+- [Cars per Household in Troy, MO: 6.3% Have No Car](cars-per-household-troy-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troy-mo>
+- [Cars per Household in Troy, NC: 12.5% Have No Car](cars-per-household-troy-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troy-nc>
+- [Cars per Household in Troy, PA: 15.2% Have No Car](cars-per-household-troy-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troy-pa>
+- [Cars per Household in Troy, TN: 5.7% Have No Car](cars-per-household-troy-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troy-tn>
+- [Cars per Household in Troy, TX: 3.9% Have No Car](cars-per-household-troy-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troy-tx>
+- [Cars per Household in Truckee, CA: 3.1% Have No Car](cars-per-household-truckee-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/truckee-ca>
+- [Cars per Household in Trucksville, PA: 3.2% Have No Car](cars-per-household-trucksville-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trucksville-pa>
+- [Cars per Household in Truman, MN: 6.8% Have No Car](cars-per-household-truman-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/truman-mn>
+- [Cars per Household in Trumansburg, NY: 6.8% Have No Car](cars-per-household-trumansburg-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trumansburg-ny>
+- [Cars per Household in Tryon, NC: 9.7% Have No Car](cars-per-household-tryon-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tryon-nc>
+- [Cars per Household in Tuba City, AZ: 9.1% Have No Car](cars-per-household-tuba-city-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuba-city-az>
+- [Cars per Household in Tubac, AZ: 0.0% Have No Car](cars-per-household-tubac-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tubac-az>
+- [Cars per Household in Tuckahoe, NY: 4.5% Have No Car](cars-per-household-tuckahoe-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuckahoe-ny>
+- [Cars per Household in Tuckahoe, NY: 8.7% Have No Car](cars-per-household-tuckahoe-ny-3675583.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuckahoe-ny-3675583>
+- [Cars per Household in Tuckerman, AR: 6.2% Have No Car](cars-per-household-tuckerman-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuckerman-ar>
+- [Cars per Household in Tuckerton, NJ: 12.1% Have No Car](cars-per-household-tuckerton-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuckerton-nj>
+- [Cars per Household in Tucson Estates, AZ: 2.9% Have No Car](cars-per-household-tucson-estates-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tucson-estates-az>
+- [Cars per Household in Tucson Mountains, AZ: 1.5% Have No Car](cars-per-household-tucson-mountains-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tucson-mountains-az>
+- [Cars per Household in Tukwila, WA: 7.3% Have No Car](cars-per-household-tukwila-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tukwila-wa>
+- [Cars per Household in Tulare, CA: 3.9% Have No Car](cars-per-household-tulare-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tulare-ca>
+- [Cars per Household in Tularosa, NM: 2.4% Have No Car](cars-per-household-tularosa-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tularosa-nm>
+- [Cars per Household in Tulia, TX: 8.6% Have No Car](cars-per-household-tulia-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tulia-tx>
+- [Cars per Household in Tullytown, PA: 15.0% Have No Car](cars-per-household-tullytown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tullytown-pa>
+- [Cars per Household in Tunica Resorts, MS: 12.7% Have No Car](cars-per-household-tunica-resorts-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tunica-resorts-ms>
+- [Cars per Household in Tunkhannock, PA: 16.4% Have No Car](cars-per-household-tunkhannock-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tunkhannock-pa>
+- [Cars per Household in Tuolumne City, CA: 21.3% Have No Car](cars-per-household-tuolumne-city-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuolumne-city-ca>
+- [Cars per Household in Tupper Lake, NY: 8.6% Have No Car](cars-per-household-tupper-lake-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tupper-lake-ny>
+- [Cars per Household in Turlock, CA: 6.7% Have No Car](cars-per-household-turlock-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/turlock-ca>
+- [Cars per Household in Turner, OR: 1.5% Have No Car](cars-per-household-turner-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/turner-or>
+- [Cars per Household in Turners Falls, MA: 16.3% Have No Car](cars-per-household-turners-falls-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/turners-falls-ma>
+- [Cars per Household in Turnersville, NJ: 4.6% Have No Car](cars-per-household-turnersville-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/turnersville-nj>
+- [Cars per Household in Turpin Hills, OH: 1.9% Have No Car](cars-per-household-turpin-hills-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/turpin-hills-oh>
+- [Cars per Household in Tuscola, IL: 4.4% Have No Car](cars-per-household-tuscola-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuscola-il>
+- [Cars per Household in Tusculum, TN: 1.6% Have No Car](cars-per-household-tusculum-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tusculum-tn>
+- [Cars per Household in Tuscumbia, AL: 9.0% Have No Car](cars-per-household-tuscumbia-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuscumbia-al>
+- [Cars per Household in Tustin, CA: 4.3% Have No Car](cars-per-household-tustin-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tustin-ca>
+- [Cars per Household in Tutwiler, MS: 26.7% Have No Car](cars-per-household-tutwiler-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tutwiler-ms>
+- [Cars per Household in Tuxedo, NY: 6.0% Have No Car](cars-per-household-tuxedo-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tuxedo-ny>
+- [Cars per Household in Twentynine Palms, CA: 3.6% Have No Car](cars-per-household-twentynine-palms-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twentynine-palms-ca>
+- [Cars per Household in Twin City, GA: 15.6% Have No Car](cars-per-household-twin-city-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twin-city-ga>
+- [Cars per Household in Twin Grove, IL: 1.4% Have No Car](cars-per-household-twin-grove-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twin-grove-il>
+- [Cars per Household in Twin Lake, MI: 6.0% Have No Car](cars-per-household-twin-lake-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twin-lake-mi>
+- [Cars per Household in Twin Lakes CDP (Adams County), CO: 2.3% Have No Car](cars-per-household-twin-lakes-cdp-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twin-lakes-cdp-adams-county-co>
+- [Cars per Household in Twin Lakes CDP (Santa Cruz County), CA: 6.7% Have No Car](cars-per-household-twin-lakes-cdp-santa-cruz-county-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twin-lakes-cdp-santa-cruz-county-ca>
+- [Cars per Household in Twin Lakes, VA: 1.6% Have No Car](cars-per-household-twin-lakes-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twin-lakes-va>
+- [Cars per Household in Twin Lakes, WI: 6.0% Have No Car](cars-per-household-twin-lakes-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twin-lakes-wi>
+- [Cars per Household in Twin Rivers, NJ: 4.8% Have No Car](cars-per-household-twin-rivers-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twin-rivers-nj>
+- [Cars per Household in Twinsburg, OH: 5.6% Have No Car](cars-per-household-twinsburg-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twinsburg-oh>
+- [Cars per Household in Twisp, WA: 0.0% Have No Car](cars-per-household-twisp-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/twisp-wa>
+- [Cars per Household in Two Harbors, MN: 7.0% Have No Car](cars-per-household-two-harbors-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/two-harbors-mn>
+- [Cars per Household in Two Rivers, WI: 6.1% Have No Car](cars-per-household-two-rivers-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/two-rivers-wi>
+- [Cars per Household in Tyler Run, PA: 7.5% Have No Car](cars-per-household-tyler-run-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tyler-run-pa>
+- [Cars per Household in Tylertown, MS: 25.9% Have No Car](cars-per-household-tylertown-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tylertown-ms>
+- [Cars per Household in Tyro, NC: 3.0% Have No Car](cars-per-household-tyro-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tyro-nc>
+- [Cars per Household in Tyrone, GA: 2.1% Have No Car](cars-per-household-tyrone-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tyrone-ga>
+- [Cars per Household in Tyrone, PA: 10.4% Have No Car](cars-per-household-tyrone-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tyrone-pa>
+- [Cars per Household in Ucon, ID: 0.0% Have No Car](cars-per-household-ucon-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ucon-id>
+- [Cars per Household in Uhland, TX: 0.5% Have No Car](cars-per-household-uhland-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/uhland-tx>
+- [Cars per Household in Uhrichsville, OH: 11.9% Have No Car](cars-per-household-uhrichsville-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/uhrichsville-oh>
+- [Cars per Household in Uintah, UT: 0.0% Have No Car](cars-per-household-uintah-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/uintah-ut>
+- [Cars per Household in Ulysses, KS: 7.1% Have No Car](cars-per-household-ulysses-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ulysses-ks>
+- [Cars per Household in Umatilla, FL: 6.7% Have No Car](cars-per-household-umatilla-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/umatilla-fl>
+- [Cars per Household in Umatilla, OR: 2.2% Have No Car](cars-per-household-umatilla-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/umatilla-or>
+- [Cars per Household in Unadilla, NY: 7.9% Have No Car](cars-per-household-unadilla-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/unadilla-ny>
+- [Cars per Household in Unalaska, AK: 3.9% Have No Car](cars-per-household-unalaska-ak.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/unalaska-ak>
+- [Cars per Household in Unicoi, TN: 2.0% Have No Car](cars-per-household-unicoi-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/unicoi-tn>
+- [Cars per Household in Union City, CA: 5.9% Have No Car](cars-per-household-union-city-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-city-ca>
+- [Cars per Household in Union City, MI: 8.7% Have No Car](cars-per-household-union-city-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-city-mi>
+- [Cars per Household in Union City, OH: 15.1% Have No Car](cars-per-household-union-city-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-city-oh>
+- [Cars per Household in Union City, PA: 12.8% Have No Car](cars-per-household-union-city-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-city-pa>
+- [Cars per Household in Union City, TN: 9.8% Have No Car](cars-per-household-union-city-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-city-tn>
+- [Cars per Household in Union Gap, WA: 2.6% Have No Car](cars-per-household-union-gap-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-gap-wa>
+- [Cars per Household in Union Grove, WI: 2.7% Have No Car](cars-per-household-union-grove-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-grove-wi>
+- [Cars per Household in Union Hall, VA: 1.7% Have No Car](cars-per-household-union-hall-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-hall-va>
+- [Cars per Household in Union, MO: 5.9% Have No Car](cars-per-household-union-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-mo>
+- [Cars per Household in Union, MS: 7.8% Have No Car](cars-per-household-union-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-ms>
+- [Cars per Household in Union, NJ: 3.8% Have No Car](cars-per-household-union-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-nj>
+- [Cars per Household in Union, OH: 1.9% Have No Car](cars-per-household-union-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-oh>
+- [Cars per Household in Union, OR: 5.6% Have No Car](cars-per-household-union-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-or>
+- [Cars per Household in Union Park, FL: 7.9% Have No Car](cars-per-household-union-park-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-park-fl>
+- [Cars per Household in Union, SC: 14.7% Have No Car](cars-per-household-union-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-sc>
+- [Cars per Household in Union Springs, AL: 10.3% Have No Car](cars-per-household-union-springs-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-springs-al>
+- [Cars per Household in Uniontown, AL: 9.5% Have No Car](cars-per-household-uniontown-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/uniontown-al>
+- [Cars per Household in Uniontown, OH: 1.0% Have No Car](cars-per-household-uniontown-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/uniontown-oh>
+- [Cars per Household in Uniontown, PA: 20.6% Have No Car](cars-per-household-uniontown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/uniontown-pa>
+- [Cars per Household in Unionville, GA: 21.7% Have No Car](cars-per-household-unionville-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/unionville-ga>
+- [Cars per Household in Unionville, MO: 6.8% Have No Car](cars-per-household-unionville-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/unionville-mo>
+- [Cars per Household in Unionville, NC: 0.8% Have No Car](cars-per-household-unionville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/unionville-nc>
+- [Cars per Household in Universal City, TX: 1.7% Have No Car](cars-per-household-universal-city-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/universal-city-tx>
+- [Cars per Household in University CDP (Orange County), FL: 6.9% Have No Car](cars-per-household-university-cdp-orange-county-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/university-cdp-orange-county-fl>
+- [Cars per Household in University Center, VA: 2.1% Have No Car](cars-per-household-university-center-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/university-center-va>
+- [Cars per Household in University Gardens, NY: 6.3% Have No Car](cars-per-household-university-gardens-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/university-gardens-ny>
+- [Cars per Household in University Heights, IA: 1.1% Have No Car](cars-per-household-university-heights-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/university-heights-ia>
+- [Cars per Household in University Heights, OH: 4.2% Have No Car](cars-per-household-university-heights-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/university-heights-oh>
+- [Cars per Household in University of California-Santa Barbara, CA](cars-per-household-university-of-california-santa-barbara-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/university-of-california-santa-barbara-ca>
+- [Cars per Household in University Park, IL: 4.9% Have No Car](cars-per-household-university-park-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/university-park-il>
+- [Cars per Household in University Park, TX: 1.1% Have No Car](cars-per-household-university-park-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/university-park-tx>
+- [Cars per Household in Upland, CA: 4.2% Have No Car](cars-per-household-upland-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upland-ca>
+- [Cars per Household in Upland, IN: 2.6% Have No Car](cars-per-household-upland-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upland-in>
+- [Cars per Household in Upland, PA: 6.3% Have No Car](cars-per-household-upland-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upland-pa>
+- [Cars per Household in Upper Bear Creek, CO: 3.1% Have No Car](cars-per-household-upper-bear-creek-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-bear-creek-co>
+- [Cars per Household in Upper Brookville, NY: 5.1% Have No Car](cars-per-household-upper-brookville-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-brookville-ny>
+- [Cars per Household in Upper Grand Lagoon, FL: 4.2% Have No Car](cars-per-household-upper-grand-lagoon-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-grand-lagoon-fl>
+- [Cars per Household in Upper Greenwood Lake, NJ: 2.3% Have No Car](cars-per-household-upper-greenwood-lake-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-greenwood-lake-nj>
+- [Cars per Household in Upper Montclair, NJ: 5.1% Have No Car](cars-per-household-upper-montclair-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-montclair-nj>
+- [Cars per Household in Upper Nyack, NY: 4.1% Have No Car](cars-per-household-upper-nyack-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-nyack-ny>
+- [Cars per Household in Upper Pohatcong, NJ: 2.9% Have No Car](cars-per-household-upper-pohatcong-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-pohatcong-nj>
+- [Cars per Household in Upper Saddle River, NJ: 3.2% Have No Car](cars-per-household-upper-saddle-river-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-saddle-river-nj>
+- [Cars per Household in Upper Sandusky, OH: 10.0% Have No Car](cars-per-household-upper-sandusky-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upper-sandusky-oh>
+- [Cars per Household in Upton, MA: 4.4% Have No Car](cars-per-household-upton-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upton-ma>
+- [Cars per Household in Upton, WY: 0.0% Have No Car](cars-per-household-upton-wy.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upton-wy>
+- [Cars per Household in Urbana, IA: 0.5% Have No Car](cars-per-household-urbana-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/urbana-ia>
+- [Cars per Household in Urbana, MD: 4.5% Have No Car](cars-per-household-urbana-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/urbana-md>
+- [Cars per Household in Urbana, OH: 9.9% Have No Car](cars-per-household-urbana-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/urbana-oh>
+- [Cars per Household in Utica, MI: 12.0% Have No Car](cars-per-household-utica-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/utica-mi>
+- [Cars per Household in Utica, OH: 7.8% Have No Car](cars-per-household-utica-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/utica-oh>
+- [Cars per Household in Utica, SC: 27.9% Have No Car](cars-per-household-utica-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/utica-sc>
+- [Cars per Household in Uvalde Estates, TX: 19.1% Have No Car](cars-per-household-uvalde-estates-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/uvalde-estates-tx>
+- [Cars per Household in Uvalde, TX: 5.7% Have No Car](cars-per-household-uvalde-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/uvalde-tx>
+- [Cars per Household in Vacaville, CA: 4.0% Have No Car](cars-per-household-vacaville-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vacaville-ca>
+- [Cars per Household in Vadnais Heights, MN: 2.8% Have No Car](cars-per-household-vadnais-heights-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vadnais-heights-mn>
+- [Cars per Household in Vado, NM: 0.0% Have No Car](cars-per-household-vado-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vado-nm>
+- [Cars per Household in Vail, CO: 8.5% Have No Car](cars-per-household-vail-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vail-co>
+- [Cars per Household in Vails Gate, NY: 12.6% Have No Car](cars-per-household-vails-gate-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vails-gate-ny>
+- [Cars per Household in Val Verde, CA: 0.5% Have No Car](cars-per-household-val-verde-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/val-verde-ca>
+- [Cars per Household in Val Verde Park, TX: 2.2% Have No Car](cars-per-household-val-verde-park-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/val-verde-park-tx>
+- [Cars per Household in Valatie, NY: 7.9% Have No Car](cars-per-household-valatie-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valatie-ny>
+- [Cars per Household in Valdese, NC: 5.4% Have No Car](cars-per-household-valdese-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valdese-nc>
+- [Cars per Household in Vale, OR: 14.1% Have No Car](cars-per-household-vale-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vale-or>
+- [Cars per Household in Valencia CDP (Valencia County), NM: 1.2% Have No Car](cars-per-household-valencia-cdp-valencia-county-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valencia-cdp-valencia-county-nm>
+- [Cars per Household in Valhalla, NY: 5.8% Have No Car](cars-per-household-valhalla-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valhalla-ny>
+- [Cars per Household in Valinda, CA: 3.0% Have No Car](cars-per-household-valinda-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valinda-ca>
+- [Cars per Household in Valle Vista, CA: 2.4% Have No Car](cars-per-household-valle-vista-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valle-vista-ca>
+- [Cars per Household in Valley, AL: 6.8% Have No Car](cars-per-household-valley-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-al>
+- [Cars per Household in Valley Center, CA: 0.6% Have No Car](cars-per-household-valley-center-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-center-ca>
+- [Cars per Household in Valley Cottage, NY: 3.9% Have No Car](cars-per-household-valley-cottage-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-cottage-ny>
+- [Cars per Household in Valley Falls, KS: 20.8% Have No Car](cars-per-household-valley-falls-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-falls-ks>
+- [Cars per Household in Valley Falls, SC: 3.0% Have No Car](cars-per-household-valley-falls-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-falls-sc>
+- [Cars per Household in Valley Forge, TN: 3.0% Have No Car](cars-per-household-valley-forge-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-forge-tn>
+- [Cars per Household in Valley Grande, AL: 3.8% Have No Car](cars-per-household-valley-grande-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-grande-al>
+- [Cars per Household in Valley Green, PA: 4.5% Have No Car](cars-per-household-valley-green-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-green-pa>
+- [Cars per Household in Valley Park, MO: 6.8% Have No Car](cars-per-household-valley-park-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-park-mo>
+- [Cars per Household in Valley View CDP (Schuylkill County), PA](cars-per-household-valley-view-cdp-schuylkill-county-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-view-cdp-schuylkill-county-pa>
+- [Cars per Household in Valley View CDP (York County), PA: 7.0% Have No Car](cars-per-household-valley-view-cdp-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-view-cdp-york-county-pa>
+- [Cars per Household in Valley View, OH: 1.5% Have No Car](cars-per-household-valley-view-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-view-oh>
+- [Cars per Household in Valparaiso, FL: 3.8% Have No Car](cars-per-household-valparaiso-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valparaiso-fl>
+- [Cars per Household in Valrico, FL: 2.0% Have No Car](cars-per-household-valrico-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valrico-fl>
+- [Cars per Household in Vamo, FL: 16.7% Have No Car](cars-per-household-vamo-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vamo-fl>
+- [Cars per Household in Van Alstyne, TX: 3.0% Have No Car](cars-per-household-van-alstyne-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/van-alstyne-tx>
+- [Cars per Household in Van Buren, AR: 5.6% Have No Car](cars-per-household-van-buren-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/van-buren-ar>
+- [Cars per Household in Van Buren, ME: 14.5% Have No Car](cars-per-household-van-buren-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/van-buren-me>
+- [Cars per Household in Van Horn, TX: 2.5% Have No Car](cars-per-household-van-horn-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/van-horn-tx>
+- [Cars per Household in Van, TX: 2.5% Have No Car](cars-per-household-van-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/van-tx>
+- [Cars per Household in Van Vleck, TX: 2.4% Have No Car](cars-per-household-van-vleck-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/van-vleck-tx>
+- [Cars per Household in Van Wert, OH: 5.5% Have No Car](cars-per-household-van-wert-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/van-wert-oh>
+- [Cars per Household in Vance, AL: 0.6% Have No Car](cars-per-household-vance-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vance-al>
+- [Cars per Household in Vanceburg, KY: 15.4% Have No Car](cars-per-household-vanceburg-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vanceburg-ky>
+- [Cars per Household in Vandalia, IL: 8.9% Have No Car](cars-per-household-vandalia-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vandalia-il>
+- [Cars per Household in Vandalia, MO: 4.3% Have No Car](cars-per-household-vandalia-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vandalia-mo>
+- [Cars per Household in Vandalia, OH: 4.2% Have No Car](cars-per-household-vandalia-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vandalia-oh>
+- [Cars per Household in Vandenberg AFB, CA: 0.6% Have No Car](cars-per-household-vandenberg-afb-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vandenberg-afb-ca>
+- [Cars per Household in Vandenberg Village, CA: 2.6% Have No Car](cars-per-household-vandenberg-village-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vandenberg-village-ca>
+- [Cars per Household in Vander, NC: 11.6% Have No Car](cars-per-household-vander-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vander-nc>
+- [Cars per Household in Vandergrift, PA: 8.2% Have No Car](cars-per-household-vandergrift-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vandergrift-pa>
+- [Cars per Household in Varnell, GA: 8.2% Have No Car](cars-per-household-varnell-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/varnell-ga>
+- [Cars per Household in Varnville, SC: 18.3% Have No Car](cars-per-household-varnville-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/varnville-sc>
+- [Cars per Household in Vashon, WA: 2.9% Have No Car](cars-per-household-vashon-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vashon-wa>
+- [Cars per Household in Vass, NC: 6.4% Have No Car](cars-per-household-vass-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vass-nc>
+- [Cars per Household in Vassar, MI: 11.5% Have No Car](cars-per-household-vassar-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vassar-mi>
+- [Cars per Household in Vauxhall, NJ: 4.2% Have No Car](cars-per-household-vauxhall-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vauxhall-nj>
+- [Cars per Household in Veazie, ME: 10.1% Have No Car](cars-per-household-veazie-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/veazie-me>
+- [Cars per Household in Veedersburg, IN: 2.4% Have No Car](cars-per-household-veedersburg-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/veedersburg-in>
+- [Cars per Household in Venersborg, WA: 2.0% Have No Car](cars-per-household-venersborg-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/venersborg-wa>
+- [Cars per Household in Veneta, OR: 3.5% Have No Car](cars-per-household-veneta-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/veneta-or>
+- [Cars per Household in Venetian Village, IL: 0.0% Have No Car](cars-per-household-venetian-village-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/venetian-village-il>
+- [Cars per Household in Venice, FL: 6.0% Have No Car](cars-per-household-venice-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/venice-fl>
+- [Cars per Household in Venice Gardens, FL: 2.7% Have No Car](cars-per-household-venice-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/venice-gardens-fl>
+- [Cars per Household in Venice, IL: 26.2% Have No Car](cars-per-household-venice-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/venice-il>
+- [Cars per Household in Ventnor City, NJ: 12.8% Have No Car](cars-per-household-ventnor-city-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ventnor-city-nj>
+- [Cars per Household in Verandah, FL: 3.2% Have No Car](cars-per-household-verandah-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/verandah-fl>
+- [Cars per Household in Verde Village, AZ: 3.6% Have No Car](cars-per-household-verde-village-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/verde-village-az>
+- [Cars per Household in Verdi, NV: 1.1% Have No Car](cars-per-household-verdi-nv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/verdi-nv>
+- [Cars per Household in Vermilion, OH: 3.1% Have No Car](cars-per-household-vermilion-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vermilion-oh>
+- [Cars per Household in Vernal, UT: 3.4% Have No Car](cars-per-household-vernal-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vernal-ut>
+- [Cars per Household in Vernon, AL: 18.4% Have No Car](cars-per-household-vernon-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vernon-al>
+- [Cars per Household in Vernon Center, NJ: 0.0% Have No Car](cars-per-household-vernon-center-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vernon-center-nj>
+- [Cars per Household in Vernon Hills, IL: 5.7% Have No Car](cars-per-household-vernon-hills-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vernon-hills-il>
+- [Cars per Household in Vernon, NY: 12.9% Have No Car](cars-per-household-vernon-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vernon-ny>
+- [Cars per Household in Vernon, TX: 6.7% Have No Car](cars-per-household-vernon-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vernon-tx>
+- [Cars per Household in Vernon Valley, NJ: 4.3% Have No Car](cars-per-household-vernon-valley-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vernon-valley-nj>
+- [Cars per Household in Vernonia, OR: 4.5% Have No Car](cars-per-household-vernonia-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vernonia-or>
+- [Cars per Household in Vero Beach, FL: 5.4% Have No Car](cars-per-household-vero-beach-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vero-beach-fl>
+- [Cars per Household in Vero Beach South, FL: 3.4% Have No Car](cars-per-household-vero-beach-south-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vero-beach-south-fl>
+- [Cars per Household in Vero Lake Estates, FL: 4.3% Have No Car](cars-per-household-vero-lake-estates-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vero-lake-estates-fl>
+- [Cars per Household in Verona, KY: 0.0% Have No Car](cars-per-household-verona-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/verona-ky>
+- [Cars per Household in Verona, NY: 9.6% Have No Car](cars-per-household-verona-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/verona-ny>
+- [Cars per Household in Verona, PA: 18.0% Have No Car](cars-per-household-verona-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/verona-pa>
+- [Cars per Household in Verona, VA: 1.6% Have No Car](cars-per-household-verona-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/verona-va>
+- [Cars per Household in Verona Walk, FL: 2.4% Have No Car](cars-per-household-verona-walk-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/verona-walk-fl>
+- [Cars per Household in Versailles, IN: 3.3% Have No Car](cars-per-household-versailles-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/versailles-in>
+- [Cars per Household in Versailles, OH: 2.5% Have No Car](cars-per-household-versailles-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/versailles-oh>
+- [Cars per Household in Versailles, PA: 16.2% Have No Car](cars-per-household-versailles-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/versailles-pa>
+- [Cars per Household in Vevay, IN: 14.4% Have No Car](cars-per-household-vevay-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vevay-in>
+- [Cars per Household in Vicksburg, MI: 6.6% Have No Car](cars-per-household-vicksburg-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vicksburg-mi>
+- [Cars per Household in Victor, NY: 6.7% Have No Car](cars-per-household-victor-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/victor-ny>
+- [Cars per Household in Victoria, TX: 7.2% Have No Car](cars-per-household-victoria-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/victoria-tx>
+- [Cars per Household in Victoria, VA: 13.2% Have No Car](cars-per-household-victoria-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/victoria-va>
+- [Cars per Household in Victory Gardens, NJ: 19.5% Have No Car](cars-per-household-victory-gardens-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/victory-gardens-nj>
+- [Cars per Household in Victory Lakes, NJ: 0.0% Have No Car](cars-per-household-victory-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/victory-lakes-nj>
+- [Cars per Household in Vidalia, GA: 9.9% Have No Car](cars-per-household-vidalia-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vidalia-ga>
+- [Cars per Household in Vidalia, LA: 5.1% Have No Car](cars-per-household-vidalia-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vidalia-la>
+- [Cars per Household in Vidor, TX: 5.8% Have No Car](cars-per-household-vidor-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vidor-tx>
+- [Cars per Household in Vienna Bend, LA: 0.7% Have No Car](cars-per-household-vienna-bend-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vienna-bend-la>
+- [Cars per Household in Vienna, GA: 10.3% Have No Car](cars-per-household-vienna-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vienna-ga>
+- [Cars per Household in Vienna, IL: 18.7% Have No Car](cars-per-household-vienna-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vienna-il>
+- [Cars per Household in Vienna, VA: 3.7% Have No Car](cars-per-household-vienna-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vienna-va>
+- [Cars per Household in Viera East, FL: 4.4% Have No Car](cars-per-household-viera-east-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/viera-east-fl>
+- [Cars per Household in Viera West, FL: 2.7% Have No Car](cars-per-household-viera-west-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/viera-west-fl>
+- [Cars per Household in View Park-Windsor Hills, CA: 3.6% Have No Car](cars-per-household-view-park-windsor-hills-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/view-park-windsor-hills-ca>
+- [Cars per Household in Vilano Beach, FL: 0.5% Have No Car](cars-per-household-vilano-beach-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vilano-beach-fl>
+- [Cars per Household in Villa Grove, IL: 4.9% Have No Car](cars-per-household-villa-grove-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villa-grove-il>
+- [Cars per Household in Villa Hills, KY: 2.2% Have No Car](cars-per-household-villa-hills-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villa-hills-ky>
+- [Cars per Household in Villa Park, CA: 2.4% Have No Car](cars-per-household-villa-park-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villa-park-ca>
+- [Cars per Household in Villa Park, IL: 3.2% Have No Car](cars-per-household-villa-park-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villa-park-il>
+- [Cars per Household in Villa Rica, GA: 2.8% Have No Car](cars-per-household-villa-rica-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villa-rica-ga>
+- [Cars per Household in Villa Ridge, MO: 1.7% Have No Car](cars-per-household-villa-ridge-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villa-ridge-mo>
+- [Cars per Household in Village Green-Green Ridge, PA: 2.4% Have No Car](cars-per-household-village-green-green-ridge-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/village-green-green-ridge-pa>
+- [Cars per Household in Village Green, NY: 8.6% Have No Car](cars-per-household-village-green-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/village-green-ny>
+- [Cars per Household in Village of Four Seasons, MO: 2.5% Have No Car](cars-per-household-village-of-four-seasons-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/village-of-four-seasons-mo>
+- [Cars per Household in Village of Oak Creek (Big Park), AZ: 4.5% Have No Car](cars-per-household-village-of-oak-creek-big-park-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/village-of-oak-creek-big-park-az>
+- [Cars per Household in Village of the Branch, NY: 0.7% Have No Car](cars-per-household-village-of-the-branch-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/village-of-the-branch-ny>
+- [Cars per Household in Village Shires, PA: 7.2% Have No Car](cars-per-household-village-shires-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/village-shires-pa>
+- [Cars per Household in Village St. George, LA: 2.0% Have No Car](cars-per-household-village-st-george-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/village-st-george-la>
+- [Cars per Household in Villanova, PA: 0.0% Have No Car](cars-per-household-villanova-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villanova-pa>
+- [Cars per Household in Villas, FL: 10.0% Have No Car](cars-per-household-villas-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villas-fl>
+- [Cars per Household in Villas, NJ: 3.2% Have No Car](cars-per-household-villas-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villas-nj>
+- [Cars per Household in Villisca, IA: 2.3% Have No Car](cars-per-household-villisca-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/villisca-ia>
+- [Cars per Household in Vilonia, AR: 1.9% Have No Car](cars-per-household-vilonia-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vilonia-ar>
+- [Cars per Household in Vincent, AL: 2.4% Have No Car](cars-per-household-vincent-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vincent-al>
+- [Cars per Household in Vincent, CA: 4.5% Have No Car](cars-per-household-vincent-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vincent-ca>
+- [Cars per Household in Vinco, PA: 1.6% Have No Car](cars-per-household-vinco-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinco-pa>
+- [Cars per Household in Vine Grove, KY: 4.8% Have No Car](cars-per-household-vine-grove-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vine-grove-ky>
+- [Cars per Household in Vine Hill, CA: 1.7% Have No Car](cars-per-household-vine-hill-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vine-hill-ca>
+- [Cars per Household in Vineyard, CA: 3.3% Have No Car](cars-per-household-vineyard-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vineyard-ca>
+- [Cars per Household in Vineyard Haven, MA: 4.6% Have No Car](cars-per-household-vineyard-haven-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vineyard-haven-ma>
+- [Cars per Household in Vinings, GA: 1.9% Have No Car](cars-per-household-vinings-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinings-ga>
+- [Cars per Household in Vinita, OK: 10.4% Have No Car](cars-per-household-vinita-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinita-ok>
+- [Cars per Household in Vinita Park, MO: 9.3% Have No Car](cars-per-household-vinita-park-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinita-park-mo>
+- [Cars per Household in Vinton, IA: 9.0% Have No Car](cars-per-household-vinton-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinton-ia>
+- [Cars per Household in Vinton, LA: 5.6% Have No Car](cars-per-household-vinton-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinton-la>
+- [Cars per Household in Vinton, TX: 3.8% Have No Car](cars-per-household-vinton-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinton-tx>
+- [Cars per Household in Vinton, VA: 5.0% Have No Car](cars-per-household-vinton-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinton-va>
+- [Cars per Household in Viola, NY: 10.2% Have No Car](cars-per-household-viola-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/viola-ny>
+- [Cars per Household in Violet, LA: 12.1% Have No Car](cars-per-household-violet-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/violet-la>
+- [Cars per Household in Virden, IL: 7.2% Have No Car](cars-per-household-virden-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/virden-il>
+- [Cars per Household in Virginia Gardens, FL: 0.0% Have No Car](cars-per-household-virginia-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/virginia-gardens-fl>
+- [Cars per Household in Virginia, IL: 3.2% Have No Car](cars-per-household-virginia-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/virginia-il>
+- [Cars per Household in Vista, CA: 4.6% Have No Car](cars-per-household-vista-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vista-ca>
+- [Cars per Household in Vista Santa Rosa, CA: 5.2% Have No Car](cars-per-household-vista-santa-rosa-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vista-santa-rosa-ca>
+- [Cars per Household in Vivian, LA: 14.8% Have No Car](cars-per-household-vivian-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vivian-la>
+- [Cars per Household in Volga, SD: 5.3% Have No Car](cars-per-household-volga-sd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/volga-sd>
+- [Cars per Household in Volo, IL: 0.6% Have No Car](cars-per-household-volo-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/volo-il>
+- [Cars per Household in Vonore, TN: 0.0% Have No Car](cars-per-household-vonore-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vonore-tn>
+- [Cars per Household in Voorhees, NJ: 2.9% Have No Car](cars-per-household-voorhees-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/voorhees-nj>
+- [Cars per Household in Wabash, IN: 6.9% Have No Car](cars-per-household-wabash-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wabash-in>
+- [Cars per Household in Wabasha, MN: 10.4% Have No Car](cars-per-household-wabasha-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wabasha-mn>
+- [Cars per Household in Wabasso Beach, FL: 5.1% Have No Car](cars-per-household-wabasso-beach-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wabasso-beach-fl>
+- [Cars per Household in Wabasso, FL: 17.0% Have No Car](cars-per-household-wabasso-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wabasso-fl>
+- [Cars per Household in Waconia, MN: 5.6% Have No Car](cars-per-household-waconia-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waconia-mn>
+- [Cars per Household in Wacousta, MI: 5.8% Have No Car](cars-per-household-wacousta-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wacousta-mi>
+- [Cars per Household in Wadesboro, NC: 13.5% Have No Car](cars-per-household-wadesboro-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wadesboro-nc>
+- [Cars per Household in Wadley, GA: 13.9% Have No Car](cars-per-household-wadley-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wadley-ga>
+- [Cars per Household in Wadsworth, IL: 4.1% Have No Car](cars-per-household-wadsworth-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wadsworth-il>
+- [Cars per Household in Wadsworth, OH: 6.8% Have No Car](cars-per-household-wadsworth-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wadsworth-oh>
+- [Cars per Household in Wagner, SD: 11.4% Have No Car](cars-per-household-wagner-sd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wagner-sd>
+- [Cars per Household in Wagon Wheel, AZ: 4.4% Have No Car](cars-per-household-wagon-wheel-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wagon-wheel-az>
+- [Cars per Household in Wahneta, FL: 4.9% Have No Car](cars-per-household-wahneta-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wahneta-fl>
+- [Cars per Household in Waialua, HI: 4.8% Have No Car](cars-per-household-waialua-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waialua-hi>
+- [Cars per Household in Waikapu, HI: 2.6% Have No Car](cars-per-household-waikapu-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waikapu-hi>
+- [Cars per Household in Waikele, HI: 2.2% Have No Car](cars-per-household-waikele-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waikele-hi>
+- [Cars per Household in Waikoloa Village, HI: 1.3% Have No Car](cars-per-household-waikoloa-village-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waikoloa-village-hi>
+- [Cars per Household in Wailua, HI: 2.3% Have No Car](cars-per-household-wailua-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wailua-hi>
+- [Cars per Household in Waimanalo Beach, HI: 5.2% Have No Car](cars-per-household-waimanalo-beach-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waimanalo-beach-hi>
+- [Cars per Household in Waimea CDP (Kauai County), HI: 7.3% Have No Car](cars-per-household-waimea-cdp-kauai-county-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waimea-cdp-kauai-county-hi>
+- [Cars per Household in Waite Park, MN: 9.7% Have No Car](cars-per-household-waite-park-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waite-park-mn>
+- [Cars per Household in Wakarusa, IN: 4.1% Have No Car](cars-per-household-wakarusa-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wakarusa-in>
+- [Cars per Household in Wake Village, TX: 1.9% Have No Car](cars-per-household-wake-village-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wake-village-tx>
+- [Cars per Household in WaKeeney, KS: 4.2% Have No Car](cars-per-household-wakeeney-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wakeeney-ks>
+- [Cars per Household in Wakefield, MI: 11.6% Have No Car](cars-per-household-wakefield-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wakefield-mi>
+- [Cars per Household in Wakefield, VA: 0.5% Have No Car](cars-per-household-wakefield-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wakefield-va>
+- [Cars per Household in Walbridge, OH: 2.5% Have No Car](cars-per-household-walbridge-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walbridge-oh>
+- [Cars per Household in Walcott, IA: 2.6% Have No Car](cars-per-household-walcott-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walcott-ia>
+- [Cars per Household in Walden, NY: 3.0% Have No Car](cars-per-household-walden-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walden-ny>
+- [Cars per Household in Walden, TN: 0.6% Have No Car](cars-per-household-walden-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walden-tn>
+- [Cars per Household in Waldo, FL: 2.0% Have No Car](cars-per-household-waldo-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waldo-fl>
+- [Cars per Household in Waldoboro, ME: 24.9% Have No Car](cars-per-household-waldoboro-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waldoboro-me>
+- [Cars per Household in Waldron, AR: 10.5% Have No Car](cars-per-household-waldron-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waldron-ar>
+- [Cars per Household in Waldwick, NJ: 5.2% Have No Car](cars-per-household-waldwick-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waldwick-nj>
+- [Cars per Household in Wales, WI: 1.2% Have No Car](cars-per-household-wales-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wales-wi>
+- [Cars per Household in Walhalla, SC: 7.5% Have No Car](cars-per-household-walhalla-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walhalla-sc>
+- [Cars per Household in Walker Mill, MD: 9.7% Have No Car](cars-per-household-walker-mill-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walker-mill-md>
+- [Cars per Household in Walkersville, MD: 9.2% Have No Car](cars-per-household-walkersville-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walkersville-md>
+- [Cars per Household in Walkerton, IN: 4.1% Have No Car](cars-per-household-walkerton-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walkerton-in>
+- [Cars per Household in Walkertown, NC: 1.4% Have No Car](cars-per-household-walkertown-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walkertown-nc>
+- [Cars per Household in Walla Walla East, WA: 1.2% Have No Car](cars-per-household-walla-walla-east-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walla-walla-east-wa>
+- [Cars per Household in Wallace, NC: 7.1% Have No Car](cars-per-household-wallace-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wallace-nc>
+- [Cars per Household in Walled Lake, MI: 7.2% Have No Car](cars-per-household-walled-lake-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walled-lake-mi>
+- [Cars per Household in Wallenpaupack Lake Estates, PA: 3.5% Have No Car](cars-per-household-wallenpaupack-lake-estates-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wallenpaupack-lake-estates-pa>
+- [Cars per Household in Waller, TX: 10.3% Have No Car](cars-per-household-waller-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waller-tx>
+- [Cars per Household in Waller, WA: 3.8% Have No Car](cars-per-household-waller-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waller-wa>
+- [Cars per Household in Wallington, NJ: 8.1% Have No Car](cars-per-household-wallington-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wallington-nj>
+- [Cars per Household in Wallis, TX: 0.9% Have No Car](cars-per-household-wallis-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wallis-tx>
+- [Cars per Household in Wallkill, NY: 6.2% Have No Car](cars-per-household-wallkill-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wallkill-ny>
+- [Cars per Household in Walls, MS: 1.5% Have No Car](cars-per-household-walls-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walls-ms>
+- [Cars per Household in Walnut, CA: 3.1% Have No Car](cars-per-household-walnut-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnut-ca>
+- [Cars per Household in Walnut Cove, NC: 10.5% Have No Car](cars-per-household-walnut-cove-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnut-cove-nc>
+- [Cars per Household in Walnut Creek, CA: 7.1% Have No Car](cars-per-household-walnut-creek-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnut-creek-ca>
+- [Cars per Household in Walnut Grove, GA: 0.5% Have No Car](cars-per-household-walnut-grove-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnut-grove-ga>
+- [Cars per Household in Walnut Hill, TN: 2.3% Have No Car](cars-per-household-walnut-hill-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnut-hill-tn>
+- [Cars per Household in Walnut, IL: 5.8% Have No Car](cars-per-household-walnut-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnut-il>
+- [Cars per Household in Walnut Park, CA: 10.1% Have No Car](cars-per-household-walnut-park-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnut-park-ca>
+- [Cars per Household in Walnut Ridge, AR: 6.5% Have No Car](cars-per-household-walnut-ridge-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnut-ridge-ar>
+- [Cars per Household in Walnutport, PA: 1.5% Have No Car](cars-per-household-walnutport-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walnutport-pa>
+- [Cars per Household in Walpole, MA: 3.2% Have No Car](cars-per-household-walpole-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walpole-ma>
+- [Cars per Household in Walsenburg, CO: 3.5% Have No Car](cars-per-household-walsenburg-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walsenburg-co>
+- [Cars per Household in Walters, OK: 11.0% Have No Car](cars-per-household-walters-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walters-ok>
+- [Cars per Household in Walthourville, GA: 9.3% Have No Car](cars-per-household-walthourville-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walthourville-ga>
+- [Cars per Household in Walton Hills, OH: 2.1% Have No Car](cars-per-household-walton-hills-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walton-hills-oh>
+- [Cars per Household in Walton, KY: 2.9% Have No Car](cars-per-household-walton-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walton-ky>
+- [Cars per Household in Walton, NY: 15.2% Have No Car](cars-per-household-walton-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walton-ny>
+- [Cars per Household in Walworth, WI: 5.3% Have No Car](cars-per-household-walworth-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walworth-wi>
+- [Cars per Household in Wanakah, NY: 5.0% Have No Car](cars-per-household-wanakah-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wanakah-ny>
+- [Cars per Household in Wanamassa, NJ: 2.0% Have No Car](cars-per-household-wanamassa-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wanamassa-nj>
+- [Cars per Household in Wanamingo, MN: 12.6% Have No Car](cars-per-household-wanamingo-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wanamingo-mn>
+- [Cars per Household in Wanaque, NJ: 3.2% Have No Car](cars-per-household-wanaque-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wanaque-nj>
+- [Cars per Household in Wanchese, NC: 9.0% Have No Car](cars-per-household-wanchese-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wanchese-nc>
+- [Cars per Household in Wantagh, NY: 2.8% Have No Car](cars-per-household-wantagh-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wantagh-ny>
+- [Cars per Household in Wapakoneta, OH: 5.2% Have No Car](cars-per-household-wapakoneta-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wapakoneta-oh>
+- [Cars per Household in Wapato, WA: 8.5% Have No Car](cars-per-household-wapato-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wapato-wa>
+- [Cars per Household in Wapello, IA: 12.3% Have No Car](cars-per-household-wapello-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wapello-ia>
+- [Cars per Household in Wappingers Falls, NY: 6.3% Have No Car](cars-per-household-wappingers-falls-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wappingers-falls-ny>
+- [Cars per Household in Warden, WA: 7.9% Have No Car](cars-per-household-warden-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warden-wa>
+- [Cars per Household in Wardsville, MO: 0.0% Have No Car](cars-per-household-wardsville-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wardsville-mo>
+- [Cars per Household in Ware, MA: 10.6% Have No Car](cars-per-household-ware-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ware-ma>
+- [Cars per Household in Ware Shoals, SC: 17.9% Have No Car](cars-per-household-ware-shoals-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ware-shoals-sc>
+- [Cars per Household in Wareham Center, MA: 8.4% Have No Car](cars-per-household-wareham-center-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wareham-center-ma>
+- [Cars per Household in Waretown, NJ: 0.0% Have No Car](cars-per-household-waretown-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waretown-nj>
+- [Cars per Household in Warm Beach, WA: 6.1% Have No Car](cars-per-household-warm-beach-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warm-beach-wa>
+- [Cars per Household in Warm Mineral Springs, FL: 5.6% Have No Car](cars-per-household-warm-mineral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warm-mineral-springs-fl>
+- [Cars per Household in Warm Springs, CA: 4.1% Have No Car](cars-per-household-warm-springs-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warm-springs-ca>
+- [Cars per Household in Warm Springs, OR: 7.6% Have No Car](cars-per-household-warm-springs-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warm-springs-or>
+- [Cars per Household in Warminster Heights, PA: 9.5% Have No Car](cars-per-household-warminster-heights-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warminster-heights-pa>
+- [Cars per Household in Warren AFB, WY: 3.5% Have No Car](cars-per-household-warren-afb-wy.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-afb-wy>
+- [Cars per Household in Warren, AR: 10.9% Have No Car](cars-per-household-warren-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-ar>
+- [Cars per Household in Warren, IL: 4.4% Have No Car](cars-per-household-warren-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-il>
+- [Cars per Household in Warren, IN: 5.3% Have No Car](cars-per-household-warren-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-in>
+- [Cars per Household in Warren, MA: 9.9% Have No Car](cars-per-household-warren-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-ma>
+- [Cars per Household in Warren, MN: 11.4% Have No Car](cars-per-household-warren-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-mn>
+- [Cars per Household in Warren, OR: 2.0% Have No Car](cars-per-household-warren-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-or>
+- [Cars per Household in Warren, PA: 5.8% Have No Car](cars-per-household-warren-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-pa>
+- [Cars per Household in Warren Park, IN: 23.0% Have No Car](cars-per-household-warren-park-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-park-in>
+- [Cars per Household in Warrensburg, NY: 20.1% Have No Car](cars-per-household-warrensburg-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrensburg-ny>
+- [Cars per Household in Warrensville Heights, OH: 13.4% Have No Car](cars-per-household-warrensville-heights-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrensville-heights-oh>
+- [Cars per Household in Warrenton, GA: 19.0% Have No Car](cars-per-household-warrenton-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrenton-ga>
+- [Cars per Household in Warrenton, MO: 4.1% Have No Car](cars-per-household-warrenton-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrenton-mo>
+- [Cars per Household in Warrenton, OR: 6.9% Have No Car](cars-per-household-warrenton-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrenton-or>
+- [Cars per Household in Warrenton, VA: 7.2% Have No Car](cars-per-household-warrenton-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrenton-va>
+- [Cars per Household in Warrenville, IL: 3.5% Have No Car](cars-per-household-warrenville-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrenville-il>
+- [Cars per Household in Warrington, FL: 6.5% Have No Car](cars-per-household-warrington-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrington-fl>
+- [Cars per Household in Warrior, AL: 7.6% Have No Car](cars-per-household-warrior-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warrior-al>
+- [Cars per Household in Warroad, MN: 17.8% Have No Car](cars-per-household-warroad-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warroad-mn>
+- [Cars per Household in Warsaw, IL: 3.6% Have No Car](cars-per-household-warsaw-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warsaw-il>
+- [Cars per Household in Warsaw, KY: 11.0% Have No Car](cars-per-household-warsaw-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warsaw-ky>
+- [Cars per Household in Warsaw, MO: 8.3% Have No Car](cars-per-household-warsaw-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warsaw-mo>
+- [Cars per Household in Warsaw, NC: 12.6% Have No Car](cars-per-household-warsaw-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warsaw-nc>
+- [Cars per Household in Warsaw, NY: 10.2% Have No Car](cars-per-household-warsaw-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warsaw-ny>
+- [Cars per Household in Warsaw, VA: 8.2% Have No Car](cars-per-household-warsaw-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warsaw-va>
+- [Cars per Household in Warson Woods, MO: 1.0% Have No Car](cars-per-household-warson-woods-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warson-woods-mo>
+- [Cars per Household in Warwick, NY: 11.7% Have No Car](cars-per-household-warwick-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warwick-ny>
+- [Cars per Household in Wasco, CA: 3.1% Have No Car](cars-per-household-wasco-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wasco-ca>
+- [Cars per Household in Waseca, MN: 8.0% Have No Car](cars-per-household-waseca-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waseca-mn>
