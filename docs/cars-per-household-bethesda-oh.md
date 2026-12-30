@@ -1,0 +1,110 @@
+---
+title: "Cars per Household in Bethesda, OH: 4.9% Have No Car"
+description: "In Bethesda, OH, 4.9% of households have no car. That is 3.5 percentage points below the U.S. share (8.4%). It also stands out on “3 cars”: 6.5%, agai"
+---
+
+# Cars per Household in Bethesda, OH: 4.9% Have No Car
+
+In Bethesda, OH, 4.9% of households have no car. That is 3.5 percentage points below the U.S. share (8.4%). It also stands out on “3 cars”: 6.5%, against…
+
+## Cars per Household in Bethesda, OH
+
+In Bethesda, OH, 4.9% of households have no car. That is 3.5 percentage points below the U.S. share (8.4%).
+
+It also stands out on “3 cars”: 6.5%, against 14.5% nationwide.
+
+Bethesda has the 290th lowest share of 618 Ohio cities and towns.
+
+## How it compares
+
+Bethesda 4.9% Belmont County 7.1% Ohio 7.5% United States 8.4%
+
+## The full picture in Bethesda
+
+The dark line marks the U.S. share.
+
+No car 4.9% 1 car 39.0% 2 cars 41.7% 3 cars 6.5% 4 or more 7.9% Group Households Share Ohio U.S.
+
+No car 27 4.9% 7.5% 8.4%
+
+1 car 216 39.0% 34.0% 33.1%
+
+2 cars 231 41.7% 37.4% 36.6%
+
+3 cars 36 6.5% 14.2% 14.5%
+
+4 or more 44 7.9% 6.9% 7.4%
+
+## Where Bethesda falls among Ohio cities and towns
+
+Each bar counts Ohio cities and towns. The purple bar is where Bethesda falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 684 Ohio cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.60). Bethesda's share of households that rent is 36.6%. Going by that alone, you would expect its share of households without a car to be about 7.4%. It is 4.9%.
+
+↑ Share of households without a car (0.0% to 21.1%) Share of households that rent (1.2% to 69.4%) → Each dot is one of the Ohio cities and towns; 228 of 684 are drawn. The purple dot is Bethesda. Two things moving together does not mean one causes the other.
+
+## Bethesda's statistical twins
+
+We compared Bethesda with 683 other Ohio cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Lewisburg.
+
+City or town Residents Share of households without a car
+
+Bethesda 1,239 4.9%
+
+Lewisburg 1,927 5.8%
+
+West Lafayette 2,857 5.8%
+
+East Canton 1,427 3.0%
+
+Rockford 1,008 8.1%
+
+Clyde 6,331 1.9%
+
+## What else is unusual about Bethesda
+
+Measure Bethesda Against U.S. cities and towns
+
+Median household income $35,900 lower than about 96%
+
+Share of workers who work from home 1.8% lower than about 96%
+
+Median rent $696 lower than about 96%
+
+Share of homeowners with no mortgage 63.5% higher than about 95%
+
+Share of homeowners spending 30% or more on housing 11.1% lower than about 94%
+
+## Highest and lowest in Belmont County
+
+City or town Share of households without a car
+
+Martins Ferry 16.7%
+
+Bellaire 15.2%
+
+Wolfhurst 14.9%
+
+Barnesville 9.7%
+
+Bridgeport 9.6%
+
+St. Clairsville 8.8%
+
+Powhatan Point 7.8%
+
+Shadyside 6.4%
+
+Bethesda 4.9%
+
+Neffs 0.0%
+
+10 cities and towns in Belmont County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/bethesda-oh](https://www.aptologia.com/us/studies/cars-per-household/bethesda-oh)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

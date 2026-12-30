@@ -1,0 +1,102 @@
+---
+title: "Cars per Household in Bellmawr, NJ: 8.0% Have No Car"
+description: "In Bellmawr, NJ, 8.0% of households have no car. That is about the same as the U.S. share (8.4%). It also stands out on “1 car”: 41.9%, against 33.1%…"
+---
+
+# Cars per Household in Bellmawr, NJ: 8.0% Have No Car
+
+In Bellmawr, NJ, 8.0% of households have no car. That is about the same as the U.S. share (8.4%). It also stands out on “1 car”: 41.9%, against 33.1%…
+
+## Cars per Household in Bellmawr, NJ
+
+In Bellmawr, NJ, 8.0% of households have no car. That is about the same as the U.S. share (8.4%).
+
+It also stands out on “1 car”: 41.9%, against 33.1% nationwide.
+
+Bellmawr has the 152nd highest share of 529 New Jersey cities and towns.
+
+## How it compares
+
+Bellmawr 8.0% Camden County 10.6% New Jersey 11.1% United States 8.4%
+
+## The full picture in Bellmawr
+
+The dark line marks the U.S. share.
+
+No car 8.0% 1 car 41.9% 2 cars 30.2% 3 cars 16.7% 4 or more 3.3% Group Households Share New Jersey U.S.
+
+No car 389 8.0% 11.1% 8.4%
+
+1 car 2,040 41.9% 35.1% 33.1%
+
+2 cars 1,471 30.2% 35.5% 36.6%
+
+3 cars 813 16.7% 12.5% 14.5%
+
+4 or more 160 3.3% 5.8% 7.4%
+
+## Where Bellmawr falls among New Jersey cities and towns
+
+Each bar counts New Jersey cities and towns. The purple bar is where Bellmawr falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 545 New Jersey cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.66). Bellmawr's share of households that rent is 35.8%. Going by that alone, you would expect its share of households without a car to be about 8.5%. It is 8.0%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 34.3%) Share of households that rent (0.0% to 80.0%) → Each dot is one of the New Jersey cities and towns; 182 of 545 are drawn. The purple dot is Bellmawr. Two things moving together does not mean one causes the other.
+
+## Bellmawr's statistical twins
+
+We compared Bellmawr with 551 other New Jersey cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Mount Ephraim.
+
+City or town Residents Share of households without a car
+
+Bellmawr 11,737 8.0%
+
+Mount Ephraim 4,669 8.0%
+
+Magnolia 4,354 3.1%
+
+Runnemede 8,355 8.1%
+
+Somerdale 5,581 9.0%
+
+Hammonton 14,840 3.1%
+
+## What else is unusual about Bellmawr
+
+Measure Bellmawr Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 76.3% higher than about 99%
+
+## Highest and lowest in Camden County
+
+City or town Share of households without a car
+
+Camden 30.8%
+
+Clementon 15.3%
+
+Gloucester City 14.6%
+
+Woodlynne 14.4%
+
+Lawnside 14.3%
+
+Atco 3.1%
+
+Magnolia 3.1%
+
+Greentree 3.0%
+
+Ashland 2.3%
+
+Barclay 0.7%
+
+41 cities and towns in Camden County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/bellmawr-nj](https://www.aptologia.com/us/studies/cars-per-household/bellmawr-nj)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
