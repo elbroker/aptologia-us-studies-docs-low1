@@ -1,0 +1,110 @@
+---
+title: "Cars per Household in Green Valley, MD: 1.7% Have No Car"
+description: "In Green Valley, MD, 1.7% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “4 or more”: 26.7%, against 7"
+---
+
+# Cars per Household in Green Valley, MD: 1.7% Have No Car
+
+In Green Valley, MD, 1.7% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “4 or more”: 26.7%, against 7.4%…
+
+## Cars per Household in Green Valley, MD
+
+In Green Valley, MD, 1.7% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “4 or more”: 26.7%, against 7.4% nationwide.
+
+Green Valley has the 56th lowest share of 307 Maryland cities and towns.
+
+## How it compares
+
+Green Valley 1.7% Frederick County 4.4% Maryland 8.8% United States 8.4%
+
+## The full picture in Green Valley
+
+The dark line marks the U.S. share.
+
+No car 1.7% 1 car 7.4% 2 cars 37.7% 3 cars 26.4% 4 or more 26.7% Group Households Share Maryland U.S.
+
+No car 72 1.7% 8.8% 8.4%
+
+1 car 316 7.4% 33.5% 33.1%
+
+2 cars 1,602 37.7% 35.8% 36.6%
+
+3 cars 1,122 26.4% 14.6% 14.5%
+
+4 or more 1,134 26.7% 7.3% 7.4%
+
+## Where Green Valley falls among Maryland cities and towns
+
+Each bar counts Maryland cities and towns. The purple bar is where Green Valley falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 334 Maryland cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.63). Green Valley's share of households that rent is 1.8%. Going by that alone, you would expect its share of households without a car to be about 1.7%. It is 1.7%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 26.7%) Share of households that rent (1.1% to 97.2%) → Each dot is one of the Maryland cities and towns; 167 of 334 are drawn. The purple dot is Green Valley. Two things moving together does not mean one causes the other.
+
+## Green Valley's statistical twins
+
+We compared Green Valley with 333 other Maryland cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Riva.
+
+City or town Residents Share of households without a car
+
+Green Valley 13,602 1.7%
+
+Riva 4,976 0.3%
+
+Mount Airy 9,805 3.2%
+
+Severna Park 40,228 2.0%
+
+Eldersburg 31,695 2.6%
+
+Myersville 2,358 2.3%
+
+## What else is unusual about Green Valley
+
+Measure Green Valley Against U.S. cities and towns
+
+Share of homes with nine or more rooms 57.0% higher than about 99%
+
+Share of households that rent 1.8% lower than about 99%
+
+Share of one-person households 10.3% lower than about 98%
+
+Median household income $171,707 higher than about 97%
+
+Share of homeowners with no mortgage 21.2% lower than about 96%
+
+## Highest and lowest in Frederick County
+
+City or town Share of households without a car
+
+Walkersville 9.2%
+
+Emmitsburg 6.7%
+
+Frederick 6.7%
+
+Spring Ridge 5.3%
+
+Ballenger Creek 4.7%
+
+Green Valley 1.7%
+
+Middletown 1.7%
+
+Adamstown 1.2%
+
+Braddock Heights 0.8%
+
+Bartonsville 0.0%
+
+18 cities and towns in Frederick County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/green-valley-md](https://www.aptologia.com/us/studies/cars-per-household/green-valley-md)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

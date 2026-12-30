@@ -1,0 +1,86 @@
+---
+title: "Cars per Household in Hardwick, VT: 3.5% Have No Car"
+description: "In Hardwick, VT, 3.5% of households have no car. That is less than half the U.S. share (8.4%). Hardwick has the 4th lowest share of 41 Vermont cities "
+---
+
+# Cars per Household in Hardwick, VT: 3.5% Have No Car
+
+In Hardwick, VT, 3.5% of households have no car. That is less than half the U.S. share (8.4%). Hardwick has the 4th lowest share of 41 Vermont cities and…
+
+## Cars per Household in Hardwick, VT
+
+In Hardwick, VT, 3.5% of households have no car. That is less than half the U.S. share (8.4%).
+
+Hardwick has the 4th lowest share of 41 Vermont cities and towns.
+
+It also stands out on “1 car”: 58.9%, against 33.1% nationwide.
+
+## How it compares
+
+Hardwick 3.5% Caledonia County 6.7% Vermont 6.2% United States 8.4%
+
+## The full picture in Hardwick
+
+The dark line marks the U.S. share.
+
+No car 3.5% 1 car 58.9% 2 cars 27.3% 3 cars 10.3% 4 or more 0.0% Group Households Share Vermont U.S.
+
+No car 19 3.5% 6.2% 8.4%
+
+1 car 321 58.9% 35.3% 33.1%
+
+2 cars 149 27.3% 41.1% 36.6%
+
+3 cars 56 10.3% 12.5% 14.5%
+
+4 or more 0 0.0% 4.9% 7.4%
+
+## Where Hardwick falls among Vermont cities and towns
+
+Each bar counts Vermont cities and towns. The purple bar is where Hardwick falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 50 Vermont cities and towns with 1,000 or more residents, those with a higher share of one-person households tend to have a higher share of households without a car (correlation 0.58). Hardwick's share of one-person households is 36.5%. Going by that alone, you would expect its share of households without a car to be about 10.1%. It is 3.5%.
+
+↑ Share of households without a car (0.0% to 33.8%) Share of one-person households (12.9% to 54.4%) → Each dot is one of the Vermont cities and towns. The purple dot is Hardwick. Two things moving together does not mean one causes the other.
+
+## Hardwick's statistical twins
+
+We compared Hardwick with 50 other Vermont cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Rutland.
+
+City or town Residents Share of households without a car
+
+Hardwick 1,046 3.5%
+
+Rutland 15,712 12.3%
+
+Lyndonville 1,408 10.7%
+
+Newport 4,394 14.6%
+
+Bennington 9,245 12.9%
+
+St. Johnsbury 5,859 14.5%
+
+## What else is unusual about Hardwick
+
+Measure Hardwick Against U.S. cities and towns
+
+Share of households without internet 26.8% higher than about 99%
+
+Share of homes heated with electricity 4.2% lower than about 98%
+
+Median age 57.8 years higher than about 96%
+
+Median household income $37,214 lower than about 96%
+
+Share of homeowners with no mortgage 64.3% higher than about 95%
+
+Share of residents who came from another state 6.6% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/hardwick-vt](https://www.aptologia.com/us/studies/cars-per-household/hardwick-vt)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
