@@ -1,0 +1,106 @@
+---
+title: "Commute Time in ZIP Code 06795 (Watertown, CT): 5.5% Travel an Hour or More"
+description: "In ZIP Code 06795 (Watertown, CT), 5.5% of commuters travel an hour or more each way. That is 3.1 percentage points below the U.S. share (8.6%). It al"
+---
+
+# Commute Time in ZIP Code 06795 (Watertown, CT): 5.5% Travel an Hour or More
+
+In ZIP Code 06795 (Watertown, CT), 5.5% of commuters travel an hour or more each way. That is 3.1 percentage points below the U.S. share (8.6%). It also…
+
+## Commute Time in ZIP Code 06795 (Watertown, CT)
+
+In ZIP Code 06795 (Watertown, CT), 5.5% of commuters travel an hour or more each way. That is 3.1 percentage points below the U.S. share (8.6%).
+
+It also stands out on “Under 10 minutes”: 18.6%, against 12.7% nationwide.
+
+ZIP 06795 has the 81st lowest share of 249 Connecticut ZIP codes.
+
+## How it compares
+
+ZIP 06795 5.5% Naugatuck Valley Planning Region 8.6% Connecticut 8.7% United States 8.6%
+
+## The full picture in ZIP 06795
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 18.6% 10–19 28.3% 20–29 18.8% 30–44 17.1% 45–59 11.8% 60–89 4.3% 90 or more 1.2% Group Workers Share Connecticut U.S.
+
+Under 10 minutes 1,122 18.6% 11.9% 12.7%
+
+10–19 1,702 28.3% 30.4% 28.7%
+
+20–29 1,129 18.8% 22.3% 21.3%
+
+30–44 1,027 17.1% 20.0% 20.8%
+
+45–59 709 11.8% 6.7% 8.0%
+
+60–89 259 4.3% 5.3% 5.8%
+
+90 or more 70 1.2% 3.3% 2.7%
+
+## Where ZIP 06795 falls among Connecticut ZIP codes
+
+Each bar counts Connecticut ZIP codes. The purple bar is where ZIP 06795 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 250 Connecticut ZIP codes with 1,000 or more residents, those with a higher share of homes worth $1 million or more tend to have a higher share of commuters traveling an hour or more (correlation 0.60). ZIP 06795's share of homes worth $1 million or more is 1.6%. Going by that alone, you would expect its share of commuters traveling an hour or more to be about 8.0%. It is 5.5%.
+
+↑ Share of commuters traveling an hour or more (0.0% to 30.6%) Share of homes worth $1 million or more (0.0% to 81.0%) → Each dot is one of the Connecticut ZIP codes. The purple dot is ZIP 06795. Two things moving together does not mean one causes the other.
+
+## ZIP 06795's statistical twins
+
+We compared ZIP 06795 with 254 other Connecticut ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 06416.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 06795 13,889 5.5%
+
+ZIP 06416 14,334 3.0%
+
+ZIP 06037 19,173 4.3%
+
+ZIP 06095 29,670 3.4%
+
+ZIP 06484 41,889 12.2%
+
+ZIP 06489 32,706 4.8%
+
+## What else is unusual about ZIP 06795
+
+Measure ZIP 06795 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 70.6% higher than about 99%
+
+## Highest and lowest in Naugatuck Valley Planning Region
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 06482 16.6%
+
+ZIP 06702 15.8%
+
+ZIP 06776 15.3%
+
+ZIP 06783 14.9%
+
+ZIP 06751 13.2%
+
+ZIP 06782 4.0%
+
+ZIP 06062 3.9%
+
+ZIP 06450 3.8%
+
+ZIP 06451 3.4%
+
+ZIP 06779 2.9%
+
+35 ZIP codes in Naugatuck Valley Planning Region have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/06795](https://www.aptologia.com/us/studies/commute-time/06795)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
