@@ -1,0 +1,104 @@
+---
+title: "Cars per Household in ZIP Code 98645 (Silverlake, WA): 1.5% Have No Car"
+description: "In ZIP Code 98645 (Silverlake, WA), 1.5% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “4 or more”: 2"
+---
+
+# Cars per Household in ZIP Code 98645 (Silverlake, WA): 1.5% Have No Car
+
+In ZIP Code 98645 (Silverlake, WA), 1.5% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “4 or more”: 27.1%…
+
+## Cars per Household in ZIP Code 98645 (Silverlake, WA)
+
+In ZIP Code 98645 (Silverlake, WA), 1.5% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “4 or more”: 27.1%, against 7.4% nationwide.
+
+It is the lowest of the 6 ZIP codes measured in Cowlitz County.
+
+ZIP 98645 has the 42nd lowest share of 401 Washington ZIP codes.
+
+## How it compares
+
+ZIP 98645 1.5% Cowlitz County 6.2% Washington 7.1% United States 8.4%
+
+## The full picture in ZIP 98645
+
+The dark line marks the U.S. share.
+
+No car 1.5% 1 car 13.4% 2 cars 39.6% 3 cars 18.5% 4 or more 27.1% Group Households Share Washington U.S.
+
+No car 13 1.5% 7.1% 8.4%
+
+1 car 117 13.4% 30.5% 33.1%
+
+2 cars 347 39.6% 36.3% 36.6%
+
+3 cars 162 18.5% 16.6% 14.5%
+
+4 or more 237 27.1% 9.6% 7.4%
+
+## Where ZIP 98645 falls among Washington ZIP codes
+
+Each bar counts Washington ZIP codes. The purple bar is where ZIP 98645 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 420 Washington ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of households without a car (correlation 0.84). ZIP 98645's share of homes in buildings with 10 or more units is 0.0%. Going by that alone, you would expect its share of households without a car to be about 2.0%. It is 1.5%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 28.4%) Share of homes in buildings with 10 or more units (0.0% to 77.7%) → Each dot is one of the Washington ZIP codes; 210 of 420 are drawn. The purple dot is ZIP 98645. Two things moving together does not mean one causes the other.
+
+## ZIP 98645's statistical twins
+
+We compared ZIP 98645 with 422 other Washington ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 99337.
+
+ZIP code Residents Share of households without a car
+
+ZIP 98645 2,216 1.5%
+
+ZIP 99337 33,287 1.7%
+
+ZIP 98611 9,302 2.1%
+
+ZIP 98359 4,581 4.5%
+
+ZIP 98648 3,477 5.1%
+
+ZIP 98625 7,655 2.4%
+
+## What else is unusual about ZIP 98645
+
+Measure ZIP 98645 Against U.S. ZIP codes
+
+Share of households that rent 4.3% lower than about 99%
+
+Share of workers who work from home 1.3% lower than about 98%
+
+Share of residents 65 or older 35.6% higher than about 96%
+
+Share of one-person households 13.5% lower than about 96%
+
+Share of residents who came from another state 5.7% higher than about 94%
+
+## Highest and lowest in Cowlitz County
+
+ZIP code Share of households without a car
+
+ZIP 98632 9.8%
+
+ZIP 98674 3.4%
+
+ZIP 98626 3.4%
+
+ZIP 98625 2.4%
+
+ZIP 98611 2.1%
+
+ZIP 98645 1.5%
+
+6 ZIP codes in Cowlitz County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/98645](https://www.aptologia.com/us/studies/cars-per-household/98645)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

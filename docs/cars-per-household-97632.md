@@ -1,0 +1,98 @@
+---
+title: "Cars per Household in ZIP Code 97632 (Malin, OR): 2.7% Have No Car"
+description: "In ZIP Code 97632 (Malin, OR), 2.7% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “4 or more”: 18.3%…"
+---
+
+# Cars per Household in ZIP Code 97632 (Malin, OR): 2.7% Have No Car
+
+In ZIP Code 97632 (Malin, OR), 2.7% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “4 or more”: 18.3%…
+
+## Cars per Household in ZIP Code 97632 (Malin, OR)
+
+In ZIP Code 97632 (Malin, OR), 2.7% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “4 or more”: 18.3%, against 7.4% nationwide.
+
+ZIP 97632 has the 88th lowest share of 267 Oregon ZIP codes.
+
+## How it compares
+
+ZIP 97632 2.7% Klamath County 6.6% Oregon 7.1% United States 8.4%
+
+## The full picture in ZIP 97632
+
+The dark line marks the U.S. share.
+
+No car 2.7% 1 car 36.2% 2 cars 25.0% 3 cars 17.9% 4 or more 18.3% Group Households Share Oregon U.S.
+
+No car 14 2.7% 7.1% 8.4%
+
+1 car 188 36.2% 31.8% 33.1%
+
+2 cars 130 25.0% 36.9% 36.6%
+
+3 cars 93 17.9% 15.7% 14.5%
+
+4 or more 95 18.3% 8.4% 7.4%
+
+## Where ZIP 97632 falls among Oregon ZIP codes
+
+Each bar counts Oregon ZIP codes. The purple bar is where ZIP 97632 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 275 Oregon ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of households without a car (correlation 0.85). ZIP 97632's share of homes in buildings with 10 or more units is 4.0%. Going by that alone, you would expect its share of households without a car to be about 3.8%. It is 2.7%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 31.6%) Share of homes in buildings with 10 or more units (0.0% to 76.8%) → Each dot is one of the Oregon ZIP codes; 138 of 275 are drawn. The purple dot is ZIP 97632. Two things moving together does not mean one causes the other.
+
+## ZIP 97632's statistical twins
+
+We compared ZIP 97632 with 276 other Oregon ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 97071.
+
+ZIP code Residents Share of households without a car
+
+ZIP 97632 1,600 2.7%
+
+ZIP 97071 33,123 5.3%
+
+ZIP 97435 2,412 1.6%
+
+ZIP 97914 19,713 8.0%
+
+ZIP 97601 22,964 10.0%
+
+ZIP 97741 13,663 6.5%
+
+## What else is unusual about ZIP 97632
+
+Measure ZIP 97632 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 78.7% higher than about 99%
+
+Share of households without internet 21.2% higher than about 96%
+
+Share of homeowners with no mortgage 65.6% higher than about 94%
+
+Median household income $44,167 lower than about 94%
+
+## Highest and lowest in Klamath County
+
+ZIP code Share of households without a car
+
+ZIP 97601 10.0%
+
+ZIP 97603 5.6%
+
+ZIP 97624 3.4%
+
+ZIP 97632 2.7%
+
+ZIP 97623 0.4%
+
+5 ZIP codes in Klamath County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/97632](https://www.aptologia.com/us/studies/cars-per-household/97632)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
