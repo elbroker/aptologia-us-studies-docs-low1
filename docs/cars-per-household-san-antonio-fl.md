@@ -1,0 +1,108 @@
+---
+title: "Cars per Household in San Antonio, FL: 5.7% Have No Car"
+description: "In San Antonio, FL, 5.7% of households have no car. That is 2.6 percentage points below the U.S. share (8.4%). It also stands out on “1 car”: 24.2%, a"
+---
+
+# Cars per Household in San Antonio, FL: 5.7% Have No Car
+
+In San Antonio, FL, 5.7% of households have no car. That is 2.6 percentage points below the U.S. share (8.4%). It also stands out on “1 car”: 24.2%, agains
+
+In San Antonio, FL, 5.7% of households have no car. That is 2.6 percentage points below the U.S. share (8.4%). It also stands out on “1 car”: 24.2%, against…
+
+## Cars per Household in San Antonio, FL
+
+In San Antonio, FL, 5.7% of households have no car. That is 2.6 percentage points below the U.S. share (8.4%).
+
+It also stands out on “1 car”: 24.2%, against 33.1% nationwide.
+
+San Antonio has the 283rd highest share of 746 Florida cities and towns.
+
+## How it compares
+
+San Antonio 5.7% Pasco County 4.7% Florida 6.0% United States 8.4%
+
+## The full picture in San Antonio
+
+The dark line marks the U.S. share.
+
+No car 5.7% 1 car 24.2% 2 cars 43.0% 3 cars 18.6% 4 or more 8.5% Group Households Share Florida U.S.
+
+No car 31 5.7% 6.0% 8.4%
+
+1 car 131 24.2% 38.9% 33.1%
+
+2 cars 233 43.0% 38.1% 36.6%
+
+3 cars 101 18.6% 12.2% 14.5%
+
+4 or more 46 8.5% 4.8% 7.4%
+
+## Where San Antonio falls among Florida cities and towns
+
+Each bar counts Florida cities and towns. The purple bar is where San Antonio falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 779 Florida cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.53). San Antonio's share of households that rent is 10.9%. Going by that alone, you would expect its share of households without a car to be about 2.7%. It is 5.7%.
+
+↑ Share of households without a car (0.0% to 24.3%) Share of households that rent (1.5% to 87.1%) → Each dot is one of the Florida cities and towns; 260 of 779 are drawn. The purple dot is San Antonio. Two things moving together does not mean one causes the other.
+
+## San Antonio's statistical twins
+
+We compared San Antonio with 779 other Florida cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Quail Ridge.
+
+City or town Residents Share of households without a car
+
+San Antonio 1,446 5.7%
+
+Quail Ridge 2,916 1.6%
+
+High Springs 6,544 2.2%
+
+Cypress Gardens 10,077 2.8%
+
+Land O' Lakes 38,910 2.5%
+
+Winter Springs 38,951 2.6%
+
+## What else is unusual about San Antonio
+
+Measure San Antonio Against U.S. cities and towns
+
+Share of homes heated with electricity 97.8% higher than about 99%
+
+Share of workers in education and health care 42.0% higher than about 99%
+
+Share of households with only a smartphone 0.7% lower than about 97%
+
+## Highest and lowest in Pasco County
+
+City or town Share of households without a car
+
+Moon Lake 14.8%
+
+Dade City 12.3%
+
+New Port Richey 10.2%
+
+Bayonet Point 8.0%
+
+Zephyrhills 7.8%
+
+Zephyrhills North 1.7%
+
+Quail Ridge 1.6%
+
+Dade City North 1.1%
+
+Trinity 0.7%
+
+Meadow Oaks 0.5%
+
+29 cities and towns in Pasco County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/san-antonio-fl](https://www.aptologia.com/us/studies/cars-per-household/san-antonio-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

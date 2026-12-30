@@ -1,0 +1,96 @@
+---
+title: "Cars per Household in Somerdale, NJ: 9.0% Have No Car"
+description: "In Somerdale, NJ, 9.0% of households have no car. That is 0.7 percentage points above the U.S. share (8.4%). It also stands out on “1 car”: 38.2%, aga"
+---
+
+# Cars per Household in Somerdale, NJ: 9.0% Have No Car
+
+In Somerdale, NJ, 9.0% of households have no car. That is 0.7 percentage points above the U.S. share (8.4%). It also stands out on “1 car”: 38.2%, against…
+
+## Cars per Household in Somerdale, NJ
+
+In Somerdale, NJ, 9.0% of households have no car. That is 0.7 percentage points above the U.S. share (8.4%).
+
+It also stands out on “1 car”: 38.2%, against 33.1% nationwide.
+
+Somerdale has the 122nd highest share of 529 New Jersey cities and towns.
+
+## How it compares
+
+Somerdale 9.0% Camden County 10.6% New Jersey 11.1% United States 8.4%
+
+## The full picture in Somerdale
+
+The dark line marks the U.S. share.
+
+No car 9.0% 1 car 38.2% 2 cars 35.3% 3 cars 11.7% 4 or more 5.8% Group Households Share New Jersey U.S.
+
+No car 219 9.0% 11.1% 8.4%
+
+1 car 927 38.2% 35.1% 33.1%
+
+2 cars 857 35.3% 35.5% 36.6%
+
+3 cars 284 11.7% 12.5% 14.5%
+
+4 or more 142 5.8% 5.8% 7.4%
+
+## Where Somerdale falls among New Jersey cities and towns
+
+Each bar counts New Jersey cities and towns. The purple bar is where Somerdale falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 545 New Jersey cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.66). Somerdale's share of households that rent is 28.6%. Going by that alone, you would expect its share of households without a car to be about 6.9%. It is 9.0%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 34.3%) Share of households that rent (0.0% to 80.0%) → Each dot is one of the New Jersey cities and towns; 182 of 545 are drawn. The purple dot is Somerdale. Two things moving together does not mean one causes the other.
+
+## Somerdale's statistical twins
+
+We compared Somerdale with 551 other New Jersey cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Williamstown.
+
+City or town Residents Share of households without a car
+
+Somerdale 5,581 9.0%
+
+Williamstown 14,705 4.7%
+
+Carneys Point 8,050 16.7%
+
+Millville 27,511 16.2%
+
+Washington 7,334 6.8%
+
+Mount Ephraim 4,669 8.0%
+
+## Highest and lowest in Camden County
+
+City or town Share of households without a car
+
+Camden 30.8%
+
+Clementon 15.3%
+
+Gloucester City 14.6%
+
+Woodlynne 14.4%
+
+Lawnside 14.3%
+
+Atco 3.1%
+
+Magnolia 3.1%
+
+Greentree 3.0%
+
+Ashland 2.3%
+
+Barclay 0.7%
+
+41 cities and towns in Camden County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/somerdale-nj](https://www.aptologia.com/us/studies/cars-per-household/somerdale-nj)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
