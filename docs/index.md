@@ -31001,3 +31001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Educational Attainment in ZIP Code 14550 (Silver Springs, NY)](educational-attainment-14550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14550>
 - [Educational Attainment in ZIP Code 14590 (Wolcott, NY)](educational-attainment-14590.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14590>
 - [Educational Attainment in ZIP Code 14604 (Rochester, NY)](educational-attainment-14604.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14604>
+- [Educational Attainment in ZIP Code 14607 (Rochester, NY)](educational-attainment-14607.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14607>
+- [Educational Attainment in ZIP Code 14611 (Rochester, NY)](educational-attainment-14611.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14611>
+- [Educational Attainment in ZIP Code 14615 (Rochester, NY)](educational-attainment-14615.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14615>
+- [Educational Attainment in ZIP Code 14616 (Rochester, NY)](educational-attainment-14616.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14616>
+- [Educational Attainment in ZIP Code 14620 (Rochester, NY)](educational-attainment-14620.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14620>
+- [Educational Attainment in ZIP Code 14621 (Rochester, NY)](educational-attainment-14621.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14621>
+- [Educational Attainment in ZIP Code 14623 (Rochester, NY)](educational-attainment-14623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14623>
+- [Educational Attainment in ZIP Code 14624 (Rochester, NY)](educational-attainment-14624.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14624>
+- [Educational Attainment in ZIP Code 14626 (Rochester, NY)](educational-attainment-14626.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14626>
+- [Educational Attainment in ZIP Code 14711 (Belfast, NY)](educational-attainment-14711.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14711>
+- [Educational Attainment in ZIP Code 14716 (Brocton, NY)](educational-attainment-14716.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14716>
+- [Educational Attainment in ZIP Code 14720 (Celoron, NY)](educational-attainment-14720.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14720>
+- [Educational Attainment in ZIP Code 14723 (Cherry Creek, NY)](educational-attainment-14723.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14723>
+- [Educational Attainment in ZIP Code 14728 (Dewittville, NY)](educational-attainment-14728.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14728>
+- [Educational Attainment in ZIP Code 14741 (Great Valley, NY)](educational-attainment-14741.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14741>
+- [Educational Attainment in ZIP Code 14743 (Hinsdale, NY)](educational-attainment-14743.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14743>
+- [Educational Attainment in ZIP Code 14750 (Lakewood, NY)](educational-attainment-14750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14750>
+- [Educational Attainment in ZIP Code 14755 (Little Valley, NY)](educational-attainment-14755.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14755>
+- [Educational Attainment in ZIP Code 14770 (Portville, NY)](educational-attainment-14770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14770>
+- [Educational Attainment in ZIP Code 14779 (Salamanca, NY)](educational-attainment-14779.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14779>
+- [Educational Attainment in ZIP Code 14781 (Sherman, NY)](educational-attainment-14781.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14781>
+- [Educational Attainment in ZIP Code 14804 (Almond, NY): 28.7% Hold a Bachelor's](educational-attainment-14804.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14804>
+- [Educational Attainment in ZIP Code 14807 (Arkport, NY)](educational-attainment-14807.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14807>
+- [Educational Attainment in ZIP Code 14813 (Belmont, NY)](educational-attainment-14813.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14813>
+- [Educational Attainment in ZIP Code 14814 (Big Flats, NY)](educational-attainment-14814.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14814>
+- [Educational Attainment in ZIP Code 14815 (Bradford, NY)](educational-attainment-14815.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14815>
+- [Educational Attainment in ZIP Code 14821 (Campbell, NY)](educational-attainment-14821.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14821>
+- [Educational Attainment in ZIP Code 14824 (Cayuta, NY): 17.0% Hold a Bachelor's](educational-attainment-14824.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14824>
+- [Educational Attainment in ZIP Code 14830 (Corning, NY)](educational-attainment-14830.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14830>
+- [Educational Attainment in ZIP Code 14840 (Hammondsport, NY)](educational-attainment-14840.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14840>
+- [Educational Attainment in ZIP Code 14841 (Hector, NY): 47.8% Hold a Bachelor's](educational-attainment-14841.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14841>
+- [Educational Attainment in ZIP Code 14846 (Hunt, NY): 19.5% Hold a Bachelor's](educational-attainment-14846.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14846>
+- [Educational Attainment in ZIP Code 14847 (Interlaken, NY)](educational-attainment-14847.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14847>
+- [Educational Attainment in ZIP Code 14855 (Jasper, NY): 17.0% Hold a Bachelor's](educational-attainment-14855.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14855>
+- [Educational Attainment in ZIP Code 14864 (Millport, NY)](educational-attainment-14864.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14864>
+- [Educational Attainment in ZIP Code 14867 (Newfield, NY)](educational-attainment-14867.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14867>
+- [Educational Attainment in ZIP Code 14871 (Pine City, NY)](educational-attainment-14871.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14871>
+- [Educational Attainment in ZIP Code 14880 (Scio, NY): 20.4% Hold a Bachelor's](educational-attainment-14880.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14880>
+- [Educational Attainment in ZIP Code 14883 (Spencer, NY)](educational-attainment-14883.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14883>
+- [Educational Attainment in ZIP Code 14894 (Wellsburg, NY)](educational-attainment-14894.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14894>
+- [Educational Attainment in ZIP Code 14895 (Wellsville, NY)](educational-attainment-14895.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14895>
+- [Educational Attainment in ZIP Code 14904 (Elmira, NY): 14.7% Hold a Bachelor's](educational-attainment-14904.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/14904>
+- [Educational Attainment in ZIP Code 15001 (Aliquippa, PA)](educational-attainment-15001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15001>
+- [Educational Attainment in ZIP Code 15003 (Ambridge, PA)](educational-attainment-15003.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15003>
+- [Educational Attainment in ZIP Code 15005 (Baden, PA): 37.4% Hold a Bachelor's](educational-attainment-15005.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15005>
+- [Educational Attainment in ZIP Code 15010 (Beaver Falls, PA)](educational-attainment-15010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15010>
+- [Educational Attainment in ZIP Code 15014 (Brackenridge, PA)](educational-attainment-15014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15014>
+- [Educational Attainment in ZIP Code 15018 (Buena Vista, PA)](educational-attainment-15018.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15018>
+- [Educational Attainment in ZIP Code 15025 (Clairton, PA)](educational-attainment-15025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15025>
+- [Educational Attainment in ZIP Code 15026 (Clinton, PA)](educational-attainment-15026.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15026>
+- [Educational Attainment in ZIP Code 15030 (Creighton, PA)](educational-attainment-15030.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15030>
+- [Educational Attainment in ZIP Code 15033 (Donora, PA): 12.9% Hold a Bachelor's](educational-attainment-15033.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15033>
+- [Educational Attainment in ZIP Code 15035 (East Mc Keesport, PA)](educational-attainment-15035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15035>
+- [Educational Attainment in ZIP Code 15037 (Elizabeth, PA)](educational-attainment-15037.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15037>
+- [Educational Attainment in ZIP Code 15042 (Freedom, PA)](educational-attainment-15042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15042>
+- [Educational Attainment in ZIP Code 15044 (Gibsonia, PA)](educational-attainment-15044.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15044>
+- [Educational Attainment in ZIP Code 15045 (Glassport, PA)](educational-attainment-15045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15045>
+- [Educational Attainment in ZIP Code 15050 (Hookstown, PA)](educational-attainment-15050.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15050>
+- [Educational Attainment in ZIP Code 15057 (Mc Donald, PA)](educational-attainment-15057.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15057>
+- [Educational Attainment in ZIP Code 15059 (Midland, PA)](educational-attainment-15059.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15059>
+- [Educational Attainment in ZIP Code 15061 (Monaca, PA): 29.8% Hold a Bachelor's](educational-attainment-15061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15061>
+- [Educational Attainment in ZIP Code 15066 (New Brighton, PA)](educational-attainment-15066.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15066>
+- [Educational Attainment in ZIP Code 15067 (New Eagle, PA)](educational-attainment-15067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15067>
+- [Educational Attainment in ZIP Code 15090 (Wexford, PA)](educational-attainment-15090.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15090>
+- [Educational Attainment in ZIP Code 15101 (Allison Park, PA)](educational-attainment-15101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15101>
+- [Educational Attainment in ZIP Code 15102 (Bethel Park, PA)](educational-attainment-15102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15102>
+- [Educational Attainment in ZIP Code 15112 (East Pittsburgh, PA)](educational-attainment-15112.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15112>
+- [Educational Attainment in ZIP Code 15133 (Mckeesport, PA)](educational-attainment-15133.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15133>
+- [Educational Attainment in ZIP Code 15140 (Pitcairn, PA)](educational-attainment-15140.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15140>
+- [Educational Attainment in ZIP Code 15143 (Sewickley, PA)](educational-attainment-15143.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15143>
+- [Educational Attainment in ZIP Code 15147 (Verona, PA): 31.4% Hold a Bachelor's](educational-attainment-15147.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15147>
+- [Educational Attainment in ZIP Code 15148 (Wilmerding, PA)](educational-attainment-15148.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15148>
+- [Educational Attainment in ZIP Code 15208 (Pittsburgh, PA)](educational-attainment-15208.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15208>
+- [Educational Attainment in ZIP Code 15217 (Pittsburgh, PA)](educational-attainment-15217.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15217>
+- [Educational Attainment in ZIP Code 15224 (Pittsburgh, PA)](educational-attainment-15224.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15224>
+- [Educational Attainment in ZIP Code 15225 (Pittsburgh, PA)](educational-attainment-15225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15225>
+- [Educational Attainment in ZIP Code 15226 (Pittsburgh, PA)](educational-attainment-15226.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15226>
+- [Educational Attainment in ZIP Code 15227 (Pittsburgh, PA)](educational-attainment-15227.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15227>
+- [Educational Attainment in ZIP Code 15228 (Pittsburgh, PA)](educational-attainment-15228.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15228>
+- [Educational Attainment in ZIP Code 15229 (Pittsburgh, PA)](educational-attainment-15229.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15229>
+- [Educational Attainment in ZIP Code 15233 (Pittsburgh, PA)](educational-attainment-15233.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15233>
+- [Educational Attainment in ZIP Code 15312 (Avella, PA): 20.1% Hold a Bachelor's](educational-attainment-15312.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15312>
+- [Educational Attainment in ZIP Code 15315 (Bobtown, PA)](educational-attainment-15315.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15315>
+- [Educational Attainment in ZIP Code 15321 (Cecil, PA): 54.2% Hold a Bachelor's](educational-attainment-15321.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15321>
+- [Educational Attainment in ZIP Code 15329 (Prosperity, PA)](educational-attainment-15329.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15329>
+- [Educational Attainment in ZIP Code 15331 (Ellsworth, PA)](educational-attainment-15331.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15331>
+- [Educational Attainment in ZIP Code 15332 (Finleyville, PA)](educational-attainment-15332.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15332>
+- [Educational Attainment in ZIP Code 15333 (Fredericktown, PA)](educational-attainment-15333.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15333>
+- [Educational Attainment in ZIP Code 15338 (Greensboro, PA)](educational-attainment-15338.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15338>
+- [Educational Attainment in ZIP Code 15342 (Houston, PA)](educational-attainment-15342.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15342>
+- [Educational Attainment in ZIP Code 15349 (Mount Morris, PA)](educational-attainment-15349.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15349>
+- [Educational Attainment in ZIP Code 15351 (Nemacolin, PA)](educational-attainment-15351.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15351>
+- [Educational Attainment in ZIP Code 15370 (Waynesburg, PA)](educational-attainment-15370.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15370>
+- [Educational Attainment in ZIP Code 15417 (Brownsville, PA)](educational-attainment-15417.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15417>
+- [Educational Attainment in ZIP Code 15424 (Confluence, PA)](educational-attainment-15424.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15424>
+- [Educational Attainment in ZIP Code 15431 (Dunbar, PA): 13.2% Hold a Bachelor's](educational-attainment-15431.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15431>
+- [Educational Attainment in ZIP Code 15436 (Fairchance, PA)](educational-attainment-15436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15436>
+- [Educational Attainment in ZIP Code 15437 (Farmington, PA)](educational-attainment-15437.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15437>
+- [Educational Attainment in ZIP Code 15445 (Hopwood, PA)](educational-attainment-15445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15445>
+- [Educational Attainment in ZIP Code 15450 (La Belle, PA)](educational-attainment-15450.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15450>
+- [Educational Attainment in ZIP Code 15458 (Mc Clellandtown, PA)](educational-attainment-15458.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15458>
+- [Educational Attainment in ZIP Code 15475 (Republic, PA)](educational-attainment-15475.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15475>
+- [Educational Attainment in ZIP Code 15477 (Roscoe, PA): 31.3% Hold a Bachelor's](educational-attainment-15477.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15477>
+- [Educational Attainment in ZIP Code 15521 (Alum Bank, PA)](educational-attainment-15521.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15521>
+- [Educational Attainment in ZIP Code 15522 (Bedford, PA)](educational-attainment-15522.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15522>
+- [Educational Attainment in ZIP Code 15530 (Berlin, PA): 16.0% Hold a Bachelor's](educational-attainment-15530.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15530>
+- [Educational Attainment in ZIP Code 15531 (Boswell, PA)](educational-attainment-15531.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15531>
+- [Educational Attainment in ZIP Code 15541 (Friedens, PA)](educational-attainment-15541.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15541>
+- [Educational Attainment in ZIP Code 15550 (Manns Choice, PA)](educational-attainment-15550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15550>
+- [Educational Attainment in ZIP Code 15552 (Meyersdale, PA)](educational-attainment-15552.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15552>
+- [Educational Attainment in ZIP Code 15623 (Claridge, PA)](educational-attainment-15623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15623>
+- [Educational Attainment in ZIP Code 15637 (Herminie, PA)](educational-attainment-15637.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15637>
+- [Educational Attainment in ZIP Code 15650 (Latrobe, PA)](educational-attainment-15650.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15650>
+- [Educational Attainment in ZIP Code 15662 (Luxor, PA): 10.3% Hold a Bachelor's](educational-attainment-15662.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15662>
+- [Educational Attainment in ZIP Code 15666 (Mount Pleasant, PA)](educational-attainment-15666.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15666>
+- [Educational Attainment in ZIP Code 15668 (Murrysville, PA)](educational-attainment-15668.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15668>
+- [Educational Attainment in ZIP Code 15673 (North Apollo, PA)](educational-attainment-15673.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15673>
+- [Educational Attainment in ZIP Code 15676 (Pleasant Unity, PA)](educational-attainment-15676.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15676>
+- [Educational Attainment in ZIP Code 15681 (Saltsburg, PA)](educational-attainment-15681.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15681>
+- [Educational Attainment in ZIP Code 15701 (Indiana, PA)](educational-attainment-15701.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15701>
+- [Educational Attainment in ZIP Code 15717 (Blairsville, PA)](educational-attainment-15717.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15717>
+- [Educational Attainment in ZIP Code 15722 (Carrolltown, PA)](educational-attainment-15722.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15722>
+- [Educational Attainment in ZIP Code 15724 (Cherry Tree, PA)](educational-attainment-15724.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15724>
+- [Educational Attainment in ZIP Code 15725 (Clarksburg, PA)](educational-attainment-15725.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15725>
+- [Educational Attainment in ZIP Code 15728 (Clymer, PA): 14.2% Hold a Bachelor's](educational-attainment-15728.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15728>
+- [Educational Attainment in ZIP Code 15729 (Commodore, PA)](educational-attainment-15729.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15729>
+- [Educational Attainment in ZIP Code 15732 (Creekside, PA)](educational-attainment-15732.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15732>
+- [Educational Attainment in ZIP Code 15747 (Home, PA): 20.9% Hold a Bachelor's](educational-attainment-15747.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15747>
+- [Educational Attainment in ZIP Code 15757 (Mahaffey, PA)](educational-attainment-15757.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15757>
+- [Educational Attainment in ZIP Code 15762 (Nicktown, PA)](educational-attainment-15762.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15762>
+- [Educational Attainment in ZIP Code 15767 (Punxsutawney, PA)](educational-attainment-15767.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15767>
+- [Educational Attainment in ZIP Code 15823 (Brockport, PA)](educational-attainment-15823.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15823>
+- [Educational Attainment in ZIP Code 15829 (Corsica, PA)](educational-attainment-15829.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15829>
+- [Educational Attainment in ZIP Code 15834 (Emporium, PA)](educational-attainment-15834.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15834>
+- [Educational Attainment in ZIP Code 15845 (Johnsonburg, PA)](educational-attainment-15845.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15845>
+- [Educational Attainment in ZIP Code 15846 (Kersey, PA): 26.9% Hold a Bachelor's](educational-attainment-15846.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15846>
+- [Educational Attainment in ZIP Code 15856 (Rockton, PA)](educational-attainment-15856.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15856>
+- [Educational Attainment in ZIP Code 15901 (Johnstown, PA)](educational-attainment-15901.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15901>
+- [Educational Attainment in ZIP Code 15905 (Johnstown, PA)](educational-attainment-15905.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15905>
+- [Educational Attainment in ZIP Code 15923 (Bolivar, PA)](educational-attainment-15923.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15923>
+- [Educational Attainment in ZIP Code 15961 (Vintondale, PA)](educational-attainment-15961.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/15961>
+- [Educational Attainment in ZIP Code 16002 (Butler, PA): 26.3% Hold a Bachelor's](educational-attainment-16002.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16002>
+- [Educational Attainment in ZIP Code 16033 (Evans City, PA)](educational-attainment-16033.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16033>
+- [Educational Attainment in ZIP Code 16034 (Fenelton, PA)](educational-attainment-16034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16034>
+- [Educational Attainment in ZIP Code 16049 (Parker, PA): 10.5% Hold a Bachelor's](educational-attainment-16049.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16049>
+- [Educational Attainment in ZIP Code 16051 (Portersville, PA)](educational-attainment-16051.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16051>
+- [Educational Attainment in ZIP Code 16057 (Slippery Rock, PA)](educational-attainment-16057.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16057>
+- [Educational Attainment in ZIP Code 16063 (Zelienople, PA)](educational-attainment-16063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16063>
+- [Educational Attainment in ZIP Code 16102 (New Castle, PA)](educational-attainment-16102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16102>
+- [Educational Attainment in ZIP Code 16105 (New Castle, PA)](educational-attainment-16105.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16105>
+- [Educational Attainment in ZIP Code 16117 (Ellwood City, PA)](educational-attainment-16117.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16117>
+- [Educational Attainment in ZIP Code 16120 (Enon Valley, PA)](educational-attainment-16120.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16120>
+- [Educational Attainment in ZIP Code 16123 (Fombell, PA)](educational-attainment-16123.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16123>
+- [Educational Attainment in ZIP Code 16133 (Jackson Center, PA)](educational-attainment-16133.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16133>
+- [Educational Attainment in ZIP Code 16134 (Jamestown, PA)](educational-attainment-16134.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16134>
+- [Educational Attainment in ZIP Code 16137 (Mercer, PA): 22.5% Hold a Bachelor's](educational-attainment-16137.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16137>
+- [Educational Attainment in ZIP Code 16145 (Sandy Lake, PA)](educational-attainment-16145.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16145>
+- [Educational Attainment in ZIP Code 16148 (Hermitage, PA)](educational-attainment-16148.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16148>
+- [Educational Attainment in ZIP Code 16157 (Wampum, PA): 17.2% Hold a Bachelor's](educational-attainment-16157.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16157>
+- [Educational Attainment in ZIP Code 16159 (West Middlesex, PA)](educational-attainment-16159.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16159>
+- [Educational Attainment in ZIP Code 16161 (Wheatland, PA)](educational-attainment-16161.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16161>
+- [Educational Attainment in ZIP Code 16201 (Kittanning, PA)](educational-attainment-16201.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16201>
+- [Educational Attainment in ZIP Code 16222 (Dayton, PA): 11.4% Hold a Bachelor's](educational-attainment-16222.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16222>
+- [Educational Attainment in ZIP Code 16235 (Lucinda, PA)](educational-attainment-16235.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16235>
+- [Educational Attainment in ZIP Code 16249 (Rural Valley, PA)](educational-attainment-16249.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16249>
+- [Educational Attainment in ZIP Code 16256 (Smicksburg, PA)](educational-attainment-16256.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16256>
+- [Educational Attainment in ZIP Code 16301 (Oil City, PA)](educational-attainment-16301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16301>
+- [Educational Attainment in ZIP Code 16314 (Cochranton, PA)](educational-attainment-16314.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16314>
+- [Educational Attainment in ZIP Code 16316 (Conneaut Lake, PA)](educational-attainment-16316.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16316>
+- [Educational Attainment in ZIP Code 16317 (Cooperstown, PA)](educational-attainment-16317.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16317>
+- [Educational Attainment in ZIP Code 16323 (Franklin, PA)](educational-attainment-16323.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16323>
+- [Educational Attainment in ZIP Code 16327 (Guys Mills, PA)](educational-attainment-16327.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16327>
+- [Educational Attainment in ZIP Code 16342 (Polk, PA): 21.2% Hold a Bachelor's](educational-attainment-16342.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16342>
+- [Educational Attainment in ZIP Code 16346 (Seneca, PA): 20.1% Hold a Bachelor's](educational-attainment-16346.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16346>
+- [Educational Attainment in ZIP Code 16350 (Sugar Grove, PA)](educational-attainment-16350.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16350>
+- [Educational Attainment in ZIP Code 16353 (Tionesta, PA)](educational-attainment-16353.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16353>
+- [Educational Attainment in ZIP Code 16362 (Utica, PA): 23.1% Hold a Bachelor's](educational-attainment-16362.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16362>
+- [Educational Attainment in ZIP Code 16373 (Emlenton, PA)](educational-attainment-16373.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16373>
+- [Educational Attainment in ZIP Code 16401 (Albion, PA): 17.0% Hold a Bachelor's](educational-attainment-16401.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16401>
+- [Educational Attainment in ZIP Code 16411 (East Springfield, PA)](educational-attainment-16411.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16411>
+- [Educational Attainment in ZIP Code 16412 (Edinboro, PA)](educational-attainment-16412.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16412>
+- [Educational Attainment in ZIP Code 16415 (Fairview, PA)](educational-attainment-16415.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16415>
+- [Educational Attainment in ZIP Code 16421 (Harborcreek, PA)](educational-attainment-16421.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16421>
+- [Educational Attainment in ZIP Code 16423 (Lake City, PA)](educational-attainment-16423.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16423>
+- [Educational Attainment in ZIP Code 16424 (Linesville, PA)](educational-attainment-16424.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16424>
+- [Educational Attainment in ZIP Code 16434 (Spartansburg, PA)](educational-attainment-16434.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16434>
+- [Educational Attainment in ZIP Code 16442 (Wattsburg, PA)](educational-attainment-16442.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16442>
+- [Educational Attainment in ZIP Code 16443 (West Springfield, PA)](educational-attainment-16443.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16443>
+- [Educational Attainment in ZIP Code 16475 (Albion, PA): 4.9% Hold a Bachelor's](educational-attainment-16475.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16475>
+- [Educational Attainment in ZIP Code 16507 (Erie, PA): 21.8% Hold a Bachelor's](educational-attainment-16507.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16507>
+- [Educational Attainment in ZIP Code 16508 (Erie, PA): 30.0% Hold a Bachelor's](educational-attainment-16508.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16508>
+- [Educational Attainment in ZIP Code 16509 (Erie, PA): 38.2% Hold a Bachelor's](educational-attainment-16509.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16509>
+- [Educational Attainment in ZIP Code 16510 (Erie, PA): 26.9% Hold a Bachelor's](educational-attainment-16510.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16510>
+- [Educational Attainment in ZIP Code 16511 (Erie, PA): 33.9% Hold a Bachelor's](educational-attainment-16511.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16511>
+- [Educational Attainment in ZIP Code 16601 (Altoona, PA)](educational-attainment-16601.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16601>
+- [Educational Attainment in ZIP Code 16613 (Ashville, PA)](educational-attainment-16613.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16613>
+- [Educational Attainment in ZIP Code 16635 (Duncansville, PA)](educational-attainment-16635.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16635>
+- [Educational Attainment in ZIP Code 16636 (Dysart, PA): 24.3% Hold a Bachelor's](educational-attainment-16636.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16636>
+- [Educational Attainment in ZIP Code 16639 (Fallentimber, PA)](educational-attainment-16639.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16639>
+- [Educational Attainment in ZIP Code 16640 (Flinton, PA)](educational-attainment-16640.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16640>
+- [Educational Attainment in ZIP Code 16641 (Gallitzin, PA)](educational-attainment-16641.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16641>
+- [Educational Attainment in ZIP Code 16646 (Hastings, PA)](educational-attainment-16646.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16646>
+- [Educational Attainment in ZIP Code 16661 (Madera, PA): 11.7% Hold a Bachelor's](educational-attainment-16661.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16661>
+- [Educational Attainment in ZIP Code 16664 (New Enterprise, PA)](educational-attainment-16664.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16664>
+- [Educational Attainment in ZIP Code 16693 (Williamsburg, PA)](educational-attainment-16693.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16693>
+- [Educational Attainment in ZIP Code 16695 (Woodbury, PA)](educational-attainment-16695.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16695>
+- [Educational Attainment in ZIP Code 16720 (Austin, PA): 9.7% Hold a Bachelor's](educational-attainment-16720.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16720>
+- [Educational Attainment in ZIP Code 16731 (Eldred, PA): 18.5% Hold a Bachelor's](educational-attainment-16731.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16731>
+- [Educational Attainment in ZIP Code 16746 (Roulette, PA)](educational-attainment-16746.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16746>
+- [Educational Attainment in ZIP Code 16748 (Shinglehouse, PA)](educational-attainment-16748.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16748>
+- [Educational Attainment in ZIP Code 16823 (Bellefonte, PA)](educational-attainment-16823.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16823>
+- [Educational Attainment in ZIP Code 16827 (Boalsburg, PA)](educational-attainment-16827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16827>
+- [Educational Attainment in ZIP Code 16830 (Clearfield, PA)](educational-attainment-16830.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16830>
+- [Educational Attainment in ZIP Code 16836 (Frenchville, PA)](educational-attainment-16836.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16836>
+- [Educational Attainment in ZIP Code 16858 (Morrisdale, PA)](educational-attainment-16858.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16858>
+- [Educational Attainment in ZIP Code 16875 (Spring Mills, PA)](educational-attainment-16875.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16875>
+- [Educational Attainment in ZIP Code 16878 (West Decatur, PA)](educational-attainment-16878.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16878>
+- [Educational Attainment in ZIP Code 16914 (Columbia Cross Roads, PA)](educational-attainment-16914.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16914>
+- [Educational Attainment in ZIP Code 16917 (Covington, PA)](educational-attainment-16917.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16917>
+- [Educational Attainment in ZIP Code 16923 (Genesee, PA)](educational-attainment-16923.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16923>
+- [Educational Attainment in ZIP Code 16926 (Granville Summit, PA)](educational-attainment-16926.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16926>
+- [Educational Attainment in ZIP Code 16936 (Millerton, PA)](educational-attainment-16936.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16936>
+- [Educational Attainment in ZIP Code 16950 (Westfield, PA)](educational-attainment-16950.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/16950>
+- [Educational Attainment in ZIP Code 17003 (Annville, PA)](educational-attainment-17003.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17003>
+- [Educational Attainment in ZIP Code 17016 (Cornwall, PA)](educational-attainment-17016.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17016>
+- [Educational Attainment in ZIP Code 17017 (Dalmatia, PA)](educational-attainment-17017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17017>
+- [Educational Attainment in ZIP Code 17025 (Enola, PA): 35.5% Hold a Bachelor's](educational-attainment-17025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17025>
+- [Educational Attainment in ZIP Code 17032 (Halifax, PA)](educational-attainment-17032.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17032>
+- [Educational Attainment in ZIP Code 17034 (Highspire, PA)](educational-attainment-17034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17034>
+- [Educational Attainment in ZIP Code 17049 (Mc Alisterville, PA)](educational-attainment-17049.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17049>
+- [Educational Attainment in ZIP Code 17052 (Mapleton Depot, PA)](educational-attainment-17052.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17052>
+- [Educational Attainment in ZIP Code 17058 (Mifflin, PA)](educational-attainment-17058.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17058>
+- [Educational Attainment in ZIP Code 17061 (Millersburg, PA)](educational-attainment-17061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17061>
+- [Educational Attainment in ZIP Code 17062 (Millerstown, PA)](educational-attainment-17062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17062>
+- [Educational Attainment in ZIP Code 17064 (Mount Gretna, PA)](educational-attainment-17064.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17064>
+- [Educational Attainment in ZIP Code 17065 (Mount Holly Springs, PA)](educational-attainment-17065.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17065>
+- [Educational Attainment in ZIP Code 17067 (Myerstown, PA)](educational-attainment-17067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17067>
+- [Educational Attainment in ZIP Code 17068 (New Bloomfield, PA)](educational-attainment-17068.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17068>
+- [Educational Attainment in ZIP Code 17070 (New Cumberland, PA)](educational-attainment-17070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17070>
+- [Educational Attainment in ZIP Code 17082 (Port Royal, PA)](educational-attainment-17082.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17082>
+- [Educational Attainment in ZIP Code 17084 (Reedsville, PA)](educational-attainment-17084.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17084>
+- [Educational Attainment in ZIP Code 17087 (Richland, PA)](educational-attainment-17087.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17087>
+- [Educational Attainment in ZIP Code 17090 (Shermans Dale, PA)](educational-attainment-17090.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17090>
+- [Educational Attainment in ZIP Code 17094 (Thompsontown, PA)](educational-attainment-17094.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17094>
+- [Educational Attainment in ZIP Code 17102 (Harrisburg, PA)](educational-attainment-17102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17102>
+- [Educational Attainment in ZIP Code 17103 (Harrisburg, PA)](educational-attainment-17103.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17103>
+- [Educational Attainment in ZIP Code 17214 (Blue Ridge Summit, PA)](educational-attainment-17214.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17214>
+- [Educational Attainment in ZIP Code 17224 (Fort Loudon, PA)](educational-attainment-17224.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17224>
+- [Educational Attainment in ZIP Code 17225 (Greencastle, PA)](educational-attainment-17225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17225>
+- [Educational Attainment in ZIP Code 17228 (Harrisonville, PA)](educational-attainment-17228.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17228>
+- [Educational Attainment in ZIP Code 17233 (Mc Connellsburg, PA)](educational-attainment-17233.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17233>
+- [Educational Attainment in ZIP Code 17240 (Newburg, PA)](educational-attainment-17240.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17240>
+- [Educational Attainment in ZIP Code 17243 (Orbisonia, PA)](educational-attainment-17243.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17243>
+- [Educational Attainment in ZIP Code 17257 (Shippensburg, PA)](educational-attainment-17257.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17257>
+- [Educational Attainment in ZIP Code 17262 (Spring Run, PA)](educational-attainment-17262.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17262>
+- [Educational Attainment in ZIP Code 17264 (Three Springs, PA)](educational-attainment-17264.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17264>
+- [Educational Attainment in ZIP Code 17314 (Delta, PA): 20.8% Hold a Bachelor's](educational-attainment-17314.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17314>
+- [Educational Attainment in ZIP Code 17316 (East Berlin, PA)](educational-attainment-17316.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17316>
+- [Educational Attainment in ZIP Code 17319 (Etters, PA): 26.2% Hold a Bachelor's](educational-attainment-17319.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17319>
+- [Educational Attainment in ZIP Code 17320 (Fairfield, PA)](educational-attainment-17320.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17320>
+- [Educational Attainment in ZIP Code 17321 (Fawn Grove, PA)](educational-attainment-17321.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17321>
+- [Educational Attainment in ZIP Code 17325 (Gettysburg, PA)](educational-attainment-17325.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17325>
+- [Educational Attainment in ZIP Code 17339 (Lewisberry, PA)](educational-attainment-17339.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17339>
+- [Educational Attainment in ZIP Code 17345 (Manchester, PA)](educational-attainment-17345.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17345>
+- [Educational Attainment in ZIP Code 17349 (New Freedom, PA)](educational-attainment-17349.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17349>
+- [Educational Attainment in ZIP Code 17350 (New Oxford, PA)](educational-attainment-17350.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17350>
+- [Educational Attainment in ZIP Code 17363 (Stewartstown, PA)](educational-attainment-17363.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17363>
+- [Educational Attainment in ZIP Code 17364 (Thomasville, PA)](educational-attainment-17364.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17364>
+- [Educational Attainment in ZIP Code 17401 (York, PA): 18.5% Hold a Bachelor's](educational-attainment-17401.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17401>
+- [Educational Attainment in ZIP Code 17502 (Bainbridge, PA)](educational-attainment-17502.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17502>
+- [Educational Attainment in ZIP Code 17505 (Bird In Hand, PA)](educational-attainment-17505.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17505>
+- [Educational Attainment in ZIP Code 17508 (Brownstown, PA)](educational-attainment-17508.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17508>
+- [Educational Attainment in ZIP Code 17509 (Christiana, PA)](educational-attainment-17509.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17509>
+- [Educational Attainment in ZIP Code 17516 (Conestoga, PA)](educational-attainment-17516.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17516>
+- [Educational Attainment in ZIP Code 17518 (Drumore, PA)](educational-attainment-17518.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17518>
+- [Educational Attainment in ZIP Code 17532 (Holtwood, PA)](educational-attainment-17532.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17532>
+- [Educational Attainment in ZIP Code 17545 (Manheim, PA)](educational-attainment-17545.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17545>
+- [Educational Attainment in ZIP Code 17547 (Marietta, PA)](educational-attainment-17547.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17547>
+- [Educational Attainment in ZIP Code 17552 (Mount Joy, PA)](educational-attainment-17552.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17552>
+- [Educational Attainment in ZIP Code 17562 (Paradise, PA)](educational-attainment-17562.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17562>
+- [Educational Attainment in ZIP Code 17737 (Hughesville, PA)](educational-attainment-17737.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17737>
+- [Educational Attainment in ZIP Code 17744 (Linden, PA): 19.9% Hold a Bachelor's](educational-attainment-17744.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17744>
+- [Educational Attainment in ZIP Code 17745 (Lock Haven, PA)](educational-attainment-17745.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17745>
+- [Educational Attainment in ZIP Code 17751 (Mill Hall, PA)](educational-attainment-17751.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17751>
+- [Educational Attainment in ZIP Code 17758 (Muncy Valley, PA)](educational-attainment-17758.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17758>
+- [Educational Attainment in ZIP Code 17765 (Roaring Branch, PA)](educational-attainment-17765.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17765>
+- [Educational Attainment in ZIP Code 17772 (Turbotville, PA)](educational-attainment-17772.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17772>
+- [Educational Attainment in ZIP Code 17774 (Unityville, PA)](educational-attainment-17774.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17774>
+- [Educational Attainment in ZIP Code 17814 (Benton, PA): 17.7% Hold a Bachelor's](educational-attainment-17814.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17814>
+- [Educational Attainment in ZIP Code 17823 (Dornsife, PA)](educational-attainment-17823.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17823>
+- [Educational Attainment in ZIP Code 17842 (Middleburg, PA)](educational-attainment-17842.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17842>
+- [Educational Attainment in ZIP Code 17846 (Millville, PA)](educational-attainment-17846.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17846>
+- [Educational Attainment in ZIP Code 17859 (Orangeville, PA)](educational-attainment-17859.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17859>
+- [Educational Attainment in ZIP Code 17864 (Port Trevorton, PA)](educational-attainment-17864.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17864>
+- [Educational Attainment in ZIP Code 17866 (Coal Township, PA)](educational-attainment-17866.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17866>
+- [Educational Attainment in ZIP Code 17868 (Riverside, PA)](educational-attainment-17868.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17868>
+- [Educational Attainment in ZIP Code 17886 (West Milton, PA)](educational-attainment-17886.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17886>
+- [Educational Attainment in ZIP Code 17889 (Winfield, PA)](educational-attainment-17889.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17889>
+- [Educational Attainment in ZIP Code 17901 (Pottsville, PA)](educational-attainment-17901.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17901>
+- [Educational Attainment in ZIP Code 17922 (Auburn, PA): 34.2% Hold a Bachelor's](educational-attainment-17922.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17922>
+- [Educational Attainment in ZIP Code 17938 (Hegins, PA): 26.8% Hold a Bachelor's](educational-attainment-17938.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17938>
+- [Educational Attainment in ZIP Code 17959 (New Philadelphia, PA)](educational-attainment-17959.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17959>
+- [Educational Attainment in ZIP Code 17964 (Pitman, PA): 15.5% Hold a Bachelor's](educational-attainment-17964.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17964>
+- [Educational Attainment in ZIP Code 17965 (Port Carbon, PA)](educational-attainment-17965.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17965>
+- [Educational Attainment in ZIP Code 17972 (Schuylkill Haven, PA)](educational-attainment-17972.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17972>
+- [Educational Attainment in ZIP Code 17980 (Tower City, PA)](educational-attainment-17980.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17980>
+- [Educational Attainment in ZIP Code 17985 (Zion Grove, PA)](educational-attainment-17985.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17985>
+- [Educational Attainment in ZIP Code 18014 (Bath, PA): 26.5% Hold a Bachelor's](educational-attainment-18014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18014>
+- [Educational Attainment in ZIP Code 18032 (Catasauqua, PA)](educational-attainment-18032.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18032>
+- [Educational Attainment in ZIP Code 18036 (Coopersburg, PA)](educational-attainment-18036.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18036>
+- [Educational Attainment in ZIP Code 18037 (Coplay, PA): 28.5% Hold a Bachelor's](educational-attainment-18037.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18037>
+- [Educational Attainment in ZIP Code 18040 (Easton, PA): 41.8% Hold a Bachelor's](educational-attainment-18040.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18040>
+- [Educational Attainment in ZIP Code 18041 (East Greenville, PA)](educational-attainment-18041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18041>
+- [Educational Attainment in ZIP Code 18053 (Germansville, PA)](educational-attainment-18053.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18053>
+- [Educational Attainment in ZIP Code 18054 (Green Lane, PA)](educational-attainment-18054.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18054>
+- [Educational Attainment in ZIP Code 18069 (Orefield, PA)](educational-attainment-18069.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18069>
+- [Educational Attainment in ZIP Code 18071 (Palmerton, PA)](educational-attainment-18071.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18071>
+- [Educational Attainment in ZIP Code 18076 (Red Hill, PA)](educational-attainment-18076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18076>
+- [Educational Attainment in ZIP Code 18080 (Slatington, PA)](educational-attainment-18080.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18080>
+- [Educational Attainment in ZIP Code 18101 (Allentown, PA)](educational-attainment-18101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18101>
+- [Educational Attainment in ZIP Code 18109 (Allentown, PA)](educational-attainment-18109.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18109>
+- [Educational Attainment in ZIP Code 18202 (Hazleton, PA)](educational-attainment-18202.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18202>
+- [Educational Attainment in ZIP Code 18210 (Albrightsville, PA)](educational-attainment-18210.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18210>
+- [Educational Attainment in ZIP Code 18211 (Andreas, PA)](educational-attainment-18211.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18211>
+- [Educational Attainment in ZIP Code 18216 (Beaver Meadows, PA)](educational-attainment-18216.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18216>
+- [Educational Attainment in ZIP Code 18224 (Freeland, PA)](educational-attainment-18224.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18224>
+- [Educational Attainment in ZIP Code 18229 (Jim Thorpe, PA)](educational-attainment-18229.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18229>
+- [Educational Attainment in ZIP Code 18235 (Lehighton, PA)](educational-attainment-18235.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18235>
+- [Educational Attainment in ZIP Code 18237 (Mcadoo, PA): 13.8% Hold a Bachelor's](educational-attainment-18237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18237>
+- [Educational Attainment in ZIP Code 18252 (Tamaqua, PA)](educational-attainment-18252.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18252>
+- [Educational Attainment in ZIP Code 18255 (Weatherly, PA)](educational-attainment-18255.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18255>
+- [Educational Attainment in ZIP Code 18301 (East Stroudsburg, PA)](educational-attainment-18301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18301>
+- [Educational Attainment in ZIP Code 18331 (Gilbert, PA): 9.3% Hold a Bachelor's](educational-attainment-18331.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18331>
+- [Educational Attainment in ZIP Code 18332 (Henryville, PA)](educational-attainment-18332.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18332>
+- [Educational Attainment in ZIP Code 18335 (Marshalls Creek, PA)](educational-attainment-18335.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18335>
+- [Educational Attainment in ZIP Code 18337 (Milford, PA)](educational-attainment-18337.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18337>
+- [Educational Attainment in ZIP Code 18343 (Mount Bethel, PA)](educational-attainment-18343.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18343>
+- [Educational Attainment in ZIP Code 18344 (Mount Pocono, PA)](educational-attainment-18344.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18344>
+- [Educational Attainment in ZIP Code 18347 (Pocono Lake, PA)](educational-attainment-18347.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18347>
+- [Educational Attainment in ZIP Code 18350 (Pocono Pines, PA)](educational-attainment-18350.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18350>
+- [Educational Attainment in ZIP Code 18411 (Clarks Summit, PA)](educational-attainment-18411.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18411>
+- [Educational Attainment in ZIP Code 18414 (Dalton, PA): 43.2% Hold a Bachelor's](educational-attainment-18414.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18414>
+- [Educational Attainment in ZIP Code 18415 (Damascus, PA)](educational-attainment-18415.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18415>
+- [Educational Attainment in ZIP Code 18428 (Hawley, PA): 30.5% Hold a Bachelor's](educational-attainment-18428.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18428>
+- [Educational Attainment in ZIP Code 18434 (Jessup, PA): 27.8% Hold a Bachelor's](educational-attainment-18434.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18434>
+- [Educational Attainment in ZIP Code 18435 (Lackawaxen, PA)](educational-attainment-18435.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18435>
+- [Educational Attainment in ZIP Code 18445 (Newfoundland, PA)](educational-attainment-18445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18445>
+- [Educational Attainment in ZIP Code 18464 (Tafton, PA): 22.4% Hold a Bachelor's](educational-attainment-18464.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18464>
+- [Educational Attainment in ZIP Code 18465 (Thompson, PA)](educational-attainment-18465.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18465>
+- [Educational Attainment in ZIP Code 18469 (Tyler Hill, PA)](educational-attainment-18469.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18469>
+- [Educational Attainment in ZIP Code 18470 (Union Dale, PA)](educational-attainment-18470.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18470>
+- [Educational Attainment in ZIP Code 18504 (Scranton, PA)](educational-attainment-18504.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18504>
+- [Educational Attainment in ZIP Code 18507 (Moosic, PA): 41.2% Hold a Bachelor's](educational-attainment-18507.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18507>
+- [Educational Attainment in ZIP Code 18508 (Scranton, PA)](educational-attainment-18508.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18508>
+- [Educational Attainment in ZIP Code 18509 (Scranton, PA)](educational-attainment-18509.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18509>
+- [Educational Attainment in ZIP Code 18510 (Scranton, PA)](educational-attainment-18510.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18510>
+- [Educational Attainment in ZIP Code 18603 (Berwick, PA)](educational-attainment-18603.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18603>
+- [Educational Attainment in ZIP Code 18610 (Blakeslee, PA)](educational-attainment-18610.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18610>
+- [Educational Attainment in ZIP Code 18612 (Dallas, PA): 36.8% Hold a Bachelor's](educational-attainment-18612.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18612>
+- [Educational Attainment in ZIP Code 18614 (Dushore, PA)](educational-attainment-18614.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18614>
+- [Educational Attainment in ZIP Code 18615 (Falls, PA): 31.8% Hold a Bachelor's](educational-attainment-18615.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18615>
+- [Educational Attainment in ZIP Code 18618 (Harveys Lake, PA)](educational-attainment-18618.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18618>
+- [Educational Attainment in ZIP Code 18621 (Hunlock Creek, PA)](educational-attainment-18621.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18621>
+- [Educational Attainment in ZIP Code 18635 (Nescopeck, PA)](educational-attainment-18635.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18635>
+- [Educational Attainment in ZIP Code 18636 (Noxen, PA): 17.1% Hold a Bachelor's](educational-attainment-18636.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18636>
+- [Educational Attainment in ZIP Code 18641 (Pittston, PA)](educational-attainment-18641.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18641>
+- [Educational Attainment in ZIP Code 18643 (Pittston, PA)](educational-attainment-18643.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18643>
+- [Educational Attainment in ZIP Code 18656 (Sweet Valley, PA)](educational-attainment-18656.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18656>
+- [Educational Attainment in ZIP Code 18657 (Tunkhannock, PA)](educational-attainment-18657.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18657>
+- [Educational Attainment in ZIP Code 18701 (Wilkes Barre, PA)](educational-attainment-18701.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18701>
+- [Educational Attainment in ZIP Code 18705 (Wilkes Barre, PA)](educational-attainment-18705.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18705>
+- [Educational Attainment in ZIP Code 18707 (Mountain Top, PA)](educational-attainment-18707.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18707>
+- [Educational Attainment in ZIP Code 18818 (Friendsville, PA)](educational-attainment-18818.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18818>
+- [Educational Attainment in ZIP Code 18822 (Hallstead, PA)](educational-attainment-18822.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18822>
+- [Educational Attainment in ZIP Code 18824 (Hop Bottom, PA)](educational-attainment-18824.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18824>
+- [Educational Attainment in ZIP Code 18829 (Le Raysville, PA)](educational-attainment-18829.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18829>
+- [Educational Attainment in ZIP Code 18831 (Milan, PA): 20.4% Hold a Bachelor's](educational-attainment-18831.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18831>
+- [Educational Attainment in ZIP Code 18846 (Sugar Run, PA)](educational-attainment-18846.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18846>
+- [Educational Attainment in ZIP Code 18854 (Wysox, PA): 18.5% Hold a Bachelor's](educational-attainment-18854.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18854>
+- [Educational Attainment in ZIP Code 18901 (Doylestown, PA)](educational-attainment-18901.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18901>
+- [Educational Attainment in ZIP Code 18923 (Fountainville, PA)](educational-attainment-18923.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18923>
+- [Educational Attainment in ZIP Code 18938 (New Hope, PA)](educational-attainment-18938.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18938>
+- [Educational Attainment in ZIP Code 18954 (Richboro, PA)](educational-attainment-18954.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18954>
+- [Educational Attainment in ZIP Code 18960 (Sellersville, PA)](educational-attainment-18960.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18960>
+- [Educational Attainment in ZIP Code 18969 (Telford, PA)](educational-attainment-18969.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18969>
+- [Educational Attainment in ZIP Code 18977 (Washington Crossing, PA)](educational-attainment-18977.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/18977>
+- [Educational Attainment in ZIP Code 19001 (Abington, PA)](educational-attainment-19001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19001>
+- [Educational Attainment in ZIP Code 19002 (Ambler, PA): 69.2% Hold a Bachelor's](educational-attainment-19002.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19002>
+- [Educational Attainment in ZIP Code 19009 (Bryn Athyn, PA)](educational-attainment-19009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19009>
+- [Educational Attainment in ZIP Code 19010 (Bryn Mawr, PA)](educational-attainment-19010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19010>
+- [Educational Attainment in ZIP Code 19014 (Aston, PA): 38.0% Hold a Bachelor's](educational-attainment-19014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19014>
+- [Educational Attainment in ZIP Code 19015 (Brookhaven, PA)](educational-attainment-19015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19015>
+- [Educational Attainment in ZIP Code 19021 (Croydon, PA)](educational-attainment-19021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19021>
+- [Educational Attainment in ZIP Code 19026 (Drexel Hill, PA)](educational-attainment-19026.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19026>
+- [Educational Attainment in ZIP Code 19027 (Elkins Park, PA)](educational-attainment-19027.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19027>
+- [Educational Attainment in ZIP Code 19031 (Flourtown, PA)](educational-attainment-19031.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19031>
+- [Educational Attainment in ZIP Code 19033 (Folsom, PA): 33.4% Hold a Bachelor's](educational-attainment-19033.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19033>
+- [Educational Attainment in ZIP Code 19034 (Fort Washington, PA)](educational-attainment-19034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19034>
+- [Educational Attainment in ZIP Code 19035 (Gladwyne, PA)](educational-attainment-19035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19035>
+- [Educational Attainment in ZIP Code 19036 (Glenolden, PA)](educational-attainment-19036.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19036>
+- [Educational Attainment in ZIP Code 19040 (Hatboro, PA)](educational-attainment-19040.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19040>
+- [Educational Attainment in ZIP Code 19046 (Jenkintown, PA)](educational-attainment-19046.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19046>
+- [Educational Attainment in ZIP Code 19054 (Levittown, PA)](educational-attainment-19054.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19054>
+- [Educational Attainment in ZIP Code 19061 (Marcus Hook, PA)](educational-attainment-19061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19061>
+- [Educational Attainment in ZIP Code 19066 (Merion Station, PA)](educational-attainment-19066.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19066>
+- [Educational Attainment in ZIP Code 19074 (Norwood, PA)](educational-attainment-19074.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19074>
+- [Educational Attainment in ZIP Code 19076 (Prospect Park, PA)](educational-attainment-19076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19076>
+- [Educational Attainment in ZIP Code 19079 (Sharon Hill, PA)](educational-attainment-19079.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19079>
+- [Educational Attainment in ZIP Code 19085 (Villanova, PA)](educational-attainment-19085.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19085>
+- [Educational Attainment in ZIP Code 19086 (Wallingford, PA)](educational-attainment-19086.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19086>
+- [Educational Attainment in ZIP Code 19094 (Woodlyn, PA)](educational-attainment-19094.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19094>
+- [Educational Attainment in ZIP Code 19095 (Wyncote, PA)](educational-attainment-19095.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19095>
+- [Educational Attainment in ZIP Code 19096 (Wynnewood, PA)](educational-attainment-19096.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19096>
+- [Educational Attainment in ZIP Code 19118 (Philadelphia, PA)](educational-attainment-19118.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19118>
+- [Educational Attainment in ZIP Code 19125 (Philadelphia, PA)](educational-attainment-19125.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19125>
+- [Educational Attainment in ZIP Code 19126 (Philadelphia, PA)](educational-attainment-19126.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19126>
+- [Educational Attainment in ZIP Code 19129 (Philadelphia, PA)](educational-attainment-19129.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19129>
+- [Educational Attainment in ZIP Code 19132 (Philadelphia, PA)](educational-attainment-19132.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19132>
+- [Educational Attainment in ZIP Code 19133 (Philadelphia, PA)](educational-attainment-19133.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19133>
+- [Educational Attainment in ZIP Code 19301 (Paoli, PA): 75.7% Hold a Bachelor's](educational-attainment-19301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19301>
+- [Educational Attainment in ZIP Code 19310 (Atglen, PA): 25.9% Hold a Bachelor's](educational-attainment-19310.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19310>
+- [Educational Attainment in ZIP Code 19312 (Berwyn, PA): 75.9% Hold a Bachelor's](educational-attainment-19312.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19312>
+- [Educational Attainment in ZIP Code 19330 (Cochranville, PA)](educational-attainment-19330.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19330>
+- [Educational Attainment in ZIP Code 19333 (Devon, PA): 82.1% Hold a Bachelor's](educational-attainment-19333.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19333>
+- [Educational Attainment in ZIP Code 19341 (Exton, PA): 63.9% Hold a Bachelor's](educational-attainment-19341.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19341>
+- [Educational Attainment in ZIP Code 19355 (Malvern, PA)](educational-attainment-19355.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19355>
+- [Educational Attainment in ZIP Code 19362 (Nottingham, PA)](educational-attainment-19362.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19362>
+- [Educational Attainment in ZIP Code 19365 (Parkesburg, PA)](educational-attainment-19365.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19365>
+- [Educational Attainment in ZIP Code 19440 (Hatfield, PA)](educational-attainment-19440.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19440>
+- [Educational Attainment in ZIP Code 19444 (Lafayette Hill, PA)](educational-attainment-19444.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19444>
+- [Educational Attainment in ZIP Code 19453 (Mont Clare, PA)](educational-attainment-19453.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19453>
+- [Educational Attainment in ZIP Code 19454 (North Wales, PA)](educational-attainment-19454.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19454>
+- [Educational Attainment in ZIP Code 19473 (Schwenksville, PA)](educational-attainment-19473.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19473>
+- [Educational Attainment in ZIP Code 19507 (Bethel, PA): 16.7% Hold a Bachelor's](educational-attainment-19507.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19507>
+- [Educational Attainment in ZIP Code 19522 (Fleetwood, PA)](educational-attainment-19522.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19522>
+- [Educational Attainment in ZIP Code 19525 (Gilbertsville, PA)](educational-attainment-19525.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19525>
+- [Educational Attainment in ZIP Code 19540 (Mohnton, PA)](educational-attainment-19540.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19540>
+- [Educational Attainment in ZIP Code 19555 (Shoemakersville, PA)](educational-attainment-19555.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19555>
+- [Educational Attainment in ZIP Code 19567 (Womelsdorf, PA)](educational-attainment-19567.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19567>
+- [Educational Attainment in ZIP Code 20106 (Amissville, VA)](educational-attainment-20106.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20106>
+- [Educational Attainment in ZIP Code 20119 (Catlett, VA)](educational-attainment-20119.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20119>
+- [Educational Attainment in ZIP Code 20135 (Bluemont, VA)](educational-attainment-20135.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20135>
+- [Educational Attainment in ZIP Code 20143 (Catharpin, VA)](educational-attainment-20143.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20143>
+- [Educational Attainment in ZIP Code 20148 (Ashburn, VA)](educational-attainment-20148.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20148>
+- [Educational Attainment in ZIP Code 20186 (Warrenton, VA)](educational-attainment-20186.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20186>
+- [Educational Attainment in ZIP Code 20198 (The Plains, VA)](educational-attainment-20198.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20198>
+- [Educational Attainment in ZIP Code 20603 (Waldorf, MD)](educational-attainment-20603.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20603>
+- [Educational Attainment in ZIP Code 20609 (Avenue, MD): 20.6% Hold a Bachelor's](educational-attainment-20609.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20609>
+- [Educational Attainment in ZIP Code 20613 (Brandywine, MD)](educational-attainment-20613.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20613>
+- [Educational Attainment in ZIP Code 20616 (Bryans Road, MD)](educational-attainment-20616.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20616>
+- [Educational Attainment in ZIP Code 20620 (Callaway, MD)](educational-attainment-20620.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20620>
+- [Educational Attainment in ZIP Code 20623 (Cheltenham, MD)](educational-attainment-20623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20623>
+- [Educational Attainment in ZIP Code 20629 (Dowell, MD): 41.0% Hold a Bachelor's](educational-attainment-20629.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20629>
+- [Educational Attainment in ZIP Code 20636 (Hollywood, MD)](educational-attainment-20636.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20636>
+- [Educational Attainment in ZIP Code 20637 (Hughesville, MD)](educational-attainment-20637.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20637>
+- [Educational Attainment in ZIP Code 20640 (Indian Head, MD)](educational-attainment-20640.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20640>
+- [Educational Attainment in ZIP Code 20650 (Leonardtown, MD)](educational-attainment-20650.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20650>
+- [Educational Attainment in ZIP Code 20670 (Patuxent River, MD)](educational-attainment-20670.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20670>
+- [Educational Attainment in ZIP Code 20705 (Beltsville, MD)](educational-attainment-20705.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20705>
+- [Educational Attainment in ZIP Code 20715 (Bowie, MD): 48.6% Hold a Bachelor's](educational-attainment-20715.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20715>
+- [Educational Attainment in ZIP Code 20720 (Bowie, MD): 58.7% Hold a Bachelor's](educational-attainment-20720.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20720>
+- [Educational Attainment in ZIP Code 20724 (Laurel, MD): 45.1% Hold a Bachelor's](educational-attainment-20724.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20724>
+- [Educational Attainment in ZIP Code 20733 (Churchton, MD)](educational-attainment-20733.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20733>
+- [Educational Attainment in ZIP Code 20751 (Deale, MD): 41.1% Hold a Bachelor's](educational-attainment-20751.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20751>
+- [Educational Attainment in ZIP Code 20755 (Fort George G Meade, MD)](educational-attainment-20755.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20755>
+- [Educational Attainment in ZIP Code 20762 (Andrews Air Force Base, MD)](educational-attainment-20762.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20762>
+- [Educational Attainment in ZIP Code 20769 (Glenn Dale, MD)](educational-attainment-20769.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20769>
+- [Educational Attainment in ZIP Code 20770 (Greenbelt, MD)](educational-attainment-20770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20770>
+- [Educational Attainment in ZIP Code 20778 (West River, MD)](educational-attainment-20778.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20778>
+- [Educational Attainment in ZIP Code 20815 (Chevy Chase, MD)](educational-attainment-20815.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20815>
+- [Educational Attainment in ZIP Code 20818 (Cabin John, MD)](educational-attainment-20818.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20818>
+- [Educational Attainment in ZIP Code 20842 (Dickerson, MD)](educational-attainment-20842.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20842>
+- [Educational Attainment in ZIP Code 20851 (Rockville, MD)](educational-attainment-20851.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20851>
+- [Educational Attainment in ZIP Code 20860 (Sandy Spring, MD)](educational-attainment-20860.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20860>
+- [Educational Attainment in ZIP Code 20866 (Burtonsville, MD)](educational-attainment-20866.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20866>
+- [Educational Attainment in ZIP Code 20879 (Gaithersburg, MD)](educational-attainment-20879.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20879>
+- [Educational Attainment in ZIP Code 20895 (Kensington, MD)](educational-attainment-20895.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20895>
+- [Educational Attainment in ZIP Code 20896 (Garrett Park, MD)](educational-attainment-20896.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20896>
+- [Educational Attainment in ZIP Code 21030 (Cockeysville, MD)](educational-attainment-21030.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21030>
+- [Educational Attainment in ZIP Code 21032 (Crownsville, MD)](educational-attainment-21032.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21032>
+- [Educational Attainment in ZIP Code 21034 (Darlington, MD)](educational-attainment-21034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21034>
+- [Educational Attainment in ZIP Code 21035 (Davidsonville, MD)](educational-attainment-21035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21035>
+- [Educational Attainment in ZIP Code 21036 (Dayton, MD): 71.3% Hold a Bachelor's](educational-attainment-21036.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21036>
+- [Educational Attainment in ZIP Code 21037 (Edgewater, MD)](educational-attainment-21037.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21037>
+- [Educational Attainment in ZIP Code 21040 (Edgewood, MD)](educational-attainment-21040.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21040>
+- [Educational Attainment in ZIP Code 21047 (Fallston, MD)](educational-attainment-21047.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21047>
+- [Educational Attainment in ZIP Code 21050 (Forest Hill, MD)](educational-attainment-21050.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21050>
+- [Educational Attainment in ZIP Code 21084 (Jarrettsville, MD)](educational-attainment-21084.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21084>
+- [Educational Attainment in ZIP Code 21090 (Linthicum Heights, MD)](educational-attainment-21090.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21090>
+- [Educational Attainment in ZIP Code 21104 (Marriottsville, MD)](educational-attainment-21104.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21104>
+- [Educational Attainment in ZIP Code 21111 (Monkton, MD)](educational-attainment-21111.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21111>
+- [Educational Attainment in ZIP Code 21120 (Parkton, MD)](educational-attainment-21120.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21120>
+- [Educational Attainment in ZIP Code 21131 (Phoenix, MD)](educational-attainment-21131.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21131>
+- [Educational Attainment in ZIP Code 21155 (Upperco, MD)](educational-attainment-21155.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21155>
+- [Educational Attainment in ZIP Code 21160 (Whiteford, MD)](educational-attainment-21160.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21160>
+- [Educational Attainment in ZIP Code 21161 (White Hall, MD)](educational-attainment-21161.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21161>
+- [Educational Attainment in ZIP Code 21204 (Towson, MD): 73.1% Hold a Bachelor's](educational-attainment-21204.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21204>
+- [Educational Attainment in ZIP Code 21213 (Baltimore, MD)](educational-attainment-21213.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21213>
+- [Educational Attainment in ZIP Code 21214 (Baltimore, MD)](educational-attainment-21214.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21214>
+- [Educational Attainment in ZIP Code 21239 (Baltimore, MD)](educational-attainment-21239.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21239>
+- [Educational Attainment in ZIP Code 21402 (Annapolis, MD)](educational-attainment-21402.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21402>
+- [Educational Attainment in ZIP Code 21520 (Accident, MD)](educational-attainment-21520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21520>
+- [Educational Attainment in ZIP Code 21532 (Frostburg, MD)](educational-attainment-21532.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21532>
+- [Educational Attainment in ZIP Code 21550 (Oakland, MD)](educational-attainment-21550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21550>
+- [Educational Attainment in ZIP Code 21623 (Church Hill, MD)](educational-attainment-21623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21623>
+- [Educational Attainment in ZIP Code 21638 (Grasonville, MD)](educational-attainment-21638.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21638>
+- [Educational Attainment in ZIP Code 21639 (Greensboro, MD)](educational-attainment-21639.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21639>
+- [Educational Attainment in ZIP Code 21654 (Oxford, MD): 67.2% Hold a Bachelor's](educational-attainment-21654.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21654>
+- [Educational Attainment in ZIP Code 21655 (Preston, MD)](educational-attainment-21655.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21655>
+- [Educational Attainment in ZIP Code 21661 (Rock Hall, MD)](educational-attainment-21661.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21661>
+- [Educational Attainment in ZIP Code 21671 (Tilghman, MD)](educational-attainment-21671.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21671>
+- [Educational Attainment in ZIP Code 21673 (Trappe, MD): 31.3% Hold a Bachelor's](educational-attainment-21673.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21673>
+- [Educational Attainment in ZIP Code 21710 (Adamstown, MD)](educational-attainment-21710.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21710>
+- [Educational Attainment in ZIP Code 21713 (Boonsboro, MD)](educational-attainment-21713.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21713>
+- [Educational Attainment in ZIP Code 21719 (Cascade, MD)](educational-attainment-21719.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21719>
+- [Educational Attainment in ZIP Code 21738 (Glenwood, MD)](educational-attainment-21738.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21738>
+- [Educational Attainment in ZIP Code 21754 (Ijamsville, MD)](educational-attainment-21754.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21754>
+- [Educational Attainment in ZIP Code 21756 (Keedysville, MD)](educational-attainment-21756.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21756>
+- [Educational Attainment in ZIP Code 21757 (Keymar, MD): 29.5% Hold a Bachelor's](educational-attainment-21757.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21757>
+- [Educational Attainment in ZIP Code 21766 (Little Orleans, MD)](educational-attainment-21766.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21766>
+- [Educational Attainment in ZIP Code 21767 (Maugansville, MD)](educational-attainment-21767.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21767>
+- [Educational Attainment in ZIP Code 21770 (Monrovia, MD)](educational-attainment-21770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21770>
+- [Educational Attainment in ZIP Code 21778 (Rocky Ridge, MD)](educational-attainment-21778.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21778>
+- [Educational Attainment in ZIP Code 21780 (Sabillasville, MD)](educational-attainment-21780.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21780>
+- [Educational Attainment in ZIP Code 21782 (Sharpsburg, MD)](educational-attainment-21782.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21782>
+- [Educational Attainment in ZIP Code 21783 (Smithsburg, MD)](educational-attainment-21783.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21783>
+- [Educational Attainment in ZIP Code 21791 (Union Bridge, MD)](educational-attainment-21791.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21791>
+- [Educational Attainment in ZIP Code 21793 (Walkersville, MD)](educational-attainment-21793.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21793>
+- [Educational Attainment in ZIP Code 21811 (Berlin, MD): 39.9% Hold a Bachelor's](educational-attainment-21811.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21811>
+- [Educational Attainment in ZIP Code 21817 (Crisfield, MD)](educational-attainment-21817.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21817>
+- [Educational Attainment in ZIP Code 21821 (Deal Island, MD)](educational-attainment-21821.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21821>
+- [Educational Attainment in ZIP Code 21849 (Parsonsburg, MD)](educational-attainment-21849.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21849>
+- [Educational Attainment in ZIP Code 21856 (Quantico, MD)](educational-attainment-21856.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21856>
+- [Educational Attainment in ZIP Code 21869 (Vienna, MD): 11.8% Hold a Bachelor's](educational-attainment-21869.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21869>
+- [Educational Attainment in ZIP Code 21874 (Willards, MD)](educational-attainment-21874.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21874>
+- [Educational Attainment in ZIP Code 21890 (Westover, MD)](educational-attainment-21890.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21890>
+- [Educational Attainment in ZIP Code 21901 (North East, MD)](educational-attainment-21901.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21901>
+- [Educational Attainment in ZIP Code 21903 (Perryville, MD)](educational-attainment-21903.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21903>
+- [Educational Attainment in ZIP Code 21914 (Charlestown, MD)](educational-attainment-21914.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21914>
+- [Educational Attainment in ZIP Code 21915 (Chesapeake City, MD)](educational-attainment-21915.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21915>
+- [Educational Attainment in ZIP Code 21917 (Colora, MD): 12.1% Hold a Bachelor's](educational-attainment-21917.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21917>
+- [Educational Attainment in ZIP Code 21920 (Elk Mills, MD)](educational-attainment-21920.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21920>
+- [Educational Attainment in ZIP Code 22025 (Dumfries, VA)](educational-attainment-22025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22025>
+- [Educational Attainment in ZIP Code 22026 (Dumfries, VA)](educational-attainment-22026.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22026>
+- [Educational Attainment in ZIP Code 22027 (Dunn Loring, VA)](educational-attainment-22027.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22027>
+- [Educational Attainment in ZIP Code 22039 (Fairfax Station, VA)](educational-attainment-22039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22039>
+- [Educational Attainment in ZIP Code 22046 (Falls Church, VA)](educational-attainment-22046.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22046>
+- [Educational Attainment in ZIP Code 22060 (Fort Belvoir, VA)](educational-attainment-22060.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22060>
+- [Educational Attainment in ZIP Code 22066 (Great Falls, VA)](educational-attainment-22066.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22066>
+- [Educational Attainment in ZIP Code 22150 (Springfield, VA)](educational-attainment-22150.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22150>
+- [Educational Attainment in ZIP Code 22152 (Springfield, VA)](educational-attainment-22152.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22152>
+- [Educational Attainment in ZIP Code 22172 (Triangle, VA)](educational-attainment-22172.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22172>
+- [Educational Attainment in ZIP Code 22181 (Vienna, VA): 80.7% Hold a Bachelor's](educational-attainment-22181.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22181>
+- [Educational Attainment in ZIP Code 22182 (Vienna, VA): 82.0% Hold a Bachelor's](educational-attainment-22182.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22182>
+- [Educational Attainment in ZIP Code 22209 (Arlington, VA)](educational-attainment-22209.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22209>
+- [Educational Attainment in ZIP Code 22213 (Arlington, VA)](educational-attainment-22213.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22213>
+- [Educational Attainment in ZIP Code 22308 (Alexandria, VA)](educational-attainment-22308.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22308>
+- [Educational Attainment in ZIP Code 22401 (Fredericksburg, VA)](educational-attainment-22401.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22401>
+- [Educational Attainment in ZIP Code 22427 (Bowling Green, VA)](educational-attainment-22427.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22427>
+- [Educational Attainment in ZIP Code 22436 (Caret, VA): 6.3% Hold a Bachelor's](educational-attainment-22436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22436>
+- [Educational Attainment in ZIP Code 22472 (Haynesville, VA)](educational-attainment-22472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22472>
+- [Educational Attainment in ZIP Code 22473 (Heathsville, VA)](educational-attainment-22473.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22473>
+- [Educational Attainment in ZIP Code 22503 (Lancaster, VA)](educational-attainment-22503.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22503>
+- [Educational Attainment in ZIP Code 22511 (Lottsburg, VA)](educational-attainment-22511.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22511>
+- [Educational Attainment in ZIP Code 22520 (Montross, VA)](educational-attainment-22520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22520>
+- [Educational Attainment in ZIP Code 22539 (Reedville, VA)](educational-attainment-22539.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22539>
+- [Educational Attainment in ZIP Code 22551 (Spotsylvania, VA)](educational-attainment-22551.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22551>
+- [Educational Attainment in ZIP Code 22611 (Berryville, VA)](educational-attainment-22611.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22611>
+- [Educational Attainment in ZIP Code 22620 (Boyce, VA): 41.9% Hold a Bachelor's](educational-attainment-22620.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22620>
+- [Educational Attainment in ZIP Code 22625 (Cross Junction, VA)](educational-attainment-22625.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22625>
+- [Educational Attainment in ZIP Code 22637 (Gore, VA): 27.7% Hold a Bachelor's](educational-attainment-22637.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22637>
+- [Educational Attainment in ZIP Code 22656 (Stephenson, VA)](educational-attainment-22656.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22656>
+- [Educational Attainment in ZIP Code 22727 (Madison, VA)](educational-attainment-22727.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22727>
+- [Educational Attainment in ZIP Code 22728 (Midland, VA)](educational-attainment-22728.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22728>
+- [Educational Attainment in ZIP Code 22729 (Mitchells, VA)](educational-attainment-22729.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22729>
+- [Educational Attainment in ZIP Code 22747 (Washington, VA)](educational-attainment-22747.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22747>
+- [Educational Attainment in ZIP Code 22827 (Elkton, VA): 14.2% Hold a Bachelor's](educational-attainment-22827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22827>
+- [Educational Attainment in ZIP Code 22840 (Mc Gaheysville, VA)](educational-attainment-22840.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22840>
+- [Educational Attainment in ZIP Code 22844 (New Market, VA)](educational-attainment-22844.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22844>
+- [Educational Attainment in ZIP Code 22849 (Shenandoah, VA)](educational-attainment-22849.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22849>
+- [Educational Attainment in ZIP Code 22853 (Timberville, VA)](educational-attainment-22853.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22853>
+- [Educational Attainment in ZIP Code 22911 (Charlottesville, VA)](educational-attainment-22911.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22911>
+- [Educational Attainment in ZIP Code 22923 (Barboursville, VA)](educational-attainment-22923.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22923>
+- [Educational Attainment in ZIP Code 22936 (Earlysville, VA)](educational-attainment-22936.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22936>
+- [Educational Attainment in ZIP Code 22949 (Lovingston, VA)](educational-attainment-22949.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22949>
+- [Educational Attainment in ZIP Code 22958 (Nellysford, VA)](educational-attainment-22958.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22958>
+- [Educational Attainment in ZIP Code 22967 (Roseland, VA)](educational-attainment-22967.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22967>
+- [Educational Attainment in ZIP Code 22968 (Ruckersville, VA)](educational-attainment-22968.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22968>
+- [Educational Attainment in ZIP Code 22971 (Shipman, VA)](educational-attainment-22971.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22971>
+- [Educational Attainment in ZIP Code 22973 (Stanardsville, VA)](educational-attainment-22973.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22973>
+- [Educational Attainment in ZIP Code 22974 (Troy, VA): 27.8% Hold a Bachelor's](educational-attainment-22974.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22974>
+- [Educational Attainment in ZIP Code 23004 (Arvonia, VA)](educational-attainment-23004.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23004>
+- [Educational Attainment in ZIP Code 23011 (Barhamsville, VA)](educational-attainment-23011.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23011>
+- [Educational Attainment in ZIP Code 23027 (Cartersville, VA)](educational-attainment-23027.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23027>
+- [Educational Attainment in ZIP Code 23038 (Columbia, VA)](educational-attainment-23038.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23038>
+- [Educational Attainment in ZIP Code 23040 (Cumberland, VA)](educational-attainment-23040.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23040>
+- [Educational Attainment in ZIP Code 23047 (Doswell, VA)](educational-attainment-23047.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23047>
+- [Educational Attainment in ZIP Code 23065 (Gum Spring, VA)](educational-attainment-23065.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23065>
+- [Educational Attainment in ZIP Code 23070 (Hardyville, VA)](educational-attainment-23070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23070>
+- [Educational Attainment in ZIP Code 23071 (Hartfield, VA)](educational-attainment-23071.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23071>
+- [Educational Attainment in ZIP Code 23072 (Hayes, VA): 21.8% Hold a Bachelor's](educational-attainment-23072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23072>
+- [Educational Attainment in ZIP Code 23093 (Louisa, VA): 24.9% Hold a Bachelor's](educational-attainment-23093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23093>
+- [Educational Attainment in ZIP Code 23102 (Maidens, VA)](educational-attainment-23102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23102>
+- [Educational Attainment in ZIP Code 23103 (Manakin Sabot, VA)](educational-attainment-23103.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23103>
+- [Educational Attainment in ZIP Code 23106 (Manquin, VA)](educational-attainment-23106.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23106>
+- [Educational Attainment in ZIP Code 23117 (Mineral, VA)](educational-attainment-23117.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23117>
+- [Educational Attainment in ZIP Code 23120 (Moseley, VA)](educational-attainment-23120.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23120>
+- [Educational Attainment in ZIP Code 23123 (New Canton, VA)](educational-attainment-23123.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23123>
+- [Educational Attainment in ZIP Code 23124 (New Kent, VA)](educational-attainment-23124.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23124>
+- [Educational Attainment in ZIP Code 23138 (Port Haywood, VA)](educational-attainment-23138.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23138>
+- [Educational Attainment in ZIP Code 23140 (Providence Forge, VA)](educational-attainment-23140.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23140>
+- [Educational Attainment in ZIP Code 23146 (Rockville, VA)](educational-attainment-23146.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23146>
+- [Educational Attainment in ZIP Code 23148 (Saint Stephens Church, VA)](educational-attainment-23148.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23148>
+- [Educational Attainment in ZIP Code 23149 (Saluda, VA): 23.6% Hold a Bachelor's](educational-attainment-23149.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23149>
+- [Educational Attainment in ZIP Code 23156 (Shacklefords, VA)](educational-attainment-23156.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23156>
+- [Educational Attainment in ZIP Code 23160 (State Farm, VA)](educational-attainment-23160.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23160>
+- [Educational Attainment in ZIP Code 23177 (Walkerton, VA)](educational-attainment-23177.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23177>
+- [Educational Attainment in ZIP Code 23181 (West Point, VA)](educational-attainment-23181.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23181>
+- [Educational Attainment in ZIP Code 23185 (Williamsburg, VA)](educational-attainment-23185.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23185>
+- [Educational Attainment in ZIP Code 23192 (Montpelier, VA)](educational-attainment-23192.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23192>
+- [Educational Attainment in ZIP Code 23226 (Richmond, VA)](educational-attainment-23226.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23226>
+- [Educational Attainment in ZIP Code 23230 (Richmond, VA)](educational-attainment-23230.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23230>
+- [Educational Attainment in ZIP Code 23233 (Henrico, VA)](educational-attainment-23233.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23233>
+- [Educational Attainment in ZIP Code 23236 (Richmond, VA)](educational-attainment-23236.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23236>
+- [Educational Attainment in ZIP Code 23237 (Richmond, VA)](educational-attainment-23237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23237>
+- [Educational Attainment in ZIP Code 23294 (Henrico, VA)](educational-attainment-23294.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23294>
+- [Educational Attainment in ZIP Code 23307 (Birdsnest, VA)](educational-attainment-23307.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23307>
+- [Educational Attainment in ZIP Code 23308 (Bloxom, VA): 16.3% Hold a Bachelor's](educational-attainment-23308.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23308>
+- [Educational Attainment in ZIP Code 23324 (Chesapeake, VA)](educational-attainment-23324.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23324>
+- [Educational Attainment in ZIP Code 23410 (Melfa, VA): 18.6% Hold a Bachelor's](educational-attainment-23410.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23410>
+- [Educational Attainment in ZIP Code 23415 (New Church, VA)](educational-attainment-23415.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23415>
+- [Educational Attainment in ZIP Code 23417 (Onancock, VA)](educational-attainment-23417.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23417>
+- [Educational Attainment in ZIP Code 23421 (Parksley, VA)](educational-attainment-23421.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23421>
+- [Educational Attainment in ZIP Code 23430 (Smithfield, VA)](educational-attainment-23430.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23430>
+- [Educational Attainment in ZIP Code 23433 (Suffolk, VA)](educational-attainment-23433.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23433>
+- [Educational Attainment in ZIP Code 23436 (Suffolk, VA)](educational-attainment-23436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23436>
+- [Educational Attainment in ZIP Code 23437 (Suffolk, VA)](educational-attainment-23437.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23437>
+- [Educational Attainment in ZIP Code 23457 (Virginia Beach, VA)](educational-attainment-23457.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23457>
+- [Educational Attainment in ZIP Code 23502 (Norfolk, VA)](educational-attainment-23502.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23502>
+- [Educational Attainment in ZIP Code 23504 (Norfolk, VA)](educational-attainment-23504.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23504>
+- [Educational Attainment in ZIP Code 23510 (Norfolk, VA)](educational-attainment-23510.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23510>
+- [Educational Attainment in ZIP Code 23511 (Norfolk, VA)](educational-attainment-23511.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23511>
+- [Educational Attainment in ZIP Code 23523 (Norfolk, VA)](educational-attainment-23523.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23523>
+- [Educational Attainment in ZIP Code 23601 (Newport News, VA)](educational-attainment-23601.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23601>
+- [Educational Attainment in ZIP Code 23661 (Hampton, VA)](educational-attainment-23661.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23661>
+- [Educational Attainment in ZIP Code 23665 (Hampton, VA)](educational-attainment-23665.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23665>
+- [Educational Attainment in ZIP Code 23692 (Yorktown, VA)](educational-attainment-23692.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23692>
+- [Educational Attainment in ZIP Code 23693 (Yorktown, VA)](educational-attainment-23693.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23693>
+- [Educational Attainment in ZIP Code 23702 (Portsmouth, VA)](educational-attainment-23702.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23702>
+- [Educational Attainment in ZIP Code 23704 (Portsmouth, VA)](educational-attainment-23704.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23704>
+- [Educational Attainment in ZIP Code 23801 (Fort Lee, VA)](educational-attainment-23801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23801>
+- [Educational Attainment in ZIP Code 23805 (Petersburg, VA)](educational-attainment-23805.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23805>
+- [Educational Attainment in ZIP Code 23824 (Blackstone, VA)](educational-attainment-23824.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23824>
+- [Educational Attainment in ZIP Code 23829 (Capron, VA): 14.0% Hold a Bachelor's](educational-attainment-23829.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23829>
+- [Educational Attainment in ZIP Code 23834 (Colonial Heights, VA)](educational-attainment-23834.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23834>
+- [Educational Attainment in ZIP Code 23841 (Dinwiddie, VA)](educational-attainment-23841.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23841>
+- [Educational Attainment in ZIP Code 23850 (Ford, VA): 19.1% Hold a Bachelor's](educational-attainment-23850.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23850>
+- [Educational Attainment in ZIP Code 23851 (Franklin, VA)](educational-attainment-23851.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23851>
+- [Educational Attainment in ZIP Code 23867 (Jarratt, VA)](educational-attainment-23867.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23867>
+- [Educational Attainment in ZIP Code 23868 (Lawrenceville, VA)](educational-attainment-23868.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23868>
+- [Educational Attainment in ZIP Code 23872 (Mc Kenney, VA)](educational-attainment-23872.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23872>
+- [Educational Attainment in ZIP Code 23874 (Newsoms, VA)](educational-attainment-23874.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23874>
+- [Educational Attainment in ZIP Code 23878 (Sedley, VA): 27.7% Hold a Bachelor's](educational-attainment-23878.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23878>
+- [Educational Attainment in ZIP Code 23885 (Sutherland, VA)](educational-attainment-23885.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23885>
+- [Educational Attainment in ZIP Code 23890 (Waverly, VA)](educational-attainment-23890.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23890>
+- [Educational Attainment in ZIP Code 23898 (Zuni, VA): 18.4% Hold a Bachelor's](educational-attainment-23898.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23898>
+- [Educational Attainment in ZIP Code 23923 (Charlotte Court House, VA)](educational-attainment-23923.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23923>
+- [Educational Attainment in ZIP Code 23937 (Drakes Branch, VA)](educational-attainment-23937.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23937>
+- [Educational Attainment in ZIP Code 23942 (Green Bay, VA)](educational-attainment-23942.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23942>
+- [Educational Attainment in ZIP Code 23944 (Kenbridge, VA)](educational-attainment-23944.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23944>
+- [Educational Attainment in ZIP Code 23954 (Meherrin, VA)](educational-attainment-23954.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23954>
+- [Educational Attainment in ZIP Code 23958 (Pamplin, VA)](educational-attainment-23958.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23958>
+- [Educational Attainment in ZIP Code 23960 (Prospect, VA)](educational-attainment-23960.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23960>
+- [Educational Attainment in ZIP Code 23962 (Randolph, VA)](educational-attainment-23962.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23962>
+- [Educational Attainment in ZIP Code 23964 (Red Oak, VA)](educational-attainment-23964.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23964>
+- [Educational Attainment in ZIP Code 23966 (Rice, VA): 21.8% Hold a Bachelor's](educational-attainment-23966.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23966>
+- [Educational Attainment in ZIP Code 23967 (Saxe, VA): 16.1% Hold a Bachelor's](educational-attainment-23967.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23967>
+- [Educational Attainment in ZIP Code 23974 (Victoria, VA)](educational-attainment-23974.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23974>
+- [Educational Attainment in ZIP Code 24013 (Roanoke, VA)](educational-attainment-24013.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24013>
+- [Educational Attainment in ZIP Code 24014 (Roanoke, VA)](educational-attainment-24014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24014>
+- [Educational Attainment in ZIP Code 24015 (Roanoke, VA)](educational-attainment-24015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24015>
+- [Educational Attainment in ZIP Code 24072 (Check, VA): 36.4% Hold a Bachelor's](educational-attainment-24072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24072>
+- [Educational Attainment in ZIP Code 24073 (Christiansburg, VA)](educational-attainment-24073.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24073>
+- [Educational Attainment in ZIP Code 24078 (Collinsville, VA)](educational-attainment-24078.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24078>
+- [Educational Attainment in ZIP Code 24085 (Eagle Rock, VA)](educational-attainment-24085.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24085>
+- [Educational Attainment in ZIP Code 24087 (Elliston, VA)](educational-attainment-24087.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24087>
+- [Educational Attainment in ZIP Code 24088 (Ferrum, VA): 20.5% Hold a Bachelor's](educational-attainment-24088.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24088>
+- [Educational Attainment in ZIP Code 24091 (Floyd, VA): 26.7% Hold a Bachelor's](educational-attainment-24091.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24091>
+- [Educational Attainment in ZIP Code 24101 (Hardy, VA): 26.9% Hold a Bachelor's](educational-attainment-24101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24101>
+- [Educational Attainment in ZIP Code 24112 (Martinsville, VA)](educational-attainment-24112.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24112>
+- [Educational Attainment in ZIP Code 24120 (Meadows Of Dan, VA)](educational-attainment-24120.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24120>
+- [Educational Attainment in ZIP Code 24121 (Moneta, VA): 34.7% Hold a Bachelor's](educational-attainment-24121.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24121>
+- [Educational Attainment in ZIP Code 24127 (New Castle, VA)](educational-attainment-24127.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24127>
+- [Educational Attainment in ZIP Code 24128 (Newport, VA)](educational-attainment-24128.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24128>
+- [Educational Attainment in ZIP Code 24138 (Pilot, VA): 27.4% Hold a Bachelor's](educational-attainment-24138.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24138>
+- [Educational Attainment in ZIP Code 24149 (Riner, VA): 23.7% Hold a Bachelor's](educational-attainment-24149.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24149>
+- [Educational Attainment in ZIP Code 24151 (Rocky Mount, VA)](educational-attainment-24151.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24151>
+- [Educational Attainment in ZIP Code 24185 (Woolwine, VA)](educational-attainment-24185.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24185>
+- [Educational Attainment in ZIP Code 24211 (Abingdon, VA)](educational-attainment-24211.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24211>
+- [Educational Attainment in ZIP Code 24219 (Big Stone Gap, VA)](educational-attainment-24219.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24219>
+- [Educational Attainment in ZIP Code 24221 (Blackwater, VA)](educational-attainment-24221.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24221>
+- [Educational Attainment in ZIP Code 24224 (Castlewood, VA)](educational-attainment-24224.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24224>
+- [Educational Attainment in ZIP Code 24225 (Cleveland, VA)](educational-attainment-24225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24225>
+- [Educational Attainment in ZIP Code 24226 (Clinchco, VA)](educational-attainment-24226.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24226>
+- [Educational Attainment in ZIP Code 24237 (Dante, VA): 6.2% Hold a Bachelor's](educational-attainment-24237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24237>
+- [Educational Attainment in ZIP Code 24245 (Dungannon, VA)](educational-attainment-24245.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24245>
+- [Educational Attainment in ZIP Code 24250 (Fort Blackmore, VA)](educational-attainment-24250.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24250>
+- [Educational Attainment in ZIP Code 24256 (Haysi, VA): 7.3% Hold a Bachelor's](educational-attainment-24256.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24256>
+- [Educational Attainment in ZIP Code 24265 (Keokee, VA): 0.0% Hold a Bachelor's](educational-attainment-24265.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24265>
+- [Educational Attainment in ZIP Code 24273 (Norton, VA): 11.9% Hold a Bachelor's](educational-attainment-24273.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24273>
+- [Educational Attainment in ZIP Code 24279 (Pound, VA): 10.3% Hold a Bachelor's](educational-attainment-24279.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24279>
+- [Educational Attainment in ZIP Code 24282 (Saint Charles, VA)](educational-attainment-24282.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24282>
+- [Educational Attainment in ZIP Code 24293 (Wise, VA): 24.1% Hold a Bachelor's](educational-attainment-24293.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24293>
+- [Educational Attainment in ZIP Code 24301 (Pulaski, VA)](educational-attainment-24301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24301>
+- [Educational Attainment in ZIP Code 24311 (Atkins, VA): 14.5% Hold a Bachelor's](educational-attainment-24311.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24311>
+- [Educational Attainment in ZIP Code 24315 (Bland, VA): 19.8% Hold a Bachelor's](educational-attainment-24315.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24315>
+- [Educational Attainment in ZIP Code 24317 (Cana, VA): 16.5% Hold a Bachelor's](educational-attainment-24317.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24317>
+- [Educational Attainment in ZIP Code 24319 (Chilhowie, VA)](educational-attainment-24319.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24319>
+- [Educational Attainment in ZIP Code 24324 (Draper, VA): 15.8% Hold a Bachelor's](educational-attainment-24324.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24324>
+- [Educational Attainment in ZIP Code 24325 (Dugspur, VA)](educational-attainment-24325.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24325>
+- [Educational Attainment in ZIP Code 24340 (Glade Spring, VA)](educational-attainment-24340.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24340>
+- [Educational Attainment in ZIP Code 24348 (Independence, VA)](educational-attainment-24348.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24348>
+- [Educational Attainment in ZIP Code 24361 (Meadowview, VA)](educational-attainment-24361.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24361>
+- [Educational Attainment in ZIP Code 24375 (Sugar Grove, VA)](educational-attainment-24375.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24375>
+- [Educational Attainment in ZIP Code 24378 (Troutdale, VA)](educational-attainment-24378.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24378>
+- [Educational Attainment in ZIP Code 24382 (Wytheville, VA)](educational-attainment-24382.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24382>
+- [Educational Attainment in ZIP Code 24422 (Clifton Forge, VA)](educational-attainment-24422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24422>
+- [Educational Attainment in ZIP Code 24430 (Craigsville, VA)](educational-attainment-24430.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24430>
+- [Educational Attainment in ZIP Code 24431 (Crimora, VA): 8.3% Hold a Bachelor's](educational-attainment-24431.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24431>
+- [Educational Attainment in ZIP Code 24439 (Goshen, VA): 7.9% Hold a Bachelor's](educational-attainment-24439.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24439>
+- [Educational Attainment in ZIP Code 24441 (Grottoes, VA)](educational-attainment-24441.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24441>
+- [Educational Attainment in ZIP Code 24450 (Lexington, VA)](educational-attainment-24450.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24450>
+- [Educational Attainment in ZIP Code 24465 (Monterey, VA)](educational-attainment-24465.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24465>
+- [Educational Attainment in ZIP Code 24472 (Raphine, VA)](educational-attainment-24472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24472>
+- [Educational Attainment in ZIP Code 24504 (Lynchburg, VA)](educational-attainment-24504.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24504>
+- [Educational Attainment in ZIP Code 24521 (Amherst, VA)](educational-attainment-24521.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24521>
+- [Educational Attainment in ZIP Code 24523 (Bedford, VA)](educational-attainment-24523.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24523>
+- [Educational Attainment in ZIP Code 24549 (Dry Fork, VA)](educational-attainment-24549.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24549>
+- [Educational Attainment in ZIP Code 24558 (Halifax, VA)](educational-attainment-24558.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24558>
+- [Educational Attainment in ZIP Code 24562 (Howardsville, VA)](educational-attainment-24562.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24562>
+- [Educational Attainment in ZIP Code 24565 (Java, VA): 9.2% Hold a Bachelor's](educational-attainment-24565.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24565>
+- [Educational Attainment in ZIP Code 24566 (Keeling, VA): 7.5% Hold a Bachelor's](educational-attainment-24566.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24566>
+- [Educational Attainment in ZIP Code 24572 (Madison Heights, VA)](educational-attainment-24572.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24572>
+- [Educational Attainment in ZIP Code 24574 (Monroe, VA): 31.1% Hold a Bachelor's](educational-attainment-24574.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24574>
+- [Educational Attainment in ZIP Code 24597 (Vernon Hill, VA)](educational-attainment-24597.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24597>
+- [Educational Attainment in ZIP Code 24598 (Virgilina, VA)](educational-attainment-24598.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24598>
+- [Educational Attainment in ZIP Code 24637 (Pounding Mill, VA)](educational-attainment-24637.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24637>
+- [Educational Attainment in ZIP Code 24651 (Tazewell, VA)](educational-attainment-24651.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24651>
+- [Educational Attainment in ZIP Code 24712 (Athens, WV): 37.5% Hold a Bachelor's](educational-attainment-24712.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24712>
+- [Educational Attainment in ZIP Code 24737 (Montcalm, WV)](educational-attainment-24737.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24737>
+- [Educational Attainment in ZIP Code 24747 (Rock, WV): 10.1% Hold a Bachelor's](educational-attainment-24747.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24747>
+- [Educational Attainment in ZIP Code 24801 (Welch, WV): 5.3% Hold a Bachelor's](educational-attainment-24801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24801>
+- [Educational Attainment in ZIP Code 24818 (Brenton, WV): 0.0% Hold a Bachelor's](educational-attainment-24818.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24818>
+- [Educational Attainment in ZIP Code 24822 (Clear Fork, WV)](educational-attainment-24822.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24822>
+- [Educational Attainment in ZIP Code 24827 (Cyclone, WV): 7.3% Hold a Bachelor's](educational-attainment-24827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24827>
+- [Educational Attainment in ZIP Code 24892 (War, WV): 3.3% Hold a Bachelor's](educational-attainment-24892.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24892>
+- [Educational Attainment in ZIP Code 24910 (Alderson, WV)](educational-attainment-24910.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24910>
+- [Educational Attainment in ZIP Code 24918 (Ballard, WV)](educational-attainment-24918.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24918>
+- [Educational Attainment in ZIP Code 24938 (Frankford, WV)](educational-attainment-24938.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24938>
+- [Educational Attainment in ZIP Code 24954 (Marlinton, WV)](educational-attainment-24954.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/24954>
+- [Educational Attainment in ZIP Code 25015 (Belle, WV): 18.2% Hold a Bachelor's](educational-attainment-25015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25015>
+- [Educational Attainment in ZIP Code 25043 (Clay, WV): 17.3% Hold a Bachelor's](educational-attainment-25043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25043>
+- [Educational Attainment in ZIP Code 25045 (Clendenin, WV)](educational-attainment-25045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25045>
+- [Educational Attainment in ZIP Code 25053 (Danville, WV)](educational-attainment-25053.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25053>
+- [Educational Attainment in ZIP Code 25063 (Duck, WV): 11.9% Hold a Bachelor's](educational-attainment-25063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25063>
+- [Educational Attainment in ZIP Code 25070 (Eleanor, WV)](educational-attainment-25070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25070>
+- [Educational Attainment in ZIP Code 25075 (Eskdale, WV): 2.2% Hold a Bachelor's](educational-attainment-25075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25075>
+- [Educational Attainment in ZIP Code 25082 (Fraziers Bottom, WV)](educational-attainment-25082.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25082>
+- [Educational Attainment in ZIP Code 25168 (Red House, WV)](educational-attainment-25168.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25168>
+- [Educational Attainment in ZIP Code 25181 (Seth, WV): 14.3% Hold a Bachelor's](educational-attainment-25181.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25181>
+- [Educational Attainment in ZIP Code 25185 (Mount Olive, WV)](educational-attainment-25185.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25185>
+- [Educational Attainment in ZIP Code 25186 (Smithers, WV)](educational-attainment-25186.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25186>
+- [Educational Attainment in ZIP Code 25202 (Tornado, WV)](educational-attainment-25202.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25202>
+- [Educational Attainment in ZIP Code 25208 (Wharton, WV)](educational-attainment-25208.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25208>
+- [Educational Attainment in ZIP Code 25235 (Chloe, WV): 20.0% Hold a Bachelor's](educational-attainment-25235.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25235>
+- [Educational Attainment in ZIP Code 25243 (Gandeeville, WV)](educational-attainment-25243.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25243>
+- [Educational Attainment in ZIP Code 25244 (Gay, WV): 8.8% Hold a Bachelor's](educational-attainment-25244.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25244>
+- [Educational Attainment in ZIP Code 25252 (Le Roy, WV): 14.2% Hold a Bachelor's](educational-attainment-25252.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25252>
+- [Educational Attainment in ZIP Code 25259 (Looneyville, WV)](educational-attainment-25259.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25259>
+- [Educational Attainment in ZIP Code 25260 (Mason, WV): 13.4% Hold a Bachelor's](educational-attainment-25260.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25260>
+- [Educational Attainment in ZIP Code 25387 (Charleston, WV)](educational-attainment-25387.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25387>
+- [Educational Attainment in ZIP Code 25434 (Paw Paw, WV)](educational-attainment-25434.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25434>
+- [Educational Attainment in ZIP Code 25446 (Summit Point, WV)](educational-attainment-25446.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25446>
+- [Educational Attainment in ZIP Code 25511 (Dunlow, WV): 3.1% Hold a Bachelor's](educational-attainment-25511.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25511>
+- [Educational Attainment in ZIP Code 25512 (East Lynn, WV)](educational-attainment-25512.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25512>
+- [Educational Attainment in ZIP Code 25514 (Fort Gay, WV)](educational-attainment-25514.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25514>
+- [Educational Attainment in ZIP Code 25517 (Genoa, WV): 9.8% Hold a Bachelor's](educational-attainment-25517.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25517>
+- [Educational Attainment in ZIP Code 25537 (Lesage, WV): 15.7% Hold a Bachelor's](educational-attainment-25537.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25537>
+- [Educational Attainment in ZIP Code 25557 (Ranger, WV): 1.4% Hold a Bachelor's](educational-attainment-25557.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25557>
+- [Educational Attainment in ZIP Code 25606 (Accoville, WV)](educational-attainment-25606.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25606>
+- [Educational Attainment in ZIP Code 25621 (Gilbert, WV)](educational-attainment-25621.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25621>
+- [Educational Attainment in ZIP Code 25625 (Holden, WV): 11.1% Hold a Bachelor's](educational-attainment-25625.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25625>
+- [Educational Attainment in ZIP Code 25652 (Whitman, WV)](educational-attainment-25652.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25652>
+- [Educational Attainment in ZIP Code 25661 (Williamson, WV)](educational-attainment-25661.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25661>
+- [Educational Attainment in ZIP Code 25692 (Red Jacket, WV)](educational-attainment-25692.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25692>
+- [Educational Attainment in ZIP Code 25696 (Varney, WV): 4.6% Hold a Bachelor's](educational-attainment-25696.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25696>
+- [Educational Attainment in ZIP Code 25825 (Cool Ridge, WV)](educational-attainment-25825.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25825>
+- [Educational Attainment in ZIP Code 25827 (Crab Orchard, WV)](educational-attainment-25827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25827>
+- [Educational Attainment in ZIP Code 25832 (Daniels, WV)](educational-attainment-25832.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25832>
+- [Educational Attainment in ZIP Code 25909 (Prosperity, WV)](educational-attainment-25909.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25909>
+- [Educational Attainment in ZIP Code 25921 (Sophia, WV): 9.5% Hold a Bachelor's](educational-attainment-25921.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25921>
+- [Educational Attainment in ZIP Code 25928 (Stephenson, WV)](educational-attainment-25928.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25928>
+- [Educational Attainment in ZIP Code 25962 (Rainelle, WV)](educational-attainment-25962.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25962>
+- [Educational Attainment in ZIP Code 25976 (Meadow Bridge, WV)](educational-attainment-25976.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25976>
+- [Educational Attainment in ZIP Code 26055 (Proctor, WV): 5.0% Hold a Bachelor's](educational-attainment-26055.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26055>
+- [Educational Attainment in ZIP Code 26137 (Big Springs, WV)](educational-attainment-26137.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26137>
+- [Educational Attainment in ZIP Code 26146 (Friendly, WV)](educational-attainment-26146.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26146>
+- [Educational Attainment in ZIP Code 26147 (Grantsville, WV)](educational-attainment-26147.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26147>
+- [Educational Attainment in ZIP Code 26160 (Palestine, WV)](educational-attainment-26160.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26160>
+- [Educational Attainment in ZIP Code 26170 (Saint Marys, WV)](educational-attainment-26170.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26170>
+- [Educational Attainment in ZIP Code 26180 (Walker, WV): 10.3% Hold a Bachelor's](educational-attainment-26180.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26180>
+- [Educational Attainment in ZIP Code 26218 (French Creek, WV)](educational-attainment-26218.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26218>
+- [Educational Attainment in ZIP Code 26234 (Rock Cave, WV)](educational-attainment-26234.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26234>
+- [Educational Attainment in ZIP Code 26257 (Coalton, WV)](educational-attainment-26257.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26257>
+- [Educational Attainment in ZIP Code 26261 (Richwood, WV)](educational-attainment-26261.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26261>
+- [Educational Attainment in ZIP Code 26378 (Jane Lew, WV)](educational-attainment-26378.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26378>
+- [Educational Attainment in ZIP Code 26385 (Lost Creek, WV)](educational-attainment-26385.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26385>
+- [Educational Attainment in ZIP Code 26408 (Mount Clare, WV)](educational-attainment-26408.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26408>
+- [Educational Attainment in ZIP Code 26444 (Tunnelton, WV)](educational-attainment-26444.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26444>
+- [Educational Attainment in ZIP Code 26447 (Walkersville, WV)](educational-attainment-26447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26447>
+- [Educational Attainment in ZIP Code 26448 (Wallace, WV): 5.3% Hold a Bachelor's](educational-attainment-26448.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26448>
+- [Educational Attainment in ZIP Code 26508 (Morgantown, WV)](educational-attainment-26508.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26508>
+- [Educational Attainment in ZIP Code 26571 (Farmington, WV)](educational-attainment-26571.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26571>
+- [Educational Attainment in ZIP Code 26621 (Flatwoods, WV)](educational-attainment-26621.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26621>
+- [Educational Attainment in ZIP Code 26624 (Gassaway, WV)](educational-attainment-26624.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26624>
+- [Educational Attainment in ZIP Code 26678 (Mount Lookout, WV)](educational-attainment-26678.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26678>
+- [Educational Attainment in ZIP Code 26704 (Augusta, WV)](educational-attainment-26704.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26704>
+- [Educational Attainment in ZIP Code 26711 (Capon Bridge, WV)](educational-attainment-26711.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26711>
+- [Educational Attainment in ZIP Code 26717 (Elk Garden, WV)](educational-attainment-26717.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26717>
+- [Educational Attainment in ZIP Code 26719 (Fort Ashby, WV)](educational-attainment-26719.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26719>
+- [Educational Attainment in ZIP Code 26750 (Piedmont, WV)](educational-attainment-26750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26750>
+- [Educational Attainment in ZIP Code 26763 (Springfield, WV)](educational-attainment-26763.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26763>
+- [Educational Attainment in ZIP Code 26866 (Upper Tract, WV)](educational-attainment-26866.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26866>
+- [Educational Attainment in ZIP Code 27007 (Ararat, NC): 26.1% Hold a Bachelor's](educational-attainment-27007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27007>
+- [Educational Attainment in ZIP Code 27009 (Belews Creek, NC)](educational-attainment-27009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27009>
+- [Educational Attainment in ZIP Code 27013 (Cleveland, NC)](educational-attainment-27013.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27013>
+- [Educational Attainment in ZIP Code 27014 (Cooleemee, NC)](educational-attainment-27014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27014>
+- [Educational Attainment in ZIP Code 27017 (Dobson, NC): 15.3% Hold a Bachelor's](educational-attainment-27017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27017>
+- [Educational Attainment in ZIP Code 27018 (East Bend, NC)](educational-attainment-27018.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27018>
+- [Educational Attainment in ZIP Code 27022 (Lawsonville, NC)](educational-attainment-27022.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27022>
+- [Educational Attainment in ZIP Code 27023 (Lewisville, NC)](educational-attainment-27023.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27023>
+- [Educational Attainment in ZIP Code 27041 (Pilot Mountain, NC)](educational-attainment-27041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27041>
+- [Educational Attainment in ZIP Code 27047 (Siloam, NC): 25.9% Hold a Bachelor's](educational-attainment-27047.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27047>
+- [Educational Attainment in ZIP Code 27205 (Asheboro, NC)](educational-attainment-27205.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27205>
+- [Educational Attainment in ZIP Code 27242 (Eagle Springs, NC)](educational-attainment-27242.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27242>
+- [Educational Attainment in ZIP Code 27252 (Goldston, NC)](educational-attainment-27252.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27252>
+- [Educational Attainment in ZIP Code 27253 (Graham, NC): 26.7% Hold a Bachelor's](educational-attainment-27253.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27253>
+- [Educational Attainment in ZIP Code 27258 (Haw River, NC)](educational-attainment-27258.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27258>
+- [Educational Attainment in ZIP Code 27263 (High Point, NC)](educational-attainment-27263.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27263>
+- [Educational Attainment in ZIP Code 27281 (Jackson Springs, NC)](educational-attainment-27281.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27281>
+- [Educational Attainment in ZIP Code 27282 (Jamestown, NC)](educational-attainment-27282.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27282>
+- [Educational Attainment in ZIP Code 27283 (Julian, NC): 19.3% Hold a Bachelor's](educational-attainment-27283.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27283>
+- [Educational Attainment in ZIP Code 27288 (Eden, NC): 12.5% Hold a Bachelor's](educational-attainment-27288.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27288>
+- [Educational Attainment in ZIP Code 27306 (Mount Gilead, NC)](educational-attainment-27306.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27306>
+- [Educational Attainment in ZIP Code 27312 (Pittsboro, NC)](educational-attainment-27312.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27312>
+- [Educational Attainment in ZIP Code 27320 (Reidsville, NC)](educational-attainment-27320.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27320>
+- [Educational Attainment in ZIP Code 27332 (Sanford, NC)](educational-attainment-27332.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27332>
+- [Educational Attainment in ZIP Code 27341 (Seagrove, NC)](educational-attainment-27341.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27341>
+- [Educational Attainment in ZIP Code 27343 (Semora, NC): 33.9% Hold a Bachelor's](educational-attainment-27343.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27343>
+- [Educational Attainment in ZIP Code 27344 (Siler City, NC)](educational-attainment-27344.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27344>
+- [Educational Attainment in ZIP Code 27356 (Star, NC): 15.4% Hold a Bachelor's](educational-attainment-27356.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27356>
+- [Educational Attainment in ZIP Code 27371 (Troy, NC): 24.9% Hold a Bachelor's](educational-attainment-27371.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27371>
+- [Educational Attainment in ZIP Code 27376 (West End, NC)](educational-attainment-27376.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27376>
+- [Educational Attainment in ZIP Code 27501 (Angier, NC): 22.9% Hold a Bachelor's](educational-attainment-27501.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27501>
+- [Educational Attainment in ZIP Code 27508 (Bunn, NC): 20.4% Hold a Bachelor's](educational-attainment-27508.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27508>
+- [Educational Attainment in ZIP Code 27509 (Butner, NC): 13.1% Hold a Bachelor's](educational-attainment-27509.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27509>
+- [Educational Attainment in ZIP Code 27524 (Four Oaks, NC)](educational-attainment-27524.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27524>
+- [Educational Attainment in ZIP Code 27525 (Franklinton, NC)](educational-attainment-27525.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27525>
+- [Educational Attainment in ZIP Code 27539 (Apex, NC): 64.0% Hold a Bachelor's](educational-attainment-27539.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27539>
+- [Educational Attainment in ZIP Code 27551 (Macon, NC): 20.3% Hold a Bachelor's](educational-attainment-27551.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27551>
+- [Educational Attainment in ZIP Code 27557 (Middlesex, NC)](educational-attainment-27557.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27557>
+- [Educational Attainment in ZIP Code 27563 (Norlina, NC)](educational-attainment-27563.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27563>
+- [Educational Attainment in ZIP Code 27565 (Oxford, NC): 21.2% Hold a Bachelor's](educational-attainment-27565.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27565>
+- [Educational Attainment in ZIP Code 27568 (Pine Level, NC)](educational-attainment-27568.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27568>
+- [Educational Attainment in ZIP Code 27573 (Roxboro, NC)](educational-attainment-27573.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27573>
+- [Educational Attainment in ZIP Code 27574 (Roxboro, NC)](educational-attainment-27574.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27574>
+- [Educational Attainment in ZIP Code 27576 (Selma, NC): 17.8% Hold a Bachelor's](educational-attainment-27576.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27576>
+- [Educational Attainment in ZIP Code 27581 (Stem, NC): 22.2% Hold a Bachelor's](educational-attainment-27581.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27581>
+- [Educational Attainment in ZIP Code 27589 (Warrenton, NC)](educational-attainment-27589.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27589>
+- [Educational Attainment in ZIP Code 27592 (Willow Spring, NC)](educational-attainment-27592.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27592>
+- [Educational Attainment in ZIP Code 27601 (Raleigh, NC)](educational-attainment-27601.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27601>
+- [Educational Attainment in ZIP Code 27609 (Raleigh, NC)](educational-attainment-27609.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27609>
+- [Educational Attainment in ZIP Code 27612 (Raleigh, NC)](educational-attainment-27612.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27612>
+- [Educational Attainment in ZIP Code 27617 (Raleigh, NC)](educational-attainment-27617.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27617>
+- [Educational Attainment in ZIP Code 27803 (Rocky Mount, NC)](educational-attainment-27803.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27803>
+- [Educational Attainment in ZIP Code 27809 (Battleboro, NC)](educational-attainment-27809.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27809>
+- [Educational Attainment in ZIP Code 27812 (Bethel, NC): 15.9% Hold a Bachelor's](educational-attainment-27812.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27812>
+- [Educational Attainment in ZIP Code 27813 (Black Creek, NC)](educational-attainment-27813.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27813>
+- [Educational Attainment in ZIP Code 27818 (Como, NC): 21.2% Hold a Bachelor's](educational-attainment-27818.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27818>
+- [Educational Attainment in ZIP Code 27822 (Elm City, NC)](educational-attainment-27822.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27822>
+- [Educational Attainment in ZIP Code 27823 (Enfield, NC): 8.5% Hold a Bachelor's](educational-attainment-27823.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27823>
+- [Educational Attainment in ZIP Code 27830 (Fremont, NC)](educational-attainment-27830.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27830>
+- [Educational Attainment in ZIP Code 27843 (Hobgood, NC)](educational-attainment-27843.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27843>
+- [Educational Attainment in ZIP Code 27844 (Hollister, NC)](educational-attainment-27844.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27844>
+- [Educational Attainment in ZIP Code 27851 (Lucama, NC): 14.8% Hold a Bachelor's](educational-attainment-27851.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27851>
+- [Educational Attainment in ZIP Code 27863 (Pikeville, NC)](educational-attainment-27863.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27863>
+- [Educational Attainment in ZIP Code 27864 (Pinetops, NC)](educational-attainment-27864.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27864>
+- [Educational Attainment in ZIP Code 27865 (Pinetown, NC)](educational-attainment-27865.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27865>
+- [Educational Attainment in ZIP Code 27871 (Robersonville, NC)](educational-attainment-27871.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27871>
+- [Educational Attainment in ZIP Code 27874 (Scotland Neck, NC)](educational-attainment-27874.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27874>
+- [Educational Attainment in ZIP Code 27876 (Seaboard, NC)](educational-attainment-27876.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27876>
+- [Educational Attainment in ZIP Code 27883 (Stantonsburg, NC)](educational-attainment-27883.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27883>
+- [Educational Attainment in ZIP Code 27884 (Stokes, NC): 16.6% Hold a Bachelor's](educational-attainment-27884.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27884>
+- [Educational Attainment in ZIP Code 27885 (Swanquarter, NC)](educational-attainment-27885.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27885>
+- [Educational Attainment in ZIP Code 27888 (Walstonburg, NC)](educational-attainment-27888.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27888>
+- [Educational Attainment in ZIP Code 27891 (Whitakers, NC)](educational-attainment-27891.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27891>
+- [Educational Attainment in ZIP Code 27892 (Williamston, NC)](educational-attainment-27892.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27892>
+- [Educational Attainment in ZIP Code 27893 (Wilson, NC): 15.2% Hold a Bachelor's](educational-attainment-27893.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27893>
+- [Educational Attainment in ZIP Code 27916 (Aydlett, NC)](educational-attainment-27916.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27916>
+- [Educational Attainment in ZIP Code 27924 (Colerain, NC)](educational-attainment-27924.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27924>
+- [Educational Attainment in ZIP Code 27925 (Columbia, NC)](educational-attainment-27925.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27925>
+- [Educational Attainment in ZIP Code 27927 (Corolla, NC)](educational-attainment-27927.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27927>
+- [Educational Attainment in ZIP Code 27929 (Currituck, NC)](educational-attainment-27929.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27929>
+- [Educational Attainment in ZIP Code 27944 (Hertford, NC)](educational-attainment-27944.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27944>
+- [Educational Attainment in ZIP Code 27947 (Jarvisburg, NC)](educational-attainment-27947.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27947>
+- [Educational Attainment in ZIP Code 27948 (Kill Devil Hills, NC)](educational-attainment-27948.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27948>
+- [Educational Attainment in ZIP Code 27949 (Kitty Hawk, NC)](educational-attainment-27949.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27949>
+- [Educational Attainment in ZIP Code 27954 (Manteo, NC): 38.0% Hold a Bachelor's](educational-attainment-27954.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27954>
+- [Educational Attainment in ZIP Code 27957 (Merry Hill, NC)](educational-attainment-27957.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27957>
+- [Educational Attainment in ZIP Code 27958 (Moyock, NC): 29.2% Hold a Bachelor's](educational-attainment-27958.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27958>
+- [Educational Attainment in ZIP Code 27981 (Wanchese, NC)](educational-attainment-27981.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27981>
+- [Educational Attainment in ZIP Code 28009 (Badin, NC): 17.6% Hold a Bachelor's](educational-attainment-28009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28009>
+- [Educational Attainment in ZIP Code 28021 (Cherryville, NC)](educational-attainment-28021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28021>
+- [Educational Attainment in ZIP Code 28023 (China Grove, NC)](educational-attainment-28023.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28023>
+- [Educational Attainment in ZIP Code 28031 (Cornelius, NC)](educational-attainment-28031.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28031>
+- [Educational Attainment in ZIP Code 28036 (Davidson, NC)](educational-attainment-28036.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28036>
+- [Educational Attainment in ZIP Code 28040 (Ellenboro, NC)](educational-attainment-28040.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28040>
+- [Educational Attainment in ZIP Code 28086 (Kings Mountain, NC)](educational-attainment-28086.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28086>
+- [Educational Attainment in ZIP Code 28098 (Lowell, NC): 23.2% Hold a Bachelor's](educational-attainment-28098.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28098>
+- [Educational Attainment in ZIP Code 28101 (Mc Adenville, NC)](educational-attainment-28101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28101>
+- [Educational Attainment in ZIP Code 28107 (Midland, NC)](educational-attainment-28107.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28107>
+- [Educational Attainment in ZIP Code 28112 (Monroe, NC): 22.0% Hold a Bachelor's](educational-attainment-28112.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28112>
+- [Educational Attainment in ZIP Code 28119 (Morven, NC): 5.2% Hold a Bachelor's](educational-attainment-28119.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28119>
+- [Educational Attainment in ZIP Code 28124 (Mount Pleasant, NC)](educational-attainment-28124.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28124>
+- [Educational Attainment in ZIP Code 28125 (Mount Ulla, NC)](educational-attainment-28125.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28125>
+- [Educational Attainment in ZIP Code 28127 (New London, NC)](educational-attainment-28127.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28127>
+- [Educational Attainment in ZIP Code 28135 (Polkton, NC): 6.9% Hold a Bachelor's](educational-attainment-28135.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28135>
+- [Educational Attainment in ZIP Code 28137 (Richfield, NC)](educational-attainment-28137.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28137>
+- [Educational Attainment in ZIP Code 28139 (Rutherfordton, NC)](educational-attainment-28139.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28139>
+- [Educational Attainment in ZIP Code 28144 (Salisbury, NC)](educational-attainment-28144.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28144>
+- [Educational Attainment in ZIP Code 28146 (Salisbury, NC)](educational-attainment-28146.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28146>
+- [Educational Attainment in ZIP Code 28159 (Spencer, NC)](educational-attainment-28159.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28159>
+- [Educational Attainment in ZIP Code 28164 (Stanley, NC)](educational-attainment-28164.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28164>
+- [Educational Attainment in ZIP Code 28207 (Charlotte, NC)](educational-attainment-28207.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28207>
+- [Educational Attainment in ZIP Code 28211 (Charlotte, NC)](educational-attainment-28211.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28211>
+- [Educational Attainment in ZIP Code 28217 (Charlotte, NC)](educational-attainment-28217.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28217>
+- [Educational Attainment in ZIP Code 28303 (Fayetteville, NC)](educational-attainment-28303.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28303>
+- [Educational Attainment in ZIP Code 28304 (Fayetteville, NC)](educational-attainment-28304.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28304>
+- [Educational Attainment in ZIP Code 28307 (Fort Bragg, NC)](educational-attainment-28307.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28307>
+- [Educational Attainment in ZIP Code 28312 (Fayetteville, NC)](educational-attainment-28312.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28312>
+- [Educational Attainment in ZIP Code 28315 (Aberdeen, NC)](educational-attainment-28315.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28315>
+- [Educational Attainment in ZIP Code 28323 (Bunnlevel, NC)](educational-attainment-28323.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28323>
+- [Educational Attainment in ZIP Code 28327 (Carthage, NC)](educational-attainment-28327.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28327>
+- [Educational Attainment in ZIP Code 28344 (Godwin, NC): 17.4% Hold a Bachelor's](educational-attainment-28344.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28344>
+- [Educational Attainment in ZIP Code 28359 (Lumberton, NC)](educational-attainment-28359.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28359>
+- [Educational Attainment in ZIP Code 28363 (Marston, NC)](educational-attainment-28363.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28363>
+- [Educational Attainment in ZIP Code 28364 (Maxton, NC): 15.1% Hold a Bachelor's](educational-attainment-28364.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28364>
+- [Educational Attainment in ZIP Code 28366 (Newton Grove, NC)](educational-attainment-28366.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28366>
+- [Educational Attainment in ZIP Code 28374 (Pinehurst, NC)](educational-attainment-28374.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28374>
+- [Educational Attainment in ZIP Code 28379 (Rockingham, NC)](educational-attainment-28379.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28379>
+- [Educational Attainment in ZIP Code 28383 (Rowland, NC)](educational-attainment-28383.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28383>
+- [Educational Attainment in ZIP Code 28409 (Wilmington, NC)](educational-attainment-28409.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28409>
+- [Educational Attainment in ZIP Code 28411 (Wilmington, NC)](educational-attainment-28411.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28411>
+- [Educational Attainment in ZIP Code 28421 (Atkinson, NC)](educational-attainment-28421.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28421>
+- [Educational Attainment in ZIP Code 28422 (Bolivia, NC)](educational-attainment-28422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28422>
+- [Educational Attainment in ZIP Code 28425 (Burgaw, NC): 22.9% Hold a Bachelor's](educational-attainment-28425.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28425>
+- [Educational Attainment in ZIP Code 28431 (Chadbourn, NC)](educational-attainment-28431.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28431>
+- [Educational Attainment in ZIP Code 28433 (Clarkton, NC)](educational-attainment-28433.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28433>
+- [Educational Attainment in ZIP Code 28436 (Delco, NC): 9.4% Hold a Bachelor's](educational-attainment-28436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28436>
+- [Educational Attainment in ZIP Code 28445 (Holly Ridge, NC)](educational-attainment-28445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28445>
+- [Educational Attainment in ZIP Code 28447 (Ivanhoe, NC)](educational-attainment-28447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28447>
+- [Educational Attainment in ZIP Code 28454 (Maple Hill, NC)](educational-attainment-28454.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28454>
+- [Educational Attainment in ZIP Code 28456 (Riegelwood, NC)](educational-attainment-28456.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28456>
+- [Educational Attainment in ZIP Code 28462 (Supply, NC): 23.3% Hold a Bachelor's](educational-attainment-28462.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28462>
+- [Educational Attainment in ZIP Code 28463 (Tabor City, NC)](educational-attainment-28463.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28463>
+- [Educational Attainment in ZIP Code 28466 (Wallace, NC)](educational-attainment-28466.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28466>
+- [Educational Attainment in ZIP Code 28467 (Calabash, NC)](educational-attainment-28467.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28467>
+- [Educational Attainment in ZIP Code 28468 (Sunset Beach, NC)](educational-attainment-28468.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28468>
+- [Educational Attainment in ZIP Code 28478 (Willard, NC)](educational-attainment-28478.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28478>
+- [Educational Attainment in ZIP Code 28512 (Atlantic Beach, NC)](educational-attainment-28512.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28512>
+- [Educational Attainment in ZIP Code 28515 (Bayboro, NC)](educational-attainment-28515.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28515>
+- [Educational Attainment in ZIP Code 28518 (Beulaville, NC)](educational-attainment-28518.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28518>
+- [Educational Attainment in ZIP Code 28521 (Chinquapin, NC)](educational-attainment-28521.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28521>
+- [Educational Attainment in ZIP Code 28523 (Cove City, NC)](educational-attainment-28523.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28523>
+- [Educational Attainment in ZIP Code 28525 (Deep Run, NC)](educational-attainment-28525.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28525>
+- [Educational Attainment in ZIP Code 28531 (Harkers Island, NC)](educational-attainment-28531.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28531>
+- [Educational Attainment in ZIP Code 28538 (Hookerton, NC)](educational-attainment-28538.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28538>
+- [Educational Attainment in ZIP Code 28539 (Hubert, NC): 22.2% Hold a Bachelor's](educational-attainment-28539.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28539>
+- [Educational Attainment in ZIP Code 28555 (Maysville, NC)](educational-attainment-28555.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28555>
+- [Educational Attainment in ZIP Code 28557 (Morehead City, NC)](educational-attainment-28557.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28557>
+- [Educational Attainment in ZIP Code 28571 (Oriental, NC)](educational-attainment-28571.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28571>
+- [Educational Attainment in ZIP Code 28572 (Pink Hill, NC)](educational-attainment-28572.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28572>
+- [Educational Attainment in ZIP Code 28573 (Pollocksville, NC)](educational-attainment-28573.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28573>
+- [Educational Attainment in ZIP Code 28582 (Stella, NC): 35.7% Hold a Bachelor's](educational-attainment-28582.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28582>
+- [Educational Attainment in ZIP Code 28594 (Emerald Isle, NC)](educational-attainment-28594.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28594>
+- [Educational Attainment in ZIP Code 28602 (Hickory, NC)](educational-attainment-28602.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28602>
+- [Educational Attainment in ZIP Code 28605 (Blowing Rock, NC)](educational-attainment-28605.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28605>
+- [Educational Attainment in ZIP Code 28609 (Catawba, NC)](educational-attainment-28609.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28609>
+- [Educational Attainment in ZIP Code 28612 (Connelly Springs, NC)](educational-attainment-28612.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28612>
+- [Educational Attainment in ZIP Code 28622 (Elk Park, NC)](educational-attainment-28622.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28622>
