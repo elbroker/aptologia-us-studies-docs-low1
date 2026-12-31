@@ -1,0 +1,118 @@
+---
+title: "Educational Attainment in Broadlands, VA: 77.6% Hold a Bachelor's"
+description: "In Broadlands, VA, 77.6% of adults hold a bachelor's degree or higher. That is 2.2 times the U.S. share (35.7%). It also stands out on “Master's”: 29."
+---
+
+# Educational Attainment in Broadlands, VA: 77.6% Hold a Bachelor's
+
+In Broadlands, VA, 77.6% of adults hold a bachelor's degree or higher. That is 2.2 times the U.S. share (35.7%). It also stands out on “Master's”: 29.0%…
+
+## Educational Attainment in Broadlands, VA
+
+In Broadlands, VA, 77.6% of adults hold a bachelor's degree or higher. That is 2.2 times the U.S. share (35.7%).
+
+It also stands out on “Master's”: 29.0%, against 10.1% nationwide.
+
+It is higher than in about 99% of U.S. cities and towns.
+
+Broadlands has the 23rd highest share of 427 Virginia cities and towns.
+
+## How it compares
+
+Broadlands 77.6% Loudoun County 64.6% Virginia 42.2% United States 35.7%
+
+## The full picture in Broadlands
+
+The dark line marks the U.S. share.
+
+No high school diploma 1.0% High school or GED 8.9% Some college, no degree 8.9% Associate's 3.7% Bachelor's 43.1% Master's 29.0% Professional or doctorate 5.5% Group Adults Share Virginia U.S.
+
+No high school diploma 85 1.0% 8.4% 10.4%
+
+High school or GED 784 8.9% 23.9% 26.0%
+
+Some college, no degree 782 8.9% 17.7% 19.1%
+
+Associate's 325 3.7% 7.8% 8.8%
+
+Bachelor's 3,806 43.1% 23.7% 21.6%
+
+Master's 2,555 29.0% 13.7% 10.1%
+
+Professional or doctorate 484 5.5% 4.8% 4.0%
+
+## Where Broadlands falls among Virginia cities and towns
+
+Each bar counts Virginia cities and towns. The purple bar is where Broadlands falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 379 Virginia cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.91). Broadlands's share of workers in management, science and arts is 73.2%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 72.7%. It is 77.6%.
+
+↑ Share of adults with a bachelor's degree (6.2% to 85.3%) Share of workers in management, science and arts (16.2% to 81.1%) → Each dot is one of the Virginia cities and towns; 190 of 379 are drawn. The purple dot is Broadlands. Two things moving together does not mean one causes the other.
+
+## Broadlands's statistical twins
+
+We compared Broadlands with 378 other Virginia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Belmont.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Broadlands 14,353 77.6%
+
+Belmont 9,729 76.6%
+
+Lowes Island 11,018 76.1%
+
+Vienna 16,412 74.7%
+
+Floris 7,589 76.5%
+
+Mantua 8,298 78.9%
+
+## What else is unusual about Broadlands
+
+Measure Broadlands Against U.S. cities and towns
+
+Share of homeowners with no mortgage 11.9% lower than about 99%
+
+Share of households earning $200,000 or more 59.7% higher than about 99%
+
+Share of homes with nine or more rooms 47.9% higher than about 99%
+
+Share of workers who work from home 39.5% higher than about 99%
+
+Share of workers in management, science and arts 73.2% higher than about 99%
+
+Share of renters paying $2,000 or more 87.8% higher than about 99%
+
+## Highest and lowest in Loudoun County
+
+City or town Share of adults with a bachelor's degree
+
+Goose Creek Village 80.7%
+
+Brambleton 79.8%
+
+Loudoun Valley Estates 79.4%
+
+Kincora 77.7%
+
+Broadlands 77.6%
+
+Leesburg 56.7%
+
+University Center 54.4%
+
+Lovettsville 49.7%
+
+Sugarland Run 47.8%
+
+Sterling 35.4%
+
+25 cities and towns in Loudoun County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/broadlands-va](https://www.aptologia.com/us/studies/educational-attainment/broadlands-va)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
