@@ -1,0 +1,96 @@
+---
+title: "Educational Attainment in Monticello, WI: 20.3% Hold a Bachelor's"
+description: "In Monticello, WI, 20.3% of adults hold a bachelor's degree or higher. That is 15.4 percentage points below the U.S. share (35.7%). It also stands out"
+---
+
+# Educational Attainment in Monticello, WI: 20.3% Hold a Bachelor's
+
+In Monticello, WI, 20.3% of adults hold a bachelor's degree or higher. That is 15.4 percentage points below the U.S. share (35.7%). It also stands out on…
+
+## Educational Attainment in Monticello, WI
+
+In Monticello, WI, 20.3% of adults hold a bachelor's degree or higher. That is 15.4 percentage points below the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 39.2%, against 26.0% nationwide.
+
+Monticello has the 134th lowest share of 460 Wisconsin cities and towns.
+
+## How it compares
+
+Monticello 20.3% Green County 27.7% Wisconsin 33.4% United States 35.7%
+
+## The full picture in Monticello
+
+The dark line marks the U.S. share.
+
+No high school diploma 3.5% High school or GED 39.2% Some college, no degree 23.5% Associate's 13.4% Bachelor's 16.4% Master's 3.4% Professional or doctorate 0.5% Group Adults Share Wisconsin U.S.
+
+No high school diploma 30 3.5% 6.4% 10.4%
+
+High school or GED 332 39.2% 29.4% 26.0%
+
+Some college, no degree 199 23.5% 19.5% 19.1%
+
+Associate's 113 13.4% 11.3% 8.8%
+
+Bachelor's 139 16.4% 22.0% 21.6%
+
+Master's 29 3.4% 8.3% 10.1%
+
+Professional or doctorate 4 0.5% 3.1% 4.0%
+
+## Where Monticello falls among Wisconsin cities and towns
+
+Each bar counts Wisconsin cities and towns. The purple bar is where Monticello falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 396 Wisconsin cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.89). Monticello's share of workers in management, science and arts is 25.0%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 16.5%. It is 20.3%.
+
+↑ Share of adults with a bachelor's degree (8.2% to 78.9%) Share of workers in management, science and arts (15.5% to 70.9%) → Each dot is one of the Wisconsin cities and towns; 198 of 396 are drawn. The purple dot is Monticello. Two things moving together does not mean one causes the other.
+
+## Monticello's statistical twins
+
+We compared Monticello with 395 other Wisconsin cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Pardeeville.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Monticello 1,189 20.3%
+
+Pardeeville 1,672 14.4%
+
+Chetek 2,177 19.4%
+
+Random Lake 1,575 25.8%
+
+Fort Atkinson 12,463 26.2%
+
+Kewaskum 4,461 20.7%
+
+## What else is unusual about Monticello
+
+Measure Monticello Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 30.3% lower than about 97%
+
+## Highest and lowest in Green County
+
+City or town Share of adults with a bachelor's degree
+
+New Glarus 38.6%
+
+Monroe 27.3%
+
+Monticello 20.3%
+
+Albany 16.0%
+
+Brodhead 12.1%
+
+5 cities and towns in Green County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/monticello-wi](https://www.aptologia.com/us/studies/educational-attainment/monticello-wi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,94 @@
+---
+title: "Educational Attainment in Hutchinson, MN: 26.1% Hold a Bachelor's"
+description: "In Hutchinson, MN, 26.1% of adults hold a bachelor's degree or higher. That is 9.6 percentage points below the U.S. share (35.7%). It is the highest o"
+---
+
+# Educational Attainment in Hutchinson, MN: 26.1% Hold a Bachelor's
+
+In Hutchinson, MN, 26.1% of adults hold a bachelor's degree or higher. That is 9.6 percentage points below the U.S. share (35.7%). It is the highest of the
+
+In Hutchinson, MN, 26.1% of adults hold a bachelor's degree or higher. That is 9.6 percentage points below the U.S. share (35.7%). It is the highest of the 5…
+
+## Educational Attainment in Hutchinson, MN
+
+In Hutchinson, MN, 26.1% of adults hold a bachelor's degree or higher. That is 9.6 percentage points below the U.S. share (35.7%).
+
+It is the highest of the 5 cities and towns measured in McLeod County.
+
+It also stands out on “Associate's”: 17.3%, against 8.8% nationwide.
+
+Hutchinson has the 198th lowest share of 416 Minnesota cities and towns.
+
+## How it compares
+
+Hutchinson 26.1% McLeod County 20.2% Minnesota 39.4% United States 35.7%
+
+## The full picture in Hutchinson
+
+The dark line marks the U.S. share.
+
+No high school diploma 4.0% High school or GED 30.8% Some college, no degree 21.8% Associate's 17.3% Bachelor's 16.9% Master's 6.2% Professional or doctorate 3.0% Group Adults Share Minnesota U.S.
+
+No high school diploma 412 4.0% 6.1% 10.4%
+
+High school or GED 3,193 30.8% 23.3% 26.0%
+
+Some college, no degree 2,262 21.8% 19.5% 19.1%
+
+Associate's 1,794 17.3% 11.8% 8.8%
+
+Bachelor's 1,746 16.9% 25.6% 21.6%
+
+Master's 642 6.2% 9.7% 10.1%
+
+Professional or doctorate 312 3.0% 4.0% 4.0%
+
+## Where Hutchinson falls among Minnesota cities and towns
+
+Each bar counts Minnesota cities and towns. The purple bar is where Hutchinson falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 364 Minnesota cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.89). Hutchinson's share of workers in management, science and arts is 33.7%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 25.3%. It is 26.1%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (9.2% to 72.9%) Share of workers in management, science and arts (17.8% to 68.6%) → Each dot is one of the Minnesota cities and towns; 182 of 364 are drawn. The purple dot is Hutchinson. Two things moving together does not mean one causes the other.
+
+## Hutchinson's statistical twins
+
+We compared Hutchinson with 363 other Minnesota cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Mounds View.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Hutchinson 14,680 26.1%
+
+Mounds View 12,926 36.6%
+
+New London 1,187 39.3%
+
+Maplewood 40,695 35.3%
+
+Austin 26,358 23.6%
+
+Waseca 9,164 17.2%
+
+## Highest and lowest in McLeod County
+
+City or town Share of adults with a bachelor's degree
+
+Hutchinson 26.1%
+
+Winsted 16.9%
+
+Lester Prairie 13.0%
+
+Silver Lake 10.8%
+
+Glencoe 10.4%
+
+5 cities and towns in McLeod County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/hutchinson-mn](https://www.aptologia.com/us/studies/educational-attainment/hutchinson-mn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

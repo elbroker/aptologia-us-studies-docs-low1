@@ -1,0 +1,80 @@
+---
+title: "Educational Attainment in Lowville, NY: 28.6% Hold a Bachelor's"
+description: "In Lowville, NY, 28.6% of adults hold a bachelor's degree or higher. That is 7.1 percentage points below the U.S. share (35.7%). It also stands out on"
+---
+
+# Educational Attainment in Lowville, NY: 28.6% Hold a Bachelor's
+
+In Lowville, NY, 28.6% of adults hold a bachelor's degree or higher. That is 7.1 percentage points below the U.S. share (35.7%). It also stands out on…
+
+## Educational Attainment in Lowville, NY
+
+In Lowville, NY, 28.6% of adults hold a bachelor's degree or higher. That is 7.1 percentage points below the U.S. share (35.7%).
+
+It also stands out on “Associate's”: 15.0%, against 8.8% nationwide.
+
+Lowville has the 311th lowest share of 946 New York cities and towns.
+
+## How it compares
+
+Lowville 28.6% Lewis County 18.6% New York 40.2% United States 35.7%
+
+## The full picture in Lowville
+
+The dark line marks the U.S. share.
+
+No high school diploma 9.3% High school or GED 35.9% Some college, no degree 11.2% Associate's 15.0% Bachelor's 16.3% Master's 10.7% Professional or doctorate 1.6% Group Adults Share New York U.S.
+
+No high school diploma 201 9.3% 12.0% 10.4%
+
+High school or GED 772 35.9% 24.3% 26.0%
+
+Some college, no degree 241 11.2% 14.6% 19.1%
+
+Associate's 322 15.0% 8.8% 8.8%
+
+Bachelor's 350 16.3% 22.4% 21.6%
+
+Master's 230 10.7% 12.9% 10.1%
+
+Professional or doctorate 34 1.6% 5.0% 4.0%
+
+## Where Lowville falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Lowville falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 848 New York cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.83). Lowville's share of workers in management, science and arts is 43.0%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 37.4%. It is 28.6%.
+
+↑ Share of adults with a bachelor's degree (10.8% to 86.1%) Share of workers in management, science and arts (20.4% to 77.5%) → Each dot is one of the New York cities and towns; 212 of 848 are drawn. The purple dot is Lowville. Two things moving together does not mean one causes the other.
+
+## Lowville's statistical twins
+
+We compared Lowville with 856 other New York cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Glens Falls.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Lowville 3,404 28.6%
+
+Glens Falls 14,609 33.7%
+
+Oakfield 1,659 21.5%
+
+Nassau 1,058 33.5%
+
+Lockport 20,610 24.6%
+
+Oswego 17,033 26.1%
+
+## What else is unusual about Lowville
+
+Measure Lowville Against U.S. cities and towns
+
+Share of commuters traveling an hour or more 0.5% lower than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/lowville-ny](https://www.aptologia.com/us/studies/educational-attainment/lowville-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
