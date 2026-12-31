@@ -1,0 +1,98 @@
+---
+title: "Educational Attainment in Elgin, MN: 25.2% Hold a Bachelor's"
+description: "In Elgin, MN, 25.2% of adults hold a bachelor's degree or higher. That is 10.5 percentage points below the U.S. share (35.7%). It also stands out on “"
+---
+
+# Educational Attainment in Elgin, MN: 25.2% Hold a Bachelor's
+
+In Elgin, MN, 25.2% of adults hold a bachelor's degree or higher. That is 10.5 percentage points below the U.S. share (35.7%). It also stands out on “High…
+
+## Educational Attainment in Elgin, MN
+
+In Elgin, MN, 25.2% of adults hold a bachelor's degree or higher. That is 10.5 percentage points below the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 37.1%, against 26.0% nationwide.
+
+Elgin has the 185th lowest share of 416 Minnesota cities and towns.
+
+## How it compares
+
+Elgin 25.2% Wabasha County 26.5% Minnesota 39.4% United States 35.7%
+
+## The full picture in Elgin
+
+The dark line marks the U.S. share.
+
+No high school diploma 4.5% High school or GED 37.1% Some college, no degree 20.8% Associate's 12.4% Bachelor's 19.9% Master's 4.4% Professional or doctorate 0.9% Group Adults Share Minnesota U.S.
+
+No high school diploma 31 4.5% 6.1% 10.4%
+
+High school or GED 255 37.1% 23.3% 26.0%
+
+Some college, no degree 143 20.8% 19.5% 19.1%
+
+Associate's 85 12.4% 11.8% 8.8%
+
+Bachelor's 137 19.9% 25.6% 21.6%
+
+Master's 30 4.4% 9.7% 10.1%
+
+Professional or doctorate 6 0.9% 4.0% 4.0%
+
+## Where Elgin falls among Minnesota cities and towns
+
+Each bar counts Minnesota cities and towns. The purple bar is where Elgin falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 364 Minnesota cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.89). Elgin's share of workers in management, science and arts is 35.2%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 27.1%. It is 25.2%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (9.2% to 72.9%) Share of workers in management, science and arts (17.8% to 68.6%) → Each dot is one of the Minnesota cities and towns; 182 of 364 are drawn. The purple dot is Elgin. Two things moving together does not mean one causes the other.
+
+## Elgin's statistical twins
+
+We compared Elgin with 363 other Minnesota cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Rice.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Elgin 1,116 25.2%
+
+Rice 2,085 28.8%
+
+Stewartville 6,807 34.5%
+
+Dodge Center 2,880 16.7%
+
+Mapleton 1,728 26.4%
+
+Jordan 6,771 23.9%
+
+## What else is unusual about Elgin
+
+Measure Elgin Against U.S. cities and towns
+
+Share of workers in education and health care 38.7% higher than about 97%
+
+Share of homeowners spending 30% or more on housing 10.6% lower than about 95%
+
+## Highest and lowest in Wabasha County
+
+City or town Share of adults with a bachelor's degree
+
+Plainview 31.0%
+
+Lake City 28.4%
+
+Elgin 25.2%
+
+Wabasha 22.4%
+
+Mazeppa 21.3%
+
+5 cities and towns in Wabasha County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/elgin-mn](https://www.aptologia.com/us/studies/educational-attainment/elgin-mn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
