@@ -1,0 +1,106 @@
+---
+title: "Commute Time in Pine Crest, TN: 14.5% Travel an Hour or More"
+description: "In Pine Crest, TN, 14.5% of commuters travel an hour or more each way. That is 6.0 percentage points above the U.S. share (8.6%). It is the highest of"
+---
+
+# Commute Time in Pine Crest, TN: 14.5% Travel an Hour or More
+
+In Pine Crest, TN, 14.5% of commuters travel an hour or more each way. That is 6.0 percentage points above the U.S. share (8.6%). It is the highest of the
+
+In Pine Crest, TN, 14.5% of commuters travel an hour or more each way. That is 6.0 percentage points above the U.S. share (8.6%). It is the highest of the 7…
+
+## Commute Time in Pine Crest, TN
+
+In Pine Crest, TN, 14.5% of commuters travel an hour or more each way. That is 6.0 percentage points above the U.S. share (8.6%).
+
+It is the highest of the 7 cities and towns measured in Carter County.
+
+It also stands out on “60–89”: 12.1%, against 5.8% nationwide.
+
+Pine Crest has the 31st highest share of 270 Tennessee cities and towns.
+
+## How it compares
+
+Pine Crest 14.5% Carter County 5.2% Tennessee 7.1% United States 8.6%
+
+## The full picture in Pine Crest
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 12.8% 10–19 40.7% 20–29 20.5% 30–44 9.4% 45–59 2.0% 60–89 12.1% 90 or more 2.4% Group Workers Share Tennessee U.S.
+
+Under 10 minutes 90 12.8% 12.0% 12.7%
+
+10–19 286 40.7% 28.9% 28.7%
+
+20–29 144 20.5% 22.6% 21.3%
+
+30–44 66 9.4% 21.3% 20.8%
+
+45–59 14 2.0% 8.1% 8.0%
+
+60–89 85 12.1% 5.1% 5.8%
+
+90 or more 17 2.4% 2.0% 2.7%
+
+## Where Pine Crest falls among Tennessee cities and towns
+
+Each bar counts Tennessee cities and towns. The purple bar is where Pine Crest falls. The ends group the lowest and highest 1%.
+
+## Pine Crest's statistical twins
+
+We compared Pine Crest with 304 other Tennessee cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Dandridge.
+
+City or town Residents Share of commuters traveling an hour or more
+
+Pine Crest 2,029 14.5%
+
+Dandridge 3,538 7.4%
+
+Caryville 2,073 7.3%
+
+Ardmore 1,073 23.7%
+
+Altamont 1,322 9.7%
+
+Erin 1,058 13.6%
+
+## What else is unusual about Pine Crest
+
+Measure Pine Crest Against U.S. cities and towns
+
+Share of homeowners spending 30% or more on housing 2.3% lower than about 99%
+
+Share of homeowners with no mortgage 75.8% higher than about 99%
+
+Unemployment rate 14.6% higher than about 97%
+
+Median rent $700 lower than about 96%
+
+Share of residents 65 or older 33.2% higher than about 94%
+
+## Highest and lowest in Carter County
+
+City or town Share of commuters traveling an hour or more
+
+Pine Crest 14.5%
+
+Elizabethton 5.3%
+
+Biltmore 5.0%
+
+Central 3.3%
+
+Valley Forge 2.1%
+
+Hampton 1.6%
+
+Hunter 0.0%
+
+7 cities and towns in Carter County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/pine-crest-tn](https://www.aptologia.com/us/studies/commute-time/pine-crest-tn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

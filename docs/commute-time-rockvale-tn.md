@@ -1,0 +1,106 @@
+---
+title: "Commute Time in Rockvale, TN: 31.0% Travel an Hour or More"
+description: "In Rockvale, TN, 31.0% of commuters travel an hour or more each way. That is 3.6 times the U.S. share (8.6%). Rockvale has the highest share of 270 Te"
+---
+
+# Commute Time in Rockvale, TN: 31.0% Travel an Hour or More
+
+In Rockvale, TN, 31.0% of commuters travel an hour or more each way. That is 3.6 times the U.S. share (8.6%). Rockvale has the highest share of 270 Tenness
+
+In Rockvale, TN, 31.0% of commuters travel an hour or more each way. That is 3.6 times the U.S. share (8.6%). Rockvale has the highest share of 270 Tennessee…
+
+## Commute Time in Rockvale, TN
+
+In Rockvale, TN, 31.0% of commuters travel an hour or more each way. That is 3.6 times the U.S. share (8.6%).
+
+Rockvale has the highest share of 270 Tennessee cities and towns.
+
+It also stands out on “60–89”: 29.1%, against 5.8% nationwide.
+
+It is higher than in about 99% of U.S. cities and towns.
+
+It is the highest of the 5 cities and towns measured in Rutherford County.
+
+## How it compares
+
+Rockvale 31.0% Rutherford County 9.9% Tennessee 7.1% United States 8.6%
+
+## The full picture in Rockvale
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 8.7% 10–19 5.0% 20–29 12.1% 30–44 24.9% 45–59 18.3% 60–89 29.1% 90 or more 1.9% Group Workers Share Tennessee U.S.
+
+Under 10 minutes 54 8.7% 12.0% 12.7%
+
+10–19 31 5.0% 28.9% 28.7%
+
+20–29 75 12.1% 22.6% 21.3%
+
+30–44 155 24.9% 21.3% 20.8%
+
+45–59 114 18.3% 8.1% 8.0%
+
+60–89 181 29.1% 5.1% 5.8%
+
+90 or more 12 1.9% 2.0% 2.7%
+
+## Where Rockvale falls among Tennessee cities and towns
+
+Each bar counts Tennessee cities and towns. The purple bar is where Rockvale falls. The ends group the lowest and highest 1%.
+
+## Rockvale's statistical twins
+
+We compared Rockvale with 304 other Tennessee cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Sullivan Gardens.
+
+City or town Residents Share of commuters traveling an hour or more
+
+Rockvale 1,611 31.0%
+
+Sullivan Gardens 1,267 22.3%
+
+Lynchburg 6,674 5.7%
+
+Cross Plains 1,922 17.0%
+
+Jasper 3,612 11.0%
+
+Bean Station 3,016 12.3%
+
+## What else is unusual about Rockvale
+
+Measure Rockvale Against U.S. cities and towns
+
+Share of households that rent 1.1% lower than about 99%
+
+Share of households without internet 27.7% higher than about 99%
+
+Share of workers in management, science and arts 74.0% higher than about 99%
+
+Share of one-person households 7.5% lower than about 99%
+
+Share of homes built since 2010 26.5% higher than about 94%
+
+Share of homeowners spending 30% or more on housing 36.0% higher than about 94%
+
+## Highest and lowest in Rutherford County
+
+City or town Share of commuters traveling an hour or more
+
+Rockvale 31.0%
+
+La Vergne 12.7%
+
+Murfreesboro 9.0%
+
+Smyrna 7.7%
+
+Christiana 6.2%
+
+5 cities and towns in Rutherford County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/rockvale-tn](https://www.aptologia.com/us/studies/commute-time/rockvale-tn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

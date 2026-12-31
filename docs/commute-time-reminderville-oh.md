@@ -1,0 +1,110 @@
+---
+title: "Commute Time in Reminderville, OH: 9.3% Travel an Hour or More"
+description: "In Reminderville, OH, 9.3% of commuters travel an hour or more each way. That is 0.8 percentage points above the U.S. share (8.6%). It also stands out"
+---
+
+# Commute Time in Reminderville, OH: 9.3% Travel an Hour or More
+
+In Reminderville, OH, 9.3% of commuters travel an hour or more each way. That is 0.8 percentage points above the U.S. share (8.6%). It also stands out on “
+
+In Reminderville, OH, 9.3% of commuters travel an hour or more each way. That is 0.8 percentage points above the U.S. share (8.6%). It also stands out on “90…
+
+## Commute Time in Reminderville, OH
+
+In Reminderville, OH, 9.3% of commuters travel an hour or more each way. That is 0.8 percentage points above the U.S. share (8.6%).
+
+It also stands out on “90 or more”: 7.3%, against 2.7% nationwide.
+
+Reminderville has the 71st highest share of 626 Ohio cities and towns.
+
+## How it compares
+
+Reminderville 9.3% Summit County 3.9% Ohio 5.1% United States 8.6%
+
+## The full picture in Reminderville
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 13.0% 10–19 31.4% 20–29 15.6% 30–44 25.1% 45–59 5.5% 60–89 2.0% 90 or more 7.3% Group Workers Share Ohio U.S.
+
+Under 10 minutes 282 13.0% 14.7% 12.7%
+
+10–19 679 31.4% 31.0% 28.7%
+
+20–29 338 15.6% 24.4% 21.3%
+
+30–44 542 25.1% 19.1% 20.8%
+
+45–59 119 5.5% 5.7% 8.0%
+
+60–89 44 2.0% 3.2% 5.8%
+
+90 or more 158 7.3% 1.8% 2.7%
+
+## Where Reminderville falls among Ohio cities and towns
+
+Each bar counts Ohio cities and towns. The purple bar is where Reminderville falls. The ends group the lowest and highest 1%.
+
+## Reminderville's statistical twins
+
+We compared Reminderville with 683 other Ohio cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Minerva Park.
+
+City or town Residents Share of commuters traveling an hour or more
+
+Reminderville 5,387 9.3%
+
+Minerva Park 2,446 3.5%
+
+Waterville 6,017 5.1%
+
+Delaware 44,589 5.2%
+
+Pickerington 24,477 4.6%
+
+Avon Lake 25,752 7.4%
+
+## What else is unusual about Reminderville
+
+Measure Reminderville Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 23.8% lower than about 99%
+
+Share of households with only a smartphone 0.6% lower than about 98%
+
+Share of remote workers aged 25 to 44 69.5% higher than about 98%
+
+Share of homes built since 2010 35.6% higher than about 97%
+
+Share of households without a car 0.6% lower than about 94%
+
+## Highest and lowest in Summit County
+
+City or town Share of commuters traveling an hour or more
+
+Montrose-Ghent 13.7%
+
+Northfield 11.3%
+
+Reminderville 9.3%
+
+Silver Lake 7.8%
+
+Tallmadge 6.9%
+
+Munroe Falls 1.9%
+
+Cuyahoga Falls 1.6%
+
+Boston Heights 1.4%
+
+Fairlawn 1.3%
+
+Richfield 0.0%
+
+23 cities and towns in Summit County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/reminderville-oh](https://www.aptologia.com/us/studies/commute-time/reminderville-oh)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
