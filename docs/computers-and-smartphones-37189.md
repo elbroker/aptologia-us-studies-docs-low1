@@ -1,0 +1,102 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 37189 (Whites Creek, TN)"
+description: "In ZIP Code 37189 (Whites Creek, TN), 11.6% of households have a smartphone as their only computer. That is 2.1 percentage points above the U.S. share"
+---
+
+# Computers and Smartphones at Home in ZIP Code 37189 (Whites Creek, TN)
+
+In ZIP Code 37189 (Whites Creek, TN), 11.6% of households have a smartphone as their only computer. That is 2.1 percentage points above the U.S. share…
+
+ZIP 37189 has the 180th lowest share of 503 Tennessee ZIP codes.
+
+## How it compares
+
+ZIP 37189 11.6% Davidson County 8.9% Tennessee 12.1% United States 9.5%
+
+## The full picture in ZIP 37189
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 78.3% Smartphone 93.8% Tablet 67.0% Other computer 3.5% No computer at all 5.0% Group Households Share Tennessee U.S.
+
+Desktop or laptop 1,178 78.3% 75.6% 80.3%
+
+Smartphone 1,412 93.8% 90.3% 91.0%
+
+Tablet 1,009 67.0% 61.7% 64.2%
+
+Other computer 52 3.5% 2.8% 2.6%
+
+No computer at all 76 5.0% 5.5% 4.5%
+
+## Where ZIP 37189 falls among Tennessee ZIP codes
+
+Each bar counts Tennessee ZIP codes. The purple bar is where ZIP 37189 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 462 Tennessee ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a lower share of households with only a smartphone (correlation -0.62). ZIP 37189's median rent is $1,367. Going by that alone, you would expect its share of households with only a smartphone to be about 10.6%. It is 11.6%, close to what you would expect.
+
+↑ Share of households with only a smartphone (1.2% to 31.9%) Median rent ($510 to $2,208) → Each dot is one of the Tennessee ZIP codes; 231 of 462 are drawn. The purple dot is ZIP 37189. Two things moving together does not mean one causes the other.
+
+## ZIP 37189's statistical twins
+
+We compared ZIP 37189 with 536 other Tennessee ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 37062.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 37189 3,442 11.6%
+
+ZIP 37062 13,851 8.8%
+
+ZIP 37341 15,591 3.9%
+
+ZIP 38482 2,017 8.9%
+
+ZIP 37803 33,822 9.4%
+
+ZIP 38567 1,065 11.6%
+
+## What else is unusual about ZIP 37189
+
+Measure ZIP 37189 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 18.9% lower than about 99%
+
+Share of homeowners with no mortgage 23.3% lower than about 97%
+
+Share of workers in education and health care 33.5% higher than about 94%
+
+Share of workers who work from home 27.0% higher than about 94%
+
+## Highest and lowest in Davidson County
+
+ZIP code Share of households with only a smartphone
+
+ZIP 37218 17.6%
+
+ZIP 37228 17.1%
+
+ZIP 37115 16.2%
+
+ZIP 37208 15.1%
+
+ZIP 37217 14.6%
+
+ZIP 37219 3.0%
+
+ZIP 37205 2.8%
+
+ZIP 37220 1.4%
+
+ZIP 37215 1.2%
+
+ZIP 37201 0.0%
+
+27 ZIP codes in Davidson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/37189](https://www.aptologia.com/us/studies/computers-and-smartphones/37189)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
