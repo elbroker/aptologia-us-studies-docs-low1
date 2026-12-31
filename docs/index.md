@@ -29001,3 +29001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Computers and Smartphones at Home in Penngrove, CA](computers-and-smartphones-penngrove-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/penngrove-ca>
 - [Computers and Smartphones at Home in Pennington, NJ](computers-and-smartphones-pennington-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pennington-nj>
 - [Computers and Smartphones at Home in Pennside, PA: 8.9% Only Have a Smartphone](computers-and-smartphones-pennside-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pennside-pa>
+- [Computers and Smartphones at Home in Perkasie, PA: 8.9% Only Have a Smartphone](computers-and-smartphones-perkasie-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/perkasie-pa>
+- [Computers and Smartphones at Home in Perris, CA: 8.1% Only Have a Smartphone](computers-and-smartphones-perris-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/perris-ca>
+- [Computers and Smartphones at Home in Perry Heights, OH](computers-and-smartphones-perry-heights-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/perry-heights-oh>
+- [Computers and Smartphones at Home in Petersburg, IL](computers-and-smartphones-petersburg-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/petersburg-il>
+- [Computers and Smartphones at Home in Petoskey, MI](computers-and-smartphones-petoskey-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/petoskey-mi>
+- [Computers and Smartphones at Home in Pflugerville, TX](computers-and-smartphones-pflugerville-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pflugerville-tx>
+- [Computers and Smartphones at Home in Philipsburg, PA](computers-and-smartphones-philipsburg-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/philipsburg-pa>
+- [Computers and Smartphones at Home in Phillipsburg, NJ](computers-and-smartphones-phillipsburg-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/phillipsburg-nj>
+- [Computers and Smartphones at Home in Philomath, OR](computers-and-smartphones-philomath-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/philomath-or>
+- [Computers and Smartphones at Home in Phoenix, IL: 18.9% Only Have a Smartphone](computers-and-smartphones-phoenix-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/phoenix-il>
+- [Computers and Smartphones at Home in Phoenix, OR: 5.6% Only Have a Smartphone](computers-and-smartphones-phoenix-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/phoenix-or>
+- [Computers and Smartphones at Home in Piedmont, AL](computers-and-smartphones-piedmont-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/piedmont-al>
+- [Computers and Smartphones at Home in Piedmont, SC](computers-and-smartphones-piedmont-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/piedmont-sc>
+- [Computers and Smartphones at Home in Pierce, NE: 15.9% Only Have a Smartphone](computers-and-smartphones-pierce-ne.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pierce-ne>
+- [Computers and Smartphones at Home in Piermont, NY: 6.0% Only Have a Smartphone](computers-and-smartphones-piermont-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/piermont-ny>
+- [Computers and Smartphones at Home in Pierre Part, LA](computers-and-smartphones-pierre-part-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pierre-part-la>
+- [Computers and Smartphones at Home in Piggott, AR: 17.0% Only Have a Smartphone](computers-and-smartphones-piggott-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/piggott-ar>
+- [Computers and Smartphones at Home in Pilot Point, TX](computers-and-smartphones-pilot-point-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pilot-point-tx>
+- [Computers and Smartphones at Home in Pimmit Hills, VA](computers-and-smartphones-pimmit-hills-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pimmit-hills-va>
+- [Computers and Smartphones at Home in Pinckney, MI: 5.2% Only Have a Smartphone](computers-and-smartphones-pinckney-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pinckney-mi>
+- [Computers and Smartphones at Home in Pine Beach, NJ](computers-and-smartphones-pine-beach-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-beach-nj>
+- [Computers and Smartphones at Home in Pine Grove Mills, PA](computers-and-smartphones-pine-grove-mills-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-grove-mills-pa>
+- [Computers and Smartphones at Home in Pine Grove, PA](computers-and-smartphones-pine-grove-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-grove-pa>
+- [Computers and Smartphones at Home in Pine Hill, NJ](computers-and-smartphones-pine-hill-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-hill-nj>
+- [Computers and Smartphones at Home in Pine Knoll Shores, NC](computers-and-smartphones-pine-knoll-shores-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-knoll-shores-nc>
+- [Computers and Smartphones at Home in Pine Knot, KY](computers-and-smartphones-pine-knot-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-knot-ky>
+- [Computers and Smartphones at Home in Pine Level, AL](computers-and-smartphones-pine-level-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-level-al>
+- [Computers and Smartphones at Home in Pine Level, NC](computers-and-smartphones-pine-level-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-level-nc>
+- [Computers and Smartphones at Home in Pine Mountain, GA](computers-and-smartphones-pine-mountain-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-mountain-ga>
+- [Computers and Smartphones at Home in Pine Ridge at Crestwood, NJ](computers-and-smartphones-pine-ridge-at-crestwood-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-ridge-at-crestwood-nj>
+- [Computers and Smartphones at Home in Pine Ridge, PA](computers-and-smartphones-pine-ridge-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-ridge-pa>
+- [Computers and Smartphones at Home in Pine Ridge, SD](computers-and-smartphones-pine-ridge-sd.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pine-ridge-sd>
+- [Computers and Smartphones at Home in Pinehurst, TX](computers-and-smartphones-pinehurst-tx-4857608.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pinehurst-tx-4857608>
+- [Computers and Smartphones at Home in Pinetops, NC](computers-and-smartphones-pinetops-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pinetops-nc>
+- [Computers and Smartphones at Home in Piney Mountain, VA](computers-and-smartphones-piney-mountain-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/piney-mountain-va>
+- [Computers and Smartphones at Home in Piney Point, MD](computers-and-smartphones-piney-point-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/piney-point-md>
+- [Computers and Smartphones at Home in Piñon Hills, CA](computers-and-smartphones-pinon-hills-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pinon-hills-ca>
+- [Computers and Smartphones at Home in Pipestone, MN](computers-and-smartphones-pipestone-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pipestone-mn>
+- [Computers and Smartphones at Home in Piru, CA: 15.1% Only Have a Smartphone](computers-and-smartphones-piru-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/piru-ca>
+- [Computers and Smartphones at Home in Pittsboro, NC](computers-and-smartphones-pittsboro-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pittsboro-nc>
+- [Computers and Smartphones at Home in Pittsburg, CA](computers-and-smartphones-pittsburg-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pittsburg-ca>
+- [Computers and Smartphones at Home in Pittsburg, TX](computers-and-smartphones-pittsburg-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pittsburg-tx>
+- [Computers and Smartphones at Home in Pittston, PA](computers-and-smartphones-pittston-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pittston-pa>
+- [Computers and Smartphones at Home in Plainedge, NY](computers-and-smartphones-plainedge-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plainedge-ny>
+- [Computers and Smartphones at Home in Plainview, NE](computers-and-smartphones-plainview-ne.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plainview-ne>
+- [Computers and Smartphones at Home in Plainview, TX](computers-and-smartphones-plainview-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plainview-tx>
+- [Computers and Smartphones at Home in Plainwell, MI](computers-and-smartphones-plainwell-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plainwell-mi>
+- [Computers and Smartphones at Home in Plano, IL: 10.1% Only Have a Smartphone](computers-and-smartphones-plano-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plano-il>
+- [Computers and Smartphones at Home in Plantation, FL](computers-and-smartphones-plantation-fl-1257450.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plantation-fl-1257450>
+- [Computers and Smartphones at Home in Platte City, MO](computers-and-smartphones-platte-city-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/platte-city-mo>
+- [Computers and Smartphones at Home in Pleasant Garden, NC](computers-and-smartphones-pleasant-garden-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasant-garden-nc>
+- [Computers and Smartphones at Home in Pleasant Grove, OH](computers-and-smartphones-pleasant-grove-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasant-grove-oh>
+- [Computers and Smartphones at Home in Pleasant Hill, CA](computers-and-smartphones-pleasant-hill-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasant-hill-ca>
+- [Computers and Smartphones at Home in Pleasant Hill, PA](computers-and-smartphones-pleasant-hill-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasant-hill-pa>
+- [Computers and Smartphones at Home in Pleasant Hills, PA](computers-and-smartphones-pleasant-hills-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasant-hills-pa>
+- [Computers and Smartphones at Home in Pleasant Valley, MO](computers-and-smartphones-pleasant-valley-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasant-valley-mo>
+- [Computers and Smartphones at Home in Pleasant View, TN](computers-and-smartphones-pleasant-view-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasant-view-tn>
+- [Computers and Smartphones at Home in Pleasant View, UT](computers-and-smartphones-pleasant-view-ut.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasant-view-ut>
+- [Computers and Smartphones at Home in Pleasantdale, NJ](computers-and-smartphones-pleasantdale-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasantdale-nj>
+- [Computers and Smartphones at Home in Pleasanton, CA](computers-and-smartphones-pleasanton-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasanton-ca>
+- [Computers and Smartphones at Home in Pleasureville, PA](computers-and-smartphones-pleasureville-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pleasureville-pa>
+- [Computers and Smartphones at Home in Plover, WI: 8.3% Only Have a Smartphone](computers-and-smartphones-plover-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plover-wi>
+- [Computers and Smartphones at Home in Plymouth, IN](computers-and-smartphones-plymouth-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plymouth-in>
+- [Computers and Smartphones at Home in Plymouth, MA: 5.5% Only Have a Smartphone](computers-and-smartphones-plymouth-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plymouth-ma>
+- [Computers and Smartphones at Home in Plymouth, NC](computers-and-smartphones-plymouth-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plymouth-nc>
+- [Computers and Smartphones at Home in Plymouth, OH](computers-and-smartphones-plymouth-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/plymouth-oh>
+- [Computers and Smartphones at Home in Pocasset, MA: 6.3% Only Have a Smartphone](computers-and-smartphones-pocasset-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pocasset-ma>
+- [Computers and Smartphones at Home in Poetry, TX: 12.2% Only Have a Smartphone](computers-and-smartphones-poetry-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/poetry-tx>
+- [Computers and Smartphones at Home in Point of Rocks, MD](computers-and-smartphones-point-of-rocks-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/point-of-rocks-md>
+- [Computers and Smartphones at Home in Point Pleasant Beach, NJ](computers-and-smartphones-point-pleasant-beach-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/point-pleasant-beach-nj>
+- [Computers and Smartphones at Home in Point Pleasant, NJ](computers-and-smartphones-point-pleasant-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/point-pleasant-nj>
+- [Computers and Smartphones at Home in Polk City, IA](computers-and-smartphones-polk-city-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/polk-city-ia>
+- [Computers and Smartphones at Home in Pomona, NJ: 7.0% Only Have a Smartphone](computers-and-smartphones-pomona-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pomona-nj>
+- [Computers and Smartphones at Home in Pompton Plains, NJ](computers-and-smartphones-pompton-plains-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pompton-plains-nj>
+- [Computers and Smartphones at Home in Ponder, TX: 4.6% Only Have a Smartphone](computers-and-smartphones-ponder-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ponder-tx>
+- [Computers and Smartphones at Home in Pontiac, IL: 19.3% Only Have a Smartphone](computers-and-smartphones-pontiac-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pontiac-il>
+- [Computers and Smartphones at Home in Pontoon Beach, IL](computers-and-smartphones-pontoon-beach-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pontoon-beach-il>
+- [Computers and Smartphones at Home in Poolesville, MD](computers-and-smartphones-poolesville-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/poolesville-md>
+- [Computers and Smartphones at Home in Poplar-Cotton Center, CA](computers-and-smartphones-poplar-cotton-center-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/poplar-cotton-center-ca>
+- [Computers and Smartphones at Home in Poquoson, VA: 4.0% Only Have a Smartphone](computers-and-smartphones-poquoson-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/poquoson-va>
+- [Computers and Smartphones at Home in Port Aransas, TX](computers-and-smartphones-port-aransas-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-aransas-tx>
+- [Computers and Smartphones at Home in Port Arthur, TX](computers-and-smartphones-port-arthur-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-arthur-tx>
+- [Computers and Smartphones at Home in Port Barre, LA](computers-and-smartphones-port-barre-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-barre-la>
+- [Computers and Smartphones at Home in Port Byron, IL](computers-and-smartphones-port-byron-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-byron-il>
+- [Computers and Smartphones at Home in Port Ewen, NY](computers-and-smartphones-port-ewen-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-ewen-ny>
+- [Computers and Smartphones at Home in Port Isabel, TX](computers-and-smartphones-port-isabel-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-isabel-tx>
+- [Computers and Smartphones at Home in Port Norris, NJ](computers-and-smartphones-port-norris-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-norris-nj>
+- [Computers and Smartphones at Home in Port Orford, OR](computers-and-smartphones-port-orford-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-orford-or>
+- [Computers and Smartphones at Home in Port Reading, NJ](computers-and-smartphones-port-reading-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-reading-nj>
+- [Computers and Smartphones at Home in Port Richey, FL](computers-and-smartphones-port-richey-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-richey-fl>
+- [Computers and Smartphones at Home in Port Salerno, FL](computers-and-smartphones-port-salerno-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-salerno-fl>
+- [Computers and Smartphones at Home in Port St. John, FL](computers-and-smartphones-port-st-john-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-st-john-fl>
+- [Computers and Smartphones at Home in Port Washington North, NY](computers-and-smartphones-port-washington-north-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/port-washington-north-ny>
+- [Computers and Smartphones at Home in Portage, WI: 12.1% Only Have a Smartphone](computers-and-smartphones-portage-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/portage-wi>
+- [Computers and Smartphones at Home in Porter, IN: 8.0% Only Have a Smartphone](computers-and-smartphones-porter-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/porter-in>
+- [Computers and Smartphones at Home in Portland, TX: 9.4% Only Have a Smartphone](computers-and-smartphones-portland-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/portland-tx>
+- [Computers and Smartphones at Home in Portola, CA: 12.8% Only Have a Smartphone](computers-and-smartphones-portola-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/portola-ca>
+- [Computers and Smartphones at Home in Poseyville, IN](computers-and-smartphones-poseyville-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/poseyville-in>
+- [Computers and Smartphones at Home in Poteau, OK: 18.3% Only Have a Smartphone](computers-and-smartphones-poteau-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/poteau-ok>
+- [Computers and Smartphones at Home in Potosi, MO: 22.0% Only Have a Smartphone](computers-and-smartphones-potosi-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/potosi-mo>
+- [Computers and Smartphones at Home in Potterville, MI](computers-and-smartphones-potterville-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/potterville-mi>
+- [Computers and Smartphones at Home in Pottsgrove, PA](computers-and-smartphones-pottsgrove-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pottsgrove-pa>
+- [Computers and Smartphones at Home in Powers Lake, WI](computers-and-smartphones-powers-lake-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/powers-lake-wi>
+- [Computers and Smartphones at Home in Prairie Creek, AR](computers-and-smartphones-prairie-creek-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prairie-creek-ar>
+- [Computers and Smartphones at Home in Prairie du Chien, WI](computers-and-smartphones-prairie-du-chien-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prairie-du-chien-wi>
+- [Computers and Smartphones at Home in Prairie Heights, WA](computers-and-smartphones-prairie-heights-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prairie-heights-wa>
+- [Computers and Smartphones at Home in Prairie Ridge, WA](computers-and-smartphones-prairie-ridge-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prairie-ridge-wa>
+- [Computers and Smartphones at Home in Prairie View, TX](computers-and-smartphones-prairie-view-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prairie-view-tx>
+- [Computers and Smartphones at Home in Prescott, AR: 7.6% Only Have a Smartphone](computers-and-smartphones-prescott-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prescott-ar>
+- [Computers and Smartphones at Home in Presidential Lakes Estates, NJ](computers-and-smartphones-presidential-lakes-estates-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/presidential-lakes-estates-nj>
+- [Computers and Smartphones at Home in Presquille, LA](computers-and-smartphones-presquille-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/presquille-la>
+- [Computers and Smartphones at Home in Pretty Bayou, FL](computers-and-smartphones-pretty-bayou-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pretty-bayou-fl>
+- [Computers and Smartphones at Home in Priceville, AL](computers-and-smartphones-priceville-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/priceville-al>
+- [Computers and Smartphones at Home in Priest River, ID](computers-and-smartphones-priest-river-id.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/priest-river-id>
+- [Computers and Smartphones at Home in Princeton, IL](computers-and-smartphones-princeton-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/princeton-il>
+- [Computers and Smartphones at Home in Princeton Junction, NJ](computers-and-smartphones-princeton-junction-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/princeton-junction-nj>
+- [Computers and Smartphones at Home in Princeton, MO](computers-and-smartphones-princeton-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/princeton-mo>
+- [Computers and Smartphones at Home in Princeton, WI](computers-and-smartphones-princeton-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/princeton-wi>
+- [Computers and Smartphones at Home in Princeville, HI](computers-and-smartphones-princeville-hi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/princeville-hi>
+- [Computers and Smartphones at Home in Prineville Lake Acres, OR](computers-and-smartphones-prineville-lake-acres-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prineville-lake-acres-or>
+- [Computers and Smartphones at Home in Proctor, VT: 1.7% Only Have a Smartphone](computers-and-smartphones-proctor-vt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/proctor-vt>
+- [Computers and Smartphones at Home in Prospect Park, NJ](computers-and-smartphones-prospect-park-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prospect-park-nj>
+- [Computers and Smartphones at Home in Prospect Park, PA](computers-and-smartphones-prospect-park-pa-4262792.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prospect-park-pa-4262792>
+- [Computers and Smartphones at Home in Prosser, WA: 7.3% Only Have a Smartphone](computers-and-smartphones-prosser-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prosser-wa>
+- [Computers and Smartphones at Home in Providence Village, TX](computers-and-smartphones-providence-village-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/providence-village-tx>
+- [Computers and Smartphones at Home in Provincetown, MA](computers-and-smartphones-provincetown-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/provincetown-ma>
+- [Computers and Smartphones at Home in Prunedale, CA](computers-and-smartphones-prunedale-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/prunedale-ca>
+- [Computers and Smartphones at Home in Puhi, HI: 4.1% Only Have a Smartphone](computers-and-smartphones-puhi-hi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/puhi-hi>
+- [Computers and Smartphones at Home in Pulaski, VA: 13.9% Only Have a Smartphone](computers-and-smartphones-pulaski-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pulaski-va>
+- [Computers and Smartphones at Home in Pulaski, WI: 11.1% Only Have a Smartphone](computers-and-smartphones-pulaski-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pulaski-wi>
+- [Computers and Smartphones at Home in Pumpkin Center, NC](computers-and-smartphones-pumpkin-center-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/pumpkin-center-nc>
+- [Computers and Smartphones at Home in Punxsutawney, PA](computers-and-smartphones-punxsutawney-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/punxsutawney-pa>
+- [Computers and Smartphones at Home in Purcell, OK: 11.8% Only Have a Smartphone](computers-and-smartphones-purcell-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/purcell-ok>
+- [Computers and Smartphones at Home in Purdy, WA: 5.4% Only Have a Smartphone](computers-and-smartphones-purdy-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/purdy-wa>
+- [Computers and Smartphones at Home in Putney, GA: 8.9% Only Have a Smartphone](computers-and-smartphones-putney-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/putney-ga>
+- [Computers and Smartphones at Home in Quail Ridge, FL](computers-and-smartphones-quail-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/quail-ridge-fl>
+- [Computers and Smartphones at Home in Quarryville, PA](computers-and-smartphones-quarryville-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/quarryville-pa>
+- [Computers and Smartphones at Home in Quartz Hill, CA](computers-and-smartphones-quartz-hill-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/quartz-hill-ca>
+- [Computers and Smartphones at Home in Queen City, TX](computers-and-smartphones-queen-city-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/queen-city-tx>
+- [Computers and Smartphones at Home in Queens Gate, PA](computers-and-smartphones-queens-gate-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/queens-gate-pa>
+- [Computers and Smartphones at Home in Questa, NM: 21.6% Only Have a Smartphone](computers-and-smartphones-questa-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/questa-nm>
+- [Computers and Smartphones at Home in Quincy, FL: 14.3% Only Have a Smartphone](computers-and-smartphones-quincy-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/quincy-fl>
+- [Computers and Smartphones at Home in Quinebaug, CT](computers-and-smartphones-quinebaug-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/quinebaug-ct>
+- [Computers and Smartphones at Home in Quitman, MS: 31.6% Only Have a Smartphone](computers-and-smartphones-quitman-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/quitman-ms>
+- [Computers and Smartphones at Home in Radisson, NY: 5.1% Only Have a Smartphone](computers-and-smartphones-radisson-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/radisson-ny>
+- [Computers and Smartphones at Home in Rainbow Lakes, NJ](computers-and-smartphones-rainbow-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rainbow-lakes-nj>
+- [Computers and Smartphones at Home in Rainelle, WV](computers-and-smartphones-rainelle-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rainelle-wv>
+- [Computers and Smartphones at Home in Rainier, OR: 16.5% Only Have a Smartphone](computers-and-smartphones-rainier-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rainier-or>
+- [Computers and Smartphones at Home in Rainsville, AL](computers-and-smartphones-rainsville-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rainsville-al>
+- [Computers and Smartphones at Home in Ramblewood, NJ](computers-and-smartphones-ramblewood-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ramblewood-nj>
+- [Computers and Smartphones at Home in Ramseur, NC: 13.2% Only Have a Smartphone](computers-and-smartphones-ramseur-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ramseur-nc>
+- [Computers and Smartphones at Home in Rancho Mission Viejo, CA](computers-and-smartphones-rancho-mission-viejo-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rancho-mission-viejo-ca>
+- [Computers and Smartphones at Home in Rancho Palos Verdes, CA](computers-and-smartphones-rancho-palos-verdes-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rancho-palos-verdes-ca>
+- [Computers and Smartphones at Home in Rancho San Diego, CA](computers-and-smartphones-rancho-san-diego-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rancho-san-diego-ca>
+- [Computers and Smartphones at Home in Rancho Santa Fe, CA](computers-and-smartphones-rancho-santa-fe-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rancho-santa-fe-ca>
+- [Computers and Smartphones at Home in Rancho Viejo, TX](computers-and-smartphones-rancho-viejo-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rancho-viejo-tx>
+- [Computers and Smartphones at Home in Randleman, NC](computers-and-smartphones-randleman-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/randleman-nc>
+- [Computers and Smartphones at Home in Randolph, WI](computers-and-smartphones-randolph-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/randolph-wi>
+- [Computers and Smartphones at Home in Ransomville, NY](computers-and-smartphones-ransomville-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ransomville-ny>
+- [Computers and Smartphones at Home in Raritan, NJ: 2.5% Only Have a Smartphone](computers-and-smartphones-raritan-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/raritan-nj>
+- [Computers and Smartphones at Home in Raven, VA: 16.3% Only Have a Smartphone](computers-and-smartphones-raven-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/raven-va>
+- [Computers and Smartphones at Home in Ravena, NY: 8.5% Only Have a Smartphone](computers-and-smartphones-ravena-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ravena-ny>
+- [Computers and Smartphones at Home in Ravenel, SC: 8.0% Only Have a Smartphone](computers-and-smartphones-ravenel-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ravenel-sc>
+- [Computers and Smartphones at Home in Ravenna, MI: 13.0% Only Have a Smartphone](computers-and-smartphones-ravenna-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ravenna-mi>
+- [Computers and Smartphones at Home in Ravensworth, VA](computers-and-smartphones-ravensworth-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ravensworth-va>
+- [Computers and Smartphones at Home in Rawls Springs, MS](computers-and-smartphones-rawls-springs-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rawls-springs-ms>
+- [Computers and Smartphones at Home in Rayne, LA: 22.7% Only Have a Smartphone](computers-and-smartphones-rayne-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rayne-la>
+- [Computers and Smartphones at Home in Red Chute, LA](computers-and-smartphones-red-chute-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/red-chute-la>
+- [Computers and Smartphones at Home in Red Hook, NY: 1.8% Only Have a Smartphone](computers-and-smartphones-red-hook-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/red-hook-ny>
+- [Computers and Smartphones at Home in Red Lake, AZ](computers-and-smartphones-red-lake-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/red-lake-az>
+- [Computers and Smartphones at Home in Red Lake Falls, MN](computers-and-smartphones-red-lake-falls-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/red-lake-falls-mn>
+- [Computers and Smartphones at Home in Red Lake, MN](computers-and-smartphones-red-lake-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/red-lake-mn>
+- [Computers and Smartphones at Home in Red Lion, PA: 3.5% Only Have a Smartphone](computers-and-smartphones-red-lion-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/red-lion-pa>
+- [Computers and Smartphones at Home in Red Oak, IA: 16.4% Only Have a Smartphone](computers-and-smartphones-red-oak-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/red-oak-ia>
+- [Computers and Smartphones at Home in Red Oak, NC: 6.3% Only Have a Smartphone](computers-and-smartphones-red-oak-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/red-oak-nc>
+- [Computers and Smartphones at Home in Redding, CA: 8.9% Only Have a Smartphone](computers-and-smartphones-redding-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/redding-ca>
+- [Computers and Smartphones at Home in Redfield, AR](computers-and-smartphones-redfield-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/redfield-ar>
+- [Computers and Smartphones at Home in Redland, MD: 2.1% Only Have a Smartphone](computers-and-smartphones-redland-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/redland-md>
+- [Computers and Smartphones at Home in Redlands, CO: 2.9% Only Have a Smartphone](computers-and-smartphones-redlands-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/redlands-co>
+- [Computers and Smartphones at Home in Redwood, TX: 16.5% Only Have a Smartphone](computers-and-smartphones-redwood-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/redwood-tx>
+- [Computers and Smartphones at Home in Reed City, MI](computers-and-smartphones-reed-city-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/reed-city-mi>
+- [Computers and Smartphones at Home in Rehoboth Beach, DE](computers-and-smartphones-rehoboth-beach-de.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rehoboth-beach-de>
+- [Computers and Smartphones at Home in Reidland, KY](computers-and-smartphones-reidland-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/reidland-ky>
+- [Computers and Smartphones at Home in Reidsville, GA](computers-and-smartphones-reidsville-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/reidsville-ga>
+- [Computers and Smartphones at Home in Reidsville, NC](computers-and-smartphones-reidsville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/reidsville-nc>
+- [Computers and Smartphones at Home in Reinbeck, IA](computers-and-smartphones-reinbeck-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/reinbeck-ia>
+- [Computers and Smartphones at Home in Reinholds, PA](computers-and-smartphones-reinholds-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/reinholds-pa>
+- [Computers and Smartphones at Home in Remsenburg-Speonk, NY](computers-and-smartphones-remsenburg-speonk-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/remsenburg-speonk-ny>
+- [Computers and Smartphones at Home in Rendon, TX: 5.3% Only Have a Smartphone](computers-and-smartphones-rendon-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rendon-tx>
+- [Computers and Smartphones at Home in Rensselaer, IN](computers-and-smartphones-rensselaer-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rensselaer-in>
+- [Computers and Smartphones at Home in Renville, MN](computers-and-smartphones-renville-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/renville-mn>
+- [Computers and Smartphones at Home in Reynolds Heights, PA](computers-and-smartphones-reynolds-heights-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/reynolds-heights-pa>
+- [Computers and Smartphones at Home in Rhome, TX: 5.6% Only Have a Smartphone](computers-and-smartphones-rhome-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rhome-tx>
+- [Computers and Smartphones at Home in Rialto, CA: 11.5% Only Have a Smartphone](computers-and-smartphones-rialto-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rialto-ca>
+- [Computers and Smartphones at Home in Rib Mountain, WI](computers-and-smartphones-rib-mountain-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rib-mountain-wi>
+- [Computers and Smartphones at Home in Rice Lake, WI](computers-and-smartphones-rice-lake-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rice-lake-wi>
+- [Computers and Smartphones at Home in Richland, GA](computers-and-smartphones-richland-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/richland-ga>
+- [Computers and Smartphones at Home in Richmond Heights, OH](computers-and-smartphones-richmond-heights-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/richmond-heights-oh>
+- [Computers and Smartphones at Home in Richmond, MN](computers-and-smartphones-richmond-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/richmond-mn>
+- [Computers and Smartphones at Home in Richmond West, FL](computers-and-smartphones-richmond-west-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/richmond-west-fl>
+- [Computers and Smartphones at Home in Richwood, NJ: 0.0% Only Have a Smartphone](computers-and-smartphones-richwood-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/richwood-nj>
+- [Computers and Smartphones at Home in Richwood, TX](computers-and-smartphones-richwood-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/richwood-tx>
+- [Computers and Smartphones at Home in Ridge Manor, FL](computers-and-smartphones-ridge-manor-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ridge-manor-fl>
+- [Computers and Smartphones at Home in Ridgecrest, FL](computers-and-smartphones-ridgecrest-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ridgecrest-fl>
+- [Computers and Smartphones at Home in Ridgeland, SC](computers-and-smartphones-ridgeland-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ridgeland-sc>
+- [Computers and Smartphones at Home in Ridgely, MD: 9.7% Only Have a Smartphone](computers-and-smartphones-ridgely-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ridgely-md>
+- [Computers and Smartphones at Home in Ridgely, TN: 29.4% Only Have a Smartphone](computers-and-smartphones-ridgely-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ridgely-tn>
+- [Computers and Smartphones at Home in Ridgemark, CA](computers-and-smartphones-ridgemark-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ridgemark-ca>
+- [Computers and Smartphones at Home in Ridgway, PA: 16.1% Only Have a Smartphone](computers-and-smartphones-ridgway-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ridgway-pa>
+- [Computers and Smartphones at Home in Rincon Valley, AZ](computers-and-smartphones-rincon-valley-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rincon-valley-az>
+- [Computers and Smartphones at Home in Rineyville, KY](computers-and-smartphones-rineyville-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rineyville-ky>
+- [Computers and Smartphones at Home in Ringwood, NJ: 3.0% Only Have a Smartphone](computers-and-smartphones-ringwood-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ringwood-nj>
+- [Computers and Smartphones at Home in Rio Grande City, TX](computers-and-smartphones-rio-grande-city-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rio-grande-city-tx>
+- [Computers and Smartphones at Home in Rio Linda, CA](computers-and-smartphones-rio-linda-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rio-linda-ca>
+- [Computers and Smartphones at Home in Ripley, TN: 22.6% Only Have a Smartphone](computers-and-smartphones-ripley-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ripley-tn>
+- [Computers and Smartphones at Home in Ritzville, WA](computers-and-smartphones-ritzville-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ritzville-wa>
+- [Computers and Smartphones at Home in Riva, MD: 3.8% Only Have a Smartphone](computers-and-smartphones-riva-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/riva-md>
+- [Computers and Smartphones at Home in Rivanna, VA: 1.3% Only Have a Smartphone](computers-and-smartphones-rivanna-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rivanna-va>
+- [Computers and Smartphones at Home in River Bend, NC](computers-and-smartphones-river-bend-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/river-bend-nc>
+- [Computers and Smartphones at Home in River Hills, WI](computers-and-smartphones-river-hills-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/river-hills-wi>
+- [Computers and Smartphones at Home in River Oaks, TX](computers-and-smartphones-river-oaks-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/river-oaks-tx>
+- [Computers and Smartphones at Home in Riverdale, UT](computers-and-smartphones-riverdale-ut.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/riverdale-ut>
+- [Computers and Smartphones at Home in Riverside, AL](computers-and-smartphones-riverside-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/riverside-al>
+- [Computers and Smartphones at Home in Riverside, IL](computers-and-smartphones-riverside-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/riverside-il>
+- [Computers and Smartphones at Home in Riverside, NY](computers-and-smartphones-riverside-ny-3662066.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/riverside-ny-3662066>
+- [Computers and Smartphones at Home in Riverside, PA](computers-and-smartphones-riverside-pa-4265112.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/riverside-pa-4265112>
+- [Computers and Smartphones at Home in Riverview Park, PA](computers-and-smartphones-riverview-park-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/riverview-park-pa>
+- [Computers and Smartphones at Home in Riviera Beach, MD](computers-and-smartphones-riviera-beach-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/riviera-beach-md>
+- [Computers and Smartphones at Home in Roaming Shores, OH](computers-and-smartphones-roaming-shores-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roaming-shores-oh>
+- [Computers and Smartphones at Home in Roanoke, IN: 17.1% Only Have a Smartphone](computers-and-smartphones-roanoke-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roanoke-in>
+- [Computers and Smartphones at Home in Robbins, NC: 13.4% Only Have a Smartphone](computers-and-smartphones-robbins-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/robbins-nc>
+- [Computers and Smartphones at Home in Robbinsville Center, NJ](computers-and-smartphones-robbinsville-center-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/robbinsville-center-nj>
+- [Computers and Smartphones at Home in Robersonville, NC](computers-and-smartphones-robersonville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/robersonville-nc>
+- [Computers and Smartphones at Home in Roberts, WI: 4.2% Only Have a Smartphone](computers-and-smartphones-roberts-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roberts-wi>
+- [Computers and Smartphones at Home in Robesonia, PA](computers-and-smartphones-robesonia-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/robesonia-pa>
+- [Computers and Smartphones at Home in Robinson, IL: 8.5% Only Have a Smartphone](computers-and-smartphones-robinson-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/robinson-il>
+- [Computers and Smartphones at Home in Rochester, WA](computers-and-smartphones-rochester-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rochester-wa>
+- [Computers and Smartphones at Home in Rock Falls, IL](computers-and-smartphones-rock-falls-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rock-falls-il>
+- [Computers and Smartphones at Home in Rock Hall, MD](computers-and-smartphones-rock-hall-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rock-hall-md>
+- [Computers and Smartphones at Home in Rockfish, NC: 6.8% Only Have a Smartphone](computers-and-smartphones-rockfish-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rockfish-nc>
+- [Computers and Smartphones at Home in Rocklin, CA: 3.4% Only Have a Smartphone](computers-and-smartphones-rocklin-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rocklin-ca>
+- [Computers and Smartphones at Home in Rockmart, GA: 4.5% Only Have a Smartphone](computers-and-smartphones-rockmart-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rockmart-ga>
+- [Computers and Smartphones at Home in Rockport, IN](computers-and-smartphones-rockport-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rockport-in>
+- [Computers and Smartphones at Home in Rockwell City, IA](computers-and-smartphones-rockwell-city-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rockwell-city-ia>
+- [Computers and Smartphones at Home in Rockwell, NC: 7.6% Only Have a Smartphone](computers-and-smartphones-rockwell-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rockwell-nc>
+- [Computers and Smartphones at Home in Rockwell Place, TX](computers-and-smartphones-rockwell-place-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rockwell-place-tx>
+- [Computers and Smartphones at Home in Rockwood, MI: 7.8% Only Have a Smartphone](computers-and-smartphones-rockwood-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rockwood-mi>
+- [Computers and Smartphones at Home in Rockwood, VA: 6.4% Only Have a Smartphone](computers-and-smartphones-rockwood-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rockwood-va>
+- [Computers and Smartphones at Home in Rocky Ford, CO](computers-and-smartphones-rocky-ford-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rocky-ford-co>
+- [Computers and Smartphones at Home in Rocky Mount, VA](computers-and-smartphones-rocky-mount-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rocky-mount-va>
+- [Computers and Smartphones at Home in Rocky Point, NY](computers-and-smartphones-rocky-point-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rocky-point-ny>
+- [Computers and Smartphones at Home in Rocky Point, WA](computers-and-smartphones-rocky-point-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rocky-point-wa>
+- [Computers and Smartphones at Home in Rocky River, OH](computers-and-smartphones-rocky-river-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rocky-river-oh>
+- [Computers and Smartphones at Home in Roebuck, SC: 7.2% Only Have a Smartphone](computers-and-smartphones-roebuck-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roebuck-sc>
+- [Computers and Smartphones at Home in Rogersville, AL](computers-and-smartphones-rogersville-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rogersville-al>
+- [Computers and Smartphones at Home in Rogersville, MO](computers-and-smartphones-rogersville-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rogersville-mo>
+- [Computers and Smartphones at Home in Rohnert Park, CA](computers-and-smartphones-rohnert-park-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rohnert-park-ca>
+- [Computers and Smartphones at Home in Roland, IA: 5.8% Only Have a Smartphone](computers-and-smartphones-roland-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roland-ia>
+- [Computers and Smartphones at Home in Rolette County, ND](computers-and-smartphones-rolette-county-nd.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rolette-county-nd>
+- [Computers and Smartphones at Home in Rollingwood, CA](computers-and-smartphones-rollingwood-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rollingwood-ca>
+- [Computers and Smartphones at Home in Roma, TX: 19.6% Only Have a Smartphone](computers-and-smartphones-roma-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roma-tx>
+- [Computers and Smartphones at Home in Roman Forest, TX](computers-and-smartphones-roman-forest-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roman-forest-tx>
+- [Computers and Smartphones at Home in Rome City, IN](computers-and-smartphones-rome-city-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rome-city-in>
+- [Computers and Smartphones at Home in Romeo, MI: 8.4% Only Have a Smartphone](computers-and-smartphones-romeo-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/romeo-mi>
+- [Computers and Smartphones at Home in Romney, WV: 19.4% Only Have a Smartphone](computers-and-smartphones-romney-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/romney-wv>
+- [Computers and Smartphones at Home in Ronceverte, WV](computers-and-smartphones-ronceverte-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ronceverte-wv>
+- [Computers and Smartphones at Home in Ronkonkoma, NY](computers-and-smartphones-ronkonkoma-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ronkonkoma-ny>
+- [Computers and Smartphones at Home in Rosamond, CA: 9.6% Only Have a Smartphone](computers-and-smartphones-rosamond-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rosamond-ca>
+- [Computers and Smartphones at Home in Roscoe, TX: 24.9% Only Have a Smartphone](computers-and-smartphones-roscoe-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roscoe-tx>
+- [Computers and Smartphones at Home in Rose Hill CDP (Fairfax County), VA](computers-and-smartphones-rose-hill-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rose-hill-cdp-fairfax-county-va>
+- [Computers and Smartphones at Home in Roseland, NJ: 3.8% Only Have a Smartphone](computers-and-smartphones-roseland-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roseland-nj>
+- [Computers and Smartphones at Home in Roseland, OH](computers-and-smartphones-roseland-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roseland-oh>
+- [Computers and Smartphones at Home in Rosemont, PA: 3.2% Only Have a Smartphone](computers-and-smartphones-rosemont-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rosemont-pa>
+- [Computers and Smartphones at Home in Roseto, PA: 12.9% Only Have a Smartphone](computers-and-smartphones-roseto-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/roseto-pa>
+- [Computers and Smartphones at Home in Rossville, IN](computers-and-smartphones-rossville-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rossville-in>
+- [Computers and Smartphones at Home in Rotan, TX: 24.4% Only Have a Smartphone](computers-and-smartphones-rotan-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rotan-tx>
+- [Computers and Smartphones at Home in Rothschild, WI](computers-and-smartphones-rothschild-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rothschild-wi>
+- [Computers and Smartphones at Home in Rotterdam, NY](computers-and-smartphones-rotterdam-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rotterdam-ny>
+- [Computers and Smartphones at Home in Round Lake Beach, IL](computers-and-smartphones-round-lake-beach-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/round-lake-beach-il>
+- [Computers and Smartphones at Home in Round Lake, IL](computers-and-smartphones-round-lake-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/round-lake-il>
+- [Computers and Smartphones at Home in Round Lake Park, IL](computers-and-smartphones-round-lake-park-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/round-lake-park-il>
+- [Computers and Smartphones at Home in Rouses Point, NY](computers-and-smartphones-rouses-point-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rouses-point-ny>
+- [Computers and Smartphones at Home in Rowley, MA: 0.0% Only Have a Smartphone](computers-and-smartphones-rowley-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rowley-ma>
+- [Computers and Smartphones at Home in Royse City, TX](computers-and-smartphones-royse-city-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/royse-city-tx>
+- [Computers and Smartphones at Home in Ruhenstroth, NV](computers-and-smartphones-ruhenstroth-nv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ruhenstroth-nv>
+- [Computers and Smartphones at Home in Rumson, NJ: 1.3% Only Have a Smartphone](computers-and-smartphones-rumson-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rumson-nj>
+- [Computers and Smartphones at Home in Runaway Bay, TX](computers-and-smartphones-runaway-bay-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/runaway-bay-tx>
+- [Computers and Smartphones at Home in Rural Hill, TN](computers-and-smartphones-rural-hill-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rural-hill-tn>
+- [Computers and Smartphones at Home in Rural Retreat, VA](computers-and-smartphones-rural-retreat-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rural-retreat-va>
+- [Computers and Smartphones at Home in Rush City, MN](computers-and-smartphones-rush-city-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rush-city-mn>
+- [Computers and Smartphones at Home in Rushville, IL](computers-and-smartphones-rushville-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rushville-il>
+- [Computers and Smartphones at Home in Ruskin, FL: 7.4% Only Have a Smartphone](computers-and-smartphones-ruskin-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ruskin-fl>
+- [Computers and Smartphones at Home in Russell, KS: 12.8% Only Have a Smartphone](computers-and-smartphones-russell-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/russell-ks>
+- [Computers and Smartphones at Home in Russellville, KY](computers-and-smartphones-russellville-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/russellville-ky>
+- [Computers and Smartphones at Home in Russiaville, IN](computers-and-smartphones-russiaville-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/russiaville-in>
+- [Computers and Smartphones at Home in Ruston, WA: 2.8% Only Have a Smartphone](computers-and-smartphones-ruston-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ruston-wa>
+- [Computers and Smartphones at Home in Rutherford, NJ](computers-and-smartphones-rutherford-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rutherford-nj>
+- [Computers and Smartphones at Home in Rutherford, PA](computers-and-smartphones-rutherford-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rutherford-pa>
+- [Computers and Smartphones at Home in Rutherfordton, NC](computers-and-smartphones-rutherfordton-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rutherfordton-nc>
+- [Computers and Smartphones at Home in Rutledge, TN](computers-and-smartphones-rutledge-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rutledge-tn>
+- [Computers and Smartphones at Home in Rye, NY: 1.3% Only Have a Smartphone](computers-and-smartphones-rye-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/rye-ny>
+- [Computers and Smartphones at Home in Sabina, OH: 20.5% Only Have a Smartphone](computers-and-smartphones-sabina-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sabina-oh>
+- [Computers and Smartphones at Home in Sacaton, AZ: 14.0% Only Have a Smartphone](computers-and-smartphones-sacaton-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sacaton-az>
+- [Computers and Smartphones at Home in Sackets Harbor, NY](computers-and-smartphones-sackets-harbor-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sackets-harbor-ny>
+- [Computers and Smartphones at Home in Sagamore, MA: 9.2% Only Have a Smartphone](computers-and-smartphones-sagamore-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sagamore-ma>
+- [Computers and Smartphones at Home in Saginaw, TX: 12.5% Only Have a Smartphone](computers-and-smartphones-saginaw-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/saginaw-tx>
+- [Computers and Smartphones at Home in Salem, AR: 15.0% Only Have a Smartphone](computers-and-smartphones-salem-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salem-ar>
+- [Computers and Smartphones at Home in Salem Heights CDP (Hamilton County), OH](computers-and-smartphones-salem-heights-cdp-hamilton-county-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salem-heights-cdp-hamilton-county-oh>
+- [Computers and Smartphones at Home in Salem, IL: 13.2% Only Have a Smartphone](computers-and-smartphones-salem-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salem-il>
+- [Computers and Smartphones at Home in Salem, IN: 15.9% Only Have a Smartphone](computers-and-smartphones-salem-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salem-in>
+- [Computers and Smartphones at Home in Salem, OH: 11.6% Only Have a Smartphone](computers-and-smartphones-salem-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salem-oh>
+- [Computers and Smartphones at Home in Salem, UT: 2.6% Only Have a Smartphone](computers-and-smartphones-salem-ut.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salem-ut>
+- [Computers and Smartphones at Home in Salix, PA: 28.1% Only Have a Smartphone](computers-and-smartphones-salix-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salix-pa>
+- [Computers and Smartphones at Home in Salmon Brook, CT](computers-and-smartphones-salmon-brook-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salmon-brook-ct>
+- [Computers and Smartphones at Home in Salt Creek Commons, IN](computers-and-smartphones-salt-creek-commons-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salt-creek-commons-in>
+- [Computers and Smartphones at Home in Saltillo, MS](computers-and-smartphones-saltillo-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/saltillo-ms>
+- [Computers and Smartphones at Home in Saltville, VA](computers-and-smartphones-saltville-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/saltville-va>
+- [Computers and Smartphones at Home in Salunga, PA: 5.5% Only Have a Smartphone](computers-and-smartphones-salunga-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/salunga-pa>
+- [Computers and Smartphones at Home in Sam Rayburn, TX](computers-and-smartphones-sam-rayburn-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sam-rayburn-tx>
+- [Computers and Smartphones at Home in Samsula-Spruce Creek, FL](computers-and-smartphones-samsula-spruce-creek-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/samsula-spruce-creek-fl>
+- [Computers and Smartphones at Home in San Augustine, TX](computers-and-smartphones-san-augustine-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-augustine-tx>
+- [Computers and Smartphones at Home in San Carlos, TX](computers-and-smartphones-san-carlos-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-carlos-tx>
+- [Computers and Smartphones at Home in San Castle, FL](computers-and-smartphones-san-castle-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-castle-fl>
+- [Computers and Smartphones at Home in San Elizario, TX](computers-and-smartphones-san-elizario-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-elizario-tx>
+- [Computers and Smartphones at Home in San Jacinto, CA](computers-and-smartphones-san-jacinto-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-jacinto-ca>
+- [Computers and Smartphones at Home in San Leanna, TX](computers-and-smartphones-san-leanna-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-leanna-tx>
+- [Computers and Smartphones at Home in San Leon, TX](computers-and-smartphones-san-leon-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-leon-tx>
+- [Computers and Smartphones at Home in San Marcos, CA](computers-and-smartphones-san-marcos-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-marcos-ca>
+- [Computers and Smartphones at Home in San Martin, CA](computers-and-smartphones-san-martin-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-martin-ca>
+- [Computers and Smartphones at Home in San Mateo, CA](computers-and-smartphones-san-mateo-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-mateo-ca>
+- [Computers and Smartphones at Home in San Miguel CDP (San Luis Obispo County), CA](computers-and-smartphones-san-miguel-cdp-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-miguel-cdp-san-luis-obispo-county-ca>
+- [Computers and Smartphones at Home in San Pasqual, CA](computers-and-smartphones-san-pasqual-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-pasqual-ca>
+- [Computers and Smartphones at Home in San Ramon, CA](computers-and-smartphones-san-ramon-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/san-ramon-ca>
+- [Computers and Smartphones at Home in Sanatoga, PA: 5.7% Only Have a Smartphone](computers-and-smartphones-sanatoga-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sanatoga-pa>
+- [Computers and Smartphones at Home in Sanborn, IA: 16.2% Only Have a Smartphone](computers-and-smartphones-sanborn-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sanborn-ia>
+- [Computers and Smartphones at Home in Sanbornville, NH](computers-and-smartphones-sanbornville-nh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sanbornville-nh>
+- [Computers and Smartphones at Home in Sandia Knolls, NM](computers-and-smartphones-sandia-knolls-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sandia-knolls-nm>
+- [Computers and Smartphones at Home in Sands Point, NY](computers-and-smartphones-sands-point-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sands-point-ny>
+- [Computers and Smartphones at Home in Sandston, VA](computers-and-smartphones-sandston-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sandston-va>
+- [Computers and Smartphones at Home in Sandstone, MN](computers-and-smartphones-sandstone-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sandstone-mn>
+- [Computers and Smartphones at Home in Sandusky, MI](computers-and-smartphones-sandusky-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sandusky-mi>
+- [Computers and Smartphones at Home in Sandwich, IL: 7.0% Only Have a Smartphone](computers-and-smartphones-sandwich-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sandwich-il>
+- [Computers and Smartphones at Home in Sandy Oaks, TX](computers-and-smartphones-sandy-oaks-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sandy-oaks-tx>
+- [Computers and Smartphones at Home in Sandy, PA: 18.7% Only Have a Smartphone](computers-and-smartphones-sandy-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sandy-pa>
+- [Computers and Smartphones at Home in Sandy Valley, NV](computers-and-smartphones-sandy-valley-nv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sandy-valley-nv>
+- [Computers and Smartphones at Home in Sanger, CA: 15.3% Only Have a Smartphone](computers-and-smartphones-sanger-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sanger-ca>
+- [Computers and Smartphones at Home in Santa Claus, IN](computers-and-smartphones-santa-claus-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/santa-claus-in>
+- [Computers and Smartphones at Home in Santa Fe, TX](computers-and-smartphones-santa-fe-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/santa-fe-tx>
+- [Computers and Smartphones at Home in Santa Monica, CA](computers-and-smartphones-santa-monica-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/santa-monica-ca>
+- [Computers and Smartphones at Home in Santa Paula, CA](computers-and-smartphones-santa-paula-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/santa-paula-ca>
+- [Computers and Smartphones at Home in Sardis City, AL](computers-and-smartphones-sardis-city-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sardis-city-al>
+- [Computers and Smartphones at Home in Sardis, GA: 51.2% Only Have a Smartphone](computers-and-smartphones-sardis-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sardis-ga>
+- [Computers and Smartphones at Home in Sartell, MN: 7.3% Only Have a Smartphone](computers-and-smartphones-sartell-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sartell-mn>
+- [Computers and Smartphones at Home in Satellite Beach, FL](computers-and-smartphones-satellite-beach-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/satellite-beach-fl>
+- [Computers and Smartphones at Home in Saugerties, NY](computers-and-smartphones-saugerties-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/saugerties-ny>
+- [Computers and Smartphones at Home in Sauk Centre, MN](computers-and-smartphones-sauk-centre-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sauk-centre-mn>
+- [Computers and Smartphones at Home in Saukville, WI](computers-and-smartphones-saukville-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/saukville-wi>
+- [Computers and Smartphones at Home in Sault Ste. Marie, MI](computers-and-smartphones-sault-ste-marie-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sault-ste-marie-mi>
+- [Computers and Smartphones at Home in Saw Creek, PA](computers-and-smartphones-saw-creek-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/saw-creek-pa>
+- [Computers and Smartphones at Home in Saybrook Manor, CT](computers-and-smartphones-saybrook-manor-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/saybrook-manor-ct>
+- [Computers and Smartphones at Home in Sayre, OK: 24.9% Only Have a Smartphone](computers-and-smartphones-sayre-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sayre-ok>
+- [Computers and Smartphones at Home in Scissors, TX](computers-and-smartphones-scissors-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/scissors-tx>
+- [Computers and Smartphones at Home in Scituate, MA: 3.5% Only Have a Smartphone](computers-and-smartphones-scituate-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/scituate-ma>
+- [Computers and Smartphones at Home in Scotchtown, NY](computers-and-smartphones-scotchtown-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/scotchtown-ny>
+- [Computers and Smartphones at Home in Scotland, PA: 9.4% Only Have a Smartphone](computers-and-smartphones-scotland-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/scotland-pa>
+- [Computers and Smartphones at Home in Scottdale, GA](computers-and-smartphones-scottdale-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/scottdale-ga>
+- [Computers and Smartphones at Home in Sea Bright, NJ](computers-and-smartphones-sea-bright-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sea-bright-nj>
+- [Computers and Smartphones at Home in Sea Girt, NJ: 2.1% Only Have a Smartphone](computers-and-smartphones-sea-girt-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sea-girt-nj>
+- [Computers and Smartphones at Home in Seabrook Farms, NJ](computers-and-smartphones-seabrook-farms-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seabrook-farms-nj>
+- [Computers and Smartphones at Home in Seagraves, TX](computers-and-smartphones-seagraves-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seagraves-tx>
+- [Computers and Smartphones at Home in Searingtown, NY](computers-and-smartphones-searingtown-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/searingtown-ny>
+- [Computers and Smartphones at Home in Seaside, OR: 12.9% Only Have a Smartphone](computers-and-smartphones-seaside-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seaside-or>
+- [Computers and Smartphones at Home in Seaside Park, NJ](computers-and-smartphones-seaside-park-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seaside-park-nj>
+- [Computers and Smartphones at Home in Sebewaing, MI](computers-and-smartphones-sebewaing-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sebewaing-mi>
+- [Computers and Smartphones at Home in Sebring, FL: 15.7% Only Have a Smartphone](computers-and-smartphones-sebring-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sebring-fl>
+- [Computers and Smartphones at Home in Sedgwick County, KS](computers-and-smartphones-sedgwick-county-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sedgwick-county-ks>
+- [Computers and Smartphones at Home in Sedona, AZ: 4.6% Only Have a Smartphone](computers-and-smartphones-sedona-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sedona-az>
+- [Computers and Smartphones at Home in Sedro-Woolley, WA](computers-and-smartphones-sedro-woolley-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sedro-woolley-wa>
+- [Computers and Smartphones at Home in Selden, NY: 5.9% Only Have a Smartphone](computers-and-smartphones-selden-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/selden-ny>
+- [Computers and Smartphones at Home in Sellersville, PA](computers-and-smartphones-sellersville-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sellersville-pa>
+- [Computers and Smartphones at Home in Selma, NC: 10.1% Only Have a Smartphone](computers-and-smartphones-selma-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/selma-nc>
+- [Computers and Smartphones at Home in Seminole, FL: 5.8% Only Have a Smartphone](computers-and-smartphones-seminole-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seminole-fl>
+- [Computers and Smartphones at Home in Seminole Manor, FL](computers-and-smartphones-seminole-manor-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seminole-manor-fl>
+- [Computers and Smartphones at Home in Sequim, WA: 5.6% Only Have a Smartphone](computers-and-smartphones-sequim-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sequim-wa>
+- [Computers and Smartphones at Home in Sergeant Bluff, IA](computers-and-smartphones-sergeant-bluff-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sergeant-bluff-ia>
+- [Computers and Smartphones at Home in Seven Points, TX](computers-and-smartphones-seven-points-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seven-points-tx>
+- [Computers and Smartphones at Home in Seward, AK: 10.6% Only Have a Smartphone](computers-and-smartphones-seward-ak.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seward-ak>
+- [Computers and Smartphones at Home in Sewaren, NJ: 7.9% Only Have a Smartphone](computers-and-smartphones-sewaren-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sewaren-nj>
+- [Computers and Smartphones at Home in Seymour, TX: 12.7% Only Have a Smartphone](computers-and-smartphones-seymour-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/seymour-tx>
+- [Computers and Smartphones at Home in Shadeland, IN](computers-and-smartphones-shadeland-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shadeland-in>
+- [Computers and Smartphones at Home in Shadow Lake, WA](computers-and-smartphones-shadow-lake-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shadow-lake-wa>
+- [Computers and Smartphones at Home in Shady Hills, FL](computers-and-smartphones-shady-hills-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shady-hills-fl>
+- [Computers and Smartphones at Home in Shadybrook, TX](computers-and-smartphones-shadybrook-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shadybrook-tx>
+- [Computers and Smartphones at Home in Shallowater, TX](computers-and-smartphones-shallowater-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shallowater-tx>
+- [Computers and Smartphones at Home in Shamokin Dam, PA](computers-and-smartphones-shamokin-dam-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shamokin-dam-pa>
+- [Computers and Smartphones at Home in Shamrock, TX](computers-and-smartphones-shamrock-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shamrock-tx>
+- [Computers and Smartphones at Home in Shannon Hills, AR](computers-and-smartphones-shannon-hills-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shannon-hills-ar>
+- [Computers and Smartphones at Home in Sharon Hill, PA](computers-and-smartphones-sharon-hill-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sharon-hill-pa>
+- [Computers and Smartphones at Home in Sharon, MS: 39.9% Only Have a Smartphone](computers-and-smartphones-sharon-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sharon-ms>
+- [Computers and Smartphones at Home in Sharpsville, PA](computers-and-smartphones-sharpsville-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sharpsville-pa>
+- [Computers and Smartphones at Home in Shavano Park, TX](computers-and-smartphones-shavano-park-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shavano-park-tx>
+- [Computers and Smartphones at Home in Shavertown, PA](computers-and-smartphones-shavertown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shavertown-pa>
+- [Computers and Smartphones at Home in Shaw Heights, CO](computers-and-smartphones-shaw-heights-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shaw-heights-co>
+- [Computers and Smartphones at Home in Shelby, MS: 18.0% Only Have a Smartphone](computers-and-smartphones-shelby-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shelby-ms>
+- [Computers and Smartphones at Home in Shelby, OH: 11.3% Only Have a Smartphone](computers-and-smartphones-shelby-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shelby-oh>
+- [Computers and Smartphones at Home in Sheldon, TX: 8.3% Only Have a Smartphone](computers-and-smartphones-sheldon-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sheldon-tx>
+- [Computers and Smartphones at Home in Shell Rock, IA](computers-and-smartphones-shell-rock-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shell-rock-ia>
+- [Computers and Smartphones at Home in Shenandoah, VA](computers-and-smartphones-shenandoah-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shenandoah-va>
+- [Computers and Smartphones at Home in Sheridan, AR](computers-and-smartphones-sheridan-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sheridan-ar>
+- [Computers and Smartphones at Home in Sheridan, CO](computers-and-smartphones-sheridan-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sheridan-co>
+- [Computers and Smartphones at Home in Sheridan, OR: 3.8% Only Have a Smartphone](computers-and-smartphones-sheridan-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sheridan-or>
+- [Computers and Smartphones at Home in Sherman, IL: 1.6% Only Have a Smartphone](computers-and-smartphones-sherman-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sherman-il>
+- [Computers and Smartphones at Home in Sherman, TX: 14.9% Only Have a Smartphone](computers-and-smartphones-sherman-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sherman-tx>
+- [Computers and Smartphones at Home in Shiloh, PA: 6.0% Only Have a Smartphone](computers-and-smartphones-shiloh-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shiloh-pa>
+- [Computers and Smartphones at Home in Shinnecock Hills, NY](computers-and-smartphones-shinnecock-hills-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shinnecock-hills-ny>
+- [Computers and Smartphones at Home in Shippensburg, PA](computers-and-smartphones-shippensburg-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shippensburg-pa>
+- [Computers and Smartphones at Home in Shirley, MA: 12.1% Only Have a Smartphone](computers-and-smartphones-shirley-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shirley-ma>
+- [Computers and Smartphones at Home in Shoal Creek, AL](computers-and-smartphones-shoal-creek-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shoal-creek-al>
+- [Computers and Smartphones at Home in Shoreacres, TX](computers-and-smartphones-shoreacres-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shoreacres-tx>
+- [Computers and Smartphones at Home in Shorewood, WI](computers-and-smartphones-shorewood-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shorewood-wi>
+- [Computers and Smartphones at Home in Shoshone, ID](computers-and-smartphones-shoshone-id.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shoshone-id>
+- [Computers and Smartphones at Home in Shreve, OH: 8.7% Only Have a Smartphone](computers-and-smartphones-shreve-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shreve-oh>
+- [Computers and Smartphones at Home in Shrewsbury, MO](computers-and-smartphones-shrewsbury-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shrewsbury-mo>
+- [Computers and Smartphones at Home in Shrewsbury, NJ](computers-and-smartphones-shrewsbury-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shrewsbury-nj>
+- [Computers and Smartphones at Home in Shrewsbury, PA](computers-and-smartphones-shrewsbury-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shrewsbury-pa>
+- [Computers and Smartphones at Home in Shrub Oak, NY](computers-and-smartphones-shrub-oak-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/shrub-oak-ny>
+- [Computers and Smartphones at Home in Signal Hill, CA](computers-and-smartphones-signal-hill-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/signal-hill-ca>
+- [Computers and Smartphones at Home in Sigourney, IA](computers-and-smartphones-sigourney-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sigourney-ia>
+- [Computers and Smartphones at Home in Silver Bay, MN](computers-and-smartphones-silver-bay-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/silver-bay-mn>
+- [Computers and Smartphones at Home in Silver Lake CDP (Cumberland County), NJ](computers-and-smartphones-silver-lake-cdp-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/silver-lake-cdp-cumberland-county-nj>
+- [Computers and Smartphones at Home in Silver Lake, NC](computers-and-smartphones-silver-lake-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/silver-lake-nc>
+- [Computers and Smartphones at Home in Silver Ridge, NJ](computers-and-smartphones-silver-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/silver-ridge-nj>
+- [Computers and Smartphones at Home in Sisters, OR: 7.9% Only Have a Smartphone](computers-and-smartphones-sisters-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sisters-or>
+- [Computers and Smartphones at Home in Sistersville, WV](computers-and-smartphones-sistersville-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sistersville-wv>
+- [Computers and Smartphones at Home in Skidaway Island, GA](computers-and-smartphones-skidaway-island-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/skidaway-island-ga>
+- [Computers and Smartphones at Home in Skidway Lake, MI](computers-and-smartphones-skidway-lake-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/skidway-lake-mi>
+- [Computers and Smartphones at Home in Slater, MO: 24.4% Only Have a Smartphone](computers-and-smartphones-slater-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/slater-mo>
+- [Computers and Smartphones at Home in Slaton, TX: 11.2% Only Have a Smartphone](computers-and-smartphones-slaton-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/slaton-tx>
+- [Computers and Smartphones at Home in Slaughterville, OK](computers-and-smartphones-slaughterville-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/slaughterville-ok>
+- [Computers and Smartphones at Home in Sleepy Hollow, IL](computers-and-smartphones-sleepy-hollow-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sleepy-hollow-il>
+- [Computers and Smartphones at Home in Sleepy Hollow, WY](computers-and-smartphones-sleepy-hollow-wy.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sleepy-hollow-wy>
+- [Computers and Smartphones at Home in Smith Center, KS](computers-and-smartphones-smith-center-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/smith-center-ks>
+- [Computers and Smartphones at Home in Smithfield, NC](computers-and-smartphones-smithfield-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/smithfield-nc>
+- [Computers and Smartphones at Home in Smithton, IL: 2.2% Only Have a Smartphone](computers-and-smartphones-smithton-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/smithton-il>
+- [Computers and Smartphones at Home in Smithtown, NY](computers-and-smartphones-smithtown-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/smithtown-ny>
+- [Computers and Smartphones at Home in Smithville, NJ](computers-and-smartphones-smithville-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/smithville-nj>
+- [Computers and Smartphones at Home in Smithville, OH](computers-and-smartphones-smithville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/smithville-oh>
+- [Computers and Smartphones at Home in Snohomish, WA](computers-and-smartphones-snohomish-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/snohomish-wa>
+- [Computers and Smartphones at Home in Snyder, TX: 20.7% Only Have a Smartphone](computers-and-smartphones-snyder-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/snyder-tx>
+- [Computers and Smartphones at Home in Social Circle, GA](computers-and-smartphones-social-circle-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/social-circle-ga>
+- [Computers and Smartphones at Home in Solana Beach, CA](computers-and-smartphones-solana-beach-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/solana-beach-ca>
+- [Computers and Smartphones at Home in Solomons, MD: 4.1% Only Have a Smartphone](computers-and-smartphones-solomons-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/solomons-md>
+- [Computers and Smartphones at Home in Solvay, NY: 12.6% Only Have a Smartphone](computers-and-smartphones-solvay-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/solvay-ny>
+- [Computers and Smartphones at Home in Somers, MT: 1.2% Only Have a Smartphone](computers-and-smartphones-somers-mt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/somers-mt>
+- [Computers and Smartphones at Home in Somerset, TX](computers-and-smartphones-somerset-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/somerset-tx>
+- [Computers and Smartphones at Home in Somerset, WI](computers-and-smartphones-somerset-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/somerset-wi>
+- [Computers and Smartphones at Home in Somerville, TN](computers-and-smartphones-somerville-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/somerville-tn>
+- [Computers and Smartphones at Home in Somonauk, IL: 7.6% Only Have a Smartphone](computers-and-smartphones-somonauk-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/somonauk-il>
+- [Computers and Smartphones at Home in Sonoma, CA: 2.3% Only Have a Smartphone](computers-and-smartphones-sonoma-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sonoma-ca>
+- [Computers and Smartphones at Home in Sonora, CA: 19.9% Only Have a Smartphone](computers-and-smartphones-sonora-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sonora-ca>
+- [Computers and Smartphones at Home in Sonterra, TX: 7.8% Only Have a Smartphone](computers-and-smartphones-sonterra-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sonterra-tx>
+- [Computers and Smartphones at Home in Sorgho, KY: 14.3% Only Have a Smartphone](computers-and-smartphones-sorgho-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sorgho-ky>
+- [Computers and Smartphones at Home in Soulsbyville, CA](computers-and-smartphones-soulsbyville-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/soulsbyville-ca>
+- [Computers and Smartphones at Home in South Alamo, TX](computers-and-smartphones-south-alamo-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-alamo-tx>
+- [Computers and Smartphones at Home in South Amboy, NJ](computers-and-smartphones-south-amboy-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-amboy-nj>
+- [Computers and Smartphones at Home in South Bradenton, FL](computers-and-smartphones-south-bradenton-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-bradenton-fl>
+- [Computers and Smartphones at Home in South Chicago Heights, IL](computers-and-smartphones-south-chicago-heights-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-chicago-heights-il>
+- [Computers and Smartphones at Home in South Cleveland, TN](computers-and-smartphones-south-cleveland-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-cleveland-tn>
+- [Computers and Smartphones at Home in South Corning, NY](computers-and-smartphones-south-corning-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-corning-ny>
+- [Computers and Smartphones at Home in South Coventry, CT](computers-and-smartphones-south-coventry-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-coventry-ct>
+- [Computers and Smartphones at Home in South Dennis, MA](computers-and-smartphones-south-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-dennis-ma>
+- [Computers and Smartphones at Home in South Dennis, NJ](computers-and-smartphones-south-dennis-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-dennis-nj>
+- [Computers and Smartphones at Home in South El Monte, CA](computers-and-smartphones-south-el-monte-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-el-monte-ca>
+- [Computers and Smartphones at Home in South Euclid, OH](computers-and-smartphones-south-euclid-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-euclid-oh>
+- [Computers and Smartphones at Home in South Fallsburg, NY](computers-and-smartphones-south-fallsburg-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-fallsburg-ny>
+- [Computers and Smartphones at Home in South Floral Park, NY](computers-and-smartphones-south-floral-park-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-floral-park-ny>
+- [Computers and Smartphones at Home in South Gate Ridge, FL](computers-and-smartphones-south-gate-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-gate-ridge-fl>
+- [Computers and Smartphones at Home in South Glens Falls, NY](computers-and-smartphones-south-glens-falls-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-glens-falls-ny>
+- [Computers and Smartphones at Home in South Haven, IN](computers-and-smartphones-south-haven-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-haven-in>
+- [Computers and Smartphones at Home in South Haven, MI](computers-and-smartphones-south-haven-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-haven-mi>
+- [Computers and Smartphones at Home in South Hill, VA](computers-and-smartphones-south-hill-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-hill-va>
+- [Computers and Smartphones at Home in South Huntington, NY](computers-and-smartphones-south-huntington-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-huntington-ny>
+- [Computers and Smartphones at Home in South Lockport, NY](computers-and-smartphones-south-lockport-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-lockport-ny>
+- [Computers and Smartphones at Home in South Miami, FL](computers-and-smartphones-south-miami-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-miami-fl>
+- [Computers and Smartphones at Home in South Monroe, MI](computers-and-smartphones-south-monroe-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-monroe-mi>
+- [Computers and Smartphones at Home in South Oroville, CA](computers-and-smartphones-south-oroville-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-oroville-ca>
+- [Computers and Smartphones at Home in South Padre Island, TX](computers-and-smartphones-south-padre-island-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-padre-island-tx>
+- [Computers and Smartphones at Home in South Paris, ME](computers-and-smartphones-south-paris-me.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-paris-me>
+- [Computers and Smartphones at Home in South Park, WY](computers-and-smartphones-south-park-wy.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-park-wy>
+- [Computers and Smartphones at Home in South Pottstown, PA](computers-and-smartphones-south-pottstown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-pottstown-pa>
+- [Computers and Smartphones at Home in South Rosemary, NC](computers-and-smartphones-south-rosemary-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-rosemary-nc>
+- [Computers and Smartphones at Home in South Roxana, IL](computers-and-smartphones-south-roxana-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-roxana-il>
+- [Computers and Smartphones at Home in South Russell, OH](computers-and-smartphones-south-russell-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-russell-oh>
+- [Computers and Smartphones at Home in South San Gabriel, CA](computers-and-smartphones-south-san-gabriel-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-san-gabriel-ca>
+- [Computers and Smartphones at Home in South San Jose Hills, CA](computers-and-smartphones-south-san-jose-hills-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-san-jose-hills-ca>
+- [Computers and Smartphones at Home in South Uniontown, PA](computers-and-smartphones-south-uniontown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-uniontown-pa>
+- [Computers and Smartphones at Home in South Venice, FL](computers-and-smartphones-south-venice-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-venice-fl>
+- [Computers and Smartphones at Home in South Williamsport, PA](computers-and-smartphones-south-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-williamsport-pa>
+- [Computers and Smartphones at Home in South Woodstock, CT](computers-and-smartphones-south-woodstock-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/south-woodstock-ct>
+- [Computers and Smartphones at Home in Spanish Fort, AL](computers-and-smartphones-spanish-fort-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spanish-fort-al>
+- [Computers and Smartphones at Home in Sparta, GA: 14.0% Only Have a Smartphone](computers-and-smartphones-sparta-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sparta-ga>
+- [Computers and Smartphones at Home in Sparta, IL: 20.3% Only Have a Smartphone](computers-and-smartphones-sparta-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sparta-il>
+- [Computers and Smartphones at Home in Sparta, MO: 18.5% Only Have a Smartphone](computers-and-smartphones-sparta-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sparta-mo>
+- [Computers and Smartphones at Home in Sparta, WI: 8.4% Only Have a Smartphone](computers-and-smartphones-sparta-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sparta-wi>
+- [Computers and Smartphones at Home in Speedway, IN](computers-and-smartphones-speedway-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/speedway-in>
+- [Computers and Smartphones at Home in Spencer, IN: 13.0% Only Have a Smartphone](computers-and-smartphones-spencer-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spencer-in>
+- [Computers and Smartphones at Home in Spencer, OK: 23.8% Only Have a Smartphone](computers-and-smartphones-spencer-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spencer-ok>
+- [Computers and Smartphones at Home in Spencer, WI: 19.3% Only Have a Smartphone](computers-and-smartphones-spencer-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spencer-wi>
+- [Computers and Smartphones at Home in Spirit Lake, IA](computers-and-smartphones-spirit-lake-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spirit-lake-ia>
+- [Computers and Smartphones at Home in Spirit Lake, ID](computers-and-smartphones-spirit-lake-id.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spirit-lake-id>
+- [Computers and Smartphones at Home in Splendora, TX](computers-and-smartphones-splendora-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/splendora-tx>
+- [Computers and Smartphones at Home in Spotswood, NJ](computers-and-smartphones-spotswood-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spotswood-nj>
+- [Computers and Smartphones at Home in Spring City, PA](computers-and-smartphones-spring-city-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-city-pa>
+- [Computers and Smartphones at Home in Spring City, TN](computers-and-smartphones-spring-city-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-city-tn>
+- [Computers and Smartphones at Home in Spring Green, WI](computers-and-smartphones-spring-green-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-green-wi>
+- [Computers and Smartphones at Home in Spring Grove, MN](computers-and-smartphones-spring-grove-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-grove-mn>
+- [Computers and Smartphones at Home in Spring Lake, MI](computers-and-smartphones-spring-lake-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-lake-mi>
+- [Computers and Smartphones at Home in Spring Lake, NJ](computers-and-smartphones-spring-lake-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-lake-nj>
+- [Computers and Smartphones at Home in Spring Lake Park, MN](computers-and-smartphones-spring-lake-park-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-lake-park-mn>
+- [Computers and Smartphones at Home in Spring Ridge, MD](computers-and-smartphones-spring-ridge-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-ridge-md>
+- [Computers and Smartphones at Home in Spring Valley CDP (San Diego County), CA](computers-and-smartphones-spring-valley-cdp-san-diego-county-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-valley-cdp-san-diego-county-ca>
+- [Computers and Smartphones at Home in Spring Valley, IL](computers-and-smartphones-spring-valley-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-valley-il>
+- [Computers and Smartphones at Home in Spring Valley Village, TX](computers-and-smartphones-spring-valley-village-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spring-valley-village-tx>
+- [Computers and Smartphones at Home in Springdale, NJ](computers-and-smartphones-springdale-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/springdale-nj>
+- [Computers and Smartphones at Home in Springdale, SC](computers-and-smartphones-springdale-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/springdale-sc>
+- [Computers and Smartphones at Home in Springdale, SC](computers-and-smartphones-springdale-sc-4568425.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/springdale-sc-4568425>
+- [Computers and Smartphones at Home in Springtown, TX](computers-and-smartphones-springtown-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/springtown-tx>
+- [Computers and Smartphones at Home in Springville, NY](computers-and-smartphones-springville-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/springville-ny>
+- [Computers and Smartphones at Home in Spruce Pine, NC](computers-and-smartphones-spruce-pine-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/spruce-pine-nc>
+- [Computers and Smartphones at Home in Squaw Valley, CA](computers-and-smartphones-squaw-valley-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/squaw-valley-ca>
+- [Computers and Smartphones at Home in St. Ann, MO: 12.2% Only Have a Smartphone](computers-and-smartphones-st-ann-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-ann-mo>
+- [Computers and Smartphones at Home in St. Ansgar, IA](computers-and-smartphones-st-ansgar-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-ansgar-ia>
+- [Computers and Smartphones at Home in St. Anthony city (Hennepin and Ramsey Counties), MN](computers-and-smartphones-st-anthony-city-hennepin-and-ramsey-counties-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-anthony-city-hennepin-and-ramsey-counties-mn>
+- [Computers and Smartphones at Home in St. Augusta, MN](computers-and-smartphones-st-augusta-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-augusta-mn>
+- [Computers and Smartphones at Home in St. Augustine, FL](computers-and-smartphones-st-augustine-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-augustine-fl>
+- [Computers and Smartphones at Home in St. Augustine South, FL](computers-and-smartphones-st-augustine-south-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-augustine-south-fl>
+- [Computers and Smartphones at Home in St. Charles, MI](computers-and-smartphones-st-charles-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-charles-mi>
+- [Computers and Smartphones at Home in St. Clair, MI](computers-and-smartphones-st-clair-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-clair-mi>
+- [Computers and Smartphones at Home in St. Clair, PA](computers-and-smartphones-st-clair-pa-4267224.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-clair-pa-4267224>
+- [Computers and Smartphones at Home in St. Clairsville, OH](computers-and-smartphones-st-clairsville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-clairsville-oh>
+- [Computers and Smartphones at Home in St. Croix Falls, WI](computers-and-smartphones-st-croix-falls-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-croix-falls-wi>
+- [Computers and Smartphones at Home in St. Francis, WI](computers-and-smartphones-st-francis-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-francis-wi>
+- [Computers and Smartphones at Home in St. Helena, CA](computers-and-smartphones-st-helena-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-helena-ca>
+- [Computers and Smartphones at Home in St. Ignace, MI](computers-and-smartphones-st-ignace-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-ignace-mi>
+- [Computers and Smartphones at Home in St. Jacob, IL](computers-and-smartphones-st-jacob-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-jacob-il>
+- [Computers and Smartphones at Home in St. James City, FL](computers-and-smartphones-st-james-city-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-james-city-fl>
+- [Computers and Smartphones at Home in St. James, MO](computers-and-smartphones-st-james-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-james-mo>
+- [Computers and Smartphones at Home in St. John, MO](computers-and-smartphones-st-john-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-john-mo>
+- [Computers and Smartphones at Home in St. Johns, AZ](computers-and-smartphones-st-johns-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-johns-az>
+- [Computers and Smartphones at Home in St. Johns, MI](computers-and-smartphones-st-johns-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-johns-mi>
+- [Computers and Smartphones at Home in St. Johnsville, NY](computers-and-smartphones-st-johnsville-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-johnsville-ny>
+- [Computers and Smartphones at Home in St. Lawrence, PA](computers-and-smartphones-st-lawrence-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-lawrence-pa>
+- [Computers and Smartphones at Home in St. Martinville, LA](computers-and-smartphones-st-martinville-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-martinville-la>
+- [Computers and Smartphones at Home in St. Marys, KS](computers-and-smartphones-st-marys-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-marys-ks>
+- [Computers and Smartphones at Home in St. Marys, OH](computers-and-smartphones-st-marys-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-marys-oh>
+- [Computers and Smartphones at Home in St. Marys, WV](computers-and-smartphones-st-marys-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-marys-wv>
+- [Computers and Smartphones at Home in St. Matthews, SC](computers-and-smartphones-st-matthews-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-matthews-sc>
+- [Computers and Smartphones at Home in St. Michaels, MD](computers-and-smartphones-st-michaels-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-michaels-md>
+- [Computers and Smartphones at Home in St. Paris, OH](computers-and-smartphones-st-paris-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-paris-oh>
+- [Computers and Smartphones at Home in St. Pauls, NC](computers-and-smartphones-st-pauls-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-pauls-nc>
+- [Computers and Smartphones at Home in St. Pete Beach, FL](computers-and-smartphones-st-pete-beach-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-pete-beach-fl>
+- [Computers and Smartphones at Home in St. Regis Park, KY](computers-and-smartphones-st-regis-park-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-regis-park-ky>
+- [Computers and Smartphones at Home in St. Rose, LA](computers-and-smartphones-st-rose-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/st-rose-la>
+- [Computers and Smartphones at Home in Stafford, OR: 6.1% Only Have a Smartphone](computers-and-smartphones-stafford-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stafford-or>
+- [Computers and Smartphones at Home in Stafford, TX: 8.3% Only Have a Smartphone](computers-and-smartphones-stafford-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stafford-tx>
+- [Computers and Smartphones at Home in Stallings, NC](computers-and-smartphones-stallings-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stallings-nc>
+- [Computers and Smartphones at Home in Stanislaus County, CA](computers-and-smartphones-stanislaus-county-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stanislaus-county-ca>
+- [Computers and Smartphones at Home in Stanley, NC: 8.2% Only Have a Smartphone](computers-and-smartphones-stanley-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stanley-nc>
+- [Computers and Smartphones at Home in Stansberry Lake, WA](computers-and-smartphones-stansberry-lake-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stansberry-lake-wa>
+- [Computers and Smartphones at Home in Staples, MN: 12.9% Only Have a Smartphone](computers-and-smartphones-staples-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/staples-mn>
+- [Computers and Smartphones at Home in Star City, AR](computers-and-smartphones-star-city-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/star-city-ar>
+- [Computers and Smartphones at Home in Stateburg, SC](computers-and-smartphones-stateburg-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stateburg-sc>
+- [Computers and Smartphones at Home in Statham, GA: 2.6% Only Have a Smartphone](computers-and-smartphones-statham-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/statham-ga>
+- [Computers and Smartphones at Home in Stayton, OR: 11.0% Only Have a Smartphone](computers-and-smartphones-stayton-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stayton-or>
+- [Computers and Smartphones at Home in Steele, MO: 40.7% Only Have a Smartphone](computers-and-smartphones-steele-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/steele-mo>
+- [Computers and Smartphones at Home in Steger, IL: 13.0% Only Have a Smartphone](computers-and-smartphones-steger-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/steger-il>
+- [Computers and Smartphones at Home in Sterling, KS: 7.4% Only Have a Smartphone](computers-and-smartphones-sterling-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sterling-ks>
+- [Computers and Smartphones at Home in Steubenville, OH](computers-and-smartphones-steubenville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/steubenville-oh>
+- [Computers and Smartphones at Home in Stevensville, MI](computers-and-smartphones-stevensville-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stevensville-mi>
+- [Computers and Smartphones at Home in Stevensville, MT](computers-and-smartphones-stevensville-mt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stevensville-mt>
+- [Computers and Smartphones at Home in Stewartstown, PA](computers-and-smartphones-stewartstown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stewartstown-pa>
+- [Computers and Smartphones at Home in Stickney, IL: 7.5% Only Have a Smartphone](computers-and-smartphones-stickney-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stickney-il>
+- [Computers and Smartphones at Home in Stillwater, MN](computers-and-smartphones-stillwater-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stillwater-mn>
+- [Computers and Smartphones at Home in Stillwater, NY](computers-and-smartphones-stillwater-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stillwater-ny>
+- [Computers and Smartphones at Home in Stirling, NJ: 0.0% Only Have a Smartphone](computers-and-smartphones-stirling-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stirling-nj>
+- [Computers and Smartphones at Home in Stockton, MO](computers-and-smartphones-stockton-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stockton-mo>
+- [Computers and Smartphones at Home in Stokesdale, NC](computers-and-smartphones-stokesdale-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stokesdale-nc>
+- [Computers and Smartphones at Home in Stony Brook, NY](computers-and-smartphones-stony-brook-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stony-brook-ny>
+- [Computers and Smartphones at Home in Stony Point, MI](computers-and-smartphones-stony-point-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stony-point-mi>
+- [Computers and Smartphones at Home in Stonybrook, PA](computers-and-smartphones-stonybrook-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stonybrook-pa>
+- [Computers and Smartphones at Home in Stoughton, WI](computers-and-smartphones-stoughton-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stoughton-wi>
+- [Computers and Smartphones at Home in Stratford, WI](computers-and-smartphones-stratford-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stratford-wi>
+- [Computers and Smartphones at Home in Strathmore, CA](computers-and-smartphones-strathmore-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/strathmore-ca>
+- [Computers and Smartphones at Home in Stratmoor, CO](computers-and-smartphones-stratmoor-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stratmoor-co>
+- [Computers and Smartphones at Home in Strawberry Point, IA](computers-and-smartphones-strawberry-point-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/strawberry-point-ia>
+- [Computers and Smartphones at Home in Stroud, OK: 13.2% Only Have a Smartphone](computers-and-smartphones-stroud-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stroud-ok>
+- [Computers and Smartphones at Home in Stuart, FL: 7.5% Only Have a Smartphone](computers-and-smartphones-stuart-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stuart-fl>
+- [Computers and Smartphones at Home in Stuart, IA: 12.1% Only Have a Smartphone](computers-and-smartphones-stuart-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stuart-ia>
+- [Computers and Smartphones at Home in Stuart, VA: 13.0% Only Have a Smartphone](computers-and-smartphones-stuart-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stuart-va>
+- [Computers and Smartphones at Home in Stuarts Draft, VA](computers-and-smartphones-stuarts-draft-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stuarts-draft-va>
+- [Computers and Smartphones at Home in Sturgeon Bay, WI](computers-and-smartphones-sturgeon-bay-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sturgeon-bay-wi>
+- [Computers and Smartphones at Home in Sublimity, OR](computers-and-smartphones-sublimity-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sublimity-or>
+- [Computers and Smartphones at Home in Sudden Valley, WA](computers-and-smartphones-sudden-valley-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sudden-valley-wa>
+- [Computers and Smartphones at Home in Suffern, NY: 6.1% Only Have a Smartphone](computers-and-smartphones-suffern-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/suffern-ny>
+- [Computers and Smartphones at Home in Sugar Grove, IL](computers-and-smartphones-sugar-grove-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sugar-grove-il>
+- [Computers and Smartphones at Home in Sugarcreek, OH](computers-and-smartphones-sugarcreek-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sugarcreek-oh>
+- [Computers and Smartphones at Home in Sugarcreek, PA](computers-and-smartphones-sugarcreek-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sugarcreek-pa>
+- [Computers and Smartphones at Home in Sugarland Run, VA](computers-and-smartphones-sugarland-run-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sugarland-run-va>
+- [Computers and Smartphones at Home in Suitland, MD](computers-and-smartphones-suitland-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/suitland-md>
+- [Computers and Smartphones at Home in Sulphur, OK: 22.0% Only Have a Smartphone](computers-and-smartphones-sulphur-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sulphur-ok>
+- [Computers and Smartphones at Home in Summerfield, NC](computers-and-smartphones-summerfield-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/summerfield-nc>
+- [Computers and Smartphones at Home in Summerland, CA](computers-and-smartphones-summerland-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/summerland-ca>
+- [Computers and Smartphones at Home in Summit, IL: 16.2% Only Have a Smartphone](computers-and-smartphones-summit-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/summit-il>
+- [Computers and Smartphones at Home in Summit View, WA](computers-and-smartphones-summit-view-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/summit-view-wa>
+- [Computers and Smartphones at Home in Sunrise Beach Village, TX](computers-and-smartphones-sunrise-beach-village-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sunrise-beach-village-tx>
+- [Computers and Smartphones at Home in Sunset Beach, NC](computers-and-smartphones-sunset-beach-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sunset-beach-nc>
+- [Computers and Smartphones at Home in Sunset, FL: 5.7% Only Have a Smartphone](computers-and-smartphones-sunset-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sunset-fl>
+- [Computers and Smartphones at Home in Surf City, NC](computers-and-smartphones-surf-city-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/surf-city-nc>
+- [Computers and Smartphones at Home in Surf City, NJ](computers-and-smartphones-surf-city-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/surf-city-nj>
+- [Computers and Smartphones at Home in Surrey, ND: 2.1% Only Have a Smartphone](computers-and-smartphones-surrey-nd.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/surrey-nd>
+- [Computers and Smartphones at Home in Susitna North, AK](computers-and-smartphones-susitna-north-ak.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/susitna-north-ak>
+- [Computers and Smartphones at Home in Sussex, NJ: 8.9% Only Have a Smartphone](computers-and-smartphones-sussex-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sussex-nj>
+- [Computers and Smartphones at Home in Sussex, WI: 2.9% Only Have a Smartphone](computers-and-smartphones-sussex-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sussex-wi>
+- [Computers and Smartphones at Home in Sutherlin, OR](computers-and-smartphones-sutherlin-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sutherlin-or>
+- [Computers and Smartphones at Home in Swannanoa, NC](computers-and-smartphones-swannanoa-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/swannanoa-nc>
+- [Computers and Smartphones at Home in Swansboro, NC](computers-and-smartphones-swansboro-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/swansboro-nc>
+- [Computers and Smartphones at Home in Swedesboro, NJ](computers-and-smartphones-swedesboro-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/swedesboro-nj>
+- [Computers and Smartphones at Home in Sweetwater, FL](computers-and-smartphones-sweetwater-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sweetwater-fl>
+- [Computers and Smartphones at Home in Sweetwater, TX](computers-and-smartphones-sweetwater-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sweetwater-tx>
+- [Computers and Smartphones at Home in Swepsonville, NC](computers-and-smartphones-swepsonville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/swepsonville-nc>
+- [Computers and Smartphones at Home in Swift Trail Junction, AZ](computers-and-smartphones-swift-trail-junction-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/swift-trail-junction-az>
+- [Computers and Smartphones at Home in Sylvan Lake, MI](computers-and-smartphones-sylvan-lake-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sylvan-lake-mi>
+- [Computers and Smartphones at Home in Syracuse, KS](computers-and-smartphones-syracuse-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/syracuse-ks>
+- [Computers and Smartphones at Home in Tahoka, TX: 19.6% Only Have a Smartphone](computers-and-smartphones-tahoka-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tahoka-tx>
+- [Computers and Smartphones at Home in Takoma Park, MD](computers-and-smartphones-takoma-park-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/takoma-park-md>
+- [Computers and Smartphones at Home in Tallmadge, OH](computers-and-smartphones-tallmadge-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tallmadge-oh>
+- [Computers and Smartphones at Home in Tallulah, LA](computers-and-smartphones-tallulah-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tallulah-la>
+- [Computers and Smartphones at Home in Tamiami, FL: 9.6% Only Have a Smartphone](computers-and-smartphones-tamiami-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tamiami-fl>
+- [Computers and Smartphones at Home in Tangerine, FL](computers-and-smartphones-tangerine-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tangerine-fl>
+- [Computers and Smartphones at Home in Tarentum, PA: 7.9% Only Have a Smartphone](computers-and-smartphones-tarentum-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tarentum-pa>
+- [Computers and Smartphones at Home in Tariffville, CT](computers-and-smartphones-tariffville-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tariffville-ct>
+- [Computers and Smartphones at Home in Tarpon Springs, FL](computers-and-smartphones-tarpon-springs-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tarpon-springs-fl>
+- [Computers and Smartphones at Home in Tavares, FL: 9.0% Only Have a Smartphone](computers-and-smartphones-tavares-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tavares-fl>
+- [Computers and Smartphones at Home in Taylor Creek, FL](computers-and-smartphones-taylor-creek-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/taylor-creek-fl>
+- [Computers and Smartphones at Home in Taylor Creek, OH](computers-and-smartphones-taylor-creek-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/taylor-creek-oh>
+- [Computers and Smartphones at Home in Taylor Lake Village, TX](computers-and-smartphones-taylor-lake-village-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/taylor-lake-village-tx>
+- [Computers and Smartphones at Home in Taylor, PA: 14.3% Only Have a Smartphone](computers-and-smartphones-taylor-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/taylor-pa>
+- [Computers and Smartphones at Home in Taylorsville, NC](computers-and-smartphones-taylorsville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/taylorsville-nc>
+- [Computers and Smartphones at Home in Tecumseh, MI: 7.7% Only Have a Smartphone](computers-and-smartphones-tecumseh-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tecumseh-mi>
+- [Computers and Smartphones at Home in Tecumseh, NE](computers-and-smartphones-tecumseh-ne.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tecumseh-ne>
+- [Computers and Smartphones at Home in Telford, PA: 7.0% Only Have a Smartphone](computers-and-smartphones-telford-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/telford-pa>
+- [Computers and Smartphones at Home in Tell City, IN](computers-and-smartphones-tell-city-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tell-city-in>
+- [Computers and Smartphones at Home in Temelec, CA: 6.3% Only Have a Smartphone](computers-and-smartphones-temelec-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/temelec-ca>
+- [Computers and Smartphones at Home in Temperance, MI](computers-and-smartphones-temperance-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/temperance-mi>
+- [Computers and Smartphones at Home in Temple, PA: 16.7% Only Have a Smartphone](computers-and-smartphones-temple-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/temple-pa>
+- [Computers and Smartphones at Home in Ten Mile Run, NJ](computers-and-smartphones-ten-mile-run-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ten-mile-run-nj>
+- [Computers and Smartphones at Home in Tennessee Ridge, TN](computers-and-smartphones-tennessee-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tennessee-ridge-tn>
+- [Computers and Smartphones at Home in Terre du Lac, MO](computers-and-smartphones-terre-du-lac-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/terre-du-lac-mo>
+- [Computers and Smartphones at Home in Tesuque, NM: 1.3% Only Have a Smartphone](computers-and-smartphones-tesuque-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tesuque-nm>
+- [Computers and Smartphones at Home in Teutopolis, IL](computers-and-smartphones-teutopolis-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/teutopolis-il>
+- [Computers and Smartphones at Home in The Meadows, FL](computers-and-smartphones-the-meadows-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/the-meadows-fl>
+- [Computers and Smartphones at Home in The Plains, OH](computers-and-smartphones-the-plains-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/the-plains-oh>
+- [Computers and Smartphones at Home in The Ponds, NJ](computers-and-smartphones-the-ponds-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/the-ponds-nj>
+- [Computers and Smartphones at Home in Theodore, AL](computers-and-smartphones-theodore-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/theodore-al>
+- [Computers and Smartphones at Home in Thermalito, CA](computers-and-smartphones-thermalito-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thermalito-ca>
+- [Computers and Smartphones at Home in Thiensville, WI](computers-and-smartphones-thiensville-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thiensville-wi>
+- [Computers and Smartphones at Home in Thomaston, CT](computers-and-smartphones-thomaston-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thomaston-ct>
+- [Computers and Smartphones at Home in Thomaston, GA](computers-and-smartphones-thomaston-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thomaston-ga>
+- [Computers and Smartphones at Home in Thomaston, NY](computers-and-smartphones-thomaston-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thomaston-ny>
+- [Computers and Smartphones at Home in Thomasville, AL](computers-and-smartphones-thomasville-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thomasville-al>
+- [Computers and Smartphones at Home in Thomasville, GA](computers-and-smartphones-thomasville-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thomasville-ga>
+- [Computers and Smartphones at Home in Thompson Falls, MT](computers-and-smartphones-thompson-falls-mt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thompson-falls-mt>
+- [Computers and Smartphones at Home in Thorndale, PA](computers-and-smartphones-thorndale-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thorndale-pa>
+- [Computers and Smartphones at Home in Thornton, IL: 7.6% Only Have a Smartphone](computers-and-smartphones-thornton-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thornton-il>
+- [Computers and Smartphones at Home in Thornville, OH](computers-and-smartphones-thornville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thornville-oh>
+- [Computers and Smartphones at Home in Thorofare, NJ](computers-and-smartphones-thorofare-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thorofare-nj>
+- [Computers and Smartphones at Home in Thousand Palms, CA](computers-and-smartphones-thousand-palms-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thousand-palms-ca>
+- [Computers and Smartphones at Home in Three Forks, MT](computers-and-smartphones-three-forks-mt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/three-forks-mt>
+- [Computers and Smartphones at Home in Three Way, TN](computers-and-smartphones-three-way-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/three-way-tn>
+- [Computers and Smartphones at Home in Tiburon, CA: 0.6% Only Have a Smartphone](computers-and-smartphones-tiburon-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tiburon-ca>
+- [Computers and Smartphones at Home in Tierra Verde, FL](computers-and-smartphones-tierra-verde-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tierra-verde-fl>
+- [Computers and Smartphones at Home in Timber Pines, FL](computers-and-smartphones-timber-pines-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/timber-pines-fl>
+- [Computers and Smartphones at Home in Timberlake, VA](computers-and-smartphones-timberlake-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/timberlake-va>
+- [Computers and Smartphones at Home in Timberwood Park, TX](computers-and-smartphones-timberwood-park-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/timberwood-park-tx>
+- [Computers and Smartphones at Home in Tinton Falls, NJ](computers-and-smartphones-tinton-falls-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tinton-falls-nj>
+- [Computers and Smartphones at Home in Tioga Terrace, NY](computers-and-smartphones-tioga-terrace-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tioga-terrace-ny>
+- [Computers and Smartphones at Home in Tioga, TX: 6.9% Only Have a Smartphone](computers-and-smartphones-tioga-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tioga-tx>
+- [Computers and Smartphones at Home in Tipton, CA: 24.0% Only Have a Smartphone](computers-and-smartphones-tipton-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tipton-ca>
+- [Computers and Smartphones at Home in Tipton, IN: 10.6% Only Have a Smartphone](computers-and-smartphones-tipton-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tipton-in>
+- [Computers and Smartphones at Home in Tiptonville, TN](computers-and-smartphones-tiptonville-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tiptonville-tn>
+- [Computers and Smartphones at Home in Tishomingo, OK](computers-and-smartphones-tishomingo-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tishomingo-ok>
+- [Computers and Smartphones at Home in Toccoa, GA: 21.6% Only Have a Smartphone](computers-and-smartphones-toccoa-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/toccoa-ga>
+- [Computers and Smartphones at Home in Toftrees, PA: 1.9% Only Have a Smartphone](computers-and-smartphones-toftrees-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/toftrees-pa>
+- [Computers and Smartphones at Home in Tokeneke, CT: 0.0% Only Have a Smartphone](computers-and-smartphones-tokeneke-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tokeneke-ct>
+- [Computers and Smartphones at Home in Toledo, IA: 20.8% Only Have a Smartphone](computers-and-smartphones-toledo-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/toledo-ia>
+- [Computers and Smartphones at Home in Tomball, TX: 8.8% Only Have a Smartphone](computers-and-smartphones-tomball-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tomball-tx>
+- [Computers and Smartphones at Home in Tombstone, AZ](computers-and-smartphones-tombstone-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tombstone-az>
+- [Computers and Smartphones at Home in Tome, NM: 4.7% Only Have a Smartphone](computers-and-smartphones-tome-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tome-nm>
+- [Computers and Smartphones at Home in Tonawanda, NY](computers-and-smartphones-tonawanda-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tonawanda-ny>
+- [Computers and Smartphones at Home in Tonkawa, OK: 11.2% Only Have a Smartphone](computers-and-smartphones-tonkawa-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tonkawa-ok>
+- [Computers and Smartphones at Home in Tonto Basin, AZ](computers-and-smartphones-tonto-basin-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tonto-basin-az>
+- [Computers and Smartphones at Home in Toulon, IL: 18.3% Only Have a Smartphone](computers-and-smartphones-toulon-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/toulon-il>
+- [Computers and Smartphones at Home in Towamensing Trails, PA](computers-and-smartphones-towamensing-trails-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/towamensing-trails-pa>
+- [Computers and Smartphones at Home in Towanda, KS: 8.1% Only Have a Smartphone](computers-and-smartphones-towanda-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/towanda-ks>
+- [Computers and Smartphones at Home in Town and Country, MO](computers-and-smartphones-town-and-country-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/town-and-country-mo>
+- [Computers and Smartphones at Home in Townsend, DE: 2.1% Only Have a Smartphone](computers-and-smartphones-townsend-de.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/townsend-de>
+- [Computers and Smartphones at Home in Townsend, MT: 9.9% Only Have a Smartphone](computers-and-smartphones-townsend-mt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/townsend-mt>
+- [Computers and Smartphones at Home in Tracy, CA: 7.1% Only Have a Smartphone](computers-and-smartphones-tracy-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tracy-ca>
+- [Computers and Smartphones at Home in Trent Woods, NC](computers-and-smartphones-trent-woods-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/trent-woods-nc>
+- [Computers and Smartphones at Home in Trenton, TN: 22.1% Only Have a Smartphone](computers-and-smartphones-trenton-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/trenton-tn>
+- [Computers and Smartphones at Home in Tres Arroyos, NM](computers-and-smartphones-tres-arroyos-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tres-arroyos-nm>
+- [Computers and Smartphones at Home in Trevorton, PA](computers-and-smartphones-trevorton-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/trevorton-pa>
+- [Computers and Smartphones at Home in Trevose, PA: 5.8% Only Have a Smartphone](computers-and-smartphones-trevose-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/trevose-pa>
+- [Computers and Smartphones at Home in Trinity, FL: 1.5% Only Have a Smartphone](computers-and-smartphones-trinity-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/trinity-fl>
+- [Computers and Smartphones at Home in Trion, GA: 17.3% Only Have a Smartphone](computers-and-smartphones-trion-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/trion-ga>
+- [Computers and Smartphones at Home in Trotwood, OH](computers-and-smartphones-trotwood-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/trotwood-oh>
+- [Computers and Smartphones at Home in Troy, NC: 16.2% Only Have a Smartphone](computers-and-smartphones-troy-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/troy-nc>
+- [Computers and Smartphones at Home in Truman, MN: 18.0% Only Have a Smartphone](computers-and-smartphones-truman-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/truman-mn>
+- [Computers and Smartphones at Home in Tuckahoe, NY: 3.7% Only Have a Smartphone](computers-and-smartphones-tuckahoe-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tuckahoe-ny>
+- [Computers and Smartphones at Home in Tukwila, WA: 13.4% Only Have a Smartphone](computers-and-smartphones-tukwila-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tukwila-wa>
+- [Computers and Smartphones at Home in Tulare, CA: 14.0% Only Have a Smartphone](computers-and-smartphones-tulare-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tulare-ca>
+- [Computers and Smartphones at Home in Tuscumbia, AL](computers-and-smartphones-tuscumbia-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tuscumbia-al>
+- [Computers and Smartphones at Home in Twain Harte, CA](computers-and-smartphones-twain-harte-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/twain-harte-ca>
+- [Computers and Smartphones at Home in Twentynine Palms, CA](computers-and-smartphones-twentynine-palms-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/twentynine-palms-ca>
+- [Computers and Smartphones at Home in Twin City, GA](computers-and-smartphones-twin-city-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/twin-city-ga>
+- [Computers and Smartphones at Home in Twin Grove, IL](computers-and-smartphones-twin-grove-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/twin-grove-il>
+- [Computers and Smartphones at Home in Twin Rivers, NJ](computers-and-smartphones-twin-rivers-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/twin-rivers-nj>
+- [Computers and Smartphones at Home in Twisp, WA: 4.6% Only Have a Smartphone](computers-and-smartphones-twisp-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/twisp-wa>
+- [Computers and Smartphones at Home in Two Rivers, WI](computers-and-smartphones-two-rivers-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/two-rivers-wi>
+- [Computers and Smartphones at Home in Tybee Island, GA](computers-and-smartphones-tybee-island-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tybee-island-ga>
+- [Computers and Smartphones at Home in Tyro, NC: 10.7% Only Have a Smartphone](computers-and-smartphones-tyro-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tyro-nc>
+- [Computers and Smartphones at Home in Tyrone, PA: 16.0% Only Have a Smartphone](computers-and-smartphones-tyrone-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tyrone-pa>
+- [Computers and Smartphones at Home in Uhland, TX: 13.3% Only Have a Smartphone](computers-and-smartphones-uhland-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/uhland-tx>
+- [Computers and Smartphones at Home in Uhrichsville, OH](computers-and-smartphones-uhrichsville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/uhrichsville-oh>
+- [Computers and Smartphones at Home in Ukiah, CA: 13.8% Only Have a Smartphone](computers-and-smartphones-ukiah-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ukiah-ca>
+- [Computers and Smartphones at Home in Ulysses, KS: 14.7% Only Have a Smartphone](computers-and-smartphones-ulysses-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/ulysses-ks>
+- [Computers and Smartphones at Home in Union City, OH](computers-and-smartphones-union-city-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/union-city-oh>
+- [Computers and Smartphones at Home in Union City, TN](computers-and-smartphones-union-city-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/union-city-tn>
+- [Computers and Smartphones at Home in Union Hall, VA](computers-and-smartphones-union-hall-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/union-hall-va>
+- [Computers and Smartphones at Home in Union Mill, VA](computers-and-smartphones-union-mill-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/union-mill-va>
+- [Computers and Smartphones at Home in Union, MS: 20.4% Only Have a Smartphone](computers-and-smartphones-union-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/union-ms>
+- [Computers and Smartphones at Home in Union, NJ: 1.7% Only Have a Smartphone](computers-and-smartphones-union-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/union-nj>
+- [Computers and Smartphones at Home in Union, OH: 2.7% Only Have a Smartphone](computers-and-smartphones-union-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/union-oh>
+- [Computers and Smartphones at Home in Uniontown, AL](computers-and-smartphones-uniontown-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/uniontown-al>
+- [Computers and Smartphones at Home in Uniontown, PA](computers-and-smartphones-uniontown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/uniontown-pa>
+- [Computers and Smartphones at Home in University Center, VA](computers-and-smartphones-university-center-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/university-center-va>
+- [Computers and Smartphones at Home in University Heights, OH](computers-and-smartphones-university-heights-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/university-heights-oh>
+- [Computers and Smartphones at Home in University Park, IL](computers-and-smartphones-university-park-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/university-park-il>
+- [Computers and Smartphones at Home in Upland, CA: 7.0% Only Have a Smartphone](computers-and-smartphones-upland-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upland-ca>
+- [Computers and Smartphones at Home in Upland, PA: 2.3% Only Have a Smartphone](computers-and-smartphones-upland-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upland-pa>
+- [Computers and Smartphones at Home in Upper Greenwood Lake, NJ](computers-and-smartphones-upper-greenwood-lake-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upper-greenwood-lake-nj>
+- [Computers and Smartphones at Home in Upper Pohatcong, NJ](computers-and-smartphones-upper-pohatcong-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upper-pohatcong-nj>
+- [Computers and Smartphones at Home in Upper Sandusky, OH](computers-and-smartphones-upper-sandusky-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upper-sandusky-oh>
+- [Computers and Smartphones at Home in Upton, MA: 7.0% Only Have a Smartphone](computers-and-smartphones-upton-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/upton-ma>
+- [Computers and Smartphones at Home in Urbana, IA: 6.2% Only Have a Smartphone](computers-and-smartphones-urbana-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/urbana-ia>
+- [Computers and Smartphones at Home in Val Verde Park, TX](computers-and-smartphones-val-verde-park-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/val-verde-park-tx>
+- [Computers and Smartphones at Home in Valatie, NY: 1.0% Only Have a Smartphone](computers-and-smartphones-valatie-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valatie-ny>
+- [Computers and Smartphones at Home in Valley Cottage, NY](computers-and-smartphones-valley-cottage-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valley-cottage-ny>
+- [Computers and Smartphones at Home in Valley Falls, KS](computers-and-smartphones-valley-falls-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valley-falls-ks>
+- [Computers and Smartphones at Home in Valley Green, PA](computers-and-smartphones-valley-green-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/valley-green-pa>
+- [Computers and Smartphones at Home in Van Alstyne, TX](computers-and-smartphones-van-alstyne-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/van-alstyne-tx>
+- [Computers and Smartphones at Home in Van, TX: 22.1% Only Have a Smartphone](computers-and-smartphones-van-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/van-tx>
+- [Computers and Smartphones at Home in Vancleave, MS](computers-and-smartphones-vancleave-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vancleave-ms>
+- [Computers and Smartphones at Home in Vandenberg Village, CA](computers-and-smartphones-vandenberg-village-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vandenberg-village-ca>
+- [Computers and Smartphones at Home in Vander, NC: 12.0% Only Have a Smartphone](computers-and-smartphones-vander-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vander-nc>
+- [Computers and Smartphones at Home in Varnville, SC](computers-and-smartphones-varnville-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/varnville-sc>
+- [Computers and Smartphones at Home in Vashon, WA: 3.4% Only Have a Smartphone](computers-and-smartphones-vashon-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vashon-wa>
+- [Computers and Smartphones at Home in Vassar, MI: 10.1% Only Have a Smartphone](computers-and-smartphones-vassar-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vassar-mi>
+- [Computers and Smartphones at Home in Vauxhall, NJ: 6.5% Only Have a Smartphone](computers-and-smartphones-vauxhall-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vauxhall-nj>
+- [Computers and Smartphones at Home in Veazie, ME: 3.2% Only Have a Smartphone](computers-and-smartphones-veazie-me.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/veazie-me>
+- [Computers and Smartphones at Home in Venersborg, WA](computers-and-smartphones-venersborg-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/venersborg-wa>
+- [Computers and Smartphones at Home in Venice, FL: 7.1% Only Have a Smartphone](computers-and-smartphones-venice-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/venice-fl>
+- [Computers and Smartphones at Home in Venus, TX: 5.2% Only Have a Smartphone](computers-and-smartphones-venus-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/venus-tx>
+- [Computers and Smartphones at Home in Vernon Center, NJ](computers-and-smartphones-vernon-center-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vernon-center-nj>
+- [Computers and Smartphones at Home in Vernon Hills, IL](computers-and-smartphones-vernon-hills-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vernon-hills-il>
+- [Computers and Smartphones at Home in Vernon Valley, NJ](computers-and-smartphones-vernon-valley-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vernon-valley-nj>
+- [Computers and Smartphones at Home in Verona, MS: 14.9% Only Have a Smartphone](computers-and-smartphones-verona-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/verona-ms>
+- [Computers and Smartphones at Home in Victor, NY: 3.4% Only Have a Smartphone](computers-and-smartphones-victor-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/victor-ny>
+- [Computers and Smartphones at Home in Victory Gardens, NJ](computers-and-smartphones-victory-gardens-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/victory-gardens-nj>
+- [Computers and Smartphones at Home in Vienna Bend, LA](computers-and-smartphones-vienna-bend-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vienna-bend-la>
+- [Computers and Smartphones at Home in Vienna, IL: 28.7% Only Have a Smartphone](computers-and-smartphones-vienna-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vienna-il>
+- [Computers and Smartphones at Home in Vienna, VA: 2.8% Only Have a Smartphone](computers-and-smartphones-vienna-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vienna-va>
+- [Computers and Smartphones at Home in Viera East, FL](computers-and-smartphones-viera-east-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/viera-east-fl>
+- [Computers and Smartphones at Home in Viera West, FL](computers-and-smartphones-viera-west-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/viera-west-fl>
+- [Computers and Smartphones at Home in Villa Rica, GA](computers-and-smartphones-villa-rica-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/villa-rica-ga>
+- [Computers and Smartphones at Home in Villa Ridge, MO](computers-and-smartphones-villa-ridge-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/villa-ridge-mo>
+- [Computers and Smartphones at Home in Village Green, NY](computers-and-smartphones-village-green-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/village-green-ny>
+- [Computers and Smartphones at Home in Village of Oak Creek (Big Park), AZ](computers-and-smartphones-village-of-oak-creek-big-park-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/village-of-oak-creek-big-park-az>
+- [Computers and Smartphones at Home in Village of the Branch, NY](computers-and-smartphones-village-of-the-branch-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/village-of-the-branch-ny>
+- [Computers and Smartphones at Home in Villanova, PA](computers-and-smartphones-villanova-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/villanova-pa>
+- [Computers and Smartphones at Home in Vincent, AL: 7.0% Only Have a Smartphone](computers-and-smartphones-vincent-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vincent-al>
+- [Computers and Smartphones at Home in Vincent, CA: 6.6% Only Have a Smartphone](computers-and-smartphones-vincent-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vincent-ca>
+- [Computers and Smartphones at Home in Vinco, PA: 5.5% Only Have a Smartphone](computers-and-smartphones-vinco-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vinco-pa>
+- [Computers and Smartphones at Home in Vine Hill, CA](computers-and-smartphones-vine-hill-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vine-hill-ca>
+- [Computers and Smartphones at Home in Vineyard, CA: 6.1% Only Have a Smartphone](computers-and-smartphones-vineyard-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vineyard-ca>
+- [Computers and Smartphones at Home in Vineyard Haven, MA](computers-and-smartphones-vineyard-haven-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vineyard-haven-ma>
+- [Computers and Smartphones at Home in Vineyards, FL](computers-and-smartphones-vineyards-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vineyards-fl>
+- [Computers and Smartphones at Home in Vinita Park, MO](computers-and-smartphones-vinita-park-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/vinita-park-mo>
+- [Computers and Smartphones at Home in Virginia, IL: 8.2% Only Have a Smartphone](computers-and-smartphones-virginia-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/virginia-il>
+- [Computers and Smartphones at Home in Volga, SD: 4.1% Only Have a Smartphone](computers-and-smartphones-volga-sd.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/volga-sd>
+- [Computers and Smartphones at Home in Voorhees, NJ: 9.7% Only Have a Smartphone](computers-and-smartphones-voorhees-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/voorhees-nj>
+- [Computers and Smartphones at Home in Wading River, NY](computers-and-smartphones-wading-river-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wading-river-ny>
+- [Computers and Smartphones at Home in Wadley, GA: 36.1% Only Have a Smartphone](computers-and-smartphones-wadley-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wadley-ga>
+- [Computers and Smartphones at Home in Wagon Wheel, AZ](computers-and-smartphones-wagon-wheel-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wagon-wheel-az>
+- [Computers and Smartphones at Home in Waimea CDP (Kauai County), HI](computers-and-smartphones-waimea-cdp-kauai-county-hi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waimea-cdp-kauai-county-hi>
+- [Computers and Smartphones at Home in Wakarusa, IN: 4.9% Only Have a Smartphone](computers-and-smartphones-wakarusa-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wakarusa-in>
+- [Computers and Smartphones at Home in Wakefield, MI](computers-and-smartphones-wakefield-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wakefield-mi>
+- [Computers and Smartphones at Home in Wakefield, VA](computers-and-smartphones-wakefield-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wakefield-va>
+- [Computers and Smartphones at Home in Walbridge, OH](computers-and-smartphones-walbridge-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walbridge-oh>
+- [Computers and Smartphones at Home in Waldoboro, ME](computers-and-smartphones-waldoboro-me.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waldoboro-me>
+- [Computers and Smartphones at Home in Walhalla, SC](computers-and-smartphones-walhalla-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walhalla-sc>
+- [Computers and Smartphones at Home in Walker Mill, MD](computers-and-smartphones-walker-mill-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walker-mill-md>
+- [Computers and Smartphones at Home in Walkersville, MD](computers-and-smartphones-walkersville-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walkersville-md>
+- [Computers and Smartphones at Home in Walla Walla East, WA](computers-and-smartphones-walla-walla-east-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walla-walla-east-wa>
+- [Computers and Smartphones at Home in Waller, WA: 8.0% Only Have a Smartphone](computers-and-smartphones-waller-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waller-wa>
+- [Computers and Smartphones at Home in Walnut Cove, NC](computers-and-smartphones-walnut-cove-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walnut-cove-nc>
+- [Computers and Smartphones at Home in Walnut Creek, CA](computers-and-smartphones-walnut-creek-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walnut-creek-ca>
+- [Computers and Smartphones at Home in Walnut, IL: 12.6% Only Have a Smartphone](computers-and-smartphones-walnut-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walnut-il>
+- [Computers and Smartphones at Home in Walnut Ridge, AR](computers-and-smartphones-walnut-ridge-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walnut-ridge-ar>
+- [Computers and Smartphones at Home in Walpole, MA: 5.1% Only Have a Smartphone](computers-and-smartphones-walpole-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walpole-ma>
+- [Computers and Smartphones at Home in Walterboro, SC](computers-and-smartphones-walterboro-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walterboro-sc>
+- [Computers and Smartphones at Home in Walton Hills, OH](computers-and-smartphones-walton-hills-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walton-hills-oh>
+- [Computers and Smartphones at Home in Walton, KY: 6.6% Only Have a Smartphone](computers-and-smartphones-walton-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/walton-ky>
+- [Computers and Smartphones at Home in Waretown, NJ: 0.0% Only Have a Smartphone](computers-and-smartphones-waretown-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waretown-nj>
+- [Computers and Smartphones at Home in Warm Beach, WA](computers-and-smartphones-warm-beach-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warm-beach-wa>
+- [Computers and Smartphones at Home in Warm Mineral Springs, FL](computers-and-smartphones-warm-mineral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warm-mineral-springs-fl>
+- [Computers and Smartphones at Home in Warren AFB, WY](computers-and-smartphones-warren-afb-wy.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warren-afb-wy>
+- [Computers and Smartphones at Home in Warren, IN: 18.4% Only Have a Smartphone](computers-and-smartphones-warren-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warren-in>
+- [Computers and Smartphones at Home in Warren, MN: 8.3% Only Have a Smartphone](computers-and-smartphones-warren-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warren-mn>
+- [Computers and Smartphones at Home in Warren, OR: 0.0% Only Have a Smartphone](computers-and-smartphones-warren-or.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warren-or>
+- [Computers and Smartphones at Home in Warren Park, IN](computers-and-smartphones-warren-park-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warren-park-in>
+- [Computers and Smartphones at Home in Warrensburg, NY](computers-and-smartphones-warrensburg-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warrensburg-ny>
+- [Computers and Smartphones at Home in Warrenton, GA](computers-and-smartphones-warrenton-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warrenton-ga>
+- [Computers and Smartphones at Home in Warrenton, MO](computers-and-smartphones-warrenton-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warrenton-mo>
+- [Computers and Smartphones at Home in Warrenton, VA](computers-and-smartphones-warrenton-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warrenton-va>
+- [Computers and Smartphones at Home in Warroad, MN: 21.6% Only Have a Smartphone](computers-and-smartphones-warroad-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warroad-mn>
+- [Computers and Smartphones at Home in Warsaw, MO: 21.0% Only Have a Smartphone](computers-and-smartphones-warsaw-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warsaw-mo>
+- [Computers and Smartphones at Home in Warsaw, NY: 7.2% Only Have a Smartphone](computers-and-smartphones-warsaw-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warsaw-ny>
+- [Computers and Smartphones at Home in Warson Woods, MO](computers-and-smartphones-warson-woods-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/warson-woods-mo>
+- [Computers and Smartphones at Home in Washburn, ND: 9.7% Only Have a Smartphone](computers-and-smartphones-washburn-nd.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washburn-nd>
+- [Computers and Smartphones at Home in Washington County, PA](computers-and-smartphones-washington-county-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-county-pa>
+- [Computers and Smartphones at Home in Washington, KS](computers-and-smartphones-washington-ks.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-ks>
+- [Computers and Smartphones at Home in Washington Park, FL](computers-and-smartphones-washington-park-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-park-fl>
+- [Computers and Smartphones at Home in Waskom, TX: 12.2% Only Have a Smartphone](computers-and-smartphones-waskom-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waskom-tx>
+- [Computers and Smartphones at Home in Watauga, TX: 3.9% Only Have a Smartphone](computers-and-smartphones-watauga-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watauga-tx>
+- [Computers and Smartphones at Home in Waterbury, VT](computers-and-smartphones-waterbury-vt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterbury-vt>
+- [Computers and Smartphones at Home in Waterford, NY](computers-and-smartphones-waterford-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterford-ny>
+- [Computers and Smartphones at Home in Waterford, PA](computers-and-smartphones-waterford-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterford-pa>
+- [Computers and Smartphones at Home in Waterford, WI](computers-and-smartphones-waterford-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterford-wi>
+- [Computers and Smartphones at Home in Watertown, CT](computers-and-smartphones-watertown-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watertown-ct>
+- [Computers and Smartphones at Home in Watertown, MN](computers-and-smartphones-watertown-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watertown-mn>
+- [Computers and Smartphones at Home in Watertown, TN](computers-and-smartphones-watertown-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watertown-tn>
+- [Computers and Smartphones at Home in Waterville, MN](computers-and-smartphones-waterville-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waterville-mn>
+- [Computers and Smartphones at Home in Watkins Glen, NY](computers-and-smartphones-watkins-glen-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watkins-glen-ny>
+- [Computers and Smartphones at Home in Watkinsville, GA](computers-and-smartphones-watkinsville-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watkinsville-ga>
+- [Computers and Smartphones at Home in Watts Mills, SC](computers-and-smartphones-watts-mills-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/watts-mills-sc>
+- [Computers and Smartphones at Home in Wattsville, VA](computers-and-smartphones-wattsville-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wattsville-va>
+- [Computers and Smartphones at Home in Wauconda, IL: 8.4% Only Have a Smartphone](computers-and-smartphones-wauconda-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wauconda-il>
+- [Computers and Smartphones at Home in Waukesha, WI: 3.0% Only Have a Smartphone](computers-and-smartphones-waukesha-wi-5584275.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waukesha-wi-5584275>
+- [Computers and Smartphones at Home in Waukon, IA: 11.8% Only Have a Smartphone](computers-and-smartphones-waukon-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waukon-ia>
+- [Computers and Smartphones at Home in Wauna, WA: 2.5% Only Have a Smartphone](computers-and-smartphones-wauna-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wauna-wa>
+- [Computers and Smartphones at Home in Waverly, IL: 12.5% Only Have a Smartphone](computers-and-smartphones-waverly-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waverly-il>
+- [Computers and Smartphones at Home in Waverly, MN: 5.5% Only Have a Smartphone](computers-and-smartphones-waverly-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waverly-mn>
+- [Computers and Smartphones at Home in Wayland, MI: 8.9% Only Have a Smartphone](computers-and-smartphones-wayland-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wayland-mi>
+- [Computers and Smartphones at Home in Wayne Heights, PA](computers-and-smartphones-wayne-heights-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wayne-heights-pa>
+- [Computers and Smartphones at Home in Wayne, MI: 13.2% Only Have a Smartphone](computers-and-smartphones-wayne-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wayne-mi>
+- [Computers and Smartphones at Home in Wayne, PA: 3.2% Only Have a Smartphone](computers-and-smartphones-wayne-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wayne-pa>
+- [Computers and Smartphones at Home in Wayne, WV: 19.5% Only Have a Smartphone](computers-and-smartphones-wayne-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wayne-wv>
+- [Computers and Smartphones at Home in Waynesboro, MS](computers-and-smartphones-waynesboro-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waynesboro-ms>
+- [Computers and Smartphones at Home in Waynesville, OH](computers-and-smartphones-waynesville-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/waynesville-oh>
+- [Computers and Smartphones at Home in Weatherby Lake, MO](computers-and-smartphones-weatherby-lake-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weatherby-lake-mo>
+- [Computers and Smartphones at Home in Weaver, AL: 11.4% Only Have a Smartphone](computers-and-smartphones-weaver-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weaver-al>
+- [Computers and Smartphones at Home in Weaverville, NC](computers-and-smartphones-weaverville-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weaverville-nc>
+- [Computers and Smartphones at Home in Webb City, MO](computers-and-smartphones-webb-city-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/webb-city-mo>
+- [Computers and Smartphones at Home in Webberville, MI](computers-and-smartphones-webberville-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/webberville-mi>
+- [Computers and Smartphones at Home in Weber City, VA](computers-and-smartphones-weber-city-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weber-city-va>
+- [Computers and Smartphones at Home in Webster County, GA](computers-and-smartphones-webster-county-ga-1381128.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/webster-county-ga-1381128>
+- [Computers and Smartphones at Home in Webster County, MO](computers-and-smartphones-webster-county-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/webster-county-mo>
+- [Computers and Smartphones at Home in Webster County, MS](computers-and-smartphones-webster-county-ms.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/webster-county-ms>
+- [Computers and Smartphones at Home in Webster, FL: 17.7% Only Have a Smartphone](computers-and-smartphones-webster-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/webster-fl>
+- [Computers and Smartphones at Home in Webster, SD: 6.4% Only Have a Smartphone](computers-and-smartphones-webster-sd.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/webster-sd>
+- [Computers and Smartphones at Home in Wedgefield, FL](computers-and-smartphones-wedgefield-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wedgefield-fl>
+- [Computers and Smartphones at Home in Wedgefield, SC](computers-and-smartphones-wedgefield-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wedgefield-sc>
+- [Computers and Smartphones at Home in Weed, CA: 17.6% Only Have a Smartphone](computers-and-smartphones-weed-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weed-ca>
+- [Computers and Smartphones at Home in Weedsport, NY](computers-and-smartphones-weedsport-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weedsport-ny>
+- [Computers and Smartphones at Home in Weissport East, PA](computers-and-smartphones-weissport-east-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weissport-east-pa>
+- [Computers and Smartphones at Home in Welcome, SC: 7.1% Only Have a Smartphone](computers-and-smartphones-welcome-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/welcome-sc>
+- [Computers and Smartphones at Home in Wellington, OH](computers-and-smartphones-wellington-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellington-oh>
+- [Computers and Smartphones at Home in Wellman, IA: 8.3% Only Have a Smartphone](computers-and-smartphones-wellman-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellman-ia>
+- [Computers and Smartphones at Home in Wells Branch, TX](computers-and-smartphones-wells-branch-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wells-branch-tx>
+- [Computers and Smartphones at Home in Wellston, MO](computers-and-smartphones-wellston-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellston-mo>
+- [Computers and Smartphones at Home in Wellston, OH](computers-and-smartphones-wellston-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellston-oh>
+- [Computers and Smartphones at Home in Wellton, AZ: 11.1% Only Have a Smartphone](computers-and-smartphones-wellton-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellton-az>
+- [Computers and Smartphones at Home in Wescosville, PA](computers-and-smartphones-wescosville-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wescosville-pa>
+- [Computers and Smartphones at Home in Wesley Hills, NY](computers-and-smartphones-wesley-hills-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wesley-hills-ny>
+- [Computers and Smartphones at Home in Wesleyville, PA](computers-and-smartphones-wesleyville-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wesleyville-pa>
+- [Computers and Smartphones at Home in West Alexandria, OH](computers-and-smartphones-west-alexandria-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-alexandria-oh>
+- [Computers and Smartphones at Home in West Athens, CA](computers-and-smartphones-west-athens-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-athens-ca>
+- [Computers and Smartphones at Home in West Bay Shore, NY](computers-and-smartphones-west-bay-shore-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-bay-shore-ny>
+- [Computers and Smartphones at Home in West Carthage, NY](computers-and-smartphones-west-carthage-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-carthage-ny>
+- [Computers and Smartphones at Home in West Chicago, IL](computers-and-smartphones-west-chicago-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-chicago-il>
+- [Computers and Smartphones at Home in West Concord, MA](computers-and-smartphones-west-concord-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-concord-ma>
+- [Computers and Smartphones at Home in West Elmira, NY](computers-and-smartphones-west-elmira-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-elmira-ny>
+- [Computers and Smartphones at Home in West End-Cobb Town, AL](computers-and-smartphones-west-end-cobb-town-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-end-cobb-town-al>
+- [Computers and Smartphones at Home in West End, NY: 4.7% Only Have a Smartphone](computers-and-smartphones-west-end-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-end-ny>
+- [Computers and Smartphones at Home in West Freehold, NJ](computers-and-smartphones-west-freehold-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-freehold-nj>
+- [Computers and Smartphones at Home in West Glendive, MT](computers-and-smartphones-west-glendive-mt.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-glendive-mt>
+- [Computers and Smartphones at Home in West Glens Falls, NY](computers-and-smartphones-west-glens-falls-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-glens-falls-ny>
+- [Computers and Smartphones at Home in West Hamburg, PA](computers-and-smartphones-west-hamburg-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-hamburg-pa>
+- [Computers and Smartphones at Home in West Hempstead, NY](computers-and-smartphones-west-hempstead-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-hempstead-ny>
+- [Computers and Smartphones at Home in West Hills, NY](computers-and-smartphones-west-hills-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-hills-ny>
+- [Computers and Smartphones at Home in West Ishpeming, MI](computers-and-smartphones-west-ishpeming-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-ishpeming-mi>
+- [Computers and Smartphones at Home in West Jefferson, OH](computers-and-smartphones-west-jefferson-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-jefferson-oh>
+- [Computers and Smartphones at Home in West Kittanning, PA](computers-and-smartphones-west-kittanning-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-kittanning-pa>
+- [Computers and Smartphones at Home in West Lawn, PA](computers-and-smartphones-west-lawn-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-lawn-pa>
+- [Computers and Smartphones at Home in West Liberty, IA](computers-and-smartphones-west-liberty-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-liberty-ia>
+- [Computers and Smartphones at Home in West Liberty, KY](computers-and-smartphones-west-liberty-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-liberty-ky>
+- [Computers and Smartphones at Home in West Marion, NC](computers-and-smartphones-west-marion-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-marion-nc>
+- [Computers and Smartphones at Home in West Miami, FL](computers-and-smartphones-west-miami-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-miami-fl>
+- [Computers and Smartphones at Home in West Milton, OH](computers-and-smartphones-west-milton-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-milton-oh>
+- [Computers and Smartphones at Home in West Myerstown, PA](computers-and-smartphones-west-myerstown-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-myerstown-pa>
+- [Computers and Smartphones at Home in West Park, FL](computers-and-smartphones-west-park-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-park-fl>
+- [Computers and Smartphones at Home in West Pensacola, FL](computers-and-smartphones-west-pensacola-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-pensacola-fl>
+- [Computers and Smartphones at Home in West Peoria, IL](computers-and-smartphones-west-peoria-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-peoria-il>
+- [Computers and Smartphones at Home in West Point, GA](computers-and-smartphones-west-point-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-point-ga>
+- [Computers and Smartphones at Home in West Point, VA](computers-and-smartphones-west-point-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-point-va>
+- [Computers and Smartphones at Home in West Puente Valley, CA](computers-and-smartphones-west-puente-valley-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-puente-valley-ca>
+- [Computers and Smartphones at Home in West Richland, WA](computers-and-smartphones-west-richland-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-richland-wa>
+- [Computers and Smartphones at Home in West Sacramento, CA](computers-and-smartphones-west-sacramento-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-sacramento-ca>
+- [Computers and Smartphones at Home in West Swanzey, NH](computers-and-smartphones-west-swanzey-nh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-swanzey-nh>
+- [Computers and Smartphones at Home in West Tawakoni, TX](computers-and-smartphones-west-tawakoni-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-tawakoni-tx>
+- [Computers and Smartphones at Home in West, TX: 15.4% Only Have a Smartphone](computers-and-smartphones-west-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-tx>
+- [Computers and Smartphones at Home in Westby, WI: 13.5% Only Have a Smartphone](computers-and-smartphones-westby-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westby-wi>
+- [Computers and Smartphones at Home in Westchase, FL](computers-and-smartphones-westchase-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westchase-fl>
+- [Computers and Smartphones at Home in Westchester, IL](computers-and-smartphones-westchester-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westchester-il>
+- [Computers and Smartphones at Home in Westernport, MD](computers-and-smartphones-westernport-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westernport-md>
+- [Computers and Smartphones at Home in Westhaven-Moonstone, CA](computers-and-smartphones-westhaven-moonstone-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westhaven-moonstone-ca>
+- [Computers and Smartphones at Home in Westlake, LA](computers-and-smartphones-westlake-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westlake-la>
+- [Computers and Smartphones at Home in Westlake, TX: 0.0% Only Have a Smartphone](computers-and-smartphones-westlake-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westlake-tx>
+- [Computers and Smartphones at Home in Westmere, NY: 4.2% Only Have a Smartphone](computers-and-smartphones-westmere-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westmere-ny>
+- [Computers and Smartphones at Home in Westminster, LA](computers-and-smartphones-westminster-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westminster-la>
+- [Computers and Smartphones at Home in Westminster, MD](computers-and-smartphones-westminster-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westminster-md>
+- [Computers and Smartphones at Home in Westmorland, CA](computers-and-smartphones-westmorland-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westmorland-ca>
+- [Computers and Smartphones at Home in Westport, NC: 2.8% Only Have a Smartphone](computers-and-smartphones-westport-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westport-nc>
+- [Computers and Smartphones at Home in Westville, NJ](computers-and-smartphones-westville-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westville-nj>
+- [Computers and Smartphones at Home in Westville, OK](computers-and-smartphones-westville-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westville-ok>
+- [Computers and Smartphones at Home in Westway, TX: 29.9% Only Have a Smartphone](computers-and-smartphones-westway-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westway-tx>
+- [Computers and Smartphones at Home in Westwood CDP (Cambria County), PA](computers-and-smartphones-westwood-cdp-cambria-county-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westwood-cdp-cambria-county-pa>
+- [Computers and Smartphones at Home in Westwood Shores, TX](computers-and-smartphones-westwood-shores-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westwood-shores-tx>
+- [Computers and Smartphones at Home in Wetumpka, AL: 8.1% Only Have a Smartphone](computers-and-smartphones-wetumpka-al.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wetumpka-al>
+- [Computers and Smartphones at Home in Weweantic, MA](computers-and-smartphones-weweantic-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weweantic-ma>
+- [Computers and Smartphones at Home in Weyauwega, WI](computers-and-smartphones-weyauwega-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weyauwega-wi>
+- [Computers and Smartphones at Home in Weyers Cave, VA](computers-and-smartphones-weyers-cave-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/weyers-cave-va>
+- [Computers and Smartphones at Home in Whiskey Creek, FL](computers-and-smartphones-whiskey-creek-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whiskey-creek-fl>
+- [Computers and Smartphones at Home in White Castle, LA](computers-and-smartphones-white-castle-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-castle-la>
+- [Computers and Smartphones at Home in White City, FL](computers-and-smartphones-white-city-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-city-fl>
+- [Computers and Smartphones at Home in White Horse, NJ](computers-and-smartphones-white-horse-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-horse-nj>
+- [Computers and Smartphones at Home in White Island Shores, MA](computers-and-smartphones-white-island-shores-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-island-shores-ma>
+- [Computers and Smartphones at Home in White Oak, OH](computers-and-smartphones-white-oak-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-oak-oh>
+- [Computers and Smartphones at Home in White Oak, TX](computers-and-smartphones-white-oak-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-oak-tx>
+- [Computers and Smartphones at Home in White Sulphur Springs, WV](computers-and-smartphones-white-sulphur-springs-wv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-sulphur-springs-wv>
+- [Computers and Smartphones at Home in Whitefield, NH](computers-and-smartphones-whitefield-nh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitefield-nh>
+- [Computers and Smartphones at Home in Whitehall, OH](computers-and-smartphones-whitehall-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitehall-oh>
+- [Computers and Smartphones at Home in Whitehouse, TX](computers-and-smartphones-whitehouse-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitehouse-tx>
+- [Computers and Smartphones at Home in Whiteman AFB, MO](computers-and-smartphones-whiteman-afb-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whiteman-afb-mo>
+- [Computers and Smartphones at Home in Whitemarsh Island, GA](computers-and-smartphones-whitemarsh-island-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitemarsh-island-ga>
+- [Computers and Smartphones at Home in Whiteriver, AZ](computers-and-smartphones-whiteriver-az.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whiteriver-az>
+- [Computers and Smartphones at Home in Whitinsville, MA](computers-and-smartphones-whitinsville-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitinsville-ma>
+- [Computers and Smartphones at Home in Whitney, SC: 19.1% Only Have a Smartphone](computers-and-smartphones-whitney-sc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whitney-sc>
+- [Computers and Smartphones at Home in Whittier, CA: 6.8% Only Have a Smartphone](computers-and-smartphones-whittier-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/whittier-ca>
+- [Computers and Smartphones at Home in Wiggins, CO: 10.9% Only Have a Smartphone](computers-and-smartphones-wiggins-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wiggins-co>
+- [Computers and Smartphones at Home in Wilder, ID: 12.3% Only Have a Smartphone](computers-and-smartphones-wilder-id.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilder-id>
+- [Computers and Smartphones at Home in Wilderness Rim, WA](computers-and-smartphones-wilderness-rim-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilderness-rim-wa>
+- [Computers and Smartphones at Home in Wildwood, NJ](computers-and-smartphones-wildwood-nj.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wildwood-nj>
+- [Computers and Smartphones at Home in Willacoochee, GA](computers-and-smartphones-willacoochee-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willacoochee-ga>
+- [Computers and Smartphones at Home in Willard, MO: 9.0% Only Have a Smartphone](computers-and-smartphones-willard-mo.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willard-mo>
+- [Computers and Smartphones at Home in Willard, OH: 11.8% Only Have a Smartphone](computers-and-smartphones-willard-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willard-oh>
+- [Computers and Smartphones at Home in Williams Bay, WI](computers-and-smartphones-williams-bay-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williams-bay-wi>
+- [Computers and Smartphones at Home in Williamsburg, KY](computers-and-smartphones-williamsburg-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamsburg-ky>
+- [Computers and Smartphones at Home in Williamsburg, OH](computers-and-smartphones-williamsburg-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamsburg-oh>
+- [Computers and Smartphones at Home in Williamsburg, VA](computers-and-smartphones-williamsburg-va.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamsburg-va>
+- [Computers and Smartphones at Home in Williamston, NC](computers-and-smartphones-williamston-nc.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamston-nc>
+- [Computers and Smartphones at Home in Williamstown, KY](computers-and-smartphones-williamstown-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamstown-ky>
+- [Computers and Smartphones at Home in Williamsville, NY](computers-and-smartphones-williamsville-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williamsville-ny>
+- [Computers and Smartphones at Home in Williston Park, NY](computers-and-smartphones-williston-park-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/williston-park-ny>
+- [Computers and Smartphones at Home in Willow, AK: 13.9% Only Have a Smartphone](computers-and-smartphones-willow-ak.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willow-ak>
+- [Computers and Smartphones at Home in Willow Springs, IL](computers-and-smartphones-willow-springs-il.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willow-springs-il>
+- [Computers and Smartphones at Home in Willow Street, PA](computers-and-smartphones-willow-street-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willow-street-pa>
+- [Computers and Smartphones at Home in Willowbrook, CA](computers-and-smartphones-willowbrook-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/willowbrook-ca>
+- [Computers and Smartphones at Home in Wills Point, TX](computers-and-smartphones-wills-point-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wills-point-tx>
+- [Computers and Smartphones at Home in Wilmer, TX: 23.1% Only Have a Smartphone](computers-and-smartphones-wilmer-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilmer-tx>
+- [Computers and Smartphones at Home in Wilmerding, PA](computers-and-smartphones-wilmerding-pa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilmerding-pa>
+- [Computers and Smartphones at Home in Wilmington Island, GA](computers-and-smartphones-wilmington-island-ga.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilmington-island-ga>
+- [Computers and Smartphones at Home in Wilmington, OH](computers-and-smartphones-wilmington-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilmington-oh>
+- [Computers and Smartphones at Home in Wilson-Conococheague, MD](computers-and-smartphones-wilson-conococheague-md.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilson-conococheague-md>
+- [Computers and Smartphones at Home in Wilson, OK: 37.3% Only Have a Smartphone](computers-and-smartphones-wilson-ok.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilson-ok>
+- [Computers and Smartphones at Home in Wilton Center, CT](computers-and-smartphones-wilton-center-ct.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilton-center-ct>
+- [Computers and Smartphones at Home in Wilton, ME: 6.0% Only Have a Smartphone](computers-and-smartphones-wilton-me.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilton-me>
+- [Computers and Smartphones at Home in Wimauma, FL: 9.0% Only Have a Smartphone](computers-and-smartphones-wimauma-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wimauma-fl>
+- [Computers and Smartphones at Home in Winamac, IN: 14.5% Only Have a Smartphone](computers-and-smartphones-winamac-in.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winamac-in>

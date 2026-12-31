@@ -1,0 +1,66 @@
+---
+title: "Computers and Smartphones at Home in St. Ansgar, IA"
+description: "In St. Ansgar, IA, 10.7% of households have a smartphone as their only computer. That is 1.3 percentage points above the U.S. share (9.5%). St. Ansgar"
+---
+
+# Computers and Smartphones at Home in St. Ansgar, IA
+
+In St. Ansgar, IA, 10.7% of households have a smartphone as their only computer. That is 1.3 percentage points above the U.S. share (9.5%). St. Ansgar has…
+
+In St. Ansgar, IA, 10.7% of households have a smartphone as their only computer. That is 1.3 percentage points above the U.S. share (9.5%).
+
+St. Ansgar has the 116th lowest share of 252 Iowa cities and towns.
+
+## How it compares
+
+St. Ansgar 10.7% Mitchell County 7.7% Iowa 10.7% United States 9.5%
+
+## The full picture in St. Ansgar
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 78.4% Smartphone 90.3% Tablet 66.7% Other computer 1.9% No computer at all 5.3% Group Households Share Iowa U.S.
+
+Desktop or laptop 402 78.4% 77.9% 80.3%
+
+Smartphone 463 90.3% 89.5% 91.0%
+
+Tablet 342 66.7% 60.4% 64.2%
+
+Other computer 10 1.9% 1.8% 2.6%
+
+No computer at all 27 5.3% 5.3% 4.5%
+
+## Where St. Ansgar falls among Iowa cities and towns
+
+Each bar counts Iowa cities and towns. The purple bar is where St. Ansgar falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 281 Iowa cities and towns with 1,000 or more residents, those with a higher median home value tend to have a lower share of households with only a smartphone (correlation -0.64). St. Ansgar's median home value is $152,500. Going by that alone, you would expect its share of households with only a smartphone to be about 13.0%. It is 10.7%.
+
+↑ Share of households with only a smartphone (1.4% to 25.6%) Median home value ($81,900 to $413,400) → Each dot is one of the Iowa cities and towns; 141 of 281 are drawn. The purple dot is St. Ansgar. Two things moving together does not mean one causes the other.
+
+## St. Ansgar's statistical twins
+
+We compared St. Ansgar with 280 other Iowa cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Lisbon.
+
+City or town Residents Share of households with only a smartphone
+
+St. Ansgar 1,206 10.7%
+
+Lisbon 1,714 12.5%
+
+Osage 3,561 5.4%
+
+Walcott 1,725 8.4%
+
+Glenwood 5,144 9.8%
+
+Mediapolis 1,928 11.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/st-ansgar-ia](https://www.aptologia.com/us/studies/computers-and-smartphones/st-ansgar-ia)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
