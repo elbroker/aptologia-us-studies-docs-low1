@@ -1,0 +1,100 @@
+---
+title: "Educational Attainment in ZIP Code 74108 (Tulsa, OK): 12.1% Hold a Bachelor's"
+description: "In ZIP Code 74108 (Tulsa, OK), 12.1% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out o"
+---
+
+# Educational Attainment in ZIP Code 74108 (Tulsa, OK): 12.1% Hold a Bachelor's
+
+In ZIP Code 74108 (Tulsa, OK), 12.1% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “No
+
+## Educational Attainment in ZIP Code 74108 (Tulsa, OK)
+
+In ZIP Code 74108 (Tulsa, OK), 12.1% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 19.7%, against 10.4% nationwide.
+
+ZIP 74108 has the 54th lowest share of 449 Oklahoma ZIP codes.
+
+## How it compares
+
+ZIP 74108 12.1% Tulsa County 34.4% Oklahoma 28.3% United States 35.7%
+
+## The full picture in ZIP 74108
+
+The dark line marks the U.S. share.
+
+No high school diploma 19.7% High school or GED 32.7% Some college, no degree 25.0% Associate's 10.5% Bachelor's 9.0% Master's 2.4% Professional or doctorate 0.8% Group Adults Share Oklahoma U.S.
+
+No high school diploma 940 19.7% 10.6% 10.4%
+
+High school or GED 1,561 32.7% 30.6% 26.0%
+
+Some college, no degree 1,192 25.0% 22.1% 19.1%
+
+Associate's 499 10.5% 8.3% 8.8%
+
+Bachelor's 427 9.0% 18.5% 21.6%
+
+Master's 114 2.4% 7.0% 10.1%
+
+Professional or doctorate 36 0.8% 2.8% 4.0%
+
+## Where ZIP 74108 falls among Oklahoma ZIP codes
+
+Each bar counts Oklahoma ZIP codes. The purple bar is where ZIP 74108 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 397 Oklahoma ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.80). ZIP 74108's share of workers in management, science and arts is 24.5%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 12.5%. It is 12.1%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (5.8% to 60.5%) Share of workers in management, science and arts (14.5% to 65.9%) → Each dot is one of the Oklahoma ZIP codes; 199 of 397 are drawn. The purple dot is ZIP 74108. Two things moving together does not mean one causes the other.
+
+## ZIP 74108's statistical twins
+
+We compared ZIP 74108 with 399 other Oklahoma ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 73115.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 74108 7,315 12.1%
+
+ZIP 73115 20,225 14.8%
+
+ZIP 74130 2,212 8.4%
+
+ZIP 74107 19,013 21.4%
+
+ZIP 73036 21,387 17.9%
+
+ZIP 74017 29,206 22.9%
+
+## Highest and lowest in Tulsa County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 74114 59.4%
+
+ZIP 74137 59.4%
+
+ZIP 74119 56.4%
+
+ZIP 74120 51.3%
+
+ZIP 74104 49.3%
+
+ZIP 74146 9.9%
+
+ZIP 74110 9.3%
+
+ZIP 74116 8.9%
+
+ZIP 74115 8.8%
+
+ZIP 74130 8.4%
+
+32 ZIP codes in Tulsa County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/74108](https://www.aptologia.com/us/studies/educational-attainment/74108)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

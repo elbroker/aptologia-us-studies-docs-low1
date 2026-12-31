@@ -1,0 +1,90 @@
+---
+title: "Educational Attainment in ZIP Code 72041 (De Valls Bluff, AR)"
+description: "In ZIP Code 72041 (De Valls Bluff, AR), 15.4% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also sta"
+---
+
+# Educational Attainment in ZIP Code 72041 (De Valls Bluff, AR)
+
+In ZIP Code 72041 (De Valls Bluff, AR), 15.4% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands o
+
+In ZIP Code 72041 (De Valls Bluff, AR), 15.4% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out…
+
+In ZIP Code 72041 (De Valls Bluff, AR), 15.4% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 17.8%, against 10.4% nationwide.
+
+ZIP 72041 has the 155th lowest share of 381 Arkansas ZIP codes.
+
+## How it compares
+
+ZIP 72041 15.4% Prairie County 18.2% Arkansas 25.7% United States 35.7%
+
+## The full picture in ZIP 72041
+
+The dark line marks the U.S. share.
+
+No high school diploma 17.8% High school or GED 37.1% Some college, no degree 25.1% Associate's 4.6% Bachelor's 11.1% Master's 3.6% Professional or doctorate 0.7% Group Adults Share Arkansas U.S.
+
+No high school diploma 154 17.8% 11.3% 10.4%
+
+High school or GED 321 37.1% 34.1% 26.0%
+
+Some college, no degree 217 25.1% 20.7% 19.1%
+
+Associate's 40 4.6% 8.2% 8.8%
+
+Bachelor's 96 11.1% 16.3% 21.6%
+
+Master's 31 3.6% 6.9% 10.1%
+
+Professional or doctorate 6 0.7% 2.5% 4.0%
+
+## Where ZIP 72041 falls among Arkansas ZIP codes
+
+Each bar counts Arkansas ZIP codes. The purple bar is where ZIP 72041 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 334 Arkansas ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.75). ZIP 72041's share of workers in management, science and arts is 18.9%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 8.7%. It is 15.4%.
+
+↑ Share of adults with a bachelor's degree (3.9% to 59.8%) Share of workers in management, science and arts (11.6% to 65.2%) → Each dot is one of the Arkansas ZIP codes; 167 of 334 are drawn. The purple dot is ZIP 72041. Two things moving together does not mean one causes the other.
+
+## ZIP 72041's statistical twins
+
+We compared ZIP 72041 with 336 other Arkansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 72040.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 72041 1,175 15.4%
+
+ZIP 72040 2,421 10.8%
+
+ZIP 71742 4,333 10.9%
+
+ZIP 72386 1,304 14.7%
+
+ZIP 72029 1,918 13.1%
+
+ZIP 71635 10,295 16.3%
+
+## What else is unusual about ZIP 72041
+
+Measure ZIP 72041 Against U.S. ZIP codes
+
+Share of households with only a smartphone 40.7% higher than about 99%
+
+Share of homeowners with no mortgage 83.4% higher than about 99%
+
+Median rent $590 lower than about 99%
+
+Share of one-person households 54.1% higher than about 99%
+
+Share of workers in education and health care 38.9% higher than about 98%
+
+Share of homes with four or more bedrooms 6.4% lower than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/72041](https://www.aptologia.com/us/studies/educational-attainment/72041)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
