@@ -1,0 +1,106 @@
+---
+title: "Educational Attainment in ZIP Code 06403 (Beacon Falls, CT)"
+description: "In ZIP Code 06403 (Beacon Falls, CT), 44.6% of adults hold a bachelor's degree or higher. That is 8.9 percentage points above the U.S. share (35.7%). "
+---
+
+# Educational Attainment in ZIP Code 06403 (Beacon Falls, CT)
+
+In ZIP Code 06403 (Beacon Falls, CT), 44.6% of adults hold a bachelor's degree or higher. That is 8.9 percentage points above the U.S. share (35.7%). It al
+
+In ZIP Code 06403 (Beacon Falls, CT), 44.6% of adults hold a bachelor's degree or higher. That is 8.9 percentage points above the U.S. share (35.7%). It also…
+
+In ZIP Code 06403 (Beacon Falls, CT), 44.6% of adults hold a bachelor's degree or higher. That is 8.9 percentage points above the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 1.6%, against 10.4% nationwide.
+
+ZIP 06403 has the 125th highest share of 257 Connecticut ZIP codes.
+
+## How it compares
+
+ZIP 06403 44.6% Naugatuck Valley Planning Region 33.8% Connecticut 42.5% United States 35.7%
+
+## The full picture in ZIP 06403
+
+The dark line marks the U.S. share.
+
+No high school diploma 1.6% High school or GED 26.9% Some college, no degree 16.7% Associate's 10.2% Bachelor's 20.8% Master's 17.3% Professional or doctorate 6.5% Group Adults Share Connecticut U.S.
+
+No high school diploma 74 1.6% 8.5% 10.4%
+
+High school or GED 1,263 26.9% 25.3% 26.0%
+
+Some college, no degree 785 16.7% 16.1% 19.1%
+
+Associate's 476 10.2% 7.6% 8.8%
+
+Bachelor's 974 20.8% 23.3% 21.6%
+
+Master's 811 17.3% 13.9% 10.1%
+
+Professional or doctorate 304 6.5% 5.2% 4.0%
+
+## Where ZIP 06403 falls among Connecticut ZIP codes
+
+Each bar counts Connecticut ZIP codes. The purple bar is where ZIP 06403 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 252 Connecticut ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.91). ZIP 06403's share of workers in management, science and arts is 53.4%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 50.4%. It is 44.6%.
+
+↑ Share of adults with a bachelor's degree (9.6% to 85.4%) Share of workers in management, science and arts (19.5% to 75.8%) → Each dot is one of the Connecticut ZIP codes. The purple dot is ZIP 06403. Two things moving together does not mean one causes the other.
+
+## ZIP 06403's statistical twins
+
+We compared ZIP 06403 with 254 other Connecticut ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 06460.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 06403 6,147 44.6%
+
+ZIP 06460 37,649 49.2%
+
+ZIP 06002 21,865 40.8%
+
+ZIP 06484 41,889 41.7%
+
+ZIP 06095 29,670 42.9%
+
+ZIP 06461 15,035 54.0%
+
+## What else is unusual about ZIP 06403
+
+Measure ZIP 06403 Against U.S. ZIP codes
+
+Share of residents without health insurance 1.3% lower than about 95%
+
+## Highest and lowest in Naugatuck Valley Planning Region
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 06783 65.2%
+
+ZIP 06410 60.8%
+
+ZIP 06482 60.6%
+
+ZIP 06793 59.7%
+
+ZIP 06752 59.3%
+
+ZIP 06705 18.8%
+
+ZIP 06706 16.7%
+
+ZIP 06704 14.2%
+
+ZIP 06710 12.5%
+
+ZIP 06702 9.6%
+
+36 ZIP codes in Naugatuck Valley Planning Region have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/06403](https://www.aptologia.com/us/studies/educational-attainment/06403)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

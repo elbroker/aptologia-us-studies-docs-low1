@@ -1,0 +1,120 @@
+---
+title: "Educational Attainment in ZIP Code 13616 (Calcium, NY): 7.6% Hold a Bachelor's"
+description: "In ZIP Code 13616 (Calcium, NY), 7.6% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). ZIP 13616 has the 7"
+---
+
+# Educational Attainment in ZIP Code 13616 (Calcium, NY): 7.6% Hold a Bachelor's
+
+In ZIP Code 13616 (Calcium, NY), 7.6% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). ZIP 13616 has the 7th…
+
+## Educational Attainment in ZIP Code 13616 (Calcium, NY)
+
+In ZIP Code 13616 (Calcium, NY), 7.6% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+ZIP 13616 has the 7th lowest share of 1,380 New York ZIP codes.
+
+It also stands out on “No high school diploma”: 30.3%, against 10.4% nationwide.
+
+It is the lowest of the 22 ZIP codes measured in Jefferson County.
+
+It is lower than in about 97% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 13616 7.6% Jefferson County 26.5% New York 40.2% United States 35.7%
+
+## The full picture in ZIP 13616
+
+The dark line marks the U.S. share.
+
+No high school diploma 30.3% High school or GED 16.0% Some college, no degree 31.3% Associate's 14.8% Bachelor's 6.0% Master's 1.6% Professional or doctorate 0.0% Group Adults Share New York U.S.
+
+No high school diploma 351 30.3% 12.0% 10.4%
+
+High school or GED 186 16.0% 24.3% 26.0%
+
+Some college, no degree 363 31.3% 14.6% 19.1%
+
+Associate's 171 14.8% 8.8% 8.8%
+
+Bachelor's 70 6.0% 22.4% 21.6%
+
+Master's 18 1.6% 12.9% 10.1%
+
+Professional or doctorate 0 0.0% 5.0% 4.0%
+
+## Where ZIP 13616 falls among New York ZIP codes
+
+Each bar counts New York ZIP codes. The purple bar is where ZIP 13616 falls. The ends group the lowest and highest 1%.
+
+## ZIP 13616 breaks a New York pattern
+
+Across 1,283 New York ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.89). ZIP 13616's share of workers in management, science and arts is 35.9%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 27.0%. It is 7.6%, much lower than expected.
+
+↑ Share of adults with a bachelor's degree (7.6% to 84.7%) Share of workers in management, science and arts (20.8% to 77.5%) → Each dot is one of the New York ZIP codes; 257 of 1,283 are drawn. The purple dot is ZIP 13616. Two things moving together does not mean one causes the other.
+
+## ZIP 13616's statistical twins
+
+We compared ZIP 13616 with 1,295 other New York ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 14623.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 13616 1,430 7.6%
+
+ZIP 14623 26,032 41.4%
+
+ZIP 14715 2,484 21.3%
+
+ZIP 12308 15,511 31.7%
+
+ZIP 13619 10,578 18.8%
+
+ZIP 13624 4,650 31.6%
+
+## What else is unusual about ZIP 13616
+
+Measure ZIP 13616 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 4.7% lower than about 99%
+
+Share of homeowners with no mortgage 85.8% higher than about 99%
+
+Share of households that moved in since 2020 50.4% higher than about 99%
+
+Unemployment rate 15.2% higher than about 98%
+
+Share of workers in education and health care 37.9% higher than about 98%
+
+Share of households that rent 68.3% higher than about 97%
+
+## Highest and lowest in Jefferson County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 13685 42.2%
+
+ZIP 13603 36.8%
+
+ZIP 13607 36.7%
+
+ZIP 13618 32.7%
+
+ZIP 13622 32.4%
+
+ZIP 13637 17.2%
+
+ZIP 13682 15.3%
+
+ZIP 13656 14.8%
+
+ZIP 13608 11.4%
+
+ZIP 13616 7.6%
+
+22 ZIP codes in Jefferson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/13616](https://www.aptologia.com/us/studies/educational-attainment/13616)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
