@@ -47001,3 +47001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Employment and Unemployment in ZIP Code 56557 (Mahnomen, MN): 8.7% Unemployed](employment-status-56557.md) — source: <https://www.aptologia.com/us/studies/employment-status/56557>
 - [Employment and Unemployment in ZIP Code 56563 (Moorhead, MN): 17.4% Unemployed](employment-status-56563.md) — source: <https://www.aptologia.com/us/studies/employment-status/56563>
 - [Employment and Unemployment in ZIP Code 56570 (Osage, MN): 8.2% Unemployed](employment-status-56570.md) — source: <https://www.aptologia.com/us/studies/employment-status/56570>
+- [Employment and Unemployment in ZIP Code 56572 (Pelican Rapids, MN)](employment-status-56572.md) — source: <https://www.aptologia.com/us/studies/employment-status/56572>
+- [Employment and Unemployment in ZIP Code 56580 (Sabin, MN): 1.6% Unemployed](employment-status-56580.md) — source: <https://www.aptologia.com/us/studies/employment-status/56580>
+- [Employment and Unemployment in ZIP Code 56584 (Twin Valley, MN)](employment-status-56584.md) — source: <https://www.aptologia.com/us/studies/employment-status/56584>
+- [Employment and Unemployment in ZIP Code 56586 (Underwood, MN): 2.5% Unemployed](employment-status-56586.md) — source: <https://www.aptologia.com/us/studies/employment-status/56586>
+- [Employment and Unemployment in ZIP Code 56587 (Vergas, MN): 2.0% Unemployed](employment-status-56587.md) — source: <https://www.aptologia.com/us/studies/employment-status/56587>
+- [Employment and Unemployment in ZIP Code 56589 (Waubun, MN): 10.0% Unemployed](employment-status-56589.md) — source: <https://www.aptologia.com/us/studies/employment-status/56589>
+- [Employment and Unemployment in ZIP Code 56634 (Clearbrook, MN)](employment-status-56634.md) — source: <https://www.aptologia.com/us/studies/employment-status/56634>
+- [Employment and Unemployment in ZIP Code 56647 (Hines, MN): 3.9% Unemployed](employment-status-56647.md) — source: <https://www.aptologia.com/us/studies/employment-status/56647>
+- [Employment and Unemployment in ZIP Code 56667 (Puposky, MN): 4.3% Unemployed](employment-status-56667.md) — source: <https://www.aptologia.com/us/studies/employment-status/56667>
+- [Employment and Unemployment in ZIP Code 56671 (Redlake, MN): 7.1% Unemployed](employment-status-56671.md) — source: <https://www.aptologia.com/us/studies/employment-status/56671>
+- [Employment and Unemployment in ZIP Code 56672 (Remer, MN): 6.1% Unemployed](employment-status-56672.md) — source: <https://www.aptologia.com/us/studies/employment-status/56672>
+- [Employment and Unemployment in ZIP Code 56676 (Shevlin, MN): 6.0% Unemployed](employment-status-56676.md) — source: <https://www.aptologia.com/us/studies/employment-status/56676>
+- [Employment and Unemployment in ZIP Code 56683 (Tenstrike, MN): 5.1% Unemployed](employment-status-56683.md) — source: <https://www.aptologia.com/us/studies/employment-status/56683>
+- [Employment and Unemployment in ZIP Code 56701 (Thief River Falls, MN)](employment-status-56701.md) — source: <https://www.aptologia.com/us/studies/employment-status/56701>
+- [Employment and Unemployment in ZIP Code 56728 (Hallock, MN): 3.9% Unemployed](employment-status-56728.md) — source: <https://www.aptologia.com/us/studies/employment-status/56728>
+- [Employment and Unemployment in ZIP Code 56732 (Karlstad, MN): 1.7% Unemployed](employment-status-56732.md) — source: <https://www.aptologia.com/us/studies/employment-status/56732>
+- [Employment and Unemployment in ZIP Code 56735 (Lancaster, MN): 2.7% Unemployed](employment-status-56735.md) — source: <https://www.aptologia.com/us/studies/employment-status/56735>
+- [Employment and Unemployment in ZIP Code 56737 (Middle River, MN)](employment-status-56737.md) — source: <https://www.aptologia.com/us/studies/employment-status/56737>
+- [Employment and Unemployment in ZIP Code 56757 (Stephen, MN): 4.5% Unemployed](employment-status-56757.md) — source: <https://www.aptologia.com/us/studies/employment-status/56757>
+- [Employment and Unemployment in ZIP Code 56762 (Warren, MN): 1.7% Unemployed](employment-status-56762.md) — source: <https://www.aptologia.com/us/studies/employment-status/56762>
+- [Employment and Unemployment in ZIP Code 57010 (Burbank, SD): 0.0% Unemployed](employment-status-57010.md) — source: <https://www.aptologia.com/us/studies/employment-status/57010>
+- [Employment and Unemployment in ZIP Code 57012 (Canistota, SD): 1.2% Unemployed](employment-status-57012.md) — source: <https://www.aptologia.com/us/studies/employment-status/57012>
+- [Employment and Unemployment in ZIP Code 57016 (Chester, SD): 1.5% Unemployed](employment-status-57016.md) — source: <https://www.aptologia.com/us/studies/employment-status/57016>
+- [Employment and Unemployment in ZIP Code 57017 (Colman, SD): 2.0% Unemployed](employment-status-57017.md) — source: <https://www.aptologia.com/us/studies/employment-status/57017>
+- [Employment and Unemployment in ZIP Code 57025 (Elk Point, SD): 2.3% Unemployed](employment-status-57025.md) — source: <https://www.aptologia.com/us/studies/employment-status/57025>
+- [Employment and Unemployment in ZIP Code 57026 (Elkton, SD): 2.2% Unemployed](employment-status-57026.md) — source: <https://www.aptologia.com/us/studies/employment-status/57026>
+- [Employment and Unemployment in ZIP Code 57028 (Flandreau, SD): 3.9% Unemployed](employment-status-57028.md) — source: <https://www.aptologia.com/us/studies/employment-status/57028>
+- [Employment and Unemployment in ZIP Code 57030 (Garretson, SD): 3.3% Unemployed](employment-status-57030.md) — source: <https://www.aptologia.com/us/studies/employment-status/57030>
+- [Employment and Unemployment in ZIP Code 57031 (Gayville, SD): 0.0% Unemployed](employment-status-57031.md) — source: <https://www.aptologia.com/us/studies/employment-status/57031>
+- [Employment and Unemployment in ZIP Code 57033 (Hartford, SD): 1.5% Unemployed](employment-status-57033.md) — source: <https://www.aptologia.com/us/studies/employment-status/57033>
+- [Employment and Unemployment in ZIP Code 57039 (Lennox, SD): 1.2% Unemployed](employment-status-57039.md) — source: <https://www.aptologia.com/us/studies/employment-status/57039>
+- [Employment and Unemployment in ZIP Code 57048 (Montrose, SD): 3.4% Unemployed](employment-status-57048.md) — source: <https://www.aptologia.com/us/studies/employment-status/57048>
+- [Employment and Unemployment in ZIP Code 57058 (Salem, SD): 0.5% Unemployed](employment-status-57058.md) — source: <https://www.aptologia.com/us/studies/employment-status/57058>
+- [Employment and Unemployment in ZIP Code 57069 (Vermillion, SD)](employment-status-57069.md) — source: <https://www.aptologia.com/us/studies/employment-status/57069>
+- [Employment and Unemployment in ZIP Code 57070 (Viborg, SD): 0.0% Unemployed](employment-status-57070.md) — source: <https://www.aptologia.com/us/studies/employment-status/57070>
+- [Employment and Unemployment in ZIP Code 57220 (Bruce, SD): 0.0% Unemployed](employment-status-57220.md) — source: <https://www.aptologia.com/us/studies/employment-status/57220>
+- [Employment and Unemployment in ZIP Code 57226 (Clear Lake, SD)](employment-status-57226.md) — source: <https://www.aptologia.com/us/studies/employment-status/57226>
+- [Employment and Unemployment in ZIP Code 57248 (Lake Norden, SD)](employment-status-57248.md) — source: <https://www.aptologia.com/us/studies/employment-status/57248>
+- [Employment and Unemployment in ZIP Code 57249 (Lake Preston, SD)](employment-status-57249.md) — source: <https://www.aptologia.com/us/studies/employment-status/57249>
+- [Employment and Unemployment in ZIP Code 57270 (Veblen, SD): 0.9% Unemployed](employment-status-57270.md) — source: <https://www.aptologia.com/us/studies/employment-status/57270>
+- [Employment and Unemployment in ZIP Code 57279 (Wilmot, SD): 6.1% Unemployed](employment-status-57279.md) — source: <https://www.aptologia.com/us/studies/employment-status/57279>
+- [Employment and Unemployment in ZIP Code 57311 (Alexandria, SD)](employment-status-57311.md) — source: <https://www.aptologia.com/us/studies/employment-status/57311>
+- [Employment and Unemployment in ZIP Code 57332 (Emery, SD): 0.2% Unemployed](employment-status-57332.md) — source: <https://www.aptologia.com/us/studies/employment-status/57332>
+- [Employment and Unemployment in ZIP Code 57334 (Ethan, SD): 0.4% Unemployed](employment-status-57334.md) — source: <https://www.aptologia.com/us/studies/employment-status/57334>
+- [Employment and Unemployment in ZIP Code 57353 (Iroquois, SD): 0.4% Unemployed](employment-status-57353.md) — source: <https://www.aptologia.com/us/studies/employment-status/57353>
+- [Employment and Unemployment in ZIP Code 57366 (Parkston, SD): 2.3% Unemployed](employment-status-57366.md) — source: <https://www.aptologia.com/us/studies/employment-status/57366>
+- [Employment and Unemployment in ZIP Code 57368 (Plankinton, SD)](employment-status-57368.md) — source: <https://www.aptologia.com/us/studies/employment-status/57368>
+- [Employment and Unemployment in ZIP Code 57438 (Faulkton, SD): 9.8% Unemployed](employment-status-57438.md) — source: <https://www.aptologia.com/us/studies/employment-status/57438>
+- [Employment and Unemployment in ZIP Code 57454 (Langford, SD): 1.1% Unemployed](employment-status-57454.md) — source: <https://www.aptologia.com/us/studies/employment-status/57454>
+- [Employment and Unemployment in ZIP Code 57523 (Burke, SD): 2.4% Unemployed](employment-status-57523.md) — source: <https://www.aptologia.com/us/studies/employment-status/57523>
+- [Employment and Unemployment in ZIP Code 57533 (Gregory, SD): 2.3% Unemployed](employment-status-57533.md) — source: <https://www.aptologia.com/us/studies/employment-status/57533>
+- [Employment and Unemployment in ZIP Code 57552 (Midland, SD): 0.0% Unemployed](employment-status-57552.md) — source: <https://www.aptologia.com/us/studies/employment-status/57552>
+- [Employment and Unemployment in ZIP Code 57559 (Murdo, SD): 2.5% Unemployed](employment-status-57559.md) — source: <https://www.aptologia.com/us/studies/employment-status/57559>
+- [Employment and Unemployment in ZIP Code 57566 (Parmelee, SD): 31.6% Unemployed](employment-status-57566.md) — source: <https://www.aptologia.com/us/studies/employment-status/57566>
+- [Employment and Unemployment in ZIP Code 57567 (Philip, SD): 0.0% Unemployed](employment-status-57567.md) — source: <https://www.aptologia.com/us/studies/employment-status/57567>
+- [Employment and Unemployment in ZIP Code 57570 (Rosebud, SD): 17.7% Unemployed](employment-status-57570.md) — source: <https://www.aptologia.com/us/studies/employment-status/57570>
+- [Employment and Unemployment in ZIP Code 57577 (Wanblee, SD): 0.0% Unemployed](employment-status-57577.md) — source: <https://www.aptologia.com/us/studies/employment-status/57577>
+- [Employment and Unemployment in ZIP Code 57626 (Faith, SD): 2.2% Unemployed](employment-status-57626.md) — source: <https://www.aptologia.com/us/studies/employment-status/57626>
+- [Employment and Unemployment in ZIP Code 57702 (Rapid City, SD)](employment-status-57702.md) — source: <https://www.aptologia.com/us/studies/employment-status/57702>
+- [Employment and Unemployment in ZIP Code 57730 (Custer, SD): 1.8% Unemployed](employment-status-57730.md) — source: <https://www.aptologia.com/us/studies/employment-status/57730>
+- [Employment and Unemployment in ZIP Code 57735 (Edgemont, SD): 4.2% Unemployed](employment-status-57735.md) — source: <https://www.aptologia.com/us/studies/employment-status/57735>
+- [Employment and Unemployment in ZIP Code 57744 (Hermosa, SD): 0.1% Unemployed](employment-status-57744.md) — source: <https://www.aptologia.com/us/studies/employment-status/57744>
+- [Employment and Unemployment in ZIP Code 57756 (Manderson, SD): 5.8% Unemployed](employment-status-57756.md) — source: <https://www.aptologia.com/us/studies/employment-status/57756>
+- [Employment and Unemployment in ZIP Code 57799 (Spearfish, SD): 1.4% Unemployed](employment-status-57799.md) — source: <https://www.aptologia.com/us/studies/employment-status/57799>
+- [Employment and Unemployment in ZIP Code 58032 (Forman, ND): 0.0% Unemployed](employment-status-58032.md) — source: <https://www.aptologia.com/us/studies/employment-status/58032>
+- [Employment and Unemployment in ZIP Code 58042 (Harwood, ND): 0.6% Unemployed](employment-status-58042.md) — source: <https://www.aptologia.com/us/studies/employment-status/58042>
+- [Employment and Unemployment in ZIP Code 58104 (Fargo, ND): 3.5% Unemployed](employment-status-58104.md) — source: <https://www.aptologia.com/us/studies/employment-status/58104>
+- [Employment and Unemployment in ZIP Code 58202 (Grand Forks, ND)](employment-status-58202.md) — source: <https://www.aptologia.com/us/studies/employment-status/58202>
+- [Employment and Unemployment in ZIP Code 58218 (Buxton, ND): 1.8% Unemployed](employment-status-58218.md) — source: <https://www.aptologia.com/us/studies/employment-status/58218>
+- [Employment and Unemployment in ZIP Code 58240 (Hatton, ND): 1.4% Unemployed](employment-status-58240.md) — source: <https://www.aptologia.com/us/studies/employment-status/58240>
+- [Employment and Unemployment in ZIP Code 58271 (Pembina, ND): 3.2% Unemployed](employment-status-58271.md) — source: <https://www.aptologia.com/us/studies/employment-status/58271>
+- [Employment and Unemployment in ZIP Code 58301 (Devils Lake, ND)](employment-status-58301.md) — source: <https://www.aptologia.com/us/studies/employment-status/58301>
+- [Employment and Unemployment in ZIP Code 58329 (Dunseith, ND): 5.9% Unemployed](employment-status-58329.md) — source: <https://www.aptologia.com/us/studies/employment-status/58329>
+- [Employment and Unemployment in ZIP Code 58348 (Maddock, ND): 0.6% Unemployed](employment-status-58348.md) — source: <https://www.aptologia.com/us/studies/employment-status/58348>
+- [Employment and Unemployment in ZIP Code 58356 (New Rockford, ND)](employment-status-58356.md) — source: <https://www.aptologia.com/us/studies/employment-status/58356>
+- [Employment and Unemployment in ZIP Code 58463 (Mcclusky, ND): 2.3% Unemployed](employment-status-58463.md) — source: <https://www.aptologia.com/us/studies/employment-status/58463>
+- [Employment and Unemployment in ZIP Code 58482 (Steele, ND): 0.0% Unemployed](employment-status-58482.md) — source: <https://www.aptologia.com/us/studies/employment-status/58482>
+- [Employment and Unemployment in ZIP Code 58504 (Bismarck, ND): 2.0% Unemployed](employment-status-58504.md) — source: <https://www.aptologia.com/us/studies/employment-status/58504>
+- [Employment and Unemployment in ZIP Code 58521 (Baldwin, ND): 1.0% Unemployed](employment-status-58521.md) — source: <https://www.aptologia.com/us/studies/employment-status/58521>
+- [Employment and Unemployment in ZIP Code 58523 (Beulah, ND): 2.3% Unemployed](employment-status-58523.md) — source: <https://www.aptologia.com/us/studies/employment-status/58523>
+- [Employment and Unemployment in ZIP Code 58529 (Carson, ND): 2.2% Unemployed](employment-status-58529.md) — source: <https://www.aptologia.com/us/studies/employment-status/58529>
+- [Employment and Unemployment in ZIP Code 58533 (Elgin, ND): 8.3% Unemployed](employment-status-58533.md) — source: <https://www.aptologia.com/us/studies/employment-status/58533>
+- [Employment and Unemployment in ZIP Code 58538 (Fort Yates, ND)](employment-status-58538.md) — source: <https://www.aptologia.com/us/studies/employment-status/58538>
+- [Employment and Unemployment in ZIP Code 58552 (Linton, ND): 3.5% Unemployed](employment-status-58552.md) — source: <https://www.aptologia.com/us/studies/employment-status/58552>
+- [Employment and Unemployment in ZIP Code 58558 (Menoken, ND): 7.5% Unemployed](employment-status-58558.md) — source: <https://www.aptologia.com/us/studies/employment-status/58558>
+- [Employment and Unemployment in ZIP Code 58571 (Stanton, ND): 0.7% Unemployed](employment-status-58571.md) — source: <https://www.aptologia.com/us/studies/employment-status/58571>
+- [Employment and Unemployment in ZIP Code 58576 (Underwood, ND): 4.3% Unemployed](employment-status-58576.md) — source: <https://www.aptologia.com/us/studies/employment-status/58576>
+- [Employment and Unemployment in ZIP Code 58622 (Belfield, ND): 4.0% Unemployed](employment-status-58622.md) — source: <https://www.aptologia.com/us/studies/employment-status/58622>
+- [Employment and Unemployment in ZIP Code 58623 (Bowman, ND): 2.7% Unemployed](employment-status-58623.md) — source: <https://www.aptologia.com/us/studies/employment-status/58623>
+- [Employment and Unemployment in ZIP Code 58636 (Halliday, ND): 6.9% Unemployed](employment-status-58636.md) — source: <https://www.aptologia.com/us/studies/employment-status/58636>
+- [Employment and Unemployment in ZIP Code 58638 (Hebron, ND): 1.0% Unemployed](employment-status-58638.md) — source: <https://www.aptologia.com/us/studies/employment-status/58638>
+- [Employment and Unemployment in ZIP Code 58640 (Killdeer, ND): 1.6% Unemployed](employment-status-58640.md) — source: <https://www.aptologia.com/us/studies/employment-status/58640>
+- [Employment and Unemployment in ZIP Code 58647 (New England, ND)](employment-status-58647.md) — source: <https://www.aptologia.com/us/studies/employment-status/58647>
+- [Employment and Unemployment in ZIP Code 58759 (Max, ND): 0.0% Unemployed](employment-status-58759.md) — source: <https://www.aptologia.com/us/studies/employment-status/58759>
+- [Employment and Unemployment in ZIP Code 58763 (New Town, ND): 2.0% Unemployed](employment-status-58763.md) — source: <https://www.aptologia.com/us/studies/employment-status/58763>
+- [Employment and Unemployment in ZIP Code 58773 (Powers Lake, ND)](employment-status-58773.md) — source: <https://www.aptologia.com/us/studies/employment-status/58773>
+- [Employment and Unemployment in ZIP Code 58781 (Sawyer, ND): 2.9% Unemployed](employment-status-58781.md) — source: <https://www.aptologia.com/us/studies/employment-status/58781>
+- [Employment and Unemployment in ZIP Code 58788 (Towner, ND): 6.8% Unemployed](employment-status-58788.md) — source: <https://www.aptologia.com/us/studies/employment-status/58788>
+- [Employment and Unemployment in ZIP Code 58831 (Alexander, ND): 0.7% Unemployed](employment-status-58831.md) — source: <https://www.aptologia.com/us/studies/employment-status/58831>
+- [Employment and Unemployment in ZIP Code 58849 (Ray, ND): 1.0% Unemployed](employment-status-58849.md) — source: <https://www.aptologia.com/us/studies/employment-status/58849>
+- [Employment and Unemployment in ZIP Code 59001 (Absarokee, MT): 0.7% Unemployed](employment-status-59001.md) — source: <https://www.aptologia.com/us/studies/employment-status/59001>
+- [Employment and Unemployment in ZIP Code 59006 (Ballantine, MT)](employment-status-59006.md) — source: <https://www.aptologia.com/us/studies/employment-status/59006>
+- [Employment and Unemployment in ZIP Code 59027 (Emigrant, MT): 17.3% Unemployed](employment-status-59027.md) — source: <https://www.aptologia.com/us/studies/employment-status/59027>
+- [Employment and Unemployment in ZIP Code 59036 (Harlowton, MT): 0.0% Unemployed](employment-status-59036.md) — source: <https://www.aptologia.com/us/studies/employment-status/59036>
+- [Employment and Unemployment in ZIP Code 59050 (Lodge Grass, MT)](employment-status-59050.md) — source: <https://www.aptologia.com/us/studies/employment-status/59050>
+- [Employment and Unemployment in ZIP Code 59063 (Park City, MT): 4.0% Unemployed](employment-status-59063.md) — source: <https://www.aptologia.com/us/studies/employment-status/59063>
+- [Employment and Unemployment in ZIP Code 59068 (Red Lodge, MT): 3.0% Unemployed](employment-status-59068.md) — source: <https://www.aptologia.com/us/studies/employment-status/59068>
+- [Employment and Unemployment in ZIP Code 59088 (Worden, MT): 1.2% Unemployed](employment-status-59088.md) — source: <https://www.aptologia.com/us/studies/employment-status/59088>
+- [Employment and Unemployment in ZIP Code 59089 (Wyola, MT): 10.2% Unemployed](employment-status-59089.md) — source: <https://www.aptologia.com/us/studies/employment-status/59089>
+- [Employment and Unemployment in ZIP Code 59102 (Billings, MT): 2.9% Unemployed](employment-status-59102.md) — source: <https://www.aptologia.com/us/studies/employment-status/59102>
+- [Employment and Unemployment in ZIP Code 59201 (Wolf Point, MT)](employment-status-59201.md) — source: <https://www.aptologia.com/us/studies/employment-status/59201>
+- [Employment and Unemployment in ZIP Code 59221 (Fairview, MT): 5.9% Unemployed](employment-status-59221.md) — source: <https://www.aptologia.com/us/studies/employment-status/59221>
+- [Employment and Unemployment in ZIP Code 59254 (Plentywood, MT)](employment-status-59254.md) — source: <https://www.aptologia.com/us/studies/employment-status/59254>
+- [Employment and Unemployment in ZIP Code 59353 (Wibaux, MT): 1.7% Unemployed](employment-status-59353.md) — source: <https://www.aptologia.com/us/studies/employment-status/59353>
+- [Employment and Unemployment in ZIP Code 59405 (Great Falls, MT)](employment-status-59405.md) — source: <https://www.aptologia.com/us/studies/employment-status/59405>
+- [Employment and Unemployment in ZIP Code 59414 (Black Eagle, MT)](employment-status-59414.md) — source: <https://www.aptologia.com/us/studies/employment-status/59414>
+- [Employment and Unemployment in ZIP Code 59443 (Fort Shaw, MT): 0.0% Unemployed](employment-status-59443.md) — source: <https://www.aptologia.com/us/studies/employment-status/59443>
+- [Employment and Unemployment in ZIP Code 59468 (Power, MT): 0.8% Unemployed](employment-status-59468.md) — source: <https://www.aptologia.com/us/studies/employment-status/59468>
+- [Employment and Unemployment in ZIP Code 59487 (Vaughn, MT): 0.7% Unemployed](employment-status-59487.md) — source: <https://www.aptologia.com/us/studies/employment-status/59487>
+- [Employment and Unemployment in ZIP Code 59523 (Chinook, MT): 3.5% Unemployed](employment-status-59523.md) — source: <https://www.aptologia.com/us/studies/employment-status/59523>
+- [Employment and Unemployment in ZIP Code 59526 (Harlem, MT): 23.8% Unemployed](employment-status-59526.md) — source: <https://www.aptologia.com/us/studies/employment-status/59526>
+- [Employment and Unemployment in ZIP Code 59527 (Hays, MT): 23.2% Unemployed](employment-status-59527.md) — source: <https://www.aptologia.com/us/studies/employment-status/59527>
+- [Employment and Unemployment in ZIP Code 59638 (Jefferson City, MT)](employment-status-59638.md) — source: <https://www.aptologia.com/us/studies/employment-status/59638>
+- [Employment and Unemployment in ZIP Code 59643 (Toston, MT): 0.0% Unemployed](employment-status-59643.md) — source: <https://www.aptologia.com/us/studies/employment-status/59643>
+- [Employment and Unemployment in ZIP Code 59645 (White Sulphur Springs, MT)](employment-status-59645.md) — source: <https://www.aptologia.com/us/studies/employment-status/59645>
+- [Employment and Unemployment in ZIP Code 59701 (Butte, MT): 3.9% Unemployed](employment-status-59701.md) — source: <https://www.aptologia.com/us/studies/employment-status/59701>
+- [Employment and Unemployment in ZIP Code 59714 (Belgrade, MT): 2.2% Unemployed](employment-status-59714.md) — source: <https://www.aptologia.com/us/studies/employment-status/59714>
+- [Employment and Unemployment in ZIP Code 59716 (Big Sky, MT): 1.9% Unemployed](employment-status-59716.md) — source: <https://www.aptologia.com/us/studies/employment-status/59716>
+- [Employment and Unemployment in ZIP Code 59725 (Dillon, MT): 1.1% Unemployed](employment-status-59725.md) — source: <https://www.aptologia.com/us/studies/employment-status/59725>
+- [Employment and Unemployment in ZIP Code 59759 (Whitehall, MT): 7.6% Unemployed](employment-status-59759.md) — source: <https://www.aptologia.com/us/studies/employment-status/59759>
+- [Employment and Unemployment in ZIP Code 59824 (Charlo, MT): 2.6% Unemployed](employment-status-59824.md) — source: <https://www.aptologia.com/us/studies/employment-status/59824>
+- [Employment and Unemployment in ZIP Code 59828 (Corvallis, MT): 3.4% Unemployed](employment-status-59828.md) — source: <https://www.aptologia.com/us/studies/employment-status/59828>
+- [Employment and Unemployment in ZIP Code 59837 (Hall, MT): 0.0% Unemployed](employment-status-59837.md) — source: <https://www.aptologia.com/us/studies/employment-status/59837>
+- [Employment and Unemployment in ZIP Code 59844 (Heron, MT): 2.5% Unemployed](employment-status-59844.md) — source: <https://www.aptologia.com/us/studies/employment-status/59844>
+- [Employment and Unemployment in ZIP Code 59847 (Lolo, MT): 0.7% Unemployed](employment-status-59847.md) — source: <https://www.aptologia.com/us/studies/employment-status/59847>
+- [Employment and Unemployment in ZIP Code 59853 (Noxon, MT): 4.3% Unemployed](employment-status-59853.md) — source: <https://www.aptologia.com/us/studies/employment-status/59853>
+- [Employment and Unemployment in ZIP Code 59858 (Philipsburg, MT)](employment-status-59858.md) — source: <https://www.aptologia.com/us/studies/employment-status/59858>
+- [Employment and Unemployment in ZIP Code 59859 (Plains, MT): 10.4% Unemployed](employment-status-59859.md) — source: <https://www.aptologia.com/us/studies/employment-status/59859>
+- [Employment and Unemployment in ZIP Code 59865 (Saint Ignatius, MT)](employment-status-59865.md) — source: <https://www.aptologia.com/us/studies/employment-status/59865>
+- [Employment and Unemployment in ZIP Code 59870 (Stevensville, MT)](employment-status-59870.md) — source: <https://www.aptologia.com/us/studies/employment-status/59870>
+- [Employment and Unemployment in ZIP Code 59873 (Thompson Falls, MT)](employment-status-59873.md) — source: <https://www.aptologia.com/us/studies/employment-status/59873>
+- [Employment and Unemployment in ZIP Code 59913 (Coram, MT): 7.9% Unemployed](employment-status-59913.md) — source: <https://www.aptologia.com/us/studies/employment-status/59913>
+- [Employment and Unemployment in ZIP Code 59917 (Eureka, MT): 2.9% Unemployed](employment-status-59917.md) — source: <https://www.aptologia.com/us/studies/employment-status/59917>
+- [Employment and Unemployment in ZIP Code 59920 (Kila, MT): 0.7% Unemployed](employment-status-59920.md) — source: <https://www.aptologia.com/us/studies/employment-status/59920>
+- [Employment and Unemployment in ZIP Code 59922 (Lakeside, MT): 2.0% Unemployed](employment-status-59922.md) — source: <https://www.aptologia.com/us/studies/employment-status/59922>
+- [Employment and Unemployment in ZIP Code 59925 (Marion, MT): 9.0% Unemployed](employment-status-59925.md) — source: <https://www.aptologia.com/us/studies/employment-status/59925>
+- [Employment and Unemployment in ZIP Code 59930 (Rexford, MT): 14.0% Unemployed](employment-status-59930.md) — source: <https://www.aptologia.com/us/studies/employment-status/59930>
+- [Employment and Unemployment in ZIP Code 59932 (Somers, MT): 2.9% Unemployed](employment-status-59932.md) — source: <https://www.aptologia.com/us/studies/employment-status/59932>
+- [Employment and Unemployment in ZIP Code 59935 (Troy, MT): 4.5% Unemployed](employment-status-59935.md) — source: <https://www.aptologia.com/us/studies/employment-status/59935>
+- [Employment and Unemployment in ZIP Code 59936 (West Glacier, MT)](employment-status-59936.md) — source: <https://www.aptologia.com/us/studies/employment-status/59936>
+- [Employment and Unemployment in ZIP Code 60008 (Rolling Meadows, IL)](employment-status-60008.md) — source: <https://www.aptologia.com/us/studies/employment-status/60008>
+- [Employment and Unemployment in ZIP Code 60013 (Cary, IL): 4.5% Unemployed](employment-status-60013.md) — source: <https://www.aptologia.com/us/studies/employment-status/60013>
+- [Employment and Unemployment in ZIP Code 60018 (Des Plaines, IL)](employment-status-60018.md) — source: <https://www.aptologia.com/us/studies/employment-status/60018>
+- [Employment and Unemployment in ZIP Code 60021 (Fox River Grove, IL)](employment-status-60021.md) — source: <https://www.aptologia.com/us/studies/employment-status/60021>
+- [Employment and Unemployment in ZIP Code 60022 (Glencoe, IL): 3.4% Unemployed](employment-status-60022.md) — source: <https://www.aptologia.com/us/studies/employment-status/60022>
+- [Employment and Unemployment in ZIP Code 60030 (Grayslake, IL): 5.7% Unemployed](employment-status-60030.md) — source: <https://www.aptologia.com/us/studies/employment-status/60030>
+- [Employment and Unemployment in ZIP Code 60031 (Gurnee, IL): 5.5% Unemployed](employment-status-60031.md) — source: <https://www.aptologia.com/us/studies/employment-status/60031>
+- [Employment and Unemployment in ZIP Code 60040 (Highwood, IL): 6.0% Unemployed](employment-status-60040.md) — source: <https://www.aptologia.com/us/studies/employment-status/60040>
+- [Employment and Unemployment in ZIP Code 60041 (Ingleside, IL): 5.5% Unemployed](employment-status-60041.md) — source: <https://www.aptologia.com/us/studies/employment-status/60041>
+- [Employment and Unemployment in ZIP Code 60042 (Island Lake, IL)](employment-status-60042.md) — source: <https://www.aptologia.com/us/studies/employment-status/60042>
+- [Employment and Unemployment in ZIP Code 60044 (Lake Bluff, IL)](employment-status-60044.md) — source: <https://www.aptologia.com/us/studies/employment-status/60044>
+- [Employment and Unemployment in ZIP Code 60048 (Libertyville, IL)](employment-status-60048.md) — source: <https://www.aptologia.com/us/studies/employment-status/60048>
+- [Employment and Unemployment in ZIP Code 60061 (Vernon Hills, IL)](employment-status-60061.md) — source: <https://www.aptologia.com/us/studies/employment-status/60061>
+- [Employment and Unemployment in ZIP Code 60069 (Lincolnshire, IL)](employment-status-60069.md) — source: <https://www.aptologia.com/us/studies/employment-status/60069>
+- [Employment and Unemployment in ZIP Code 60071 (Richmond, IL): 7.9% Unemployed](employment-status-60071.md) — source: <https://www.aptologia.com/us/studies/employment-status/60071>
+- [Employment and Unemployment in ZIP Code 60076 (Skokie, IL): 4.7% Unemployed](employment-status-60076.md) — source: <https://www.aptologia.com/us/studies/employment-status/60076>
+- [Employment and Unemployment in ZIP Code 60084 (Wauconda, IL): 5.0% Unemployed](employment-status-60084.md) — source: <https://www.aptologia.com/us/studies/employment-status/60084>
+- [Employment and Unemployment in ZIP Code 60085 (Waukegan, IL): 6.2% Unemployed](employment-status-60085.md) — source: <https://www.aptologia.com/us/studies/employment-status/60085>
+- [Employment and Unemployment in ZIP Code 60089 (Buffalo Grove, IL)](employment-status-60089.md) — source: <https://www.aptologia.com/us/studies/employment-status/60089>
+- [Employment and Unemployment in ZIP Code 60106 (Bensenville, IL)](employment-status-60106.md) — source: <https://www.aptologia.com/us/studies/employment-status/60106>
+- [Employment and Unemployment in ZIP Code 60107 (Streamwood, IL)](employment-status-60107.md) — source: <https://www.aptologia.com/us/studies/employment-status/60107>
+- [Employment and Unemployment in ZIP Code 60110 (Carpentersville, IL)](employment-status-60110.md) — source: <https://www.aptologia.com/us/studies/employment-status/60110>
+- [Employment and Unemployment in ZIP Code 60130 (Forest Park, IL)](employment-status-60130.md) — source: <https://www.aptologia.com/us/studies/employment-status/60130>
+- [Employment and Unemployment in ZIP Code 60131 (Franklin Park, IL)](employment-status-60131.md) — source: <https://www.aptologia.com/us/studies/employment-status/60131>
+- [Employment and Unemployment in ZIP Code 60140 (Hampshire, IL): 3.5% Unemployed](employment-status-60140.md) — source: <https://www.aptologia.com/us/studies/employment-status/60140>
+- [Employment and Unemployment in ZIP Code 60142 (Huntley, IL): 3.6% Unemployed](employment-status-60142.md) — source: <https://www.aptologia.com/us/studies/employment-status/60142>
+- [Employment and Unemployment in ZIP Code 60145 (Kingston, IL): 9.6% Unemployed](employment-status-60145.md) — source: <https://www.aptologia.com/us/studies/employment-status/60145>
+- [Employment and Unemployment in ZIP Code 60152 (Marengo, IL): 7.6% Unemployed](employment-status-60152.md) — source: <https://www.aptologia.com/us/studies/employment-status/60152>
+- [Employment and Unemployment in ZIP Code 60154 (Westchester, IL)](employment-status-60154.md) — source: <https://www.aptologia.com/us/studies/employment-status/60154>
+- [Employment and Unemployment in ZIP Code 60162 (Hillside, IL): 4.1% Unemployed](employment-status-60162.md) — source: <https://www.aptologia.com/us/studies/employment-status/60162>
+- [Employment and Unemployment in ZIP Code 60165 (Stone Park, IL)](employment-status-60165.md) — source: <https://www.aptologia.com/us/studies/employment-status/60165>
+- [Employment and Unemployment in ZIP Code 60171 (River Grove, IL)](employment-status-60171.md) — source: <https://www.aptologia.com/us/studies/employment-status/60171>
+- [Employment and Unemployment in ZIP Code 60172 (Roselle, IL): 6.8% Unemployed](employment-status-60172.md) — source: <https://www.aptologia.com/us/studies/employment-status/60172>
+- [Employment and Unemployment in ZIP Code 60175 (Saint Charles, IL)](employment-status-60175.md) — source: <https://www.aptologia.com/us/studies/employment-status/60175>
+- [Employment and Unemployment in ZIP Code 60176 (Schiller Park, IL)](employment-status-60176.md) — source: <https://www.aptologia.com/us/studies/employment-status/60176>
+- [Employment and Unemployment in ZIP Code 60180 (Union, IL): 5.0% Unemployed](employment-status-60180.md) — source: <https://www.aptologia.com/us/studies/employment-status/60180>
+- [Employment and Unemployment in ZIP Code 60191 (Wood Dale, IL): 3.9% Unemployed](employment-status-60191.md) — source: <https://www.aptologia.com/us/studies/employment-status/60191>
+- [Employment and Unemployment in ZIP Code 60193 (Schaumburg, IL)](employment-status-60193.md) — source: <https://www.aptologia.com/us/studies/employment-status/60193>
+- [Employment and Unemployment in ZIP Code 60194 (Schaumburg, IL)](employment-status-60194.md) — source: <https://www.aptologia.com/us/studies/employment-status/60194>
+- [Employment and Unemployment in ZIP Code 60201 (Evanston, IL): 5.6% Unemployed](employment-status-60201.md) — source: <https://www.aptologia.com/us/studies/employment-status/60201>
+- [Employment and Unemployment in ZIP Code 60203 (Evanston, IL): 2.2% Unemployed](employment-status-60203.md) — source: <https://www.aptologia.com/us/studies/employment-status/60203>
+- [Employment and Unemployment in ZIP Code 60305 (River Forest, IL)](employment-status-60305.md) — source: <https://www.aptologia.com/us/studies/employment-status/60305>
+- [Employment and Unemployment in ZIP Code 60404 (Shorewood, IL): 6.0% Unemployed](employment-status-60404.md) — source: <https://www.aptologia.com/us/studies/employment-status/60404>
+- [Employment and Unemployment in ZIP Code 60406 (Blue Island, IL)](employment-status-60406.md) — source: <https://www.aptologia.com/us/studies/employment-status/60406>
+- [Employment and Unemployment in ZIP Code 60407 (Braceville, IL)](employment-status-60407.md) — source: <https://www.aptologia.com/us/studies/employment-status/60407>
+- [Employment and Unemployment in ZIP Code 60415 (Chicago Ridge, IL)](employment-status-60415.md) — source: <https://www.aptologia.com/us/studies/employment-status/60415>
+- [Employment and Unemployment in ZIP Code 60416 (Coal City, IL): 4.6% Unemployed](employment-status-60416.md) — source: <https://www.aptologia.com/us/studies/employment-status/60416>
+- [Employment and Unemployment in ZIP Code 60419 (Dolton, IL): 12.8% Unemployed](employment-status-60419.md) — source: <https://www.aptologia.com/us/studies/employment-status/60419>
+- [Employment and Unemployment in ZIP Code 60422 (Flossmoor, IL)](employment-status-60422.md) — source: <https://www.aptologia.com/us/studies/employment-status/60422>
+- [Employment and Unemployment in ZIP Code 60431 (Joliet, IL): 2.6% Unemployed](employment-status-60431.md) — source: <https://www.aptologia.com/us/studies/employment-status/60431>
+- [Employment and Unemployment in ZIP Code 60435 (Joliet, IL): 5.2% Unemployed](employment-status-60435.md) — source: <https://www.aptologia.com/us/studies/employment-status/60435>
+- [Employment and Unemployment in ZIP Code 60436 (Joliet, IL): 8.8% Unemployed](employment-status-60436.md) — source: <https://www.aptologia.com/us/studies/employment-status/60436>
+- [Employment and Unemployment in ZIP Code 60438 (Lansing, IL): 9.6% Unemployed](employment-status-60438.md) — source: <https://www.aptologia.com/us/studies/employment-status/60438>
+- [Employment and Unemployment in ZIP Code 60439 (Lemont, IL): 4.5% Unemployed](employment-status-60439.md) — source: <https://www.aptologia.com/us/studies/employment-status/60439>
+- [Employment and Unemployment in ZIP Code 60440 (Bolingbrook, IL)](employment-status-60440.md) — source: <https://www.aptologia.com/us/studies/employment-status/60440>
+- [Employment and Unemployment in ZIP Code 60441 (Lockport, IL): 4.6% Unemployed](employment-status-60441.md) — source: <https://www.aptologia.com/us/studies/employment-status/60441>
+- [Employment and Unemployment in ZIP Code 60447 (Minooka, IL): 4.1% Unemployed](employment-status-60447.md) — source: <https://www.aptologia.com/us/studies/employment-status/60447>
+- [Employment and Unemployment in ZIP Code 60448 (Mokena, IL): 3.9% Unemployed](employment-status-60448.md) — source: <https://www.aptologia.com/us/studies/employment-status/60448>
+- [Employment and Unemployment in ZIP Code 60449 (Monee, IL): 2.0% Unemployed](employment-status-60449.md) — source: <https://www.aptologia.com/us/studies/employment-status/60449>
+- [Employment and Unemployment in ZIP Code 60450 (Morris, IL): 3.2% Unemployed](employment-status-60450.md) — source: <https://www.aptologia.com/us/studies/employment-status/60450>
+- [Employment and Unemployment in ZIP Code 60452 (Oak Forest, IL)](employment-status-60452.md) — source: <https://www.aptologia.com/us/studies/employment-status/60452>
+- [Employment and Unemployment in ZIP Code 60453 (Oak Lawn, IL): 5.4% Unemployed](employment-status-60453.md) — source: <https://www.aptologia.com/us/studies/employment-status/60453>
+- [Employment and Unemployment in ZIP Code 60455 (Bridgeview, IL)](employment-status-60455.md) — source: <https://www.aptologia.com/us/studies/employment-status/60455>
+- [Employment and Unemployment in ZIP Code 60460 (Odell, IL): 1.5% Unemployed](employment-status-60460.md) — source: <https://www.aptologia.com/us/studies/employment-status/60460>
+- [Employment and Unemployment in ZIP Code 60465 (Palos Hills, IL)](employment-status-60465.md) — source: <https://www.aptologia.com/us/studies/employment-status/60465>
+- [Employment and Unemployment in ZIP Code 60468 (Peotone, IL): 4.1% Unemployed](employment-status-60468.md) — source: <https://www.aptologia.com/us/studies/employment-status/60468>
+- [Employment and Unemployment in ZIP Code 60469 (Posen, IL): 6.2% Unemployed](employment-status-60469.md) — source: <https://www.aptologia.com/us/studies/employment-status/60469>
+- [Employment and Unemployment in ZIP Code 60471 (Richton Park, IL)](employment-status-60471.md) — source: <https://www.aptologia.com/us/studies/employment-status/60471>
+- [Employment and Unemployment in ZIP Code 60473 (South Holland, IL)](employment-status-60473.md) — source: <https://www.aptologia.com/us/studies/employment-status/60473>
+- [Employment and Unemployment in ZIP Code 60474 (South Wilmington, IL)](employment-status-60474.md) — source: <https://www.aptologia.com/us/studies/employment-status/60474>
+- [Employment and Unemployment in ZIP Code 60477 (Tinley Park, IL)](employment-status-60477.md) — source: <https://www.aptologia.com/us/studies/employment-status/60477>
+- [Employment and Unemployment in ZIP Code 60481 (Wilmington, IL)](employment-status-60481.md) — source: <https://www.aptologia.com/us/studies/employment-status/60481>
+- [Employment and Unemployment in ZIP Code 60511 (Big Rock, IL): 1.9% Unemployed](employment-status-60511.md) — source: <https://www.aptologia.com/us/studies/employment-status/60511>
+- [Employment and Unemployment in ZIP Code 60515 (Downers Grove, IL)](employment-status-60515.md) — source: <https://www.aptologia.com/us/studies/employment-status/60515>
+- [Employment and Unemployment in ZIP Code 60516 (Downers Grove, IL)](employment-status-60516.md) — source: <https://www.aptologia.com/us/studies/employment-status/60516>
+- [Employment and Unemployment in ZIP Code 60520 (Hinckley, IL): 13.0% Unemployed](employment-status-60520.md) — source: <https://www.aptologia.com/us/studies/employment-status/60520>
+- [Employment and Unemployment in ZIP Code 60530 (Lee, IL): 0.7% Unemployed](employment-status-60530.md) — source: <https://www.aptologia.com/us/studies/employment-status/60530>
+- [Employment and Unemployment in ZIP Code 60537 (Millington, IL)](employment-status-60537.md) — source: <https://www.aptologia.com/us/studies/employment-status/60537>
+- [Employment and Unemployment in ZIP Code 60538 (Montgomery, IL)](employment-status-60538.md) — source: <https://www.aptologia.com/us/studies/employment-status/60538>
+- [Employment and Unemployment in ZIP Code 60543 (Oswego, IL): 3.0% Unemployed](employment-status-60543.md) — source: <https://www.aptologia.com/us/studies/employment-status/60543>
+- [Employment and Unemployment in ZIP Code 60546 (Riverside, IL): 2.1% Unemployed](employment-status-60546.md) — source: <https://www.aptologia.com/us/studies/employment-status/60546>
+- [Employment and Unemployment in ZIP Code 60548 (Sandwich, IL): 2.6% Unemployed](employment-status-60548.md) — source: <https://www.aptologia.com/us/studies/employment-status/60548>
+- [Employment and Unemployment in ZIP Code 60549 (Serena, IL): 6.8% Unemployed](employment-status-60549.md) — source: <https://www.aptologia.com/us/studies/employment-status/60549>
+- [Employment and Unemployment in ZIP Code 60565 (Naperville, IL)](employment-status-60565.md) — source: <https://www.aptologia.com/us/studies/employment-status/60565>
+- [Employment and Unemployment in ZIP Code 60604 (Chicago, IL): 8.7% Unemployed](employment-status-60604.md) — source: <https://www.aptologia.com/us/studies/employment-status/60604>
+- [Employment and Unemployment in ZIP Code 60606 (Chicago, IL): 2.4% Unemployed](employment-status-60606.md) — source: <https://www.aptologia.com/us/studies/employment-status/60606>
+- [Employment and Unemployment in ZIP Code 60609 (Chicago, IL): 12.6% Unemployed](employment-status-60609.md) — source: <https://www.aptologia.com/us/studies/employment-status/60609>
+- [Employment and Unemployment in ZIP Code 60610 (Chicago, IL): 3.8% Unemployed](employment-status-60610.md) — source: <https://www.aptologia.com/us/studies/employment-status/60610>
+- [Employment and Unemployment in ZIP Code 60616 (Chicago, IL): 7.3% Unemployed](employment-status-60616.md) — source: <https://www.aptologia.com/us/studies/employment-status/60616>
+- [Employment and Unemployment in ZIP Code 60617 (Chicago, IL): 12.9% Unemployed](employment-status-60617.md) — source: <https://www.aptologia.com/us/studies/employment-status/60617>
+- [Employment and Unemployment in ZIP Code 60618 (Chicago, IL): 5.4% Unemployed](employment-status-60618.md) — source: <https://www.aptologia.com/us/studies/employment-status/60618>
+- [Employment and Unemployment in ZIP Code 60619 (Chicago, IL): 17.7% Unemployed](employment-status-60619.md) — source: <https://www.aptologia.com/us/studies/employment-status/60619>
+- [Employment and Unemployment in ZIP Code 60620 (Chicago, IL): 16.3% Unemployed](employment-status-60620.md) — source: <https://www.aptologia.com/us/studies/employment-status/60620>
+- [Employment and Unemployment in ZIP Code 60621 (Chicago, IL): 20.3% Unemployed](employment-status-60621.md) — source: <https://www.aptologia.com/us/studies/employment-status/60621>
+- [Employment and Unemployment in ZIP Code 60622 (Chicago, IL): 3.8% Unemployed](employment-status-60622.md) — source: <https://www.aptologia.com/us/studies/employment-status/60622>
+- [Employment and Unemployment in ZIP Code 60624 (Chicago, IL): 16.1% Unemployed](employment-status-60624.md) — source: <https://www.aptologia.com/us/studies/employment-status/60624>
+- [Employment and Unemployment in ZIP Code 60632 (Chicago, IL): 9.3% Unemployed](employment-status-60632.md) — source: <https://www.aptologia.com/us/studies/employment-status/60632>
+- [Employment and Unemployment in ZIP Code 60636 (Chicago, IL): 16.4% Unemployed](employment-status-60636.md) — source: <https://www.aptologia.com/us/studies/employment-status/60636>
+- [Employment and Unemployment in ZIP Code 60637 (Chicago, IL): 13.7% Unemployed](employment-status-60637.md) — source: <https://www.aptologia.com/us/studies/employment-status/60637>
+- [Employment and Unemployment in ZIP Code 60640 (Chicago, IL): 5.5% Unemployed](employment-status-60640.md) — source: <https://www.aptologia.com/us/studies/employment-status/60640>
+- [Employment and Unemployment in ZIP Code 60642 (Chicago, IL): 4.6% Unemployed](employment-status-60642.md) — source: <https://www.aptologia.com/us/studies/employment-status/60642>
+- [Employment and Unemployment in ZIP Code 60651 (Chicago, IL): 13.3% Unemployed](employment-status-60651.md) — source: <https://www.aptologia.com/us/studies/employment-status/60651>
+- [Employment and Unemployment in ZIP Code 60652 (Chicago, IL): 9.8% Unemployed](employment-status-60652.md) — source: <https://www.aptologia.com/us/studies/employment-status/60652>
+- [Employment and Unemployment in ZIP Code 60653 (Chicago, IL): 17.2% Unemployed](employment-status-60653.md) — source: <https://www.aptologia.com/us/studies/employment-status/60653>
+- [Employment and Unemployment in ZIP Code 60660 (Chicago, IL): 7.1% Unemployed](employment-status-60660.md) — source: <https://www.aptologia.com/us/studies/employment-status/60660>
+- [Employment and Unemployment in ZIP Code 60712 (Lincolnwood, IL)](employment-status-60712.md) — source: <https://www.aptologia.com/us/studies/employment-status/60712>
+- [Employment and Unemployment in ZIP Code 60803 (Alsip, IL): 8.9% Unemployed](employment-status-60803.md) — source: <https://www.aptologia.com/us/studies/employment-status/60803>
+- [Employment and Unemployment in ZIP Code 60901 (Kankakee, IL): 5.9% Unemployed](employment-status-60901.md) — source: <https://www.aptologia.com/us/studies/employment-status/60901>
+- [Employment and Unemployment in ZIP Code 60911 (Ashkum, IL): 1.6% Unemployed](employment-status-60911.md) — source: <https://www.aptologia.com/us/studies/employment-status/60911>
+- [Employment and Unemployment in ZIP Code 60914 (Bourbonnais, IL)](employment-status-60914.md) — source: <https://www.aptologia.com/us/studies/employment-status/60914>
+- [Employment and Unemployment in ZIP Code 60924 (Cissna Park, IL)](employment-status-60924.md) — source: <https://www.aptologia.com/us/studies/employment-status/60924>
+- [Employment and Unemployment in ZIP Code 60930 (Danforth, IL): 0.7% Unemployed](employment-status-60930.md) — source: <https://www.aptologia.com/us/studies/employment-status/60930>
+- [Employment and Unemployment in ZIP Code 60935 (Essex, IL): 2.7% Unemployed](employment-status-60935.md) — source: <https://www.aptologia.com/us/studies/employment-status/60935>
+- [Employment and Unemployment in ZIP Code 60936 (Gibson City, IL)](employment-status-60936.md) — source: <https://www.aptologia.com/us/studies/employment-status/60936>
+- [Employment and Unemployment in ZIP Code 60938 (Gilman, IL): 5.6% Unemployed](employment-status-60938.md) — source: <https://www.aptologia.com/us/studies/employment-status/60938>
+- [Employment and Unemployment in ZIP Code 60941 (Herscher, IL): 7.7% Unemployed](employment-status-60941.md) — source: <https://www.aptologia.com/us/studies/employment-status/60941>
+- [Employment and Unemployment in ZIP Code 60942 (Hoopeston, IL): 7.3% Unemployed](employment-status-60942.md) — source: <https://www.aptologia.com/us/studies/employment-status/60942>
+- [Employment and Unemployment in ZIP Code 60952 (Melvin, IL): 4.6% Unemployed](employment-status-60952.md) — source: <https://www.aptologia.com/us/studies/employment-status/60952>
+- [Employment and Unemployment in ZIP Code 60953 (Milford, IL): 1.8% Unemployed](employment-status-60953.md) — source: <https://www.aptologia.com/us/studies/employment-status/60953>
+- [Employment and Unemployment in ZIP Code 60959 (Piper City, IL)](employment-status-60959.md) — source: <https://www.aptologia.com/us/studies/employment-status/60959>
+- [Employment and Unemployment in ZIP Code 60963 (Rossville, IL): 2.5% Unemployed](employment-status-60963.md) — source: <https://www.aptologia.com/us/studies/employment-status/60963>
+- [Employment and Unemployment in ZIP Code 60964 (Saint Anne, IL)](employment-status-60964.md) — source: <https://www.aptologia.com/us/studies/employment-status/60964>
+- [Employment and Unemployment in ZIP Code 61008 (Belvidere, IL): 6.8% Unemployed](employment-status-61008.md) — source: <https://www.aptologia.com/us/studies/employment-status/61008>
+- [Employment and Unemployment in ZIP Code 61011 (Caledonia, IL): 9.4% Unemployed](employment-status-61011.md) — source: <https://www.aptologia.com/us/studies/employment-status/61011>
+- [Employment and Unemployment in ZIP Code 61020 (Davis Junction, IL)](employment-status-61020.md) — source: <https://www.aptologia.com/us/studies/employment-status/61020>
+- [Employment and Unemployment in ZIP Code 61021 (Dixon, IL): 5.1% Unemployed](employment-status-61021.md) — source: <https://www.aptologia.com/us/studies/employment-status/61021>
+- [Employment and Unemployment in ZIP Code 61024 (Durand, IL): 1.6% Unemployed](employment-status-61024.md) — source: <https://www.aptologia.com/us/studies/employment-status/61024>
+- [Employment and Unemployment in ZIP Code 61030 (Forreston, IL): 4.8% Unemployed](employment-status-61030.md) — source: <https://www.aptologia.com/us/studies/employment-status/61030>
+- [Employment and Unemployment in ZIP Code 61038 (Garden Prairie, IL)](employment-status-61038.md) — source: <https://www.aptologia.com/us/studies/employment-status/61038>
+- [Employment and Unemployment in ZIP Code 61039 (German Valley, IL)](employment-status-61039.md) — source: <https://www.aptologia.com/us/studies/employment-status/61039>
+- [Employment and Unemployment in ZIP Code 61051 (Milledgeville, IL)](employment-status-61051.md) — source: <https://www.aptologia.com/us/studies/employment-status/61051>
+- [Employment and Unemployment in ZIP Code 61052 (Monroe Center, IL)](employment-status-61052.md) — source: <https://www.aptologia.com/us/studies/employment-status/61052>
+- [Employment and Unemployment in ZIP Code 61060 (Orangeville, IL)](employment-status-61060.md) — source: <https://www.aptologia.com/us/studies/employment-status/61060>
+- [Employment and Unemployment in ZIP Code 61061 (Oregon, IL): 6.1% Unemployed](employment-status-61061.md) — source: <https://www.aptologia.com/us/studies/employment-status/61061>
+- [Employment and Unemployment in ZIP Code 61070 (Rock City, IL): 5.4% Unemployed](employment-status-61070.md) — source: <https://www.aptologia.com/us/studies/employment-status/61070>
+- [Employment and Unemployment in ZIP Code 61074 (Savanna, IL): 2.9% Unemployed](employment-status-61074.md) — source: <https://www.aptologia.com/us/studies/employment-status/61074>
+- [Employment and Unemployment in ZIP Code 61081 (Sterling, IL): 4.1% Unemployed](employment-status-61081.md) — source: <https://www.aptologia.com/us/studies/employment-status/61081>
+- [Employment and Unemployment in ZIP Code 61084 (Stillman Valley, IL)](employment-status-61084.md) — source: <https://www.aptologia.com/us/studies/employment-status/61084>
+- [Employment and Unemployment in ZIP Code 61085 (Stockton, IL): 6.8% Unemployed](employment-status-61085.md) — source: <https://www.aptologia.com/us/studies/employment-status/61085>
+- [Employment and Unemployment in ZIP Code 61102 (Rockford, IL): 9.6% Unemployed](employment-status-61102.md) — source: <https://www.aptologia.com/us/studies/employment-status/61102>
+- [Employment and Unemployment in ZIP Code 61103 (Rockford, IL): 7.5% Unemployed](employment-status-61103.md) — source: <https://www.aptologia.com/us/studies/employment-status/61103>
+- [Employment and Unemployment in ZIP Code 61232 (Andalusia, IL): 1.8% Unemployed](employment-status-61232.md) — source: <https://www.aptologia.com/us/studies/employment-status/61232>
+- [Employment and Unemployment in ZIP Code 61240 (Coal Valley, IL)](employment-status-61240.md) — source: <https://www.aptologia.com/us/studies/employment-status/61240>
+- [Employment and Unemployment in ZIP Code 61254 (Geneseo, IL): 3.6% Unemployed](employment-status-61254.md) — source: <https://www.aptologia.com/us/studies/employment-status/61254>
+- [Employment and Unemployment in ZIP Code 61256 (Hampton, IL): 4.3% Unemployed](employment-status-61256.md) — source: <https://www.aptologia.com/us/studies/employment-status/61256>
+- [Employment and Unemployment in ZIP Code 61261 (Lyndon, IL): 0.0% Unemployed](employment-status-61261.md) — source: <https://www.aptologia.com/us/studies/employment-status/61261>
+- [Employment and Unemployment in ZIP Code 61262 (Lynn Center, IL)](employment-status-61262.md) — source: <https://www.aptologia.com/us/studies/employment-status/61262>
+- [Employment and Unemployment in ZIP Code 61272 (New Boston, IL)](employment-status-61272.md) — source: <https://www.aptologia.com/us/studies/employment-status/61272>
+- [Employment and Unemployment in ZIP Code 61275 (Port Byron, IL)](employment-status-61275.md) — source: <https://www.aptologia.com/us/studies/employment-status/61275>
+- [Employment and Unemployment in ZIP Code 61277 (Prophetstown, IL)](employment-status-61277.md) — source: <https://www.aptologia.com/us/studies/employment-status/61277>
+- [Employment and Unemployment in ZIP Code 61278 (Rapids City, IL)](employment-status-61278.md) — source: <https://www.aptologia.com/us/studies/employment-status/61278>
+- [Employment and Unemployment in ZIP Code 61283 (Tampico, IL): 3.7% Unemployed](employment-status-61283.md) — source: <https://www.aptologia.com/us/studies/employment-status/61283>
+- [Employment and Unemployment in ZIP Code 61320 (Dalzell, IL): 5.9% Unemployed](employment-status-61320.md) — source: <https://www.aptologia.com/us/studies/employment-status/61320>
+- [Employment and Unemployment in ZIP Code 61326 (Granville, IL): 5.0% Unemployed](employment-status-61326.md) — source: <https://www.aptologia.com/us/studies/employment-status/61326>
+- [Employment and Unemployment in ZIP Code 61329 (Ladd, IL): 2.5% Unemployed](employment-status-61329.md) — source: <https://www.aptologia.com/us/studies/employment-status/61329>
+- [Employment and Unemployment in ZIP Code 61334 (Lostant, IL): 2.5% Unemployed](employment-status-61334.md) — source: <https://www.aptologia.com/us/studies/employment-status/61334>
+- [Employment and Unemployment in ZIP Code 61342 (Mendota, IL): 4.2% Unemployed](employment-status-61342.md) — source: <https://www.aptologia.com/us/studies/employment-status/61342>
+- [Employment and Unemployment in ZIP Code 61349 (Ohio, IL): 7.6% Unemployed](employment-status-61349.md) — source: <https://www.aptologia.com/us/studies/employment-status/61349>
+- [Employment and Unemployment in ZIP Code 61353 (Paw Paw, IL): 4.5% Unemployed](employment-status-61353.md) — source: <https://www.aptologia.com/us/studies/employment-status/61353>
+- [Employment and Unemployment in ZIP Code 61354 (Peru, IL): 2.5% Unemployed](employment-status-61354.md) — source: <https://www.aptologia.com/us/studies/employment-status/61354>
+- [Employment and Unemployment in ZIP Code 61356 (Princeton, IL): 5.1% Unemployed](employment-status-61356.md) — source: <https://www.aptologia.com/us/studies/employment-status/61356>
+- [Employment and Unemployment in ZIP Code 61362 (Spring Valley, IL)](employment-status-61362.md) — source: <https://www.aptologia.com/us/studies/employment-status/61362>
+- [Employment and Unemployment in ZIP Code 61364 (Streator, IL): 7.6% Unemployed](employment-status-61364.md) — source: <https://www.aptologia.com/us/studies/employment-status/61364>
+- [Employment and Unemployment in ZIP Code 61370 (Tonica, IL): 2.9% Unemployed](employment-status-61370.md) — source: <https://www.aptologia.com/us/studies/employment-status/61370>
+- [Employment and Unemployment in ZIP Code 61375 (Varna, IL): 2.4% Unemployed](employment-status-61375.md) — source: <https://www.aptologia.com/us/studies/employment-status/61375>
+- [Employment and Unemployment in ZIP Code 61376 (Walnut, IL): 4.1% Unemployed](employment-status-61376.md) — source: <https://www.aptologia.com/us/studies/employment-status/61376>
+- [Employment and Unemployment in ZIP Code 61377 (Wenona, IL): 6.0% Unemployed](employment-status-61377.md) — source: <https://www.aptologia.com/us/studies/employment-status/61377>
+- [Employment and Unemployment in ZIP Code 61414 (Altona, IL): 15.6% Unemployed](employment-status-61414.md) — source: <https://www.aptologia.com/us/studies/employment-status/61414>
+- [Employment and Unemployment in ZIP Code 61423 (Cameron, IL): 6.9% Unemployed](employment-status-61423.md) — source: <https://www.aptologia.com/us/studies/employment-status/61423>
+- [Employment and Unemployment in ZIP Code 61428 (Dahinda, IL): 1.6% Unemployed](employment-status-61428.md) — source: <https://www.aptologia.com/us/studies/employment-status/61428>
+- [Employment and Unemployment in ZIP Code 61434 (Galva, IL): 2.9% Unemployed](employment-status-61434.md) — source: <https://www.aptologia.com/us/studies/employment-status/61434>
+- [Employment and Unemployment in ZIP Code 61438 (Good Hope, IL): 0.0% Unemployed](employment-status-61438.md) — source: <https://www.aptologia.com/us/studies/employment-status/61438>
+- [Employment and Unemployment in ZIP Code 61440 (Industry, IL): 2.1% Unemployed](employment-status-61440.md) — source: <https://www.aptologia.com/us/studies/employment-status/61440>
+- [Employment and Unemployment in ZIP Code 61441 (Ipava, IL): 9.0% Unemployed](employment-status-61441.md) — source: <https://www.aptologia.com/us/studies/employment-status/61441>
+- [Employment and Unemployment in ZIP Code 61443 (Kewanee, IL): 9.1% Unemployed](employment-status-61443.md) — source: <https://www.aptologia.com/us/studies/employment-status/61443>
+- [Employment and Unemployment in ZIP Code 61447 (Kirkwood, IL): 1.9% Unemployed](employment-status-61447.md) — source: <https://www.aptologia.com/us/studies/employment-status/61447>
+- [Employment and Unemployment in ZIP Code 61450 (La Harpe, IL): 1.3% Unemployed](employment-status-61450.md) — source: <https://www.aptologia.com/us/studies/employment-status/61450>
+- [Employment and Unemployment in ZIP Code 61455 (Macomb, IL): 9.6% Unemployed](employment-status-61455.md) — source: <https://www.aptologia.com/us/studies/employment-status/61455>
+- [Employment and Unemployment in ZIP Code 61458 (Maquon, IL): 3.3% Unemployed](employment-status-61458.md) — source: <https://www.aptologia.com/us/studies/employment-status/61458>
+- [Employment and Unemployment in ZIP Code 61469 (Oquawka, IL): 16.0% Unemployed](employment-status-61469.md) — source: <https://www.aptologia.com/us/studies/employment-status/61469>
+- [Employment and Unemployment in ZIP Code 61486 (Viola, IL): 7.6% Unemployed](employment-status-61486.md) — source: <https://www.aptologia.com/us/studies/employment-status/61486>
+- [Employment and Unemployment in ZIP Code 61516 (Benson, IL): 4.1% Unemployed](employment-status-61516.md) — source: <https://www.aptologia.com/us/studies/employment-status/61516>
+- [Employment and Unemployment in ZIP Code 61517 (Brimfield, IL): 5.8% Unemployed](employment-status-61517.md) — source: <https://www.aptologia.com/us/studies/employment-status/61517>
+- [Employment and Unemployment in ZIP Code 61520 (Canton, IL): 6.3% Unemployed](employment-status-61520.md) — source: <https://www.aptologia.com/us/studies/employment-status/61520>
+- [Employment and Unemployment in ZIP Code 61528 (Edwards, IL): 1.2% Unemployed](employment-status-61528.md) — source: <https://www.aptologia.com/us/studies/employment-status/61528>
+- [Employment and Unemployment in ZIP Code 61544 (London Mills, IL)](employment-status-61544.md) — source: <https://www.aptologia.com/us/studies/employment-status/61544>
+- [Employment and Unemployment in ZIP Code 61548 (Metamora, IL): 1.4% Unemployed](employment-status-61548.md) — source: <https://www.aptologia.com/us/studies/employment-status/61548>
+- [Employment and Unemployment in ZIP Code 61554 (Pekin, IL): 5.6% Unemployed](employment-status-61554.md) — source: <https://www.aptologia.com/us/studies/employment-status/61554>
+- [Employment and Unemployment in ZIP Code 61561 (Roanoke, IL): 2.8% Unemployed](employment-status-61561.md) — source: <https://www.aptologia.com/us/studies/employment-status/61561>
+- [Employment and Unemployment in ZIP Code 61603 (Peoria, IL): 13.5% Unemployed](employment-status-61603.md) — source: <https://www.aptologia.com/us/studies/employment-status/61603>
+- [Employment and Unemployment in ZIP Code 61604 (Peoria, IL): 6.8% Unemployed](employment-status-61604.md) — source: <https://www.aptologia.com/us/studies/employment-status/61604>
+- [Employment and Unemployment in ZIP Code 61606 (Peoria, IL): 7.7% Unemployed](employment-status-61606.md) — source: <https://www.aptologia.com/us/studies/employment-status/61606>
+- [Employment and Unemployment in ZIP Code 61607 (Peoria, IL): 2.0% Unemployed](employment-status-61607.md) — source: <https://www.aptologia.com/us/studies/employment-status/61607>
+- [Employment and Unemployment in ZIP Code 61610 (Creve Coeur, IL)](employment-status-61610.md) — source: <https://www.aptologia.com/us/studies/employment-status/61610>
+- [Employment and Unemployment in ZIP Code 61705 (Bloomington, IL)](employment-status-61705.md) — source: <https://www.aptologia.com/us/studies/employment-status/61705>
+- [Employment and Unemployment in ZIP Code 61723 (Atlanta, IL): 2.6% Unemployed](employment-status-61723.md) — source: <https://www.aptologia.com/us/studies/employment-status/61723>
+- [Employment and Unemployment in ZIP Code 61728 (Colfax, IL): 5.0% Unemployed](employment-status-61728.md) — source: <https://www.aptologia.com/us/studies/employment-status/61728>
+- [Employment and Unemployment in ZIP Code 61733 (Deer Creek, IL)](employment-status-61733.md) — source: <https://www.aptologia.com/us/studies/employment-status/61733>
+- [Employment and Unemployment in ZIP Code 61734 (Delavan, IL): 4.4% Unemployed](employment-status-61734.md) — source: <https://www.aptologia.com/us/studies/employment-status/61734>
+- [Employment and Unemployment in ZIP Code 61740 (Flanagan, IL): 1.6% Unemployed](employment-status-61740.md) — source: <https://www.aptologia.com/us/studies/employment-status/61740>
+- [Employment and Unemployment in ZIP Code 61745 (Heyworth, IL): 4.2% Unemployed](employment-status-61745.md) — source: <https://www.aptologia.com/us/studies/employment-status/61745>
+- [Employment and Unemployment in ZIP Code 61747 (Hopedale, IL): 4.7% Unemployed](employment-status-61747.md) — source: <https://www.aptologia.com/us/studies/employment-status/61747>
+- [Employment and Unemployment in ZIP Code 61749 (Kenney, IL): 4.6% Unemployed](employment-status-61749.md) — source: <https://www.aptologia.com/us/studies/employment-status/61749>
+- [Employment and Unemployment in ZIP Code 61754 (Mc Lean, IL): 1.0% Unemployed](employment-status-61754.md) — source: <https://www.aptologia.com/us/studies/employment-status/61754>
+- [Employment and Unemployment in ZIP Code 61764 (Pontiac, IL): 4.3% Unemployed](employment-status-61764.md) — source: <https://www.aptologia.com/us/studies/employment-status/61764>
+- [Employment and Unemployment in ZIP Code 61771 (Secor, IL): 8.8% Unemployed](employment-status-61771.md) — source: <https://www.aptologia.com/us/studies/employment-status/61771>
+- [Employment and Unemployment in ZIP Code 61778 (Waynesville, IL)](employment-status-61778.md) — source: <https://www.aptologia.com/us/studies/employment-status/61778>
+- [Employment and Unemployment in ZIP Code 61802 (Urbana, IL): 3.2% Unemployed](employment-status-61802.md) — source: <https://www.aptologia.com/us/studies/employment-status/61802>
+- [Employment and Unemployment in ZIP Code 61813 (Bement, IL): 1.2% Unemployed](employment-status-61813.md) — source: <https://www.aptologia.com/us/studies/employment-status/61813>
+- [Employment and Unemployment in ZIP Code 61818 (Cerro Gordo, IL)](employment-status-61818.md) — source: <https://www.aptologia.com/us/studies/employment-status/61818>
+- [Employment and Unemployment in ZIP Code 61822 (Champaign, IL): 3.2% Unemployed](employment-status-61822.md) — source: <https://www.aptologia.com/us/studies/employment-status/61822>
+- [Employment and Unemployment in ZIP Code 61833 (Tilton, IL): 3.3% Unemployed](employment-status-61833.md) — source: <https://www.aptologia.com/us/studies/employment-status/61833>
+- [Employment and Unemployment in ZIP Code 61841 (Fairmount, IL): 1.4% Unemployed](employment-status-61841.md) — source: <https://www.aptologia.com/us/studies/employment-status/61841>
+- [Employment and Unemployment in ZIP Code 61847 (Gifford, IL): 1.7% Unemployed](employment-status-61847.md) — source: <https://www.aptologia.com/us/studies/employment-status/61847>
+- [Employment and Unemployment in ZIP Code 61849 (Homer, IL): 2.6% Unemployed](employment-status-61849.md) — source: <https://www.aptologia.com/us/studies/employment-status/61849>
+- [Employment and Unemployment in ZIP Code 61854 (Mansfield, IL): 1.7% Unemployed](employment-status-61854.md) — source: <https://www.aptologia.com/us/studies/employment-status/61854>
+- [Employment and Unemployment in ZIP Code 61858 (Oakwood, IL): 1.7% Unemployed](employment-status-61858.md) — source: <https://www.aptologia.com/us/studies/employment-status/61858>
+- [Employment and Unemployment in ZIP Code 61875 (Seymour, IL): 0.0% Unemployed](employment-status-61875.md) — source: <https://www.aptologia.com/us/studies/employment-status/61875>
+- [Employment and Unemployment in ZIP Code 61877 (Sidney, IL): 6.0% Unemployed](employment-status-61877.md) — source: <https://www.aptologia.com/us/studies/employment-status/61877>
+- [Employment and Unemployment in ZIP Code 61883 (Westville, IL): 7.7% Unemployed](employment-status-61883.md) — source: <https://www.aptologia.com/us/studies/employment-status/61883>
+- [Employment and Unemployment in ZIP Code 61910 (Arcola, IL): 4.2% Unemployed](employment-status-61910.md) — source: <https://www.aptologia.com/us/studies/employment-status/61910>
+- [Employment and Unemployment in ZIP Code 61911 (Arthur, IL): 2.9% Unemployed](employment-status-61911.md) — source: <https://www.aptologia.com/us/studies/employment-status/61911>
+- [Employment and Unemployment in ZIP Code 61925 (Dalton City, IL)](employment-status-61925.md) — source: <https://www.aptologia.com/us/studies/employment-status/61925>
+- [Employment and Unemployment in ZIP Code 61929 (Hammond, IL): 16.3% Unemployed](employment-status-61929.md) — source: <https://www.aptologia.com/us/studies/employment-status/61929>
+- [Employment and Unemployment in ZIP Code 61933 (Kansas, IL): 6.5% Unemployed](employment-status-61933.md) — source: <https://www.aptologia.com/us/studies/employment-status/61933>
+- [Employment and Unemployment in ZIP Code 61937 (Lovington, IL): 1.4% Unemployed](employment-status-61937.md) — source: <https://www.aptologia.com/us/studies/employment-status/61937>
+- [Employment and Unemployment in ZIP Code 61942 (Newman, IL): 5.1% Unemployed](employment-status-61942.md) — source: <https://www.aptologia.com/us/studies/employment-status/61942>
+- [Employment and Unemployment in ZIP Code 61956 (Villa Grove, IL)](employment-status-61956.md) — source: <https://www.aptologia.com/us/studies/employment-status/61956>
+- [Employment and Unemployment in ZIP Code 62001 (Alhambra, IL): 2.5% Unemployed](employment-status-62001.md) — source: <https://www.aptologia.com/us/studies/employment-status/62001>
+- [Employment and Unemployment in ZIP Code 62014 (Bunker Hill, IL)](employment-status-62014.md) — source: <https://www.aptologia.com/us/studies/employment-status/62014>
+- [Employment and Unemployment in ZIP Code 62016 (Carrollton, IL)](employment-status-62016.md) — source: <https://www.aptologia.com/us/studies/employment-status/62016>
+- [Employment and Unemployment in ZIP Code 62021 (Dorsey, IL): 5.1% Unemployed](employment-status-62021.md) — source: <https://www.aptologia.com/us/studies/employment-status/62021>
+- [Employment and Unemployment in ZIP Code 62034 (Glen Carbon, IL)](employment-status-62034.md) — source: <https://www.aptologia.com/us/studies/employment-status/62034>
+- [Employment and Unemployment in ZIP Code 62035 (Godfrey, IL): 5.6% Unemployed](employment-status-62035.md) — source: <https://www.aptologia.com/us/studies/employment-status/62035>
+- [Employment and Unemployment in ZIP Code 62044 (Greenfield, IL)](employment-status-62044.md) — source: <https://www.aptologia.com/us/studies/employment-status/62044>
+- [Employment and Unemployment in ZIP Code 62046 (Hamel, IL): 0.7% Unemployed](employment-status-62046.md) — source: <https://www.aptologia.com/us/studies/employment-status/62046>
+- [Employment and Unemployment in ZIP Code 62048 (Hartford, IL): 6.8% Unemployed](employment-status-62048.md) — source: <https://www.aptologia.com/us/studies/employment-status/62048>
+- [Employment and Unemployment in ZIP Code 62058 (Livingston, IL)](employment-status-62058.md) — source: <https://www.aptologia.com/us/studies/employment-status/62058>
+- [Employment and Unemployment in ZIP Code 62062 (Maryville, IL): 6.2% Unemployed](employment-status-62062.md) — source: <https://www.aptologia.com/us/studies/employment-status/62062>
+- [Employment and Unemployment in ZIP Code 62063 (Medora, IL): 5.7% Unemployed](employment-status-62063.md) — source: <https://www.aptologia.com/us/studies/employment-status/62063>
+- [Employment and Unemployment in ZIP Code 62086 (Sorento, IL): 10.8% Unemployed](employment-status-62086.md) — source: <https://www.aptologia.com/us/studies/employment-status/62086>
+- [Employment and Unemployment in ZIP Code 62205 (East Saint Louis, IL)](employment-status-62205.md) — source: <https://www.aptologia.com/us/studies/employment-status/62205>
+- [Employment and Unemployment in ZIP Code 62206 (East Saint Louis, IL)](employment-status-62206.md) — source: <https://www.aptologia.com/us/studies/employment-status/62206>
+- [Employment and Unemployment in ZIP Code 62218 (Bartelso, IL): 0.8% Unemployed](employment-status-62218.md) — source: <https://www.aptologia.com/us/studies/employment-status/62218>
+- [Employment and Unemployment in ZIP Code 62220 (Belleville, IL)](employment-status-62220.md) — source: <https://www.aptologia.com/us/studies/employment-status/62220>
+- [Employment and Unemployment in ZIP Code 62223 (Belleville, IL)](employment-status-62223.md) — source: <https://www.aptologia.com/us/studies/employment-status/62223>
+- [Employment and Unemployment in ZIP Code 62225 (Scott Air Force Base, IL)](employment-status-62225.md) — source: <https://www.aptologia.com/us/studies/employment-status/62225>
+- [Employment and Unemployment in ZIP Code 62230 (Breese, IL): 3.9% Unemployed](employment-status-62230.md) — source: <https://www.aptologia.com/us/studies/employment-status/62230>
+- [Employment and Unemployment in ZIP Code 62234 (Collinsville, IL)](employment-status-62234.md) — source: <https://www.aptologia.com/us/studies/employment-status/62234>
+- [Employment and Unemployment in ZIP Code 62236 (Columbia, IL): 2.2% Unemployed](employment-status-62236.md) — source: <https://www.aptologia.com/us/studies/employment-status/62236>
+- [Employment and Unemployment in ZIP Code 62242 (Evansville, IL)](employment-status-62242.md) — source: <https://www.aptologia.com/us/studies/employment-status/62242>
+- [Employment and Unemployment in ZIP Code 62243 (Freeburg, IL): 5.7% Unemployed](employment-status-62243.md) — source: <https://www.aptologia.com/us/studies/employment-status/62243>
+- [Employment and Unemployment in ZIP Code 62245 (Germantown, IL)](employment-status-62245.md) — source: <https://www.aptologia.com/us/studies/employment-status/62245>
+- [Employment and Unemployment in ZIP Code 62258 (Mascoutah, IL): 3.5% Unemployed](employment-status-62258.md) — source: <https://www.aptologia.com/us/studies/employment-status/62258>
+- [Employment and Unemployment in ZIP Code 62262 (Mulberry Grove, IL)](employment-status-62262.md) — source: <https://www.aptologia.com/us/studies/employment-status/62262>
+- [Employment and Unemployment in ZIP Code 62263 (Nashville, IL): 4.3% Unemployed](employment-status-62263.md) — source: <https://www.aptologia.com/us/studies/employment-status/62263>
+- [Employment and Unemployment in ZIP Code 62268 (Oakdale, IL): 6.9% Unemployed](employment-status-62268.md) — source: <https://www.aptologia.com/us/studies/employment-status/62268>
+- [Employment and Unemployment in ZIP Code 62269 (O Fallon, IL): 3.4% Unemployed](employment-status-62269.md) — source: <https://www.aptologia.com/us/studies/employment-status/62269>
+- [Employment and Unemployment in ZIP Code 62281 (Saint Jacob, IL)](employment-status-62281.md) — source: <https://www.aptologia.com/us/studies/employment-status/62281>
+- [Employment and Unemployment in ZIP Code 62284 (Smithboro, IL): 4.0% Unemployed](employment-status-62284.md) — source: <https://www.aptologia.com/us/studies/employment-status/62284>
+- [Employment and Unemployment in ZIP Code 62286 (Sparta, IL): 7.5% Unemployed](employment-status-62286.md) — source: <https://www.aptologia.com/us/studies/employment-status/62286>
+- [Employment and Unemployment in ZIP Code 62288 (Steeleville, IL)](employment-status-62288.md) — source: <https://www.aptologia.com/us/studies/employment-status/62288>
+- [Employment and Unemployment in ZIP Code 62293 (Trenton, IL): 3.6% Unemployed](employment-status-62293.md) — source: <https://www.aptologia.com/us/studies/employment-status/62293>
+- [Employment and Unemployment in ZIP Code 62295 (Valmeyer, IL): 0.5% Unemployed](employment-status-62295.md) — source: <https://www.aptologia.com/us/studies/employment-status/62295>
+- [Employment and Unemployment in ZIP Code 62320 (Camp Point, IL)](employment-status-62320.md) — source: <https://www.aptologia.com/us/studies/employment-status/62320>
+- [Employment and Unemployment in ZIP Code 62324 (Clayton, IL): 1.8% Unemployed](employment-status-62324.md) — source: <https://www.aptologia.com/us/studies/employment-status/62324>
+- [Employment and Unemployment in ZIP Code 62330 (Dallas City, IL)](employment-status-62330.md) — source: <https://www.aptologia.com/us/studies/employment-status/62330>
+- [Employment and Unemployment in ZIP Code 62340 (Griggsville, IL)](employment-status-62340.md) — source: <https://www.aptologia.com/us/studies/employment-status/62340>
+- [Employment and Unemployment in ZIP Code 62347 (Liberty, IL): 0.1% Unemployed](employment-status-62347.md) — source: <https://www.aptologia.com/us/studies/employment-status/62347>
+- [Employment and Unemployment in ZIP Code 62351 (Mendon, IL): 3.4% Unemployed](employment-status-62351.md) — source: <https://www.aptologia.com/us/studies/employment-status/62351>
+- [Employment and Unemployment in ZIP Code 62355 (Nebo, IL): 7.0% Unemployed](employment-status-62355.md) — source: <https://www.aptologia.com/us/studies/employment-status/62355>
+- [Employment and Unemployment in ZIP Code 62366 (Pleasant Hill, IL)](employment-status-62366.md) — source: <https://www.aptologia.com/us/studies/employment-status/62366>
+- [Employment and Unemployment in ZIP Code 62378 (Versailles, IL)](employment-status-62378.md) — source: <https://www.aptologia.com/us/studies/employment-status/62378>
+- [Employment and Unemployment in ZIP Code 62401 (Effingham, IL): 2.2% Unemployed](employment-status-62401.md) — source: <https://www.aptologia.com/us/studies/employment-status/62401>
+- [Employment and Unemployment in ZIP Code 62410 (Allendale, IL)](employment-status-62410.md) — source: <https://www.aptologia.com/us/studies/employment-status/62410>
+- [Employment and Unemployment in ZIP Code 62414 (Beecher City, IL)](employment-status-62414.md) — source: <https://www.aptologia.com/us/studies/employment-status/62414>
+- [Employment and Unemployment in ZIP Code 62418 (Brownstown, IL)](employment-status-62418.md) — source: <https://www.aptologia.com/us/studies/employment-status/62418>
+- [Employment and Unemployment in ZIP Code 62427 (Flat Rock, IL): 0.3% Unemployed](employment-status-62427.md) — source: <https://www.aptologia.com/us/studies/employment-status/62427>
+- [Employment and Unemployment in ZIP Code 62431 (Herrick, IL): 4.3% Unemployed](employment-status-62431.md) — source: <https://www.aptologia.com/us/studies/employment-status/62431>
+- [Employment and Unemployment in ZIP Code 62432 (Hidalgo, IL): 1.5% Unemployed](employment-status-62432.md) — source: <https://www.aptologia.com/us/studies/employment-status/62432>
+- [Employment and Unemployment in ZIP Code 62440 (Lerna, IL): 2.4% Unemployed](employment-status-62440.md) — source: <https://www.aptologia.com/us/studies/employment-status/62440>
+- [Employment and Unemployment in ZIP Code 62441 (Marshall, IL): 3.1% Unemployed](employment-status-62441.md) — source: <https://www.aptologia.com/us/studies/employment-status/62441>
+- [Employment and Unemployment in ZIP Code 62445 (Montrose, IL): 0.3% Unemployed](employment-status-62445.md) — source: <https://www.aptologia.com/us/studies/employment-status/62445>
+- [Employment and Unemployment in ZIP Code 62450 (Olney, IL): 3.1% Unemployed](employment-status-62450.md) — source: <https://www.aptologia.com/us/studies/employment-status/62450>
+- [Employment and Unemployment in ZIP Code 62458 (Saint Elmo, IL)](employment-status-62458.md) — source: <https://www.aptologia.com/us/studies/employment-status/62458>
+- [Employment and Unemployment in ZIP Code 62460 (Saint Francisville, IL)](employment-status-62460.md) — source: <https://www.aptologia.com/us/studies/employment-status/62460>
+- [Employment and Unemployment in ZIP Code 62465 (Strasburg, IL): 0.5% Unemployed](employment-status-62465.md) — source: <https://www.aptologia.com/us/studies/employment-status/62465>
+- [Employment and Unemployment in ZIP Code 62466 (Sumner, IL): 7.0% Unemployed](employment-status-62466.md) — source: <https://www.aptologia.com/us/studies/employment-status/62466>
+- [Employment and Unemployment in ZIP Code 62471 (Vandalia, IL): 3.6% Unemployed](employment-status-62471.md) — source: <https://www.aptologia.com/us/studies/employment-status/62471>
+- [Employment and Unemployment in ZIP Code 62479 (Wheeler, IL): 8.4% Unemployed](employment-status-62479.md) — source: <https://www.aptologia.com/us/studies/employment-status/62479>
+- [Employment and Unemployment in ZIP Code 62513 (Blue Mound, IL)](employment-status-62513.md) — source: <https://www.aptologia.com/us/studies/employment-status/62513>
+- [Employment and Unemployment in ZIP Code 62520 (Dawson, IL): 2.0% Unemployed](employment-status-62520.md) — source: <https://www.aptologia.com/us/studies/employment-status/62520>
+- [Employment and Unemployment in ZIP Code 62522 (Decatur, IL): 11.3% Unemployed](employment-status-62522.md) — source: <https://www.aptologia.com/us/studies/employment-status/62522>
+- [Employment and Unemployment in ZIP Code 62523 (Decatur, IL): 28.1% Unemployed](employment-status-62523.md) — source: <https://www.aptologia.com/us/studies/employment-status/62523>
+- [Employment and Unemployment in ZIP Code 62530 (Divernon, IL): 4.8% Unemployed](employment-status-62530.md) — source: <https://www.aptologia.com/us/studies/employment-status/62530>
+- [Employment and Unemployment in ZIP Code 62533 (Farmersville, IL)](employment-status-62533.md) — source: <https://www.aptologia.com/us/studies/employment-status/62533>
+- [Employment and Unemployment in ZIP Code 62540 (Kincaid, IL): 9.4% Unemployed](employment-status-62540.md) — source: <https://www.aptologia.com/us/studies/employment-status/62540>
+- [Employment and Unemployment in ZIP Code 62545 (Mechanicsburg, IL)](employment-status-62545.md) — source: <https://www.aptologia.com/us/studies/employment-status/62545>
+- [Employment and Unemployment in ZIP Code 62546 (Morrisonville, IL)](employment-status-62546.md) — source: <https://www.aptologia.com/us/studies/employment-status/62546>
+- [Employment and Unemployment in ZIP Code 62548 (Mount Pulaski, IL)](employment-status-62548.md) — source: <https://www.aptologia.com/us/studies/employment-status/62548>
+- [Employment and Unemployment in ZIP Code 62554 (Oreana, IL): 2.9% Unemployed](employment-status-62554.md) — source: <https://www.aptologia.com/us/studies/employment-status/62554>
+- [Employment and Unemployment in ZIP Code 62557 (Pana, IL): 6.4% Unemployed](employment-status-62557.md) — source: <https://www.aptologia.com/us/studies/employment-status/62557>
+- [Employment and Unemployment in ZIP Code 62561 (Riverton, IL): 0.6% Unemployed](employment-status-62561.md) — source: <https://www.aptologia.com/us/studies/employment-status/62561>
+- [Employment and Unemployment in ZIP Code 62563 (Rochester, IL): 2.1% Unemployed](employment-status-62563.md) — source: <https://www.aptologia.com/us/studies/employment-status/62563>
+- [Employment and Unemployment in ZIP Code 62565 (Shelbyville, IL)](employment-status-62565.md) — source: <https://www.aptologia.com/us/studies/employment-status/62565>
+- [Employment and Unemployment in ZIP Code 62567 (Stonington, IL)](employment-status-62567.md) — source: <https://www.aptologia.com/us/studies/employment-status/62567>
+- [Employment and Unemployment in ZIP Code 62571 (Tower Hill, IL)](employment-status-62571.md) — source: <https://www.aptologia.com/us/studies/employment-status/62571>
+- [Employment and Unemployment in ZIP Code 62573 (Warrensburg, IL)](employment-status-62573.md) — source: <https://www.aptologia.com/us/studies/employment-status/62573>
+- [Employment and Unemployment in ZIP Code 62627 (Chandlerville, IL)](employment-status-62627.md) — source: <https://www.aptologia.com/us/studies/employment-status/62627>
+- [Employment and Unemployment in ZIP Code 62629 (Chatham, IL): 3.5% Unemployed](employment-status-62629.md) — source: <https://www.aptologia.com/us/studies/employment-status/62629>
+- [Employment and Unemployment in ZIP Code 62630 (Chesterfield, IL)](employment-status-62630.md) — source: <https://www.aptologia.com/us/studies/employment-status/62630>
+- [Employment and Unemployment in ZIP Code 62640 (Girard, IL): 1.2% Unemployed](employment-status-62640.md) — source: <https://www.aptologia.com/us/studies/employment-status/62640>
+- [Employment and Unemployment in ZIP Code 62642 (Greenview, IL): 0.9% Unemployed](employment-status-62642.md) — source: <https://www.aptologia.com/us/studies/employment-status/62642>
+- [Employment and Unemployment in ZIP Code 62665 (Meredosia, IL): 3.5% Unemployed](employment-status-62665.md) — source: <https://www.aptologia.com/us/studies/employment-status/62665>
+- [Employment and Unemployment in ZIP Code 62670 (New Berlin, IL)](employment-status-62670.md) — source: <https://www.aptologia.com/us/studies/employment-status/62670>
+- [Employment and Unemployment in ZIP Code 62682 (San Jose, IL): 19.9% Unemployed](employment-status-62682.md) — source: <https://www.aptologia.com/us/studies/employment-status/62682>
+- [Employment and Unemployment in ZIP Code 62688 (Tallula, IL): 12.2% Unemployed](employment-status-62688.md) — source: <https://www.aptologia.com/us/studies/employment-status/62688>
+- [Employment and Unemployment in ZIP Code 62701 (Springfield, IL)](employment-status-62701.md) — source: <https://www.aptologia.com/us/studies/employment-status/62701>
+- [Employment and Unemployment in ZIP Code 62707 (Springfield, IL)](employment-status-62707.md) — source: <https://www.aptologia.com/us/studies/employment-status/62707>
+- [Employment and Unemployment in ZIP Code 62712 (Springfield, IL)](employment-status-62712.md) — source: <https://www.aptologia.com/us/studies/employment-status/62712>
+- [Employment and Unemployment in ZIP Code 62803 (Hoyleton, IL): 6.3% Unemployed](employment-status-62803.md) — source: <https://www.aptologia.com/us/studies/employment-status/62803>
+- [Employment and Unemployment in ZIP Code 62806 (Albion, IL): 6.5% Unemployed](employment-status-62806.md) — source: <https://www.aptologia.com/us/studies/employment-status/62806>
+- [Employment and Unemployment in ZIP Code 62814 (Bluford, IL): 4.7% Unemployed](employment-status-62814.md) — source: <https://www.aptologia.com/us/studies/employment-status/62814>
+- [Employment and Unemployment in ZIP Code 62821 (Carmi, IL): 2.4% Unemployed](employment-status-62821.md) — source: <https://www.aptologia.com/us/studies/employment-status/62821>
+- [Employment and Unemployment in ZIP Code 62822 (Christopher, IL)](employment-status-62822.md) — source: <https://www.aptologia.com/us/studies/employment-status/62822>
+- [Employment and Unemployment in ZIP Code 62823 (Cisne, IL): 2.3% Unemployed](employment-status-62823.md) — source: <https://www.aptologia.com/us/studies/employment-status/62823>
+- [Employment and Unemployment in ZIP Code 62827 (Crossville, IL)](employment-status-62827.md) — source: <https://www.aptologia.com/us/studies/employment-status/62827>
+- [Employment and Unemployment in ZIP Code 62828 (Dahlgren, IL): 11.8% Unemployed](employment-status-62828.md) — source: <https://www.aptologia.com/us/studies/employment-status/62828>
+- [Employment and Unemployment in ZIP Code 62830 (Dix, IL): 3.5% Unemployed](employment-status-62830.md) — source: <https://www.aptologia.com/us/studies/employment-status/62830>
+- [Employment and Unemployment in ZIP Code 62836 (Ewing, IL): 1.6% Unemployed](employment-status-62836.md) — source: <https://www.aptologia.com/us/studies/employment-status/62836>
+- [Employment and Unemployment in ZIP Code 62839 (Flora, IL): 3.5% Unemployed](employment-status-62839.md) — source: <https://www.aptologia.com/us/studies/employment-status/62839>
+- [Employment and Unemployment in ZIP Code 62844 (Grayville, IL): 7.1% Unemployed](employment-status-62844.md) — source: <https://www.aptologia.com/us/studies/employment-status/62844>
+- [Employment and Unemployment in ZIP Code 62853 (Kell, IL): 10.3% Unemployed](employment-status-62853.md) — source: <https://www.aptologia.com/us/studies/employment-status/62853>
+- [Employment and Unemployment in ZIP Code 62854 (Kinmundy, IL): 5.1% Unemployed](employment-status-62854.md) — source: <https://www.aptologia.com/us/studies/employment-status/62854>
+- [Employment and Unemployment in ZIP Code 62863 (Mount Carmel, IL)](employment-status-62863.md) — source: <https://www.aptologia.com/us/studies/employment-status/62863>
+- [Employment and Unemployment in ZIP Code 62868 (Noble, IL): 3.7% Unemployed](employment-status-62868.md) — source: <https://www.aptologia.com/us/studies/employment-status/62868>
+- [Employment and Unemployment in ZIP Code 62875 (Patoka, IL): 3.7% Unemployed](employment-status-62875.md) — source: <https://www.aptologia.com/us/studies/employment-status/62875>
+- [Employment and Unemployment in ZIP Code 62882 (Sandoval, IL): 4.4% Unemployed](employment-status-62882.md) — source: <https://www.aptologia.com/us/studies/employment-status/62882>
+- [Employment and Unemployment in ZIP Code 62888 (Tamaroa, IL): 2.1% Unemployed](employment-status-62888.md) — source: <https://www.aptologia.com/us/studies/employment-status/62888>
+- [Employment and Unemployment in ZIP Code 62896 (West Frankfort, IL)](employment-status-62896.md) — source: <https://www.aptologia.com/us/studies/employment-status/62896>
+- [Employment and Unemployment in ZIP Code 62903 (Carbondale, IL)](employment-status-62903.md) — source: <https://www.aptologia.com/us/studies/employment-status/62903>
+- [Employment and Unemployment in ZIP Code 62905 (Alto Pass, IL): 4.7% Unemployed](employment-status-62905.md) — source: <https://www.aptologia.com/us/studies/employment-status/62905>
+- [Employment and Unemployment in ZIP Code 62906 (Anna, IL): 5.5% Unemployed](employment-status-62906.md) — source: <https://www.aptologia.com/us/studies/employment-status/62906>
+- [Employment and Unemployment in ZIP Code 62910 (Brookport, IL): 2.9% Unemployed](employment-status-62910.md) — source: <https://www.aptologia.com/us/studies/employment-status/62910>
+- [Employment and Unemployment in ZIP Code 62916 (Campbell Hill, IL)](employment-status-62916.md) — source: <https://www.aptologia.com/us/studies/employment-status/62916>
+- [Employment and Unemployment in ZIP Code 62917 (Carrier Mills, IL)](employment-status-62917.md) — source: <https://www.aptologia.com/us/studies/employment-status/62917>
+- [Employment and Unemployment in ZIP Code 62920 (Cobden, IL): 3.5% Unemployed](employment-status-62920.md) — source: <https://www.aptologia.com/us/studies/employment-status/62920>
+- [Employment and Unemployment in ZIP Code 62932 (Elkville, IL): 6.1% Unemployed](employment-status-62932.md) — source: <https://www.aptologia.com/us/studies/employment-status/62932>
+- [Employment and Unemployment in ZIP Code 62940 (Gorham, IL): 13.6% Unemployed](employment-status-62940.md) — source: <https://www.aptologia.com/us/studies/employment-status/62940>
+- [Employment and Unemployment in ZIP Code 62951 (Johnston City, IL)](employment-status-62951.md) — source: <https://www.aptologia.com/us/studies/employment-status/62951>
+- [Employment and Unemployment in ZIP Code 62960 (Metropolis, IL)](employment-status-62960.md) — source: <https://www.aptologia.com/us/studies/employment-status/62960>
+- [Employment and Unemployment in ZIP Code 62964 (Mounds, IL): 3.6% Unemployed](employment-status-62964.md) — source: <https://www.aptologia.com/us/studies/employment-status/62964>
+- [Employment and Unemployment in ZIP Code 62966 (Murphysboro, IL)](employment-status-62966.md) — source: <https://www.aptologia.com/us/studies/employment-status/62966>
+- [Employment and Unemployment in ZIP Code 62977 (Raleigh, IL): 7.8% Unemployed](employment-status-62977.md) — source: <https://www.aptologia.com/us/studies/employment-status/62977>
+- [Employment and Unemployment in ZIP Code 62979 (Ridgway, IL): 3.8% Unemployed](employment-status-62979.md) — source: <https://www.aptologia.com/us/studies/employment-status/62979>
+- [Employment and Unemployment in ZIP Code 62982 (Rosiclare, IL): 3.4% Unemployed](employment-status-62982.md) — source: <https://www.aptologia.com/us/studies/employment-status/62982>
+- [Employment and Unemployment in ZIP Code 63010 (Arnold, MO): 2.9% Unemployed](employment-status-63010.md) — source: <https://www.aptologia.com/us/studies/employment-status/63010>
+- [Employment and Unemployment in ZIP Code 63011 (Ballwin, MO): 2.9% Unemployed](employment-status-63011.md) — source: <https://www.aptologia.com/us/studies/employment-status/63011>
+- [Employment and Unemployment in ZIP Code 63015 (Catawissa, MO): 6.7% Unemployed](employment-status-63015.md) — source: <https://www.aptologia.com/us/studies/employment-status/63015>
+- [Employment and Unemployment in ZIP Code 63017 (Chesterfield, MO)](employment-status-63017.md) — source: <https://www.aptologia.com/us/studies/employment-status/63017>
+- [Employment and Unemployment in ZIP Code 63020 (De Soto, MO): 4.2% Unemployed](employment-status-63020.md) — source: <https://www.aptologia.com/us/studies/employment-status/63020>
+- [Employment and Unemployment in ZIP Code 63037 (Gerald, MO): 7.4% Unemployed](employment-status-63037.md) — source: <https://www.aptologia.com/us/studies/employment-status/63037>
+- [Employment and Unemployment in ZIP Code 63040 (Grover, MO): 4.0% Unemployed](employment-status-63040.md) — source: <https://www.aptologia.com/us/studies/employment-status/63040>
+- [Employment and Unemployment in ZIP Code 63055 (Labadie, MO): 2.1% Unemployed](employment-status-63055.md) — source: <https://www.aptologia.com/us/studies/employment-status/63055>
+- [Employment and Unemployment in ZIP Code 63070 (Pevely, MO): 2.2% Unemployed](employment-status-63070.md) — source: <https://www.aptologia.com/us/studies/employment-status/63070>
+- [Employment and Unemployment in ZIP Code 63077 (Saint Clair, MO)](employment-status-63077.md) — source: <https://www.aptologia.com/us/studies/employment-status/63077>
+- [Employment and Unemployment in ZIP Code 63088 (Valley Park, MO)](employment-status-63088.md) — source: <https://www.aptologia.com/us/studies/employment-status/63088>
+- [Employment and Unemployment in ZIP Code 63091 (Rosebud, MO): 4.9% Unemployed](employment-status-63091.md) — source: <https://www.aptologia.com/us/studies/employment-status/63091>
+- [Employment and Unemployment in ZIP Code 63101 (Saint Louis, MO)](employment-status-63101.md) — source: <https://www.aptologia.com/us/studies/employment-status/63101>
+- [Employment and Unemployment in ZIP Code 63108 (Saint Louis, MO)](employment-status-63108.md) — source: <https://www.aptologia.com/us/studies/employment-status/63108>
+- [Employment and Unemployment in ZIP Code 63110 (Saint Louis, MO)](employment-status-63110.md) — source: <https://www.aptologia.com/us/studies/employment-status/63110>
+- [Employment and Unemployment in ZIP Code 63119 (Saint Louis, MO)](employment-status-63119.md) — source: <https://www.aptologia.com/us/studies/employment-status/63119>
+- [Employment and Unemployment in ZIP Code 63122 (Saint Louis, MO)](employment-status-63122.md) — source: <https://www.aptologia.com/us/studies/employment-status/63122>
+- [Employment and Unemployment in ZIP Code 63125 (Saint Louis, MO)](employment-status-63125.md) — source: <https://www.aptologia.com/us/studies/employment-status/63125>
+- [Employment and Unemployment in ZIP Code 63146 (Saint Louis, MO)](employment-status-63146.md) — source: <https://www.aptologia.com/us/studies/employment-status/63146>
+- [Employment and Unemployment in ZIP Code 63332 (Augusta, MO): 4.1% Unemployed](employment-status-63332.md) — source: <https://www.aptologia.com/us/studies/employment-status/63332>
+- [Employment and Unemployment in ZIP Code 63333 (Bellflower, MO)](employment-status-63333.md) — source: <https://www.aptologia.com/us/studies/employment-status/63333>
+- [Employment and Unemployment in ZIP Code 63339 (Curryville, MO)](employment-status-63339.md) — source: <https://www.aptologia.com/us/studies/employment-status/63339>
+- [Employment and Unemployment in ZIP Code 63344 (Eolia, MO): 3.4% Unemployed](employment-status-63344.md) — source: <https://www.aptologia.com/us/studies/employment-status/63344>
+- [Employment and Unemployment in ZIP Code 63350 (High Hill, MO): 3.2% Unemployed](employment-status-63350.md) — source: <https://www.aptologia.com/us/studies/employment-status/63350>
+- [Employment and Unemployment in ZIP Code 63353 (Louisiana, MO): 6.3% Unemployed](employment-status-63353.md) — source: <https://www.aptologia.com/us/studies/employment-status/63353>
+- [Employment and Unemployment in ZIP Code 63357 (Marthasville, MO)](employment-status-63357.md) — source: <https://www.aptologia.com/us/studies/employment-status/63357>
+- [Employment and Unemployment in ZIP Code 63376 (Saint Peters, MO)](employment-status-63376.md) — source: <https://www.aptologia.com/us/studies/employment-status/63376>
+- [Employment and Unemployment in ZIP Code 63379 (Troy, MO): 3.3% Unemployed](employment-status-63379.md) — source: <https://www.aptologia.com/us/studies/employment-status/63379>
+- [Employment and Unemployment in ZIP Code 63380 (Truesdale, MO): 3.9% Unemployed](employment-status-63380.md) — source: <https://www.aptologia.com/us/studies/employment-status/63380>
+- [Employment and Unemployment in ZIP Code 63382 (Vandalia, MO): 1.5% Unemployed](employment-status-63382.md) — source: <https://www.aptologia.com/us/studies/employment-status/63382>
+- [Employment and Unemployment in ZIP Code 63401 (Hannibal, MO): 4.7% Unemployed](employment-status-63401.md) — source: <https://www.aptologia.com/us/studies/employment-status/63401>
+- [Employment and Unemployment in ZIP Code 63436 (Center, MO): 1.7% Unemployed](employment-status-63436.md) — source: <https://www.aptologia.com/us/studies/employment-status/63436>
+- [Employment and Unemployment in ZIP Code 63440 (Ewing, MO): 8.0% Unemployed](employment-status-63440.md) — source: <https://www.aptologia.com/us/studies/employment-status/63440>
+- [Employment and Unemployment in ZIP Code 63452 (Lewistown, MO): 1.7% Unemployed](employment-status-63452.md) — source: <https://www.aptologia.com/us/studies/employment-status/63452>
+- [Employment and Unemployment in ZIP Code 63456 (Monroe City, MO)](employment-status-63456.md) — source: <https://www.aptologia.com/us/studies/employment-status/63456>
+- [Employment and Unemployment in ZIP Code 63462 (Perry, MO): 12.4% Unemployed](employment-status-63462.md) — source: <https://www.aptologia.com/us/studies/employment-status/63462>
+- [Employment and Unemployment in ZIP Code 63463 (Philadelphia, MO)](employment-status-63463.md) — source: <https://www.aptologia.com/us/studies/employment-status/63463>
+- [Employment and Unemployment in ZIP Code 63533 (Brashear, MO): 21.4% Unemployed](employment-status-63533.md) — source: <https://www.aptologia.com/us/studies/employment-status/63533>
+- [Employment and Unemployment in ZIP Code 63536 (Downing, MO): 0.6% Unemployed](employment-status-63536.md) — source: <https://www.aptologia.com/us/studies/employment-status/63536>
+- [Employment and Unemployment in ZIP Code 63548 (Lancaster, MO): 1.8% Unemployed](employment-status-63548.md) — source: <https://www.aptologia.com/us/studies/employment-status/63548>
+- [Employment and Unemployment in ZIP Code 63556 (Milan, MO): 3.3% Unemployed](employment-status-63556.md) — source: <https://www.aptologia.com/us/studies/employment-status/63556>
+- [Employment and Unemployment in ZIP Code 63561 (Queen City, MO)](employment-status-63561.md) — source: <https://www.aptologia.com/us/studies/employment-status/63561>
+- [Employment and Unemployment in ZIP Code 63620 (Annapolis, MO)](employment-status-63620.md) — source: <https://www.aptologia.com/us/studies/employment-status/63620>
+- [Employment and Unemployment in ZIP Code 63624 (Bismarck, MO): 5.6% Unemployed](employment-status-63624.md) — source: <https://www.aptologia.com/us/studies/employment-status/63624>
+- [Employment and Unemployment in ZIP Code 63637 (Doe Run, MO): 2.0% Unemployed](employment-status-63637.md) — source: <https://www.aptologia.com/us/studies/employment-status/63637>
+- [Employment and Unemployment in ZIP Code 63648 (Irondale, MO): 5.6% Unemployed](employment-status-63648.md) — source: <https://www.aptologia.com/us/studies/employment-status/63648>
+- [Employment and Unemployment in ZIP Code 63650 (Ironton, MO): 1.6% Unemployed](employment-status-63650.md) — source: <https://www.aptologia.com/us/studies/employment-status/63650>
+- [Employment and Unemployment in ZIP Code 63656 (Middle Brook, MO)](employment-status-63656.md) — source: <https://www.aptologia.com/us/studies/employment-status/63656>
+- [Employment and Unemployment in ZIP Code 63660 (Mineral Point, MO)](employment-status-63660.md) — source: <https://www.aptologia.com/us/studies/employment-status/63660>
+- [Employment and Unemployment in ZIP Code 63663 (Pilot Knob, MO)](employment-status-63663.md) — source: <https://www.aptologia.com/us/studies/employment-status/63663>
+- [Employment and Unemployment in ZIP Code 63732 (Altenburg, MO): 0.0% Unemployed](employment-status-63732.md) — source: <https://www.aptologia.com/us/studies/employment-status/63732>
+- [Employment and Unemployment in ZIP Code 63736 (Benton, MO): 1.2% Unemployed](employment-status-63736.md) — source: <https://www.aptologia.com/us/studies/employment-status/63736>
+- [Employment and Unemployment in ZIP Code 63740 (Chaffee, MO): 3.3% Unemployed](employment-status-63740.md) — source: <https://www.aptologia.com/us/studies/employment-status/63740>
+- [Employment and Unemployment in ZIP Code 63751 (Glenallen, MO): 1.3% Unemployed](employment-status-63751.md) — source: <https://www.aptologia.com/us/studies/employment-status/63751>
+- [Employment and Unemployment in ZIP Code 63755 (Jackson, MO): 1.8% Unemployed](employment-status-63755.md) — source: <https://www.aptologia.com/us/studies/employment-status/63755>
+- [Employment and Unemployment in ZIP Code 63775 (Perryville, MO)](employment-status-63775.md) — source: <https://www.aptologia.com/us/studies/employment-status/63775>
+- [Employment and Unemployment in ZIP Code 63825 (Bloomfield, MO)](employment-status-63825.md) — source: <https://www.aptologia.com/us/studies/employment-status/63825>
+- [Employment and Unemployment in ZIP Code 63829 (Cardwell, MO): 0.6% Unemployed](employment-status-63829.md) — source: <https://www.aptologia.com/us/studies/employment-status/63829>
+- [Employment and Unemployment in ZIP Code 63830 (Caruthersville, MO)](employment-status-63830.md) — source: <https://www.aptologia.com/us/studies/employment-status/63830>
+- [Employment and Unemployment in ZIP Code 63834 (Charleston, MO)](employment-status-63834.md) — source: <https://www.aptologia.com/us/studies/employment-status/63834>
+- [Employment and Unemployment in ZIP Code 63837 (Clarkton, MO): 1.4% Unemployed](employment-status-63837.md) — source: <https://www.aptologia.com/us/studies/employment-status/63837>
+- [Employment and Unemployment in ZIP Code 63841 (Dexter, MO): 2.0% Unemployed](employment-status-63841.md) — source: <https://www.aptologia.com/us/studies/employment-status/63841>
+- [Employment and Unemployment in ZIP Code 63846 (Essex, MO): 0.9% Unemployed](employment-status-63846.md) — source: <https://www.aptologia.com/us/studies/employment-status/63846>
+- [Employment and Unemployment in ZIP Code 63848 (Gideon, MO): 0.9% Unemployed](employment-status-63848.md) — source: <https://www.aptologia.com/us/studies/employment-status/63848>
+- [Employment and Unemployment in ZIP Code 63852 (Holcomb, MO): 2.9% Unemployed](employment-status-63852.md) — source: <https://www.aptologia.com/us/studies/employment-status/63852>
+- [Employment and Unemployment in ZIP Code 63857 (Kennett, MO): 5.3% Unemployed](employment-status-63857.md) — source: <https://www.aptologia.com/us/studies/employment-status/63857>
+- [Employment and Unemployment in ZIP Code 63869 (New Madrid, MO)](employment-status-63869.md) — source: <https://www.aptologia.com/us/studies/employment-status/63869>
+- [Employment and Unemployment in ZIP Code 63876 (Senath, MO): 2.3% Unemployed](employment-status-63876.md) — source: <https://www.aptologia.com/us/studies/employment-status/63876>
+- [Employment and Unemployment in ZIP Code 63879 (Wardell, MO): 5.5% Unemployed](employment-status-63879.md) — source: <https://www.aptologia.com/us/studies/employment-status/63879>
+- [Employment and Unemployment in ZIP Code 63901 (Poplar Bluff, MO)](employment-status-63901.md) — source: <https://www.aptologia.com/us/studies/employment-status/63901>
+- [Employment and Unemployment in ZIP Code 63932 (Broseley, MO): 0.0% Unemployed](employment-status-63932.md) — source: <https://www.aptologia.com/us/studies/employment-status/63932>
+- [Employment and Unemployment in ZIP Code 63937 (Ellsinore, MO): 3.3% Unemployed](employment-status-63937.md) — source: <https://www.aptologia.com/us/studies/employment-status/63937>
+- [Employment and Unemployment in ZIP Code 63943 (Grandin, MO): 4.2% Unemployed](employment-status-63943.md) — source: <https://www.aptologia.com/us/studies/employment-status/63943>
+- [Employment and Unemployment in ZIP Code 63944 (Greenville, MO)](employment-status-63944.md) — source: <https://www.aptologia.com/us/studies/employment-status/63944>
+- [Employment and Unemployment in ZIP Code 63954 (Neelyville, MO)](employment-status-63954.md) — source: <https://www.aptologia.com/us/studies/employment-status/63954>
+- [Employment and Unemployment in ZIP Code 63964 (Silva, MO): 5.0% Unemployed](employment-status-63964.md) — source: <https://www.aptologia.com/us/studies/employment-status/63964>
+- [Employment and Unemployment in ZIP Code 64011 (Bates City, MO)](employment-status-64011.md) — source: <https://www.aptologia.com/us/studies/employment-status/64011>
+- [Employment and Unemployment in ZIP Code 64012 (Belton, MO): 4.4% Unemployed](employment-status-64012.md) — source: <https://www.aptologia.com/us/studies/employment-status/64012>
+- [Employment and Unemployment in ZIP Code 64016 (Buckner, MO): 3.9% Unemployed](employment-status-64016.md) — source: <https://www.aptologia.com/us/studies/employment-status/64016>
+- [Employment and Unemployment in ZIP Code 64029 (Grain Valley, MO)](employment-status-64029.md) — source: <https://www.aptologia.com/us/studies/employment-status/64029>
+- [Employment and Unemployment in ZIP Code 64054 (Independence, MO)](employment-status-64054.md) — source: <https://www.aptologia.com/us/studies/employment-status/64054>
+- [Employment and Unemployment in ZIP Code 64055 (Independence, MO)](employment-status-64055.md) — source: <https://www.aptologia.com/us/studies/employment-status/64055>
+- [Employment and Unemployment in ZIP Code 64056 (Independence, MO)](employment-status-64056.md) — source: <https://www.aptologia.com/us/studies/employment-status/64056>
+- [Employment and Unemployment in ZIP Code 64058 (Independence, MO)](employment-status-64058.md) — source: <https://www.aptologia.com/us/studies/employment-status/64058>
+- [Employment and Unemployment in ZIP Code 64060 (Kearney, MO): 4.7% Unemployed](employment-status-64060.md) — source: <https://www.aptologia.com/us/studies/employment-status/64060>
+- [Employment and Unemployment in ZIP Code 64071 (Mayview, MO): 0.7% Unemployed](employment-status-64071.md) — source: <https://www.aptologia.com/us/studies/employment-status/64071>
+- [Employment and Unemployment in ZIP Code 64076 (Odessa, MO): 0.8% Unemployed](employment-status-64076.md) — source: <https://www.aptologia.com/us/studies/employment-status/64076>
+- [Employment and Unemployment in ZIP Code 64078 (Peculiar, MO): 2.9% Unemployed](employment-status-64078.md) — source: <https://www.aptologia.com/us/studies/employment-status/64078>
+- [Employment and Unemployment in ZIP Code 64082 (Lees Summit, MO)](employment-status-64082.md) — source: <https://www.aptologia.com/us/studies/employment-status/64082>
+- [Employment and Unemployment in ZIP Code 64085 (Richmond, MO): 2.7% Unemployed](employment-status-64085.md) — source: <https://www.aptologia.com/us/studies/employment-status/64085>
+- [Employment and Unemployment in ZIP Code 64097 (Wellington, MO)](employment-status-64097.md) — source: <https://www.aptologia.com/us/studies/employment-status/64097>
+- [Employment and Unemployment in ZIP Code 64098 (Weston, MO): 1.4% Unemployed](employment-status-64098.md) — source: <https://www.aptologia.com/us/studies/employment-status/64098>
+- [Employment and Unemployment in ZIP Code 64108 (Kansas City, MO)](employment-status-64108.md) — source: <https://www.aptologia.com/us/studies/employment-status/64108>
+- [Employment and Unemployment in ZIP Code 64110 (Kansas City, MO)](employment-status-64110.md) — source: <https://www.aptologia.com/us/studies/employment-status/64110>
+- [Employment and Unemployment in ZIP Code 64111 (Kansas City, MO)](employment-status-64111.md) — source: <https://www.aptologia.com/us/studies/employment-status/64111>
+- [Employment and Unemployment in ZIP Code 64117 (Kansas City, MO)](employment-status-64117.md) — source: <https://www.aptologia.com/us/studies/employment-status/64117>
+- [Employment and Unemployment in ZIP Code 64119 (Kansas City, MO)](employment-status-64119.md) — source: <https://www.aptologia.com/us/studies/employment-status/64119>
+- [Employment and Unemployment in ZIP Code 64125 (Kansas City, MO)](employment-status-64125.md) — source: <https://www.aptologia.com/us/studies/employment-status/64125>
+- [Employment and Unemployment in ZIP Code 64127 (Kansas City, MO)](employment-status-64127.md) — source: <https://www.aptologia.com/us/studies/employment-status/64127>
+- [Employment and Unemployment in ZIP Code 64133 (Kansas City, MO)](employment-status-64133.md) — source: <https://www.aptologia.com/us/studies/employment-status/64133>
+- [Employment and Unemployment in ZIP Code 64134 (Kansas City, MO)](employment-status-64134.md) — source: <https://www.aptologia.com/us/studies/employment-status/64134>
+- [Employment and Unemployment in ZIP Code 64136 (Kansas City, MO)](employment-status-64136.md) — source: <https://www.aptologia.com/us/studies/employment-status/64136>
+- [Employment and Unemployment in ZIP Code 64151 (Kansas City, MO)](employment-status-64151.md) — source: <https://www.aptologia.com/us/studies/employment-status/64151>
+- [Employment and Unemployment in ZIP Code 64154 (Kansas City, MO)](employment-status-64154.md) — source: <https://www.aptologia.com/us/studies/employment-status/64154>
+- [Employment and Unemployment in ZIP Code 64156 (Kansas City, MO)](employment-status-64156.md) — source: <https://www.aptologia.com/us/studies/employment-status/64156>
+- [Employment and Unemployment in ZIP Code 64158 (Kansas City, MO)](employment-status-64158.md) — source: <https://www.aptologia.com/us/studies/employment-status/64158>
+- [Employment and Unemployment in ZIP Code 64443 (Easton, MO): 1.1% Unemployed](employment-status-64443.md) — source: <https://www.aptologia.com/us/studies/employment-status/64443>
+- [Employment and Unemployment in ZIP Code 64465 (Lathrop, MO): 2.1% Unemployed](employment-status-64465.md) — source: <https://www.aptologia.com/us/studies/employment-status/64465>
+- [Employment and Unemployment in ZIP Code 64468 (Maryville, MO): 2.4% Unemployed](employment-status-64468.md) — source: <https://www.aptologia.com/us/studies/employment-status/64468>
+- [Employment and Unemployment in ZIP Code 64473 (Oregon, MO): 1.3% Unemployed](employment-status-64473.md) — source: <https://www.aptologia.com/us/studies/employment-status/64473>
+- [Employment and Unemployment in ZIP Code 64477 (Plattsburg, MO)](employment-status-64477.md) — source: <https://www.aptologia.com/us/studies/employment-status/64477>
+- [Employment and Unemployment in ZIP Code 64479 (Ravenwood, MO): 0.9% Unemployed](employment-status-64479.md) — source: <https://www.aptologia.com/us/studies/employment-status/64479>
+- [Employment and Unemployment in ZIP Code 64482 (Rock Port, MO): 0.6% Unemployed](employment-status-64482.md) — source: <https://www.aptologia.com/us/studies/employment-status/64482>
+- [Employment and Unemployment in ZIP Code 64483 (Rosendale, MO)](employment-status-64483.md) — source: <https://www.aptologia.com/us/studies/employment-status/64483>
+- [Employment and Unemployment in ZIP Code 64485 (Savannah, MO): 2.2% Unemployed](employment-status-64485.md) — source: <https://www.aptologia.com/us/studies/employment-status/64485>
+- [Employment and Unemployment in ZIP Code 64503 (Saint Joseph, MO)](employment-status-64503.md) — source: <https://www.aptologia.com/us/studies/employment-status/64503>
+- [Employment and Unemployment in ZIP Code 64506 (Saint Joseph, MO)](employment-status-64506.md) — source: <https://www.aptologia.com/us/studies/employment-status/64506>
+- [Employment and Unemployment in ZIP Code 64622 (Bogard, MO): 0.4% Unemployed](employment-status-64622.md) — source: <https://www.aptologia.com/us/studies/employment-status/64622>
+- [Employment and Unemployment in ZIP Code 64633 (Carrollton, MO)](employment-status-64633.md) — source: <https://www.aptologia.com/us/studies/employment-status/64633>
+- [Employment and Unemployment in ZIP Code 64640 (Gallatin, MO): 2.5% Unemployed](employment-status-64640.md) — source: <https://www.aptologia.com/us/studies/employment-status/64640>
+- [Employment and Unemployment in ZIP Code 64643 (Hale, MO): 1.8% Unemployed](employment-status-64643.md) — source: <https://www.aptologia.com/us/studies/employment-status/64643>
+- [Employment and Unemployment in ZIP Code 64644 (Hamilton, MO): 1.7% Unemployed](employment-status-64644.md) — source: <https://www.aptologia.com/us/studies/employment-status/64644>
+- [Employment and Unemployment in ZIP Code 64648 (Jamesport, MO): 0.6% Unemployed](employment-status-64648.md) — source: <https://www.aptologia.com/us/studies/employment-status/64648>
+- [Employment and Unemployment in ZIP Code 64649 (Kidder, MO): 2.2% Unemployed](employment-status-64649.md) — source: <https://www.aptologia.com/us/studies/employment-status/64649>
+- [Employment and Unemployment in ZIP Code 64658 (Marceline, MO): 5.1% Unemployed](employment-status-64658.md) — source: <https://www.aptologia.com/us/studies/employment-status/64658>
+- [Employment and Unemployment in ZIP Code 64670 (Pattonsburg, MO)](employment-status-64670.md) — source: <https://www.aptologia.com/us/studies/employment-status/64670>
+- [Employment and Unemployment in ZIP Code 64725 (Archie, MO): 1.1% Unemployed](employment-status-64725.md) — source: <https://www.aptologia.com/us/studies/employment-status/64725>
+- [Employment and Unemployment in ZIP Code 64738 (Collins, MO): 0.3% Unemployed](employment-status-64738.md) — source: <https://www.aptologia.com/us/studies/employment-status/64738>
+- [Employment and Unemployment in ZIP Code 64739 (Creighton, MO)](employment-status-64739.md) — source: <https://www.aptologia.com/us/studies/employment-status/64739>
+- [Employment and Unemployment in ZIP Code 64740 (Deepwater, MO): 6.0% Unemployed](employment-status-64740.md) — source: <https://www.aptologia.com/us/studies/employment-status/64740>
+- [Employment and Unemployment in ZIP Code 64747 (Garden City, MO)](employment-status-64747.md) — source: <https://www.aptologia.com/us/studies/employment-status/64747>
+- [Employment and Unemployment in ZIP Code 64755 (Jasper, MO): 2.4% Unemployed](employment-status-64755.md) — source: <https://www.aptologia.com/us/studies/employment-status/64755>
+- [Employment and Unemployment in ZIP Code 64759 (Lamar, MO): 0.6% Unemployed](employment-status-64759.md) — source: <https://www.aptologia.com/us/studies/employment-status/64759>
+- [Employment and Unemployment in ZIP Code 64770 (Montrose, MO): 4.0% Unemployed](employment-status-64770.md) — source: <https://www.aptologia.com/us/studies/employment-status/64770>
+- [Employment and Unemployment in ZIP Code 64784 (Sheldon, MO): 2.4% Unemployed](employment-status-64784.md) — source: <https://www.aptologia.com/us/studies/employment-status/64784>
+- [Employment and Unemployment in ZIP Code 64801 (Joplin, MO): 4.7% Unemployed](employment-status-64801.md) — source: <https://www.aptologia.com/us/studies/employment-status/64801>
+- [Employment and Unemployment in ZIP Code 64834 (Carl Junction, MO)](employment-status-64834.md) — source: <https://www.aptologia.com/us/studies/employment-status/64834>
+- [Employment and Unemployment in ZIP Code 64835 (Carterville, MO)](employment-status-64835.md) — source: <https://www.aptologia.com/us/studies/employment-status/64835>
+- [Employment and Unemployment in ZIP Code 64840 (Diamond, MO): 4.4% Unemployed](employment-status-64840.md) — source: <https://www.aptologia.com/us/studies/employment-status/64840>
+- [Employment and Unemployment in ZIP Code 64844 (Granby, MO): 14.7% Unemployed](employment-status-64844.md) — source: <https://www.aptologia.com/us/studies/employment-status/64844>
+- [Employment and Unemployment in ZIP Code 64850 (Neosho, MO): 5.5% Unemployed](employment-status-64850.md) — source: <https://www.aptologia.com/us/studies/employment-status/64850>
+- [Employment and Unemployment in ZIP Code 64854 (Noel, MO): 9.0% Unemployed](employment-status-64854.md) — source: <https://www.aptologia.com/us/studies/employment-status/64854>
+- [Employment and Unemployment in ZIP Code 64855 (Oronogo, MO): 1.7% Unemployed](employment-status-64855.md) — source: <https://www.aptologia.com/us/studies/employment-status/64855>
+- [Employment and Unemployment in ZIP Code 64859 (Reeds, MO): 5.8% Unemployed](employment-status-64859.md) — source: <https://www.aptologia.com/us/studies/employment-status/64859>
+- [Employment and Unemployment in ZIP Code 64861 (Rocky Comfort, MO)](employment-status-64861.md) — source: <https://www.aptologia.com/us/studies/employment-status/64861>
+- [Employment and Unemployment in ZIP Code 64862 (Sarcoxie, MO): 3.3% Unemployed](employment-status-64862.md) — source: <https://www.aptologia.com/us/studies/employment-status/64862>
+- [Employment and Unemployment in ZIP Code 64863 (South West City, MO)](employment-status-64863.md) — source: <https://www.aptologia.com/us/studies/employment-status/64863>
+- [Employment and Unemployment in ZIP Code 64865 (Seneca, MO): 2.4% Unemployed](employment-status-64865.md) — source: <https://www.aptologia.com/us/studies/employment-status/64865>
+- [Employment and Unemployment in ZIP Code 64866 (Stark City, MO)](employment-status-64866.md) — source: <https://www.aptologia.com/us/studies/employment-status/64866>
+- [Employment and Unemployment in ZIP Code 64867 (Stella, MO): 2.1% Unemployed](employment-status-64867.md) — source: <https://www.aptologia.com/us/studies/employment-status/64867>
+- [Employment and Unemployment in ZIP Code 65010 (Ashland, MO): 1.3% Unemployed](employment-status-65010.md) — source: <https://www.aptologia.com/us/studies/employment-status/65010>
+- [Employment and Unemployment in ZIP Code 65014 (Bland, MO): 4.0% Unemployed](employment-status-65014.md) — source: <https://www.aptologia.com/us/studies/employment-status/65014>
+- [Employment and Unemployment in ZIP Code 65020 (Camdenton, MO): 3.1% Unemployed](employment-status-65020.md) — source: <https://www.aptologia.com/us/studies/employment-status/65020>
+- [Employment and Unemployment in ZIP Code 65023 (Centertown, MO)](employment-status-65023.md) — source: <https://www.aptologia.com/us/studies/employment-status/65023>
+- [Employment and Unemployment in ZIP Code 65024 (Chamois, MO): 4.6% Unemployed](employment-status-65024.md) — source: <https://www.aptologia.com/us/studies/employment-status/65024>
+- [Employment and Unemployment in ZIP Code 65041 (Hermann, MO): 2.7% Unemployed](employment-status-65041.md) — source: <https://www.aptologia.com/us/studies/employment-status/65041>
+- [Employment and Unemployment in ZIP Code 65047 (Kaiser, MO): 5.5% Unemployed](employment-status-65047.md) — source: <https://www.aptologia.com/us/studies/employment-status/65047>
+- [Employment and Unemployment in ZIP Code 65049 (Lake Ozark, MO)](employment-status-65049.md) — source: <https://www.aptologia.com/us/studies/employment-status/65049>
+- [Employment and Unemployment in ZIP Code 65050 (Latham, MO): 0.7% Unemployed](employment-status-65050.md) — source: <https://www.aptologia.com/us/studies/employment-status/65050>
+- [Employment and Unemployment in ZIP Code 65051 (Linn, MO): 1.6% Unemployed](employment-status-65051.md) — source: <https://www.aptologia.com/us/studies/employment-status/65051>
+- [Employment and Unemployment in ZIP Code 65052 (Linn Creek, MO)](employment-status-65052.md) — source: <https://www.aptologia.com/us/studies/employment-status/65052>
+- [Employment and Unemployment in ZIP Code 65058 (Meta, MO): 1.1% Unemployed](employment-status-65058.md) — source: <https://www.aptologia.com/us/studies/employment-status/65058>
+- [Employment and Unemployment in ZIP Code 65066 (Owensville, MO)](employment-status-65066.md) — source: <https://www.aptologia.com/us/studies/employment-status/65066>
+- [Employment and Unemployment in ZIP Code 65072 (Rocky Mount, MO)](employment-status-65072.md) — source: <https://www.aptologia.com/us/studies/employment-status/65072>
+- [Employment and Unemployment in ZIP Code 65084 (Versailles, MO)](employment-status-65084.md) — source: <https://www.aptologia.com/us/studies/employment-status/65084>
+- [Employment and Unemployment in ZIP Code 65109 (Jefferson City, MO)](employment-status-65109.md) — source: <https://www.aptologia.com/us/studies/employment-status/65109>
+- [Employment and Unemployment in ZIP Code 65248 (Fayette, MO): 2.4% Unemployed](employment-status-65248.md) — source: <https://www.aptologia.com/us/studies/employment-status/65248>
+- [Employment and Unemployment in ZIP Code 65255 (Hallsville, MO)](employment-status-65255.md) — source: <https://www.aptologia.com/us/studies/employment-status/65255>
+- [Employment and Unemployment in ZIP Code 65263 (Madison, MO): 0.6% Unemployed](employment-status-65263.md) — source: <https://www.aptologia.com/us/studies/employment-status/65263>
+- [Employment and Unemployment in ZIP Code 65264 (Martinsburg, MO)](employment-status-65264.md) — source: <https://www.aptologia.com/us/studies/employment-status/65264>
+- [Employment and Unemployment in ZIP Code 65270 (Moberly, MO): 5.5% Unemployed](employment-status-65270.md) — source: <https://www.aptologia.com/us/studies/employment-status/65270>
+- [Employment and Unemployment in ZIP Code 65283 (Stoutsville, MO)](employment-status-65283.md) — source: <https://www.aptologia.com/us/studies/employment-status/65283>
+- [Employment and Unemployment in ZIP Code 65322 (Blackwater, MO)](employment-status-65322.md) — source: <https://www.aptologia.com/us/studies/employment-status/65322>
+- [Employment and Unemployment in ZIP Code 65333 (Houstonia, MO): 0.3% Unemployed](employment-status-65333.md) — source: <https://www.aptologia.com/us/studies/employment-status/65333>
+- [Employment and Unemployment in ZIP Code 65334 (Hughesville, MO)](employment-status-65334.md) — source: <https://www.aptologia.com/us/studies/employment-status/65334>
+- [Employment and Unemployment in ZIP Code 65340 (Marshall, MO): 3.7% Unemployed](employment-status-65340.md) — source: <https://www.aptologia.com/us/studies/employment-status/65340>
+- [Employment and Unemployment in ZIP Code 65360 (Windsor, MO): 4.6% Unemployed](employment-status-65360.md) — source: <https://www.aptologia.com/us/studies/employment-status/65360>
+- [Employment and Unemployment in ZIP Code 65438 (Birch Tree, MO)](employment-status-65438.md) — source: <https://www.aptologia.com/us/studies/employment-status/65438>
+- [Employment and Unemployment in ZIP Code 65441 (Bourbon, MO): 2.0% Unemployed](employment-status-65441.md) — source: <https://www.aptologia.com/us/studies/employment-status/65441>
+- [Employment and Unemployment in ZIP Code 65444 (Bucyrus, MO): 0.3% Unemployed](employment-status-65444.md) — source: <https://www.aptologia.com/us/studies/employment-status/65444>
+- [Employment and Unemployment in ZIP Code 65462 (Edgar Springs, MO)](employment-status-65462.md) — source: <https://www.aptologia.com/us/studies/employment-status/65462>
+- [Employment and Unemployment in ZIP Code 65463 (Eldridge, MO): 0.0% Unemployed](employment-status-65463.md) — source: <https://www.aptologia.com/us/studies/employment-status/65463>
+- [Employment and Unemployment in ZIP Code 65470 (Falcon, MO): 9.9% Unemployed](employment-status-65470.md) — source: <https://www.aptologia.com/us/studies/employment-status/65470>
+- [Employment and Unemployment in ZIP Code 65473 (Fort Leonard Wood, MO)](employment-status-65473.md) — source: <https://www.aptologia.com/us/studies/employment-status/65473>
+- [Employment and Unemployment in ZIP Code 65483 (Houston, MO): 5.3% Unemployed](employment-status-65483.md) — source: <https://www.aptologia.com/us/studies/employment-status/65483>
+- [Employment and Unemployment in ZIP Code 65542 (Licking, MO): 8.8% Unemployed](employment-status-65542.md) — source: <https://www.aptologia.com/us/studies/employment-status/65542>
+- [Employment and Unemployment in ZIP Code 65559 (Saint James, MO)](employment-status-65559.md) — source: <https://www.aptologia.com/us/studies/employment-status/65559>
+- [Employment and Unemployment in ZIP Code 65565 (Steelville, MO)](employment-status-65565.md) — source: <https://www.aptologia.com/us/studies/employment-status/65565>
+- [Employment and Unemployment in ZIP Code 65567 (Stoutland, MO)](employment-status-65567.md) — source: <https://www.aptologia.com/us/studies/employment-status/65567>
+- [Employment and Unemployment in ZIP Code 65571 (Summersville, MO)](employment-status-65571.md) — source: <https://www.aptologia.com/us/studies/employment-status/65571>
+- [Employment and Unemployment in ZIP Code 65580 (Vichy, MO): 19.2% Unemployed](employment-status-65580.md) — source: <https://www.aptologia.com/us/studies/employment-status/65580>
+- [Employment and Unemployment in ZIP Code 65606 (Alton, MO): 1.8% Unemployed](employment-status-65606.md) — source: <https://www.aptologia.com/us/studies/employment-status/65606>
+- [Employment and Unemployment in ZIP Code 65609 (Bakersfield, MO)](employment-status-65609.md) — source: <https://www.aptologia.com/us/studies/employment-status/65609>
+- [Employment and Unemployment in ZIP Code 65611 (Blue Eye, MO): 12.4% Unemployed](employment-status-65611.md) — source: <https://www.aptologia.com/us/studies/employment-status/65611>
+- [Employment and Unemployment in ZIP Code 65612 (Bois D Arc, MO)](employment-status-65612.md) — source: <https://www.aptologia.com/us/studies/employment-status/65612>
+- [Employment and Unemployment in ZIP Code 65613 (Bolivar, MO): 4.8% Unemployed](employment-status-65613.md) — source: <https://www.aptologia.com/us/studies/employment-status/65613>
+- [Employment and Unemployment in ZIP Code 65617 (Brighton, MO): 0.0% Unemployed](employment-status-65617.md) — source: <https://www.aptologia.com/us/studies/employment-status/65617>
+- [Employment and Unemployment in ZIP Code 65622 (Buffalo, MO): 4.3% Unemployed](employment-status-65622.md) — source: <https://www.aptologia.com/us/studies/employment-status/65622>
+- [Employment and Unemployment in ZIP Code 65624 (Cape Fair, MO): 0.0% Unemployed](employment-status-65624.md) — source: <https://www.aptologia.com/us/studies/employment-status/65624>
+- [Employment and Unemployment in ZIP Code 65625 (Cassville, MO): 4.3% Unemployed](employment-status-65625.md) — source: <https://www.aptologia.com/us/studies/employment-status/65625>
+- [Employment and Unemployment in ZIP Code 65633 (Crane, MO): 3.4% Unemployed](employment-status-65633.md) — source: <https://www.aptologia.com/us/studies/employment-status/65633>
+- [Employment and Unemployment in ZIP Code 65635 (Dadeville, MO): 6.3% Unemployed](employment-status-65635.md) — source: <https://www.aptologia.com/us/studies/employment-status/65635>
+- [Employment and Unemployment in ZIP Code 65649 (Fair Play, MO)](employment-status-65649.md) — source: <https://www.aptologia.com/us/studies/employment-status/65649>
+- [Employment and Unemployment in ZIP Code 65656 (Galena, MO): 4.3% Unemployed](employment-status-65656.md) — source: <https://www.aptologia.com/us/studies/employment-status/65656>
+- [Employment and Unemployment in ZIP Code 65658 (Golden, MO): 0.7% Unemployed](employment-status-65658.md) — source: <https://www.aptologia.com/us/studies/employment-status/65658>
+- [Employment and Unemployment in ZIP Code 65667 (Hartville, MO): 8.2% Unemployed](employment-status-65667.md) — source: <https://www.aptologia.com/us/studies/employment-status/65667>
+- [Employment and Unemployment in ZIP Code 65668 (Hermitage, MO)](employment-status-65668.md) — source: <https://www.aptologia.com/us/studies/employment-status/65668>
+- [Employment and Unemployment in ZIP Code 65672 (Hollister, MO): 4.2% Unemployed](employment-status-65672.md) — source: <https://www.aptologia.com/us/studies/employment-status/65672>
+- [Employment and Unemployment in ZIP Code 65681 (Lampe, MO): 9.0% Unemployed](employment-status-65681.md) — source: <https://www.aptologia.com/us/studies/employment-status/65681>
+- [Employment and Unemployment in ZIP Code 65682 (Lockwood, MO): 0.5% Unemployed](employment-status-65682.md) — source: <https://www.aptologia.com/us/studies/employment-status/65682>
+- [Employment and Unemployment in ZIP Code 65685 (Louisburg, MO): 2.9% Unemployed](employment-status-65685.md) — source: <https://www.aptologia.com/us/studies/employment-status/65685>
+- [Employment and Unemployment in ZIP Code 65686 (Kimberling City, MO)](employment-status-65686.md) — source: <https://www.aptologia.com/us/studies/employment-status/65686>
+- [Employment and Unemployment in ZIP Code 65706 (Marshfield, MO)](employment-status-65706.md) — source: <https://www.aptologia.com/us/studies/employment-status/65706>
+- [Employment and Unemployment in ZIP Code 65712 (Mount Vernon, MO)](employment-status-65712.md) — source: <https://www.aptologia.com/us/studies/employment-status/65712>
+- [Employment and Unemployment in ZIP Code 65717 (Norwood, MO): 3.1% Unemployed](employment-status-65717.md) — source: <https://www.aptologia.com/us/studies/employment-status/65717>
+- [Employment and Unemployment in ZIP Code 65722 (Phillipsburg, MO)](employment-status-65722.md) — source: <https://www.aptologia.com/us/studies/employment-status/65722>
+- [Employment and Unemployment in ZIP Code 65723 (Pierce City, MO)](employment-status-65723.md) — source: <https://www.aptologia.com/us/studies/employment-status/65723>
+- [Employment and Unemployment in ZIP Code 65724 (Pittsburg, MO): 7.9% Unemployed](employment-status-65724.md) — source: <https://www.aptologia.com/us/studies/employment-status/65724>
+- [Employment and Unemployment in ZIP Code 65737 (Reeds Spring, MO)](employment-status-65737.md) — source: <https://www.aptologia.com/us/studies/employment-status/65737>
+- [Employment and Unemployment in ZIP Code 65738 (Republic, MO): 2.1% Unemployed](employment-status-65738.md) — source: <https://www.aptologia.com/us/studies/employment-status/65738>
+- [Employment and Unemployment in ZIP Code 65746 (Seymour, MO): 1.8% Unemployed](employment-status-65746.md) — source: <https://www.aptologia.com/us/studies/employment-status/65746>
+- [Employment and Unemployment in ZIP Code 65759 (Taneyville, MO)](employment-status-65759.md) — source: <https://www.aptologia.com/us/studies/employment-status/65759>
+- [Employment and Unemployment in ZIP Code 65764 (Tunas, MO): 11.0% Unemployed](employment-status-65764.md) — source: <https://www.aptologia.com/us/studies/employment-status/65764>
+- [Employment and Unemployment in ZIP Code 65774 (Weaubleau, MO)](employment-status-65774.md) — source: <https://www.aptologia.com/us/studies/employment-status/65774>
+- [Employment and Unemployment in ZIP Code 65779 (Wheatland, MO): 2.7% Unemployed](employment-status-65779.md) — source: <https://www.aptologia.com/us/studies/employment-status/65779>
+- [Employment and Unemployment in ZIP Code 65785 (Stockton, MO): 4.3% Unemployed](employment-status-65785.md) — source: <https://www.aptologia.com/us/studies/employment-status/65785>
+- [Employment and Unemployment in ZIP Code 65786 (Macks Creek, MO)](employment-status-65786.md) — source: <https://www.aptologia.com/us/studies/employment-status/65786>
+- [Employment and Unemployment in ZIP Code 65787 (Roach, MO): 7.7% Unemployed](employment-status-65787.md) — source: <https://www.aptologia.com/us/studies/employment-status/65787>
+- [Employment and Unemployment in ZIP Code 65802 (Springfield, MO)](employment-status-65802.md) — source: <https://www.aptologia.com/us/studies/employment-status/65802>
+- [Employment and Unemployment in ZIP Code 65806 (Springfield, MO)](employment-status-65806.md) — source: <https://www.aptologia.com/us/studies/employment-status/65806>
+- [Employment and Unemployment in ZIP Code 65807 (Springfield, MO)](employment-status-65807.md) — source: <https://www.aptologia.com/us/studies/employment-status/65807>
+- [Employment and Unemployment in ZIP Code 66006 (Baldwin City, KS)](employment-status-66006.md) — source: <https://www.aptologia.com/us/studies/employment-status/66006>
+- [Employment and Unemployment in ZIP Code 66012 (Bonner Springs, KS)](employment-status-66012.md) — source: <https://www.aptologia.com/us/studies/employment-status/66012>
+- [Employment and Unemployment in ZIP Code 66018 (De Soto, KS): 8.5% Unemployed](employment-status-66018.md) — source: <https://www.aptologia.com/us/studies/employment-status/66018>
+- [Employment and Unemployment in ZIP Code 66023 (Effingham, KS): 5.8% Unemployed](employment-status-66023.md) — source: <https://www.aptologia.com/us/studies/employment-status/66023>
+- [Employment and Unemployment in ZIP Code 66024 (Elwood, KS): 0.8% Unemployed](employment-status-66024.md) — source: <https://www.aptologia.com/us/studies/employment-status/66024>
+- [Employment and Unemployment in ZIP Code 66043 (Lansing, KS): 4.5% Unemployed](employment-status-66043.md) — source: <https://www.aptologia.com/us/studies/employment-status/66043>
+- [Employment and Unemployment in ZIP Code 66053 (Louisburg, KS): 5.1% Unemployed](employment-status-66053.md) — source: <https://www.aptologia.com/us/studies/employment-status/66053>
+- [Employment and Unemployment in ZIP Code 66062 (Olathe, KS): 2.0% Unemployed](employment-status-66062.md) — source: <https://www.aptologia.com/us/studies/employment-status/66062>
+- [Employment and Unemployment in ZIP Code 66073 (Perry, KS): 2.3% Unemployed](employment-status-66073.md) — source: <https://www.aptologia.com/us/studies/employment-status/66073>
+- [Employment and Unemployment in ZIP Code 66078 (Princeton, KS): 3.4% Unemployed](employment-status-66078.md) — source: <https://www.aptologia.com/us/studies/employment-status/66078>
+- [Employment and Unemployment in ZIP Code 66097 (Winchester, KS)](employment-status-66097.md) — source: <https://www.aptologia.com/us/studies/employment-status/66097>
+- [Employment and Unemployment in ZIP Code 66106 (Kansas City, KS)](employment-status-66106.md) — source: <https://www.aptologia.com/us/studies/employment-status/66106>
+- [Employment and Unemployment in ZIP Code 66109 (Kansas City, KS)](employment-status-66109.md) — source: <https://www.aptologia.com/us/studies/employment-status/66109>
+- [Employment and Unemployment in ZIP Code 66202 (Mission, KS): 2.4% Unemployed](employment-status-66202.md) — source: <https://www.aptologia.com/us/studies/employment-status/66202>
+- [Employment and Unemployment in ZIP Code 66206 (Leawood, KS): 1.0% Unemployed](employment-status-66206.md) — source: <https://www.aptologia.com/us/studies/employment-status/66206>
+- [Employment and Unemployment in ZIP Code 66207 (Overland Park, KS)](employment-status-66207.md) — source: <https://www.aptologia.com/us/studies/employment-status/66207>
+- [Employment and Unemployment in ZIP Code 66212 (Overland Park, KS)](employment-status-66212.md) — source: <https://www.aptologia.com/us/studies/employment-status/66212>
+- [Employment and Unemployment in ZIP Code 66214 (Overland Park, KS)](employment-status-66214.md) — source: <https://www.aptologia.com/us/studies/employment-status/66214>
+- [Employment and Unemployment in ZIP Code 66223 (Overland Park, KS)](employment-status-66223.md) — source: <https://www.aptologia.com/us/studies/employment-status/66223>
+- [Employment and Unemployment in ZIP Code 66402 (Auburn, KS): 1.7% Unemployed](employment-status-66402.md) — source: <https://www.aptologia.com/us/studies/employment-status/66402>
+- [Employment and Unemployment in ZIP Code 66409 (Berryton, KS): 0.0% Unemployed](employment-status-66409.md) — source: <https://www.aptologia.com/us/studies/employment-status/66409>
+- [Employment and Unemployment in ZIP Code 66423 (Eskridge, KS): 5.1% Unemployed](employment-status-66423.md) — source: <https://www.aptologia.com/us/studies/employment-status/66423>
+- [Employment and Unemployment in ZIP Code 66431 (Harveyville, KS)](employment-status-66431.md) — source: <https://www.aptologia.com/us/studies/employment-status/66431>
+- [Employment and Unemployment in ZIP Code 66434 (Hiawatha, KS): 4.5% Unemployed](employment-status-66434.md) — source: <https://www.aptologia.com/us/studies/employment-status/66434>
+- [Employment and Unemployment in ZIP Code 66436 (Holton, KS): 0.7% Unemployed](employment-status-66436.md) — source: <https://www.aptologia.com/us/studies/employment-status/66436>
+- [Employment and Unemployment in ZIP Code 66441 (Junction City, KS)](employment-status-66441.md) — source: <https://www.aptologia.com/us/studies/employment-status/66441>
+- [Employment and Unemployment in ZIP Code 66507 (Maple Hill, KS)](employment-status-66507.md) — source: <https://www.aptologia.com/us/studies/employment-status/66507>
+- [Employment and Unemployment in ZIP Code 66508 (Marysville, KS)](employment-status-66508.md) — source: <https://www.aptologia.com/us/studies/employment-status/66508>
+- [Employment and Unemployment in ZIP Code 66517 (Ogden, KS): 6.0% Unemployed](employment-status-66517.md) — source: <https://www.aptologia.com/us/studies/employment-status/66517>
+- [Employment and Unemployment in ZIP Code 66534 (Sabetha, KS): 1.2% Unemployed](employment-status-66534.md) — source: <https://www.aptologia.com/us/studies/employment-status/66534>
+- [Employment and Unemployment in ZIP Code 66539 (Silver Lake, KS)](employment-status-66539.md) — source: <https://www.aptologia.com/us/studies/employment-status/66539>
+- [Employment and Unemployment in ZIP Code 66542 (Tecumseh, KS): 1.3% Unemployed](employment-status-66542.md) — source: <https://www.aptologia.com/us/studies/employment-status/66542>
+- [Employment and Unemployment in ZIP Code 66546 (Wakarusa, KS): 3.4% Unemployed](employment-status-66546.md) — source: <https://www.aptologia.com/us/studies/employment-status/66546>
+- [Employment and Unemployment in ZIP Code 66547 (Wamego, KS): 1.9% Unemployed](employment-status-66547.md) — source: <https://www.aptologia.com/us/studies/employment-status/66547>
+- [Employment and Unemployment in ZIP Code 66549 (Westmoreland, KS)](employment-status-66549.md) — source: <https://www.aptologia.com/us/studies/employment-status/66549>
+- [Employment and Unemployment in ZIP Code 66554 (Randolph, KS): 1.0% Unemployed](employment-status-66554.md) — source: <https://www.aptologia.com/us/studies/employment-status/66554>
+- [Employment and Unemployment in ZIP Code 66606 (Topeka, KS): 3.6% Unemployed](employment-status-66606.md) — source: <https://www.aptologia.com/us/studies/employment-status/66606>
+- [Employment and Unemployment in ZIP Code 66607 (Topeka, KS): 10.8% Unemployed](employment-status-66607.md) — source: <https://www.aptologia.com/us/studies/employment-status/66607>
+- [Employment and Unemployment in ZIP Code 66610 (Topeka, KS): 2.3% Unemployed](employment-status-66610.md) — source: <https://www.aptologia.com/us/studies/employment-status/66610>
+- [Employment and Unemployment in ZIP Code 66614 (Topeka, KS): 3.6% Unemployed](employment-status-66614.md) — source: <https://www.aptologia.com/us/studies/employment-status/66614>
+- [Employment and Unemployment in ZIP Code 66616 (Topeka, KS): 3.2% Unemployed](employment-status-66616.md) — source: <https://www.aptologia.com/us/studies/employment-status/66616>
+- [Employment and Unemployment in ZIP Code 66619 (Topeka, KS): 3.8% Unemployed](employment-status-66619.md) — source: <https://www.aptologia.com/us/studies/employment-status/66619>
+- [Employment and Unemployment in ZIP Code 66710 (Altoona, KS): 6.4% Unemployed](employment-status-66710.md) — source: <https://www.aptologia.com/us/studies/employment-status/66710>
+- [Employment and Unemployment in ZIP Code 66720 (Chanute, KS): 4.6% Unemployed](employment-status-66720.md) — source: <https://www.aptologia.com/us/studies/employment-status/66720>
+- [Employment and Unemployment in ZIP Code 66724 (Cherokee, KS): 4.8% Unemployed](employment-status-66724.md) — source: <https://www.aptologia.com/us/studies/employment-status/66724>
+- [Employment and Unemployment in ZIP Code 66735 (Franklin, KS): 0.0% Unemployed](employment-status-66735.md) — source: <https://www.aptologia.com/us/studies/employment-status/66735>
+- [Employment and Unemployment in ZIP Code 66736 (Fredonia, KS): 0.9% Unemployed](employment-status-66736.md) — source: <https://www.aptologia.com/us/studies/employment-status/66736>
+- [Employment and Unemployment in ZIP Code 66743 (Girard, KS): 4.1% Unemployed](employment-status-66743.md) — source: <https://www.aptologia.com/us/studies/employment-status/66743>
+- [Employment and Unemployment in ZIP Code 66749 (Iola, KS): 7.2% Unemployed](employment-status-66749.md) — source: <https://www.aptologia.com/us/studies/employment-status/66749>
+- [Employment and Unemployment in ZIP Code 66753 (Mc Cune, KS): 5.7% Unemployed](employment-status-66753.md) — source: <https://www.aptologia.com/us/studies/employment-status/66753>
+- [Employment and Unemployment in ZIP Code 66755 (Moran, KS): 3.0% Unemployed](employment-status-66755.md) — source: <https://www.aptologia.com/us/studies/employment-status/66755>
+- [Employment and Unemployment in ZIP Code 66762 (Pittsburg, KS): 3.8% Unemployed](employment-status-66762.md) — source: <https://www.aptologia.com/us/studies/employment-status/66762>
+- [Employment and Unemployment in ZIP Code 66763 (Frontenac, KS): 4.5% Unemployed](employment-status-66763.md) — source: <https://www.aptologia.com/us/studies/employment-status/66763>
+- [Employment and Unemployment in ZIP Code 66771 (Saint Paul, KS)](employment-status-66771.md) — source: <https://www.aptologia.com/us/studies/employment-status/66771>
+- [Employment and Unemployment in ZIP Code 66776 (Thayer, KS): 0.9% Unemployed](employment-status-66776.md) — source: <https://www.aptologia.com/us/studies/employment-status/66776>
+- [Employment and Unemployment in ZIP Code 66779 (Uniontown, KS): 0.7% Unemployed](employment-status-66779.md) — source: <https://www.aptologia.com/us/studies/employment-status/66779>
+- [Employment and Unemployment in ZIP Code 66783 (Yates Center, KS)](employment-status-66783.md) — source: <https://www.aptologia.com/us/studies/employment-status/66783>
+- [Employment and Unemployment in ZIP Code 66801 (Emporia, KS): 2.0% Unemployed](employment-status-66801.md) — source: <https://www.aptologia.com/us/studies/employment-status/66801>
+- [Employment and Unemployment in ZIP Code 66845 (Cottonwood Falls, KS)](employment-status-66845.md) — source: <https://www.aptologia.com/us/studies/employment-status/66845>
+- [Employment and Unemployment in ZIP Code 66846 (Council Grove, KS)](employment-status-66846.md) — source: <https://www.aptologia.com/us/studies/employment-status/66846>
+- [Employment and Unemployment in ZIP Code 66865 (Olpe, KS): 0.5% Unemployed](employment-status-66865.md) — source: <https://www.aptologia.com/us/studies/employment-status/66865>
+- [Employment and Unemployment in ZIP Code 66871 (Waverly, KS): 7.7% Unemployed](employment-status-66871.md) — source: <https://www.aptologia.com/us/studies/employment-status/66871>
+- [Employment and Unemployment in ZIP Code 66938 (Clyde, KS): 1.2% Unemployed](employment-status-66938.md) — source: <https://www.aptologia.com/us/studies/employment-status/66938>
+- [Employment and Unemployment in ZIP Code 66945 (Hanover, KS): 1.8% Unemployed](employment-status-66945.md) — source: <https://www.aptologia.com/us/studies/employment-status/66945>
+- [Employment and Unemployment in ZIP Code 66956 (Mankato, KS): 1.8% Unemployed](employment-status-66956.md) — source: <https://www.aptologia.com/us/studies/employment-status/66956>
+- [Employment and Unemployment in ZIP Code 67001 (Andale, KS): 2.5% Unemployed](employment-status-67001.md) — source: <https://www.aptologia.com/us/studies/employment-status/67001>
+- [Employment and Unemployment in ZIP Code 67004 (Argonia, KS): 7.9% Unemployed](employment-status-67004.md) — source: <https://www.aptologia.com/us/studies/employment-status/67004>
+- [Employment and Unemployment in ZIP Code 67013 (Belle Plaine, KS)](employment-status-67013.md) — source: <https://www.aptologia.com/us/studies/employment-status/67013>
+- [Employment and Unemployment in ZIP Code 67020 (Burrton, KS): 4.0% Unemployed](employment-status-67020.md) — source: <https://www.aptologia.com/us/studies/employment-status/67020>
+- [Employment and Unemployment in ZIP Code 67030 (Colwich, KS): 3.5% Unemployed](employment-status-67030.md) — source: <https://www.aptologia.com/us/studies/employment-status/67030>
+- [Employment and Unemployment in ZIP Code 67031 (Conway Springs, KS)](employment-status-67031.md) — source: <https://www.aptologia.com/us/studies/employment-status/67031>
+- [Employment and Unemployment in ZIP Code 67037 (Derby, KS): 3.5% Unemployed](employment-status-67037.md) — source: <https://www.aptologia.com/us/studies/employment-status/67037>
+- [Employment and Unemployment in ZIP Code 67054 (Greensburg, KS)](employment-status-67054.md) — source: <https://www.aptologia.com/us/studies/employment-status/67054>
+- [Employment and Unemployment in ZIP Code 67058 (Harper, KS): 0.5% Unemployed](employment-status-67058.md) — source: <https://www.aptologia.com/us/studies/employment-status/67058>
+- [Employment and Unemployment in ZIP Code 67059 (Haviland, KS): 3.6% Unemployed](employment-status-67059.md) — source: <https://www.aptologia.com/us/studies/employment-status/67059>
+- [Employment and Unemployment in ZIP Code 67070 (Kiowa, KS): 1.8% Unemployed](employment-status-67070.md) — source: <https://www.aptologia.com/us/studies/employment-status/67070>
+- [Employment and Unemployment in ZIP Code 67101 (Maize, KS): 2.6% Unemployed](employment-status-67101.md) — source: <https://www.aptologia.com/us/studies/employment-status/67101>
+- [Employment and Unemployment in ZIP Code 67110 (Mulvane, KS): 6.9% Unemployed](employment-status-67110.md) — source: <https://www.aptologia.com/us/studies/employment-status/67110>
+- [Employment and Unemployment in ZIP Code 67114 (Newton, KS): 5.5% Unemployed](employment-status-67114.md) — source: <https://www.aptologia.com/us/studies/employment-status/67114>
+- [Employment and Unemployment in ZIP Code 67120 (Peck, KS): 0.0% Unemployed](employment-status-67120.md) — source: <https://www.aptologia.com/us/studies/employment-status/67120>
+- [Employment and Unemployment in ZIP Code 67133 (Rose Hill, KS): 2.4% Unemployed](employment-status-67133.md) — source: <https://www.aptologia.com/us/studies/employment-status/67133>
+- [Employment and Unemployment in ZIP Code 67135 (Sedgwick, KS): 1.6% Unemployed](employment-status-67135.md) — source: <https://www.aptologia.com/us/studies/employment-status/67135>
+- [Employment and Unemployment in ZIP Code 67147 (Valley Center, KS)](employment-status-67147.md) — source: <https://www.aptologia.com/us/studies/employment-status/67147>
+- [Employment and Unemployment in ZIP Code 67149 (Viola, KS): 2.5% Unemployed](employment-status-67149.md) — source: <https://www.aptologia.com/us/studies/employment-status/67149>
+- [Employment and Unemployment in ZIP Code 67152 (Wellington, KS)](employment-status-67152.md) — source: <https://www.aptologia.com/us/studies/employment-status/67152>
+- [Employment and Unemployment in ZIP Code 67202 (Wichita, KS): 9.1% Unemployed](employment-status-67202.md) — source: <https://www.aptologia.com/us/studies/employment-status/67202>
+- [Employment and Unemployment in ZIP Code 67203 (Wichita, KS): 3.8% Unemployed](employment-status-67203.md) — source: <https://www.aptologia.com/us/studies/employment-status/67203>
+- [Employment and Unemployment in ZIP Code 67206 (Wichita, KS): 4.8% Unemployed](employment-status-67206.md) — source: <https://www.aptologia.com/us/studies/employment-status/67206>
+- [Employment and Unemployment in ZIP Code 67211 (Wichita, KS): 6.3% Unemployed](employment-status-67211.md) — source: <https://www.aptologia.com/us/studies/employment-status/67211>
+- [Employment and Unemployment in ZIP Code 67214 (Wichita, KS): 7.0% Unemployed](employment-status-67214.md) — source: <https://www.aptologia.com/us/studies/employment-status/67214>
+- [Employment and Unemployment in ZIP Code 67215 (Wichita, KS): 3.1% Unemployed](employment-status-67215.md) — source: <https://www.aptologia.com/us/studies/employment-status/67215>
+- [Employment and Unemployment in ZIP Code 67216 (Wichita, KS): 7.8% Unemployed](employment-status-67216.md) — source: <https://www.aptologia.com/us/studies/employment-status/67216>
+- [Employment and Unemployment in ZIP Code 67217 (Wichita, KS): 6.8% Unemployed](employment-status-67217.md) — source: <https://www.aptologia.com/us/studies/employment-status/67217>
+- [Employment and Unemployment in ZIP Code 67226 (Wichita, KS): 3.6% Unemployed](employment-status-67226.md) — source: <https://www.aptologia.com/us/studies/employment-status/67226>
+- [Employment and Unemployment in ZIP Code 67228 (Wichita, KS): 2.9% Unemployed](employment-status-67228.md) — source: <https://www.aptologia.com/us/studies/employment-status/67228>
+- [Employment and Unemployment in ZIP Code 67232 (Wichita, KS): 7.2% Unemployed](employment-status-67232.md) — source: <https://www.aptologia.com/us/studies/employment-status/67232>
+- [Employment and Unemployment in ZIP Code 67330 (Altamont, KS): 1.2% Unemployed](employment-status-67330.md) — source: <https://www.aptologia.com/us/studies/employment-status/67330>
+- [Employment and Unemployment in ZIP Code 67333 (Caney, KS): 3.6% Unemployed](employment-status-67333.md) — source: <https://www.aptologia.com/us/studies/employment-status/67333>
+- [Employment and Unemployment in ZIP Code 67336 (Chetopa, KS): 11.0% Unemployed](employment-status-67336.md) — source: <https://www.aptologia.com/us/studies/employment-status/67336>
+- [Employment and Unemployment in ZIP Code 67422 (Bennington, KS)](employment-status-67422.md) — source: <https://www.aptologia.com/us/studies/employment-status/67422>
+- [Employment and Unemployment in ZIP Code 67437 (Downs, KS): 0.0% Unemployed](employment-status-67437.md) — source: <https://www.aptologia.com/us/studies/employment-status/67437>
+- [Employment and Unemployment in ZIP Code 67443 (Galva, KS): 0.3% Unemployed](employment-status-67443.md) — source: <https://www.aptologia.com/us/studies/employment-status/67443>
+- [Employment and Unemployment in ZIP Code 67449 (Herington, KS): 1.3% Unemployed](employment-status-67449.md) — source: <https://www.aptologia.com/us/studies/employment-status/67449>
+- [Employment and Unemployment in ZIP Code 67454 (Kanopolis, KS): 3.1% Unemployed](employment-status-67454.md) — source: <https://www.aptologia.com/us/studies/employment-status/67454>
+- [Employment and Unemployment in ZIP Code 67467 (Minneapolis, KS)](employment-status-67467.md) — source: <https://www.aptologia.com/us/studies/employment-status/67467>
+- [Employment and Unemployment in ZIP Code 67487 (Wakefield, KS): 2.2% Unemployed](employment-status-67487.md) — source: <https://www.aptologia.com/us/studies/employment-status/67487>
+- [Employment and Unemployment in ZIP Code 67524 (Chase, KS): 5.3% Unemployed](employment-status-67524.md) — source: <https://www.aptologia.com/us/studies/employment-status/67524>
+- [Employment and Unemployment in ZIP Code 67525 (Claflin, KS): 1.9% Unemployed](employment-status-67525.md) — source: <https://www.aptologia.com/us/studies/employment-status/67525>
+- [Employment and Unemployment in ZIP Code 67530 (Great Bend, KS)](employment-status-67530.md) — source: <https://www.aptologia.com/us/studies/employment-status/67530>
+- [Employment and Unemployment in ZIP Code 67547 (Kinsley, KS): 6.0% Unemployed](employment-status-67547.md) — source: <https://www.aptologia.com/us/studies/employment-status/67547>
+- [Employment and Unemployment in ZIP Code 67548 (La Crosse, KS): 2.3% Unemployed](employment-status-67548.md) — source: <https://www.aptologia.com/us/studies/employment-status/67548>
+- [Employment and Unemployment in ZIP Code 67550 (Larned, KS): 1.3% Unemployed](employment-status-67550.md) — source: <https://www.aptologia.com/us/studies/employment-status/67550>
+- [Employment and Unemployment in ZIP Code 67554 (Lyons, KS): 7.3% Unemployed](employment-status-67554.md) — source: <https://www.aptologia.com/us/studies/employment-status/67554>
+- [Employment and Unemployment in ZIP Code 67560 (Ness City, KS): 0.1% Unemployed](employment-status-67560.md) — source: <https://www.aptologia.com/us/studies/employment-status/67560>
+- [Employment and Unemployment in ZIP Code 67566 (Partridge, KS): 0.0% Unemployed](employment-status-67566.md) — source: <https://www.aptologia.com/us/studies/employment-status/67566>
+- [Employment and Unemployment in ZIP Code 67567 (Pawnee Rock, KS)](employment-status-67567.md) — source: <https://www.aptologia.com/us/studies/employment-status/67567>
+- [Employment and Unemployment in ZIP Code 67576 (St John, KS): 2.0% Unemployed](employment-status-67576.md) — source: <https://www.aptologia.com/us/studies/employment-status/67576>
+- [Employment and Unemployment in ZIP Code 67578 (Stafford, KS): 2.3% Unemployed](employment-status-67578.md) — source: <https://www.aptologia.com/us/studies/employment-status/67578>
+- [Employment and Unemployment in ZIP Code 67583 (Turon, KS): 2.7% Unemployed](employment-status-67583.md) — source: <https://www.aptologia.com/us/studies/employment-status/67583>
+- [Employment and Unemployment in ZIP Code 67642 (Hill City, KS): 6.1% Unemployed](employment-status-67642.md) — source: <https://www.aptologia.com/us/studies/employment-status/67642>
+- [Employment and Unemployment in ZIP Code 67646 (Logan, KS): 0.3% Unemployed](employment-status-67646.md) — source: <https://www.aptologia.com/us/studies/employment-status/67646>
+- [Employment and Unemployment in ZIP Code 67671 (Victoria, KS): 3.6% Unemployed](employment-status-67671.md) — source: <https://www.aptologia.com/us/studies/employment-status/67671>
+- [Employment and Unemployment in ZIP Code 67701 (Colby, KS): 0.5% Unemployed](employment-status-67701.md) — source: <https://www.aptologia.com/us/studies/employment-status/67701>
+- [Employment and Unemployment in ZIP Code 67748 (Oakley, KS): 1.9% Unemployed](employment-status-67748.md) — source: <https://www.aptologia.com/us/studies/employment-status/67748>
+- [Employment and Unemployment in ZIP Code 67756 (Saint Francis, KS)](employment-status-67756.md) — source: <https://www.aptologia.com/us/studies/employment-status/67756>
+- [Employment and Unemployment in ZIP Code 67834 (Bucklin, KS): 3.3% Unemployed](employment-status-67834.md) — source: <https://www.aptologia.com/us/studies/employment-status/67834>
+- [Employment and Unemployment in ZIP Code 67835 (Cimarron, KS): 2.7% Unemployed](employment-status-67835.md) — source: <https://www.aptologia.com/us/studies/employment-status/67835>
+- [Employment and Unemployment in ZIP Code 67838 (Deerfield, KS): 0.0% Unemployed](employment-status-67838.md) — source: <https://www.aptologia.com/us/studies/employment-status/67838>
+- [Employment and Unemployment in ZIP Code 67846 (Garden City, KS)](employment-status-67846.md) — source: <https://www.aptologia.com/us/studies/employment-status/67846>
+- [Employment and Unemployment in ZIP Code 67851 (Holcomb, KS): 2.7% Unemployed](employment-status-67851.md) — source: <https://www.aptologia.com/us/studies/employment-status/67851>
+- [Employment and Unemployment in ZIP Code 67855 (Johnson, KS): 1.5% Unemployed](employment-status-67855.md) — source: <https://www.aptologia.com/us/studies/employment-status/67855>
+- [Employment and Unemployment in ZIP Code 67861 (Leoti, KS): 0.8% Unemployed](employment-status-67861.md) — source: <https://www.aptologia.com/us/studies/employment-status/67861>
+- [Employment and Unemployment in ZIP Code 67865 (Minneola, KS): 3.7% Unemployed](employment-status-67865.md) — source: <https://www.aptologia.com/us/studies/employment-status/67865>
+- [Employment and Unemployment in ZIP Code 67867 (Montezuma, KS): 3.1% Unemployed](employment-status-67867.md) — source: <https://www.aptologia.com/us/studies/employment-status/67867>
+- [Employment and Unemployment in ZIP Code 67870 (Satanta, KS): 2.0% Unemployed](employment-status-67870.md) — source: <https://www.aptologia.com/us/studies/employment-status/67870>
+- [Employment and Unemployment in ZIP Code 67879 (Tribune, KS): 0.1% Unemployed](employment-status-67879.md) — source: <https://www.aptologia.com/us/studies/employment-status/67879>
+- [Employment and Unemployment in ZIP Code 67901 (Liberal, KS): 5.1% Unemployed](employment-status-67901.md) — source: <https://www.aptologia.com/us/studies/employment-status/67901>
+- [Employment and Unemployment in ZIP Code 67951 (Hugoton, KS): 3.2% Unemployed](employment-status-67951.md) — source: <https://www.aptologia.com/us/studies/employment-status/67951>
+- [Employment and Unemployment in ZIP Code 68004 (Bancroft, NE): 1.2% Unemployed](employment-status-68004.md) — source: <https://www.aptologia.com/us/studies/employment-status/68004>
+- [Employment and Unemployment in ZIP Code 68005 (Bellevue, NE): 3.7% Unemployed](employment-status-68005.md) — source: <https://www.aptologia.com/us/studies/employment-status/68005>
+- [Employment and Unemployment in ZIP Code 68008 (Blair, NE): 2.1% Unemployed](employment-status-68008.md) — source: <https://www.aptologia.com/us/studies/employment-status/68008>
+- [Employment and Unemployment in ZIP Code 68030 (Homer, NE): 7.5% Unemployed](employment-status-68030.md) — source: <https://www.aptologia.com/us/studies/employment-status/68030>
+- [Employment and Unemployment in ZIP Code 68034 (Kennard, NE): 1.5% Unemployed](employment-status-68034.md) — source: <https://www.aptologia.com/us/studies/employment-status/68034>
+- [Employment and Unemployment in ZIP Code 68037 (Louisville, NE)](employment-status-68037.md) — source: <https://www.aptologia.com/us/studies/employment-status/68037>
+- [Employment and Unemployment in ZIP Code 68038 (Lyons, NE): 1.3% Unemployed](employment-status-68038.md) — source: <https://www.aptologia.com/us/studies/employment-status/68038>
+- [Employment and Unemployment in ZIP Code 68044 (Nickerson, NE): 3.1% Unemployed](employment-status-68044.md) — source: <https://www.aptologia.com/us/studies/employment-status/68044>
+- [Employment and Unemployment in ZIP Code 68046 (Papillion, NE): 2.3% Unemployed](employment-status-68046.md) — source: <https://www.aptologia.com/us/studies/employment-status/68046>
+- [Employment and Unemployment in ZIP Code 68067 (Walthill, NE): 10.6% Unemployed](employment-status-68067.md) — source: <https://www.aptologia.com/us/studies/employment-status/68067>
+- [Employment and Unemployment in ZIP Code 68110 (Omaha, NE): 13.3% Unemployed](employment-status-68110.md) — source: <https://www.aptologia.com/us/studies/employment-status/68110>
+- [Employment and Unemployment in ZIP Code 68116 (Omaha, NE): 1.6% Unemployed](employment-status-68116.md) — source: <https://www.aptologia.com/us/studies/employment-status/68116>
+- [Employment and Unemployment in ZIP Code 68117 (Omaha, NE): 3.4% Unemployed](employment-status-68117.md) — source: <https://www.aptologia.com/us/studies/employment-status/68117>
+- [Employment and Unemployment in ZIP Code 68137 (Omaha, NE): 3.1% Unemployed](employment-status-68137.md) — source: <https://www.aptologia.com/us/studies/employment-status/68137>
+- [Employment and Unemployment in ZIP Code 68144 (Omaha, NE): 3.2% Unemployed](employment-status-68144.md) — source: <https://www.aptologia.com/us/studies/employment-status/68144>
+- [Employment and Unemployment in ZIP Code 68157 (Omaha, NE): 6.5% Unemployed](employment-status-68157.md) — source: <https://www.aptologia.com/us/studies/employment-status/68157>
+- [Employment and Unemployment in ZIP Code 68178 (Omaha, NE): 9.9% Unemployed](employment-status-68178.md) — source: <https://www.aptologia.com/us/studies/employment-status/68178>
+- [Employment and Unemployment in ZIP Code 68301 (Adams, NE): 0.9% Unemployed](employment-status-68301.md) — source: <https://www.aptologia.com/us/studies/employment-status/68301>
+- [Employment and Unemployment in ZIP Code 68331 (Cortland, NE): 0.4% Unemployed](employment-status-68331.md) — source: <https://www.aptologia.com/us/studies/employment-status/68331>
+- [Employment and Unemployment in ZIP Code 68339 (Denton, NE): 2.9% Unemployed](employment-status-68339.md) — source: <https://www.aptologia.com/us/studies/employment-status/68339>
+- [Employment and Unemployment in ZIP Code 68340 (Deshler, NE): 1.3% Unemployed](employment-status-68340.md) — source: <https://www.aptologia.com/us/studies/employment-status/68340>
+- [Employment and Unemployment in ZIP Code 68354 (Fairmont, NE): 2.5% Unemployed](employment-status-68354.md) — source: <https://www.aptologia.com/us/studies/employment-status/68354>
+- [Employment and Unemployment in ZIP Code 68359 (Friend, NE): 1.2% Unemployed](employment-status-68359.md) — source: <https://www.aptologia.com/us/studies/employment-status/68359>
+- [Employment and Unemployment in ZIP Code 68361 (Geneva, NE): 0.0% Unemployed](employment-status-68361.md) — source: <https://www.aptologia.com/us/studies/employment-status/68361>
+- [Employment and Unemployment in ZIP Code 68366 (Greenwood, NE): 2.5% Unemployed](employment-status-68366.md) — source: <https://www.aptologia.com/us/studies/employment-status/68366>
+- [Employment and Unemployment in ZIP Code 68443 (Sterling, NE): 2.8% Unemployed](employment-status-68443.md) — source: <https://www.aptologia.com/us/studies/employment-status/68443>
+- [Employment and Unemployment in ZIP Code 68450 (Tecumseh, NE): 5.2% Unemployed](employment-status-68450.md) — source: <https://www.aptologia.com/us/studies/employment-status/68450>
+- [Employment and Unemployment in ZIP Code 68455 (Union, NE): 1.3% Unemployed](employment-status-68455.md) — source: <https://www.aptologia.com/us/studies/employment-status/68455>
+- [Employment and Unemployment in ZIP Code 68507 (Lincoln, NE): 1.3% Unemployed](employment-status-68507.md) — source: <https://www.aptologia.com/us/studies/employment-status/68507>
+- [Employment and Unemployment in ZIP Code 68520 (Lincoln, NE): 0.7% Unemployed](employment-status-68520.md) — source: <https://www.aptologia.com/us/studies/employment-status/68520>
+- [Employment and Unemployment in ZIP Code 68532 (Lincoln, NE): 0.0% Unemployed](employment-status-68532.md) — source: <https://www.aptologia.com/us/studies/employment-status/68532>
+- [Employment and Unemployment in ZIP Code 68624 (Bellwood, NE): 2.9% Unemployed](employment-status-68624.md) — source: <https://www.aptologia.com/us/studies/employment-status/68624>
+- [Employment and Unemployment in ZIP Code 68629 (Clarkson, NE): 0.9% Unemployed](employment-status-68629.md) — source: <https://www.aptologia.com/us/studies/employment-status/68629>
+- [Employment and Unemployment in ZIP Code 68632 (David City, NE)](employment-status-68632.md) — source: <https://www.aptologia.com/us/studies/employment-status/68632>
+- [Employment and Unemployment in ZIP Code 68636 (Elgin, NE): 3.3% Unemployed](employment-status-68636.md) — source: <https://www.aptologia.com/us/studies/employment-status/68636>
+- [Employment and Unemployment in ZIP Code 68638 (Fullerton, NE): 4.1% Unemployed](employment-status-68638.md) — source: <https://www.aptologia.com/us/studies/employment-status/68638>
+- [Employment and Unemployment in ZIP Code 68642 (Humphrey, NE): 1.4% Unemployed](employment-status-68642.md) — source: <https://www.aptologia.com/us/studies/employment-status/68642>
+- [Employment and Unemployment in ZIP Code 68643 (Leigh, NE): 0.0% Unemployed](employment-status-68643.md) — source: <https://www.aptologia.com/us/studies/employment-status/68643>
+- [Employment and Unemployment in ZIP Code 68649 (North Bend, NE)](employment-status-68649.md) — source: <https://www.aptologia.com/us/studies/employment-status/68649>
+- [Employment and Unemployment in ZIP Code 68662 (Shelby, NE): 3.1% Unemployed](employment-status-68662.md) — source: <https://www.aptologia.com/us/studies/employment-status/68662>
+- [Employment and Unemployment in ZIP Code 68713 (Atkinson, NE): 0.8% Unemployed](employment-status-68713.md) — source: <https://www.aptologia.com/us/studies/employment-status/68713>
+- [Employment and Unemployment in ZIP Code 68715 (Battle Creek, NE)](employment-status-68715.md) — source: <https://www.aptologia.com/us/studies/employment-status/68715>
+- [Employment and Unemployment in ZIP Code 68727 (Coleridge, NE): 0.8% Unemployed](employment-status-68727.md) — source: <https://www.aptologia.com/us/studies/employment-status/68727>
+- [Employment and Unemployment in ZIP Code 68730 (Crofton, NE): 1.0% Unemployed](employment-status-68730.md) — source: <https://www.aptologia.com/us/studies/employment-status/68730>
+- [Employment and Unemployment in ZIP Code 68739 (Hartington, NE)](employment-status-68739.md) — source: <https://www.aptologia.com/us/studies/employment-status/68739>
+- [Employment and Unemployment in ZIP Code 68743 (Jackson, NE): 1.7% Unemployed](employment-status-68743.md) — source: <https://www.aptologia.com/us/studies/employment-status/68743>
+- [Employment and Unemployment in ZIP Code 68758 (Newman Grove, NE)](employment-status-68758.md) — source: <https://www.aptologia.com/us/studies/employment-status/68758>
+- [Employment and Unemployment in ZIP Code 68760 (Niobrara, NE): 6.0% Unemployed](employment-status-68760.md) — source: <https://www.aptologia.com/us/studies/employment-status/68760>
+- [Employment and Unemployment in ZIP Code 68768 (Pilger, NE): 0.7% Unemployed](employment-status-68768.md) — source: <https://www.aptologia.com/us/studies/employment-status/68768>
+- [Employment and Unemployment in ZIP Code 68779 (Stanton, NE): 1.8% Unemployed](employment-status-68779.md) — source: <https://www.aptologia.com/us/studies/employment-status/68779>
+- [Employment and Unemployment in ZIP Code 68781 (Tilden, NE): 0.8% Unemployed](employment-status-68781.md) — source: <https://www.aptologia.com/us/studies/employment-status/68781>
+- [Employment and Unemployment in ZIP Code 68783 (Verdigre, NE): 2.9% Unemployed](employment-status-68783.md) — source: <https://www.aptologia.com/us/studies/employment-status/68783>
+- [Employment and Unemployment in ZIP Code 68815 (Arcadia, NE): 0.0% Unemployed](employment-status-68815.md) — source: <https://www.aptologia.com/us/studies/employment-status/68815>
+- [Employment and Unemployment in ZIP Code 68825 (Callaway, NE): 0.8% Unemployed](employment-status-68825.md) — source: <https://www.aptologia.com/us/studies/employment-status/68825>
+- [Employment and Unemployment in ZIP Code 68832 (Doniphan, NE): 1.5% Unemployed](employment-status-68832.md) — source: <https://www.aptologia.com/us/studies/employment-status/68832>
+- [Employment and Unemployment in ZIP Code 68854 (Marquette, NE): 0.6% Unemployed](employment-status-68854.md) — source: <https://www.aptologia.com/us/studies/employment-status/68854>
+- [Employment and Unemployment in ZIP Code 68856 (Merna, NE): 0.8% Unemployed](employment-status-68856.md) — source: <https://www.aptologia.com/us/studies/employment-status/68856>
+- [Employment and Unemployment in ZIP Code 68862 (Ord, NE): 0.3% Unemployed](employment-status-68862.md) — source: <https://www.aptologia.com/us/studies/employment-status/68862>
+- [Employment and Unemployment in ZIP Code 68863 (Overton, NE): 1.7% Unemployed](employment-status-68863.md) — source: <https://www.aptologia.com/us/studies/employment-status/68863>
+- [Employment and Unemployment in ZIP Code 68864 (Palmer, NE): 0.0% Unemployed](employment-status-68864.md) — source: <https://www.aptologia.com/us/studies/employment-status/68864>
+- [Employment and Unemployment in ZIP Code 68865 (Phillips, NE): 7.7% Unemployed](employment-status-68865.md) — source: <https://www.aptologia.com/us/studies/employment-status/68865>
+- [Employment and Unemployment in ZIP Code 68869 (Ravenna, NE): 2.0% Unemployed](employment-status-68869.md) — source: <https://www.aptologia.com/us/studies/employment-status/68869>
+- [Employment and Unemployment in ZIP Code 68874 (Sargent, NE): 2.8% Unemployed](employment-status-68874.md) — source: <https://www.aptologia.com/us/studies/employment-status/68874>
+- [Employment and Unemployment in ZIP Code 68875 (Scotia, NE): 1.2% Unemployed](employment-status-68875.md) — source: <https://www.aptologia.com/us/studies/employment-status/68875>
+- [Employment and Unemployment in ZIP Code 68876 (Shelton, NE): 4.4% Unemployed](employment-status-68876.md) — source: <https://www.aptologia.com/us/studies/employment-status/68876>
+- [Employment and Unemployment in ZIP Code 68924 (Axtell, NE): 0.3% Unemployed](employment-status-68924.md) — source: <https://www.aptologia.com/us/studies/employment-status/68924>
+- [Employment and Unemployment in ZIP Code 68927 (Bertrand, NE): 0.0% Unemployed](employment-status-68927.md) — source: <https://www.aptologia.com/us/studies/employment-status/68927>
+- [Employment and Unemployment in ZIP Code 68930 (Blue Hill, NE): 0.6% Unemployed](employment-status-68930.md) — source: <https://www.aptologia.com/us/studies/employment-status/68930>
+- [Employment and Unemployment in ZIP Code 68956 (Kenesaw, NE): 1.0% Unemployed](employment-status-68956.md) — source: <https://www.aptologia.com/us/studies/employment-status/68956>
+- [Employment and Unemployment in ZIP Code 68961 (Nelson, NE): 0.0% Unemployed](employment-status-68961.md) — source: <https://www.aptologia.com/us/studies/employment-status/68961>
+- [Employment and Unemployment in ZIP Code 68970 (Red Cloud, NE): 0.0% Unemployed](employment-status-68970.md) — source: <https://www.aptologia.com/us/studies/employment-status/68970>
+- [Employment and Unemployment in ZIP Code 69021 (Benkelman, NE): 0.0% Unemployed](employment-status-69021.md) — source: <https://www.aptologia.com/us/studies/employment-status/69021>
+- [Employment and Unemployment in ZIP Code 69033 (Imperial, NE): 1.5% Unemployed](employment-status-69033.md) — source: <https://www.aptologia.com/us/studies/employment-status/69033>
+- [Employment and Unemployment in ZIP Code 69034 (Indianola, NE): 1.9% Unemployed](employment-status-69034.md) — source: <https://www.aptologia.com/us/studies/employment-status/69034>
+- [Employment and Unemployment in ZIP Code 69045 (Wauneta, NE): 2.3% Unemployed](employment-status-69045.md) — source: <https://www.aptologia.com/us/studies/employment-status/69045>
+- [Employment and Unemployment in ZIP Code 69122 (Big Springs, NE)](employment-status-69122.md) — source: <https://www.aptologia.com/us/studies/employment-status/69122>
+- [Employment and Unemployment in ZIP Code 69129 (Chappell, NE): 0.8% Unemployed](employment-status-69129.md) — source: <https://www.aptologia.com/us/studies/employment-status/69129>
+- [Employment and Unemployment in ZIP Code 69147 (Lewellen, NE): 0.8% Unemployed](employment-status-69147.md) — source: <https://www.aptologia.com/us/studies/employment-status/69147>
+- [Employment and Unemployment in ZIP Code 69152 (Mullen, NE): 3.5% Unemployed](employment-status-69152.md) — source: <https://www.aptologia.com/us/studies/employment-status/69152>
+- [Employment and Unemployment in ZIP Code 69163 (Stapleton, NE): 0.2% Unemployed](employment-status-69163.md) — source: <https://www.aptologia.com/us/studies/employment-status/69163>
+- [Employment and Unemployment in ZIP Code 69210 (Ainsworth, NE): 0.7% Unemployed](employment-status-69210.md) — source: <https://www.aptologia.com/us/studies/employment-status/69210>
+- [Employment and Unemployment in ZIP Code 69334 (Bayard, NE): 2.7% Unemployed](employment-status-69334.md) — source: <https://www.aptologia.com/us/studies/employment-status/69334>
+- [Employment and Unemployment in ZIP Code 69336 (Bridgeport, NE)](employment-status-69336.md) — source: <https://www.aptologia.com/us/studies/employment-status/69336>
+- [Employment and Unemployment in ZIP Code 69343 (Gordon, NE): 1.6% Unemployed](employment-status-69343.md) — source: <https://www.aptologia.com/us/studies/employment-status/69343>
+- [Employment and Unemployment in ZIP Code 69358 (Morrill, NE): 0.5% Unemployed](employment-status-69358.md) — source: <https://www.aptologia.com/us/studies/employment-status/69358>
+- [Employment and Unemployment in ZIP Code 69360 (Rushville, NE): 5.4% Unemployed](employment-status-69360.md) — source: <https://www.aptologia.com/us/studies/employment-status/69360>
+- [Employment and Unemployment in ZIP Code 70006 (Metairie, LA): 4.1% Unemployed](employment-status-70006.md) — source: <https://www.aptologia.com/us/studies/employment-status/70006>
+- [Employment and Unemployment in ZIP Code 70037 (Belle Chasse, LA)](employment-status-70037.md) — source: <https://www.aptologia.com/us/studies/employment-status/70037>
+- [Employment and Unemployment in ZIP Code 70039 (Boutte, LA): 13.4% Unemployed](employment-status-70039.md) — source: <https://www.aptologia.com/us/studies/employment-status/70039>
+- [Employment and Unemployment in ZIP Code 70043 (Chalmette, LA): 9.0% Unemployed](employment-status-70043.md) — source: <https://www.aptologia.com/us/studies/employment-status/70043>
+- [Employment and Unemployment in ZIP Code 70065 (Kenner, LA): 4.7% Unemployed](employment-status-70065.md) — source: <https://www.aptologia.com/us/studies/employment-status/70065>
+- [Employment and Unemployment in ZIP Code 70070 (Luling, LA): 4.6% Unemployed](employment-status-70070.md) — source: <https://www.aptologia.com/us/studies/employment-status/70070>
+- [Employment and Unemployment in ZIP Code 70071 (Lutcher, LA): 2.2% Unemployed](employment-status-70071.md) — source: <https://www.aptologia.com/us/studies/employment-status/70071>
+- [Employment and Unemployment in ZIP Code 70086 (Saint James, LA)](employment-status-70086.md) — source: <https://www.aptologia.com/us/studies/employment-status/70086>
+- [Employment and Unemployment in ZIP Code 70090 (Vacherie, LA): 4.6% Unemployed](employment-status-70090.md) — source: <https://www.aptologia.com/us/studies/employment-status/70090>
+- [Employment and Unemployment in ZIP Code 70115 (New Orleans, LA)](employment-status-70115.md) — source: <https://www.aptologia.com/us/studies/employment-status/70115>
+- [Employment and Unemployment in ZIP Code 70116 (New Orleans, LA)](employment-status-70116.md) — source: <https://www.aptologia.com/us/studies/employment-status/70116>
+- [Employment and Unemployment in ZIP Code 70117 (New Orleans, LA)](employment-status-70117.md) — source: <https://www.aptologia.com/us/studies/employment-status/70117>
+- [Employment and Unemployment in ZIP Code 70118 (New Orleans, LA)](employment-status-70118.md) — source: <https://www.aptologia.com/us/studies/employment-status/70118>
+- [Employment and Unemployment in ZIP Code 70346 (Donaldsonville, LA)](employment-status-70346.md) — source: <https://www.aptologia.com/us/studies/employment-status/70346>
+- [Employment and Unemployment in ZIP Code 70356 (Gibson, LA): 12.7% Unemployed](employment-status-70356.md) — source: <https://www.aptologia.com/us/studies/employment-status/70356>
+- [Employment and Unemployment in ZIP Code 70357 (Golden Meadow, LA)](employment-status-70357.md) — source: <https://www.aptologia.com/us/studies/employment-status/70357>
+- [Employment and Unemployment in ZIP Code 70358 (Grand Isle, LA)](employment-status-70358.md) — source: <https://www.aptologia.com/us/studies/employment-status/70358>
+- [Employment and Unemployment in ZIP Code 70364 (Houma, LA): 6.1% Unemployed](employment-status-70364.md) — source: <https://www.aptologia.com/us/studies/employment-status/70364>
+- [Employment and Unemployment in ZIP Code 70377 (Montegut, LA): 3.8% Unemployed](employment-status-70377.md) — source: <https://www.aptologia.com/us/studies/employment-status/70377>
+- [Employment and Unemployment in ZIP Code 70380 (Morgan City, LA)](employment-status-70380.md) — source: <https://www.aptologia.com/us/studies/employment-status/70380>
+- [Employment and Unemployment in ZIP Code 70392 (Patterson, LA): 8.5% Unemployed](employment-status-70392.md) — source: <https://www.aptologia.com/us/studies/employment-status/70392>
+- [Employment and Unemployment in ZIP Code 70394 (Raceland, LA): 4.3% Unemployed](employment-status-70394.md) — source: <https://www.aptologia.com/us/studies/employment-status/70394>
+- [Employment and Unemployment in ZIP Code 70395 (Schriever, LA): 2.2% Unemployed](employment-status-70395.md) — source: <https://www.aptologia.com/us/studies/employment-status/70395>
+- [Employment and Unemployment in ZIP Code 70397 (Theriot, LA): 0.0% Unemployed](employment-status-70397.md) — source: <https://www.aptologia.com/us/studies/employment-status/70397>
+- [Employment and Unemployment in ZIP Code 70401 (Hammond, LA): 4.6% Unemployed](employment-status-70401.md) — source: <https://www.aptologia.com/us/studies/employment-status/70401>
+- [Employment and Unemployment in ZIP Code 70422 (Amite, LA): 6.2% Unemployed](employment-status-70422.md) — source: <https://www.aptologia.com/us/studies/employment-status/70422>
+- [Employment and Unemployment in ZIP Code 70426 (Angie, LA): 14.6% Unemployed](employment-status-70426.md) — source: <https://www.aptologia.com/us/studies/employment-status/70426>
+- [Employment and Unemployment in ZIP Code 70427 (Bogalusa, LA): 12.7% Unemployed](employment-status-70427.md) — source: <https://www.aptologia.com/us/studies/employment-status/70427>
+- [Employment and Unemployment in ZIP Code 70435 (Covington, LA): 2.4% Unemployed](employment-status-70435.md) — source: <https://www.aptologia.com/us/studies/employment-status/70435>
+- [Employment and Unemployment in ZIP Code 70437 (Folsom, LA): 3.9% Unemployed](employment-status-70437.md) — source: <https://www.aptologia.com/us/studies/employment-status/70437>
+- [Employment and Unemployment in ZIP Code 70445 (Lacombe, LA): 6.8% Unemployed](employment-status-70445.md) — source: <https://www.aptologia.com/us/studies/employment-status/70445>
+- [Employment and Unemployment in ZIP Code 70447 (Madisonville, LA)](employment-status-70447.md) — source: <https://www.aptologia.com/us/studies/employment-status/70447>
+- [Employment and Unemployment in ZIP Code 70449 (Maurepas, LA): 3.4% Unemployed](employment-status-70449.md) — source: <https://www.aptologia.com/us/studies/employment-status/70449>
+- [Employment and Unemployment in ZIP Code 70450 (Mount Hermon, LA)](employment-status-70450.md) — source: <https://www.aptologia.com/us/studies/employment-status/70450>
+- [Employment and Unemployment in ZIP Code 70453 (Pine Grove, LA)](employment-status-70453.md) — source: <https://www.aptologia.com/us/studies/employment-status/70453>
+- [Employment and Unemployment in ZIP Code 70466 (Tickfaw, LA): 11.6% Unemployed](employment-status-70466.md) — source: <https://www.aptologia.com/us/studies/employment-status/70466>
+- [Employment and Unemployment in ZIP Code 70471 (Mandeville, LA)](employment-status-70471.md) — source: <https://www.aptologia.com/us/studies/employment-status/70471>
+- [Employment and Unemployment in ZIP Code 70503 (Lafayette, LA): 2.3% Unemployed](employment-status-70503.md) — source: <https://www.aptologia.com/us/studies/employment-status/70503>
+- [Employment and Unemployment in ZIP Code 70506 (Lafayette, LA): 5.8% Unemployed](employment-status-70506.md) — source: <https://www.aptologia.com/us/studies/employment-status/70506>
