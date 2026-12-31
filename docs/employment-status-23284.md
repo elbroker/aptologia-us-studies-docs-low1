@@ -1,0 +1,82 @@
+---
+title: "Employment and Unemployment in ZIP Code 23284 (Richmond, VA): 26.8% Unemployed"
+description: "In ZIP Code 23284 (Richmond, VA), 26.8% of the civilian labor force is unemployed. That is 5.1 times the U.S. share (5.2%). ZIP 23284 has the 2nd high"
+---
+
+# Employment and Unemployment in ZIP Code 23284 (Richmond, VA): 26.8% Unemployed
+
+In ZIP Code 23284 (Richmond, VA), 26.8% of the civilian labor force is unemployed. That is 5.1 times the U.S. share (5.2%). ZIP 23284 has the 2nd highest…
+
+## Employment and Unemployment in ZIP Code 23284 (Richmond, VA)
+
+In ZIP Code 23284 (Richmond, VA), 26.8% of the civilian labor force is unemployed. That is 5.1 times the U.S. share (5.2%).
+
+ZIP 23284 has the 2nd highest share of 722 Virginia ZIP codes.
+
+It is higher than in about 99% of U.S. ZIP codes.
+
+It is the highest of the 8 ZIP codes measured in Richmond city.
+
+It also stands out on “Not in the labor force”: 64.0%, against 36.5% nationwide.
+
+## How it compares
+
+ZIP 23284 26.8% Richmond city 5.7% Virginia 4.3% United States 5.2%
+
+## The full picture in ZIP 23284
+
+The dark line marks the U.S. share.
+
+Employed 26.4% Unemployed 9.7% Armed forces 0.0% Not in the labor force 64.0% Group Residents Share Virginia U.S.
+
+Employed 623 26.4% 60.8% 59.7%
+
+Unemployed 228 9.7% 2.7% 3.3%
+
+Armed forces 0 0.0% 1.9% 0.5%
+
+Not in the labor force 1,511 64.0% 34.6% 36.5%
+
+## Where ZIP 23284 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 23284 falls. The ends group the lowest and highest 1%.
+
+## What else is unusual about ZIP 23284
+
+Measure ZIP 23284 Against U.S. ZIP codes
+
+Median age 19.2 years lower than about 99%
+
+Share of commuters who leave before 6 a.m. 2.3% lower than about 99%
+
+Share of workers in education and health care 44.8% higher than about 99%
+
+Share of remote workers aged 25 to 44 8.5% lower than about 99%
+
+## Highest and lowest in Richmond city
+
+ZIP code Unemployment rate
+
+ZIP 23284 26.8%
+
+ZIP 23173 12.7%
+
+ZIP 23220 6.8%
+
+ZIP 23224 6.4%
+
+ZIP 23225 5.9%
+
+ZIP 23219 4.4%
+
+ZIP 23221 2.8%
+
+ZIP 23226 1.8%
+
+8 ZIP codes in Richmond city have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/employment-status/23284](https://www.aptologia.com/us/studies/employment-status/23284)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
