@@ -40001,3 +40001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Educational Attainment in Murrells Inlet, SC: 42.1% Hold a Bachelor's](educational-attainment-murrells-inlet-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/murrells-inlet-sc>
 - [Educational Attainment in Muscoda, WI: 16.0% Hold a Bachelor's](educational-attainment-muscoda-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/muscoda-wi>
 - [Educational Attainment in Muscoy, CA: 5.8% Hold a Bachelor's](educational-attainment-muscoy-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/muscoy-ca>
+- [Educational Attainment in Muse, PA: 37.1% Hold a Bachelor's](educational-attainment-muse-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/muse-pa>
+- [Educational Attainment in Myerstown, PA: 15.0% Hold a Bachelor's](educational-attainment-myerstown-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/myerstown-pa>
+- [Educational Attainment in Myrtle Grove, FL: 25.9% Hold a Bachelor's](educational-attainment-myrtle-grove-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/myrtle-grove-fl>
+- [Educational Attainment in Naco, AZ: 6.9% Hold a Bachelor's](educational-attainment-naco-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/naco-az>
+- [Educational Attainment in Nacogdoches, TX: 31.2% Hold a Bachelor's](educational-attainment-nacogdoches-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nacogdoches-tx>
+- [Educational Attainment in Nambe, NM: 31.1% Hold a Bachelor's](educational-attainment-nambe-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nambe-nm>
+- [Educational Attainment in Nanuet, NY: 46.6% Hold a Bachelor's](educational-attainment-nanuet-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nanuet-ny>
+- [Educational Attainment in Napanoch, NY: 5.9% Hold a Bachelor's](educational-attainment-napanoch-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/napanoch-ny>
+- [Educational Attainment in Naples, ME: 42.3% Hold a Bachelor's](educational-attainment-naples-me.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/naples-me>
+- [Educational Attainment in Naples Park, FL: 35.2% Hold a Bachelor's](educational-attainment-naples-park-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/naples-park-fl>
+- [Educational Attainment in Naples, UT: 22.7% Hold a Bachelor's](educational-attainment-naples-ut.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/naples-ut>
+- [Educational Attainment in Naranja, FL: 20.3% Hold a Bachelor's](educational-attainment-naranja-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/naranja-fl>
+- [Educational Attainment in Nashua, IA: 14.2% Hold a Bachelor's](educational-attainment-nashua-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nashua-ia>
+- [Educational Attainment in Nashville, GA: 12.2% Hold a Bachelor's](educational-attainment-nashville-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nashville-ga>
+- [Educational Attainment in Nashville, IL: 21.2% Hold a Bachelor's](educational-attainment-nashville-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nashville-il>
+- [Educational Attainment in Nassau Bay, TX: 43.6% Hold a Bachelor's](educational-attainment-nassau-bay-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nassau-bay-tx>
+- [Educational Attainment in Nassau, NY: 33.5% Hold a Bachelor's](educational-attainment-nassau-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nassau-ny>
+- [Educational Attainment in Nassau Village-Ratliff, FL: 9.4% Hold a Bachelor's](educational-attainment-nassau-village-ratliff-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nassau-village-ratliff-fl>
+- [Educational Attainment in National Harbor, MD: 55.1% Hold a Bachelor's](educational-attainment-national-harbor-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/national-harbor-md>
+- [Educational Attainment in Navassa, NC: 16.7% Hold a Bachelor's](educational-attainment-navassa-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/navassa-nc>
+- [Educational Attainment in Navesink, NJ: 59.9% Hold a Bachelor's](educational-attainment-navesink-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/navesink-nj>
+- [Educational Attainment in Nellieburg, MS: 17.7% Hold a Bachelor's](educational-attainment-nellieburg-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nellieburg-ms>
+- [Educational Attainment in Nelliston, NY: 18.0% Hold a Bachelor's](educational-attainment-nelliston-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nelliston-ny>
+- [Educational Attainment in Nellysford, VA: 69.2% Hold a Bachelor's](educational-attainment-nellysford-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nellysford-va>
+- [Educational Attainment in Nelson, GA: 21.5% Hold a Bachelor's](educational-attainment-nelson-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nelson-ga>
+- [Educational Attainment in Neoga, IL: 25.5% Hold a Bachelor's](educational-attainment-neoga-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/neoga-il>
+- [Educational Attainment in Neola, IA: 15.9% Hold a Bachelor's](educational-attainment-neola-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/neola-ia>
+- [Educational Attainment in Neosho, MO: 21.7% Hold a Bachelor's](educational-attainment-neosho-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/neosho-mo>
+- [Educational Attainment in Neshanic Station, NJ: 78.3% Hold a Bachelor's](educational-attainment-neshanic-station-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/neshanic-station-nj>
+- [Educational Attainment in Nesquehoning, PA: 16.6% Hold a Bachelor's](educational-attainment-nesquehoning-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nesquehoning-pa>
+- [Educational Attainment in Ness City, KS: 29.6% Hold a Bachelor's](educational-attainment-ness-city-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ness-city-ks>
+- [Educational Attainment in Netarts, OR: 36.9% Hold a Bachelor's](educational-attainment-netarts-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/netarts-or>
+- [Educational Attainment in New Berlin, NY: 17.9% Hold a Bachelor's](educational-attainment-new-berlin-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-berlin-ny>
+- [Educational Attainment in New Berlin, PA: 22.1% Hold a Bachelor's](educational-attainment-new-berlin-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-berlin-pa>
+- [Educational Attainment in New Berlinville, PA: 5.6% Hold a Bachelor's](educational-attainment-new-berlinville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-berlinville-pa>
+- [Educational Attainment in New Bethlehem, PA: 28.3% Hold a Bachelor's](educational-attainment-new-bethlehem-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-bethlehem-pa>
+- [Educational Attainment in New Brockton, AL: 19.4% Hold a Bachelor's](educational-attainment-new-brockton-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-brockton-al>
+- [Educational Attainment in New Buffalo, MI: 42.8% Hold a Bachelor's](educational-attainment-new-buffalo-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-buffalo-mi>
+- [Educational Attainment in New Burlington, OH: 26.8% Hold a Bachelor's](educational-attainment-new-burlington-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-burlington-oh>
+- [Educational Attainment in New Castle, CO: 32.1% Hold a Bachelor's](educational-attainment-new-castle-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-castle-co>
+- [Educational Attainment in New Columbia, PA: 13.9% Hold a Bachelor's](educational-attainment-new-columbia-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-columbia-pa>
+- [Educational Attainment in New Concord, OH: 44.6% Hold a Bachelor's](educational-attainment-new-concord-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-concord-oh>
+- [Educational Attainment in New Ellenton, SC: 22.4% Hold a Bachelor's](educational-attainment-new-ellenton-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-ellenton-sc>
+- [Educational Attainment in New Franklin, OH: 24.7% Hold a Bachelor's](educational-attainment-new-franklin-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-franklin-oh>
+- [Educational Attainment in New Freedom, PA: 43.7% Hold a Bachelor's](educational-attainment-new-freedom-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-freedom-pa>
+- [Educational Attainment in New Glarus, WI: 38.6% Hold a Bachelor's](educational-attainment-new-glarus-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-glarus-wi>
+- [Educational Attainment in New Hackensack, NY: 43.1% Hold a Bachelor's](educational-attainment-new-hackensack-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-hackensack-ny>
+- [Educational Attainment in New Hamburg, NY: 45.9% Hold a Bachelor's](educational-attainment-new-hamburg-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-hamburg-ny>
+- [Educational Attainment in New Haven, KY: 12.6% Hold a Bachelor's](educational-attainment-new-haven-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-haven-ky>
+- [Educational Attainment in New Haven, MI: 22.7% Hold a Bachelor's](educational-attainment-new-haven-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-haven-mi>
+- [Educational Attainment in New Haven, MO: 28.9% Hold a Bachelor's](educational-attainment-new-haven-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-haven-mo>
+- [Educational Attainment in New Holland, PA: 26.9% Hold a Bachelor's](educational-attainment-new-holland-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-holland-pa>
+- [Educational Attainment in New Hope, AL: 29.3% Hold a Bachelor's](educational-attainment-new-hope-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-hope-al>
+- [Educational Attainment in New Hope, TN: 7.9% Hold a Bachelor's](educational-attainment-new-hope-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-hope-tn>
+- [Educational Attainment in New Hyde Park, NY: 48.4% Hold a Bachelor's](educational-attainment-new-hyde-park-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-hyde-park-ny>
+- [Educational Attainment in New Lebanon, OH: 10.5% Hold a Bachelor's](educational-attainment-new-lebanon-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-lebanon-oh>
+- [Educational Attainment in New Lexington, OH: 15.2% Hold a Bachelor's](educational-attainment-new-lexington-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-lexington-oh>
+- [Educational Attainment in New Llano, LA: 13.6% Hold a Bachelor's](educational-attainment-new-llano-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-llano-la>
+- [Educational Attainment in New London, IA: 22.7% Hold a Bachelor's](educational-attainment-new-london-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-london-ia>
+- [Educational Attainment in New London, MO: 11.0% Hold a Bachelor's](educational-attainment-new-london-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-london-mo>
+- [Educational Attainment in New Madison, OH: 15.7% Hold a Bachelor's](educational-attainment-new-madison-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-madison-oh>
+- [Educational Attainment in New Market, MD: 64.3% Hold a Bachelor's](educational-attainment-new-market-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-market-md>
+- [Educational Attainment in New Market, TN: 27.4% Hold a Bachelor's](educational-attainment-new-market-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-market-tn>
+- [Educational Attainment in New Milford, IL: 9.0% Hold a Bachelor's](educational-attainment-new-milford-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-milford-il>
+- [Educational Attainment in New Oxford, PA: 14.9% Hold a Bachelor's](educational-attainment-new-oxford-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-oxford-pa>
+- [Educational Attainment in New Pekin, IN: 11.7% Hold a Bachelor's](educational-attainment-new-pekin-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-pekin-in>
+- [Educational Attainment in New Philadelphia, OH: 24.4% Hold a Bachelor's](educational-attainment-new-philadelphia-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-philadelphia-oh>
+- [Educational Attainment in New Port Richey East, FL: 13.3% Hold a Bachelor's](educational-attainment-new-port-richey-east-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-port-richey-east-fl>
+- [Educational Attainment in New Richmond, OH: 27.0% Hold a Bachelor's](educational-attainment-new-richmond-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-richmond-oh>
+- [Educational Attainment in New Stanton, PA: 41.1% Hold a Bachelor's](educational-attainment-new-stanton-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-stanton-pa>
+- [Educational Attainment in New Tripoli, PA: 36.0% Hold a Bachelor's](educational-attainment-new-tripoli-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-tripoli-pa>
+- [Educational Attainment in New Union, AL: 11.6% Hold a Bachelor's](educational-attainment-new-union-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-union-al>
+- [Educational Attainment in New Union, TN: 23.6% Hold a Bachelor's](educational-attainment-new-union-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-union-tn>
+- [Educational Attainment in New Vienna, OH: 9.5% Hold a Bachelor's](educational-attainment-new-vienna-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-vienna-oh>
+- [Educational Attainment in New Washington, OH: 14.6% Hold a Bachelor's](educational-attainment-new-washington-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-washington-oh>
+- [Educational Attainment in New York Mills, NY: 29.5% Hold a Bachelor's](educational-attainment-new-york-mills-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-york-mills-ny>
+- [Educational Attainment in Newark, CA: 48.1% Hold a Bachelor's](educational-attainment-newark-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newark-ca>
+- [Educational Attainment in Newark, TX: 16.1% Hold a Bachelor's](educational-attainment-newark-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newark-tx>
+- [Educational Attainment in Newaygo, MI: 10.5% Hold a Bachelor's](educational-attainment-newaygo-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newaygo-mi>
+- [Educational Attainment in Newberry, MI: 18.3% Hold a Bachelor's](educational-attainment-newberry-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newberry-mi>
+- [Educational Attainment in Newhall, IA: 19.5% Hold a Bachelor's](educational-attainment-newhall-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newhall-ia>
+- [Educational Attainment in Newington, VA: 63.2% Hold a Bachelor's](educational-attainment-newington-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newington-va>
+- [Educational Attainment in Newman Grove, NE: 11.9% Hold a Bachelor's](educational-attainment-newman-grove-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newman-grove-ne>
+- [Educational Attainment in Newmanstown, PA: 12.6% Hold a Bachelor's](educational-attainment-newmanstown-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newmanstown-pa>
+- [Educational Attainment in Newport, NC: 18.9% Hold a Bachelor's](educational-attainment-newport-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newport-nc>
+- [Educational Attainment in Newport, OR: 31.3% Hold a Bachelor's](educational-attainment-newport-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newport-or>
+- [Educational Attainment in Newtown, PA: 74.7% Hold a Bachelor's](educational-attainment-newtown-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newtown-pa>
+- [Educational Attainment in Newville, PA: 16.8% Hold a Bachelor's](educational-attainment-newville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newville-pa>
+- [Educational Attainment in Nice, CA: 20.1% Hold a Bachelor's](educational-attainment-nice-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nice-ca>
+- [Educational Attainment in Nicoma Park, OK: 15.7% Hold a Bachelor's](educational-attainment-nicoma-park-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nicoma-park-ok>
+- [Educational Attainment in Niles, MI: 17.0% Hold a Bachelor's](educational-attainment-niles-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/niles-mi>
+- [Educational Attainment in Nina, TX: 0.0% Hold a Bachelor's](educational-attainment-nina-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nina-tx>
+- [Educational Attainment in Ninilchik, AK: 29.7% Hold a Bachelor's](educational-attainment-ninilchik-ak.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ninilchik-ak>
+- [Educational Attainment in Nittany, PA: 11.3% Hold a Bachelor's](educational-attainment-nittany-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nittany-pa>
+- [Educational Attainment in Niverville, NY: 39.3% Hold a Bachelor's](educational-attainment-niverville-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/niverville-ny>
+- [Educational Attainment in Noblestown, PA: 77.8% Hold a Bachelor's](educational-attainment-noblestown-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/noblestown-pa>
+- [Educational Attainment in Nocona, TX: 16.1% Hold a Bachelor's](educational-attainment-nocona-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nocona-tx>
+- [Educational Attainment in Nokomis, FL: 25.0% Hold a Bachelor's](educational-attainment-nokomis-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nokomis-fl>
+- [Educational Attainment in Nora Springs, IA: 19.8% Hold a Bachelor's](educational-attainment-nora-springs-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nora-springs-ia>
+- [Educational Attainment in Norco, LA: 16.8% Hold a Bachelor's](educational-attainment-norco-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/norco-la>
+- [Educational Attainment in Norridge, IL: 31.5% Hold a Bachelor's](educational-attainment-norridge-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/norridge-il>
+- [Educational Attainment in Norris, SC: 18.2% Hold a Bachelor's](educational-attainment-norris-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/norris-sc>
+- [Educational Attainment in North Amityville, NY: 28.2% Hold a Bachelor's](educational-attainment-north-amityville-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-amityville-ny>
+- [Educational Attainment in North Ballston Spa, NY: 34.4% Hold a Bachelor's](educational-attainment-north-ballston-spa-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-ballston-spa-ny>
+- [Educational Attainment in North Bay Shore, NY: 13.3% Hold a Bachelor's](educational-attainment-north-bay-shore-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-bay-shore-ny>
+- [Educational Attainment in North Beach Haven, NJ: 59.4% Hold a Bachelor's](educational-attainment-north-beach-haven-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-beach-haven-nj>
+- [Educational Attainment in North Bellmore, NY: 53.1% Hold a Bachelor's](educational-attainment-north-bellmore-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-bellmore-ny>
+- [Educational Attainment in North Bend, OH: 36.5% Hold a Bachelor's](educational-attainment-north-bend-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-bend-oh>
+- [Educational Attainment in North Bennington, VT: 41.4% Hold a Bachelor's](educational-attainment-north-bennington-vt.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-bennington-vt>
+- [Educational Attainment in North Bonneville, WA: 22.2% Hold a Bachelor's](educational-attainment-north-bonneville-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-bonneville-wa>
+- [Educational Attainment in North Braddock, PA: 14.1% Hold a Bachelor's](educational-attainment-north-braddock-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-braddock-pa>
+- [Educational Attainment in North Brooksville, FL: 16.8% Hold a Bachelor's](educational-attainment-north-brooksville-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-brooksville-fl>
+- [Educational Attainment in North Chicago, IL: 20.8% Hold a Bachelor's](educational-attainment-north-chicago-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-chicago-il>
+- [Educational Attainment in North College Hill, OH: 27.3% Hold a Bachelor's](educational-attainment-north-college-hill-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-college-hill-oh>
+- [Educational Attainment in North Collins, NY: 23.7% Hold a Bachelor's](educational-attainment-north-collins-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-collins-ny>
+- [Educational Attainment in North Corbin, KY: 12.5% Hold a Bachelor's](educational-attainment-north-corbin-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-corbin-ky>
+- [Educational Attainment in North Eagle Butte, SD: 10.0% Hold a Bachelor's](educational-attainment-north-eagle-butte-sd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-eagle-butte-sd>
+- [Educational Attainment in North El Monte, CA: 39.2% Hold a Bachelor's](educational-attainment-north-el-monte-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-el-monte-ca>
+- [Educational Attainment in North Enid, OK: 13.9% Hold a Bachelor's](educational-attainment-north-enid-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-enid-ok>
+- [Educational Attainment in North Fair Oaks, CA: 28.0% Hold a Bachelor's](educational-attainment-north-fair-oaks-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-fair-oaks-ca>
+- [Educational Attainment in North Falmouth, MA: 66.1% Hold a Bachelor's](educational-attainment-north-falmouth-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-falmouth-ma>
+- [Educational Attainment in North Fond du Lac, WI: 14.9% Hold a Bachelor's](educational-attainment-north-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-fond-du-lac-wi>
+- [Educational Attainment in North Fort Lewis, WA: 27.4% Hold a Bachelor's](educational-attainment-north-fort-lewis-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-fort-lewis-wa>
+- [Educational Attainment in North Granby, CT: 48.3% Hold a Bachelor's](educational-attainment-north-granby-ct.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-granby-ct>
+- [Educational Attainment in North Great River, NY: 26.4% Hold a Bachelor's](educational-attainment-north-great-river-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-great-river-ny>
+- [Educational Attainment in North Haven, NY: 63.8% Hold a Bachelor's](educational-attainment-north-haven-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-haven-ny>
+- [Educational Attainment in North Haverhill, NH: 11.3% Hold a Bachelor's](educational-attainment-north-haverhill-nh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-haverhill-nh>
+- [Educational Attainment in North Kansas City, MO: 35.0% Hold a Bachelor's](educational-attainment-north-kansas-city-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-kansas-city-mo>
+- [Educational Attainment in North Kensington, MD: 60.4% Hold a Bachelor's](educational-attainment-north-kensington-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-kensington-md>
+- [Educational Attainment in North Lima, OH: 39.3% Hold a Bachelor's](educational-attainment-north-lima-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-lima-oh>
+- [Educational Attainment in North Lindenhurst, NY: 25.7% Hold a Bachelor's](educational-attainment-north-lindenhurst-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-lindenhurst-ny>
+- [Educational Attainment in North Lynbrook, NY: 32.9% Hold a Bachelor's](educational-attainment-north-lynbrook-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-lynbrook-ny>
+- [Educational Attainment in North Mankato, MN: 40.7% Hold a Bachelor's](educational-attainment-north-mankato-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-mankato-mn>
+- [Educational Attainment in North Miami, FL: 25.2% Hold a Bachelor's](educational-attainment-north-miami-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-miami-fl>
+- [Educational Attainment in North Newton, KS: 47.8% Hold a Bachelor's](educational-attainment-north-newton-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-newton-ks>
+- [Educational Attainment in North Palm Beach, FL: 50.2% Hold a Bachelor's](educational-attainment-north-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-palm-beach-fl>
+- [Educational Attainment in North Philipsburg, PA: 29.3% Hold a Bachelor's](educational-attainment-north-philipsburg-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-philipsburg-pa>
+- [Educational Attainment in North River Shores, FL: 38.8% Hold a Bachelor's](educational-attainment-north-river-shores-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-river-shores-fl>
+- [Educational Attainment in North Riverside, IL: 42.9% Hold a Bachelor's](educational-attainment-north-riverside-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-riverside-il>
+- [Educational Attainment in North Sarasota, FL: 25.4% Hold a Bachelor's](educational-attainment-north-sarasota-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-sarasota-fl>
+- [Educational Attainment in North Seekonk, MA: 40.7% Hold a Bachelor's](educational-attainment-north-seekonk-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-seekonk-ma>
+- [Educational Attainment in North Shore, VA: 43.7% Hold a Bachelor's](educational-attainment-north-shore-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-shore-va>
+- [Educational Attainment in North St. Paul, MN: 31.3% Hold a Bachelor's](educational-attainment-north-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-st-paul-mn>
+- [Educational Attainment in North Wantagh, NY: 49.0% Hold a Bachelor's](educational-attainment-north-wantagh-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-wantagh-ny>
+- [Educational Attainment in North Webster, IN: 20.5% Hold a Bachelor's](educational-attainment-north-webster-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-webster-in>
+- [Educational Attainment in North Zanesville, OH: 39.6% Hold a Bachelor's](educational-attainment-north-zanesville-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-zanesville-oh>
+- [Educational Attainment in Northchase, NC: 35.2% Hold a Bachelor's](educational-attainment-northchase-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/northchase-nc>
+- [Educational Attainment in Northdale, FL: 46.4% Hold a Bachelor's](educational-attainment-northdale-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/northdale-fl>
+- [Educational Attainment in Northumberland, PA: 22.0% Hold a Bachelor's](educational-attainment-northumberland-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/northumberland-pa>
+- [Educational Attainment in Northvale, NJ: 52.0% Hold a Bachelor's](educational-attainment-northvale-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/northvale-nj>
+- [Educational Attainment in Northville, MI: 67.8% Hold a Bachelor's](educational-attainment-northville-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/northville-mi>
+- [Educational Attainment in Northwest Harborcreek, PA: 38.2% Hold a Bachelor's](educational-attainment-northwest-harborcreek-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/northwest-harborcreek-pa>
+- [Educational Attainment in Northwoods, MO: 21.9% Hold a Bachelor's](educational-attainment-northwoods-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/northwoods-mo>
+- [Educational Attainment in Nortonville, KY: 10.0% Hold a Bachelor's](educational-attainment-nortonville-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nortonville-ky>
+- [Educational Attainment in Norvelt, PA: 23.6% Hold a Bachelor's](educational-attainment-norvelt-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/norvelt-pa>
+- [Educational Attainment in Norwood, NC: 20.0% Hold a Bachelor's](educational-attainment-norwood-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/norwood-nc>
+- [Educational Attainment in Norwood Young America, MN: 23.3% Hold a Bachelor's](educational-attainment-norwood-young-america-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/norwood-young-america-mn>
+- [Educational Attainment in Nottingham, PA: 17.7% Hold a Bachelor's](educational-attainment-nottingham-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nottingham-pa>
+- [Educational Attainment in Novato, CA: 48.9% Hold a Bachelor's](educational-attainment-novato-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/novato-ca>
+- [Educational Attainment in Nowthen, MN: 37.9% Hold a Bachelor's](educational-attainment-nowthen-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nowthen-mn>
+- [Educational Attainment in Nuangola, PA: 37.5% Hold a Bachelor's](educational-attainment-nuangola-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nuangola-pa>
+- [Educational Attainment in Nyack, NY: 67.3% Hold a Bachelor's](educational-attainment-nyack-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nyack-ny>
+- [Educational Attainment in Nyssa, OR: 14.2% Hold a Bachelor's](educational-attainment-nyssa-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nyssa-or>
+- [Educational Attainment in Oak Brook, IL: 66.4% Hold a Bachelor's](educational-attainment-oak-brook-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-brook-il>
+- [Educational Attainment in Oak Forest, IL: 31.2% Hold a Bachelor's](educational-attainment-oak-forest-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-forest-il>
+- [Educational Attainment in Oak Grove, LA: 22.4% Hold a Bachelor's](educational-attainment-oak-grove-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-grove-la>
+- [Educational Attainment in Oak Grove, MN: 27.0% Hold a Bachelor's](educational-attainment-oak-grove-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-grove-mn>
+- [Educational Attainment in Oak Lane, PA: 44.6% Hold a Bachelor's](educational-attainment-oak-lane-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-lane-pa>
+- [Educational Attainment in Oak Leaf, TX: 41.6% Hold a Bachelor's](educational-attainment-oak-leaf-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-leaf-tx>
+- [Educational Attainment in Oak Ridge, FL: 17.4% Hold a Bachelor's](educational-attainment-oak-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-ridge-fl>
+- [Educational Attainment in Oak Ridge, NC: 57.0% Hold a Bachelor's](educational-attainment-oak-ridge-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-ridge-nc>
+- [Educational Attainment in Oak Ridge North, TX: 43.4% Hold a Bachelor's](educational-attainment-oak-ridge-north-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-ridge-north-tx>
+- [Educational Attainment in Oak Ridge town (Kaufman County), TX](educational-attainment-oak-ridge-town-kaufman-county-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oak-ridge-town-kaufman-county-tx>
+- [Educational Attainment in Oakdale, LA: 7.5% Hold a Bachelor's](educational-attainment-oakdale-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakdale-la>
+- [Educational Attainment in Oakdale, PA: 28.1% Hold a Bachelor's](educational-attainment-oakdale-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakdale-pa>
+- [Educational Attainment in Oakfield, WI: 25.9% Hold a Bachelor's](educational-attainment-oakfield-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakfield-wi>
+- [Educational Attainment in Oakhurst, NJ: 48.5% Hold a Bachelor's](educational-attainment-oakhurst-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakhurst-nj>
+- [Educational Attainment in Oakland CDP (Lawrence County), PA](educational-attainment-oakland-cdp-lawrence-county-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakland-cdp-lawrence-county-pa>
+- [Educational Attainment in Oakland City, IN: 14.0% Hold a Bachelor's](educational-attainment-oakland-city-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakland-city-in>
+- [Educational Attainment in Oakland, IA: 21.6% Hold a Bachelor's](educational-attainment-oakland-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakland-ia>
+- [Educational Attainment in Oakland, MO: 58.6% Hold a Bachelor's](educational-attainment-oakland-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakland-mo>
+- [Educational Attainment in Oakland, NJ: 56.8% Hold a Bachelor's](educational-attainment-oakland-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakland-nj>
+- [Educational Attainment in Oakland, OR: 22.5% Hold a Bachelor's](educational-attainment-oakland-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakland-or>
+- [Educational Attainment in Oakland, TN: 33.2% Hold a Bachelor's](educational-attainment-oakland-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakland-tn>
+- [Educational Attainment in Oakley, ID: 28.3% Hold a Bachelor's](educational-attainment-oakley-id.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakley-id>
+- [Educational Attainment in Oakman, AL: 7.4% Hold a Bachelor's](educational-attainment-oakman-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakman-al>
+- [Educational Attainment in Oakmont, PA: 58.6% Hold a Bachelor's](educational-attainment-oakmont-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakmont-pa>
+- [Educational Attainment in Oakridge, OR: 15.7% Hold a Bachelor's](educational-attainment-oakridge-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakridge-or>
+- [Educational Attainment in Oaktown, IN: 4.6% Hold a Bachelor's](educational-attainment-oaktown-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oaktown-in>
+- [Educational Attainment in Oakwood, GA: 24.0% Hold a Bachelor's](educational-attainment-oakwood-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakwood-ga>
+- [Educational Attainment in Oberlin, LA: 8.8% Hold a Bachelor's](educational-attainment-oberlin-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oberlin-la>
+- [Educational Attainment in Obion, TN: 8.5% Hold a Bachelor's](educational-attainment-obion-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/obion-tn>
+- [Educational Attainment in Ocean Acres, NJ: 36.3% Hold a Bachelor's](educational-attainment-ocean-acres-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ocean-acres-nj>
+- [Educational Attainment in Ocean Breeze, FL: 37.6% Hold a Bachelor's](educational-attainment-ocean-breeze-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ocean-breeze-fl>
+- [Educational Attainment in Ocean Grove, MA: 29.2% Hold a Bachelor's](educational-attainment-ocean-grove-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ocean-grove-ma>
+- [Educational Attainment in Ocean Park, WA: 24.7% Hold a Bachelor's](educational-attainment-ocean-park-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ocean-park-wa>
+- [Educational Attainment in Oceano, CA: 21.2% Hold a Bachelor's](educational-attainment-oceano-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oceano-ca>
+- [Educational Attainment in Ocilla, GA: 12.0% Hold a Bachelor's](educational-attainment-ocilla-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ocilla-ga>
+- [Educational Attainment in Oconomowoc Lake, WI: 72.8% Hold a Bachelor's](educational-attainment-oconomowoc-lake-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oconomowoc-lake-wi>
+- [Educational Attainment in Oconto Falls, WI: 25.8% Hold a Bachelor's](educational-attainment-oconto-falls-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oconto-falls-wi>
+- [Educational Attainment in Ocracoke, NC: 39.7% Hold a Bachelor's](educational-attainment-ocracoke-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ocracoke-nc>
+- [Educational Attainment in Odenville, AL: 21.5% Hold a Bachelor's](educational-attainment-odenville-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/odenville-al>
+- [Educational Attainment in Odessa, FL: 49.1% Hold a Bachelor's](educational-attainment-odessa-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/odessa-fl>
+- [Educational Attainment in Odessa, MO: 31.2% Hold a Bachelor's](educational-attainment-odessa-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/odessa-mo>
+- [Educational Attainment in Odessa, WA: 16.1% Hold a Bachelor's](educational-attainment-odessa-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/odessa-wa>
+- [Educational Attainment in Ogden Dunes, IN: 73.4% Hold a Bachelor's](educational-attainment-ogden-dunes-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ogden-dunes-in>
+- [Educational Attainment in Ogdensburg, NY: 17.5% Hold a Bachelor's](educational-attainment-ogdensburg-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ogdensburg-ny>
+- [Educational Attainment in Ohkay Owingeh, NM: 21.6% Hold a Bachelor's](educational-attainment-ohkay-owingeh-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ohkay-owingeh-nm>
+- [Educational Attainment in Oil City, LA: 2.3% Hold a Bachelor's](educational-attainment-oil-city-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oil-city-la>
+- [Educational Attainment in Ojai, CA: 47.8% Hold a Bachelor's](educational-attainment-ojai-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ojai-ca>
+- [Educational Attainment in Ojus, FL: 42.2% Hold a Bachelor's](educational-attainment-ojus-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ojus-fl>
+- [Educational Attainment in Okeechobee, FL: 21.1% Hold a Bachelor's](educational-attainment-okeechobee-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/okeechobee-fl>
+- [Educational Attainment in Okemah, OK: 11.9% Hold a Bachelor's](educational-attainment-okemah-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/okemah-ok>
+- [Educational Attainment in Ola, AR: 6.3% Hold a Bachelor's](educational-attainment-ola-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ola-ar>
+- [Educational Attainment in Old Brookville, NY: 77.1% Hold a Bachelor's](educational-attainment-old-brookville-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/old-brookville-ny>
+- [Educational Attainment in Old Miakka, FL: 26.5% Hold a Bachelor's](educational-attainment-old-miakka-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/old-miakka-fl>
+- [Educational Attainment in Old Mystic, CT: 40.2% Hold a Bachelor's](educational-attainment-old-mystic-ct.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/old-mystic-ct>
+- [Educational Attainment in Olivehurst, CA: 13.1% Hold a Bachelor's](educational-attainment-olivehurst-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/olivehurst-ca>
+- [Educational Attainment in Oliver, PA: 21.9% Hold a Bachelor's](educational-attainment-oliver-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oliver-pa>
+- [Educational Attainment in Olivet, MI: 25.3% Hold a Bachelor's](educational-attainment-olivet-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/olivet-mi>
+- [Educational Attainment in Olney, TX: 13.8% Hold a Bachelor's](educational-attainment-olney-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/olney-tx>
+- [Educational Attainment in Omak, WA: 22.7% Hold a Bachelor's](educational-attainment-omak-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/omak-wa>
+- [Educational Attainment in Omega, GA: 3.8% Hold a Bachelor's](educational-attainment-omega-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/omega-ga>
+- [Educational Attainment in On Top of the World, FL: 38.8% Hold a Bachelor's](educational-attainment-on-top-of-the-world-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/on-top-of-the-world-fl>
+- [Educational Attainment in Onaga, KS: 32.2% Hold a Bachelor's](educational-attainment-onaga-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/onaga-ks>
+- [Educational Attainment in Onamia, MN: 18.9% Hold a Bachelor's](educational-attainment-onamia-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/onamia-mn>
+- [Educational Attainment in One Loudoun, VA: 74.6% Hold a Bachelor's](educational-attainment-one-loudoun-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/one-loudoun-va>
+- [Educational Attainment in Oneida, NY: 25.3% Hold a Bachelor's](educational-attainment-oneida-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oneida-ny>
+- [Educational Attainment in Onsted, MI: 20.2% Hold a Bachelor's](educational-attainment-onsted-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/onsted-mi>
+- [Educational Attainment in Ontario, NY: 13.9% Hold a Bachelor's](educational-attainment-ontario-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ontario-ny>
+- [Educational Attainment in Oolitic, IN: 26.0% Hold a Bachelor's](educational-attainment-oolitic-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oolitic-in>
+- [Educational Attainment in Opal, VA: 36.4% Hold a Bachelor's](educational-attainment-opal-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/opal-va>
+- [Educational Attainment in Orange City, IA: 44.2% Hold a Bachelor's](educational-attainment-orange-city-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orange-city-ia>
+- [Educational Attainment in Orange Lake, NY: 37.3% Hold a Bachelor's](educational-attainment-orange-lake-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orange-lake-ny>
+- [Educational Attainment in Orange, OH: 73.8% Hold a Bachelor's](educational-attainment-orange-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orange-oh>
+- [Educational Attainment in Orange, TX: 18.6% Hold a Bachelor's](educational-attainment-orange-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orange-tx>
+- [Educational Attainment in Orangeburg, NY: 58.1% Hold a Bachelor's](educational-attainment-orangeburg-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orangeburg-ny>
+- [Educational Attainment in Orangevale, CA: 32.0% Hold a Bachelor's](educational-attainment-orangevale-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orangevale-ca>
+- [Educational Attainment in Orangeville, UT: 19.5% Hold a Bachelor's](educational-attainment-orangeville-ut.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orangeville-ut>
+- [Educational Attainment in Orchard Mesa, CO: 21.7% Hold a Bachelor's](educational-attainment-orchard-mesa-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orchard-mesa-co>
+- [Educational Attainment in Oreana, IL: 24.6% Hold a Bachelor's](educational-attainment-oreana-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oreana-il>
+- [Educational Attainment in Orebank, TN: 25.9% Hold a Bachelor's](educational-attainment-orebank-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orebank-tn>
+- [Educational Attainment in Orion, IL: 31.1% Hold a Bachelor's](educational-attainment-orion-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orion-il>
+- [Educational Attainment in Oronoco, MN: 58.4% Hold a Bachelor's](educational-attainment-oronoco-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oronoco-mn>
+- [Educational Attainment in Orrville, OH: 24.6% Hold a Bachelor's](educational-attainment-orrville-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orrville-oh>
+- [Educational Attainment in Orting, WA: 24.0% Hold a Bachelor's](educational-attainment-orting-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orting-wa>
+- [Educational Attainment in Osage Beach, MO: 25.6% Hold a Bachelor's](educational-attainment-osage-beach-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/osage-beach-mo>
+- [Educational Attainment in Osage City, KS: 18.9% Hold a Bachelor's](educational-attainment-osage-city-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/osage-city-ks>
+- [Educational Attainment in Osburn, ID: 16.5% Hold a Bachelor's](educational-attainment-osburn-id.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/osburn-id>
+- [Educational Attainment in Osceola, NE: 25.6% Hold a Bachelor's](educational-attainment-osceola-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/osceola-ne>
+- [Educational Attainment in Osprey, FL: 56.7% Hold a Bachelor's](educational-attainment-osprey-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/osprey-fl>
+- [Educational Attainment in Osseo, MN: 31.9% Hold a Bachelor's](educational-attainment-osseo-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/osseo-mn>
+- [Educational Attainment in Osseo, WI: 23.4% Hold a Bachelor's](educational-attainment-osseo-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/osseo-wi>
+- [Educational Attainment in Ossun, LA: 11.7% Hold a Bachelor's](educational-attainment-ossun-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ossun-la>
+- [Educational Attainment in Othello, WA: 11.8% Hold a Bachelor's](educational-attainment-othello-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/othello-wa>
+- [Educational Attainment in Otsego, MI: 13.5% Hold a Bachelor's](educational-attainment-otsego-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/otsego-mi>
+- [Educational Attainment in Ottawa, IL: 23.3% Hold a Bachelor's](educational-attainment-ottawa-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ottawa-il>
+- [Educational Attainment in Overlea, MD: 35.4% Hold a Bachelor's](educational-attainment-overlea-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/overlea-md>
+- [Educational Attainment in Ovid, MI: 8.9% Hold a Bachelor's](educational-attainment-ovid-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ovid-mi>
+- [Educational Attainment in Owego, NY: 38.2% Hold a Bachelor's](educational-attainment-owego-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/owego-ny>
+- [Educational Attainment in Owen, WI: 10.7% Hold a Bachelor's](educational-attainment-owen-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/owen-wi>
+- [Educational Attainment in Owingsville, KY: 17.5% Hold a Bachelor's](educational-attainment-owingsville-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/owingsville-ky>
+- [Educational Attainment in Oxford, GA: 26.6% Hold a Bachelor's](educational-attainment-oxford-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oxford-ga>
+- [Educational Attainment in Oxford, OH: 61.0% Hold a Bachelor's](educational-attainment-oxford-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oxford-oh>
+- [Educational Attainment in Oxford, PA: 32.7% Hold a Bachelor's](educational-attainment-oxford-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oxford-pa>
+- [Educational Attainment in Oyster Bay, NY: 46.1% Hold a Bachelor's](educational-attainment-oyster-bay-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oyster-bay-ny>
+- [Educational Attainment in Paducah, TX: 20.0% Hold a Bachelor's](educational-attainment-paducah-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paducah-tx>
+- [Educational Attainment in Paincourtville, LA: 15.1% Hold a Bachelor's](educational-attainment-paincourtville-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paincourtville-la>
+- [Educational Attainment in Painesville, OH: 22.7% Hold a Bachelor's](educational-attainment-painesville-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/painesville-oh>
+- [Educational Attainment in Paint, PA: 12.5% Hold a Bachelor's](educational-attainment-paint-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paint-pa>
+- [Educational Attainment in Paisley, FL: 19.4% Hold a Bachelor's](educational-attainment-paisley-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paisley-fl>
+- [Educational Attainment in Pajaro, CA: 4.8% Hold a Bachelor's](educational-attainment-pajaro-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pajaro-ca>
+- [Educational Attainment in Palatka, FL: 10.7% Hold a Bachelor's](educational-attainment-palatka-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palatka-fl>
+- [Educational Attainment in Palermo, NJ: 46.9% Hold a Bachelor's](educational-attainment-palermo-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palermo-nj>
+- [Educational Attainment in Palestine, IL: 12.0% Hold a Bachelor's](educational-attainment-palestine-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palestine-il>
+- [Educational Attainment in Palm Beach Gardens, FL: 57.4% Hold a Bachelor's](educational-attainment-palm-beach-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palm-beach-gardens-fl>
+- [Educational Attainment in Palm City, FL: 47.6% Hold a Bachelor's](educational-attainment-palm-city-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palm-city-fl>
+- [Educational Attainment in Palm Desert, CA: 40.7% Hold a Bachelor's](educational-attainment-palm-desert-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palm-desert-ca>
+- [Educational Attainment in Palm River-Clair Mel, FL: 25.0% Hold a Bachelor's](educational-attainment-palm-river-clair-mel-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palm-river-clair-mel-fl>
+- [Educational Attainment in Palm Shores, FL: 31.4% Hold a Bachelor's](educational-attainment-palm-shores-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palm-shores-fl>
+- [Educational Attainment in Palm Springs, FL: 17.7% Hold a Bachelor's](educational-attainment-palm-springs-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palm-springs-fl>
+- [Educational Attainment in Palmdale, PA: 28.5% Hold a Bachelor's](educational-attainment-palmdale-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmdale-pa>
+- [Educational Attainment in Palmer Lake, CO: 44.0% Hold a Bachelor's](educational-attainment-palmer-lake-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmer-lake-co>
+- [Educational Attainment in Palmer Ranch, FL: 56.4% Hold a Bachelor's](educational-attainment-palmer-ranch-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmer-ranch-fl>
+- [Educational Attainment in Palmer, TX: 12.0% Hold a Bachelor's](educational-attainment-palmer-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmer-tx>
+- [Educational Attainment in Palmerton, PA: 18.3% Hold a Bachelor's](educational-attainment-palmerton-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmerton-pa>
+- [Educational Attainment in Palmetto Bay, FL: 60.1% Hold a Bachelor's](educational-attainment-palmetto-bay-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmetto-bay-fl>
+- [Educational Attainment in Palmhurst, TX: 39.2% Hold a Bachelor's](educational-attainment-palmhurst-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmhurst-tx>
+- [Educational Attainment in Palmview South, TX: 5.7% Hold a Bachelor's](educational-attainment-palmview-south-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmview-south-tx>
+- [Educational Attainment in Palmyra, NJ: 32.4% Hold a Bachelor's](educational-attainment-palmyra-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmyra-nj>
+- [Educational Attainment in Palmyra, PA: 29.5% Hold a Bachelor's](educational-attainment-palmyra-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palmyra-pa>
+- [Educational Attainment in Palo Alto, CA: 82.3% Hold a Bachelor's](educational-attainment-palo-alto-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palo-alto-ca>
+- [Educational Attainment in Palo Cedro, CA: 40.5% Hold a Bachelor's](educational-attainment-palo-cedro-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palo-cedro-ca>
+- [Educational Attainment in Palo, IA: 27.2% Hold a Bachelor's](educational-attainment-palo-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palo-ia>
+- [Educational Attainment in Palos Hills, IL: 27.6% Hold a Bachelor's](educational-attainment-palos-hills-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palos-hills-il>
+- [Educational Attainment in Palos Verdes Estates, CA: 79.6% Hold a Bachelor's](educational-attainment-palos-verdes-estates-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palos-verdes-estates-ca>
+- [Educational Attainment in Panaca, NV: 36.3% Hold a Bachelor's](educational-attainment-panaca-nv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/panaca-nv>
+- [Educational Attainment in Panama City Beach, FL: 38.0% Hold a Bachelor's](educational-attainment-panama-city-beach-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/panama-city-beach-fl>
+- [Educational Attainment in Pandora, OH: 24.0% Hold a Bachelor's](educational-attainment-pandora-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pandora-oh>
+- [Educational Attainment in Panhandle, TX: 33.1% Hold a Bachelor's](educational-attainment-panhandle-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/panhandle-tx>
+- [Educational Attainment in Panora, IA: 23.7% Hold a Bachelor's](educational-attainment-panora-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/panora-ia>
+- [Educational Attainment in Pantego, TX: 49.5% Hold a Bachelor's](educational-attainment-pantego-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pantego-tx>
+- [Educational Attainment in Panther Valley, NJ: 53.7% Hold a Bachelor's](educational-attainment-panther-valley-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/panther-valley-nj>
+- [Educational Attainment in Panthersville, GA: 28.8% Hold a Bachelor's](educational-attainment-panthersville-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/panthersville-ga>
+- [Educational Attainment in Paoli, IN: 14.0% Hold a Bachelor's](educational-attainment-paoli-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paoli-in>
+- [Educational Attainment in Parachute, CO: 10.7% Hold a Bachelor's](educational-attainment-parachute-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parachute-co>
+- [Educational Attainment in Paragon Estates, CO: 77.6% Hold a Bachelor's](educational-attainment-paragon-estates-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paragon-estates-co>
+- [Educational Attainment in Parchment, MI: 23.5% Hold a Bachelor's](educational-attainment-parchment-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parchment-mi>
+- [Educational Attainment in Pardeeville, WI: 14.4% Hold a Bachelor's](educational-attainment-pardeeville-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pardeeville-wi>
+- [Educational Attainment in Paris, TN: 21.1% Hold a Bachelor's](educational-attainment-paris-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paris-tn>
+- [Educational Attainment in Park City, IL: 18.0% Hold a Bachelor's](educational-attainment-park-city-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/park-city-il>
+- [Educational Attainment in Park Crest, PA: 26.7% Hold a Bachelor's](educational-attainment-park-crest-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/park-crest-pa>
+- [Educational Attainment in Park Hills, MO: 14.1% Hold a Bachelor's](educational-attainment-park-hills-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/park-hills-mo>
+- [Educational Attainment in Parker, FL: 23.0% Hold a Bachelor's](educational-attainment-parker-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parker-fl>
+- [Educational Attainment in Parker, TX: 63.3% Hold a Bachelor's](educational-attainment-parker-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parker-tx>
+- [Educational Attainment in Parkers Prairie, MN: 10.0% Hold a Bachelor's](educational-attainment-parkers-prairie-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parkers-prairie-mn>
+- [Educational Attainment in Parklawn, CA: 8.5% Hold a Bachelor's](educational-attainment-parklawn-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parklawn-ca>
+- [Educational Attainment in Parks, LA: 20.7% Hold a Bachelor's](educational-attainment-parks-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parks-la>
+- [Educational Attainment in Parkside, PA: 26.9% Hold a Bachelor's](educational-attainment-parkside-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parkside-pa>
+- [Educational Attainment in Parkway, CA: 11.1% Hold a Bachelor's](educational-attainment-parkway-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parkway-ca>
+- [Educational Attainment in Parkwood, CA: 7.2% Hold a Bachelor's](educational-attainment-parkwood-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parkwood-ca>
+- [Educational Attainment in Parshall, ND: 13.9% Hold a Bachelor's](educational-attainment-parshall-nd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parshall-nd>
+- [Educational Attainment in Pasadena Hills, FL: 32.1% Hold a Bachelor's](educational-attainment-pasadena-hills-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pasadena-hills-fl>
+- [Educational Attainment in Pastoria, VA: 10.4% Hold a Bachelor's](educational-attainment-pastoria-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pastoria-va>
+- [Educational Attainment in Paullina, IA: 18.6% Hold a Bachelor's](educational-attainment-paullina-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paullina-ia>
+- [Educational Attainment in Paw Paw, IL: 12.8% Hold a Bachelor's](educational-attainment-paw-paw-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paw-paw-il>
+- [Educational Attainment in Pawling, NY: 40.9% Hold a Bachelor's](educational-attainment-pawling-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pawling-ny>
+- [Educational Attainment in Pawnee, IL: 35.0% Hold a Bachelor's](educational-attainment-pawnee-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pawnee-il>
+- [Educational Attainment in Paxtang, PA: 38.4% Hold a Bachelor's](educational-attainment-paxtang-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paxtang-pa>
+- [Educational Attainment in Paxtonia, PA: 45.0% Hold a Bachelor's](educational-attainment-paxtonia-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/paxtonia-pa>
+- [Educational Attainment in Peach Lake, NY: 66.8% Hold a Bachelor's](educational-attainment-peach-lake-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/peach-lake-ny>
+- [Educational Attainment in Pearl River, MS: 12.4% Hold a Bachelor's](educational-attainment-pearl-river-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pearl-river-ms>
+- [Educational Attainment in Pearlington, MS: 10.8% Hold a Bachelor's](educational-attainment-pearlington-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pearlington-ms>
+- [Educational Attainment in Pearsall, TX: 7.6% Hold a Bachelor's](educational-attainment-pearsall-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pearsall-tx>
+- [Educational Attainment in Pecan Acres, TX: 36.2% Hold a Bachelor's](educational-attainment-pecan-acres-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pecan-acres-tx>
+- [Educational Attainment in Pecan Grove, TX: 50.1% Hold a Bachelor's](educational-attainment-pecan-grove-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pecan-grove-tx>
+- [Educational Attainment in Peconic, NY: 53.7% Hold a Bachelor's](educational-attainment-peconic-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/peconic-ny>
+- [Educational Attainment in Pecos, NM: 26.2% Hold a Bachelor's](educational-attainment-pecos-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pecos-nm>
+- [Educational Attainment in Peekskill, NY: 37.8% Hold a Bachelor's](educational-attainment-peekskill-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/peekskill-ny>
+- [Educational Attainment in Peeples Valley, AZ: 18.7% Hold a Bachelor's](educational-attainment-peeples-valley-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/peeples-valley-az>
+- [Educational Attainment in Pelahatchie, MS: 25.1% Hold a Bachelor's](educational-attainment-pelahatchie-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pelahatchie-ms>
+- [Educational Attainment in Pelham Manor, NY: 79.6% Hold a Bachelor's](educational-attainment-pelham-manor-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pelham-manor-ny>
+- [Educational Attainment in Pelion, SC: 27.6% Hold a Bachelor's](educational-attainment-pelion-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pelion-sc>
+- [Educational Attainment in Pellston, MI: 15.5% Hold a Bachelor's](educational-attainment-pellston-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pellston-mi>
+- [Educational Attainment in Pelzer, SC: 24.1% Hold a Bachelor's](educational-attainment-pelzer-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pelzer-sc>
+- [Educational Attainment in Pemberton Heights, NJ: 28.8% Hold a Bachelor's](educational-attainment-pemberton-heights-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pemberton-heights-nj>
+- [Educational Attainment in Pemberton, NJ: 21.7% Hold a Bachelor's](educational-attainment-pemberton-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pemberton-nj>
+- [Educational Attainment in Pemberwick, CT: 51.5% Hold a Bachelor's](educational-attainment-pemberwick-ct.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pemberwick-ct>
+- [Educational Attainment in Pembroke, VA: 18.8% Hold a Bachelor's](educational-attainment-pembroke-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pembroke-va>
+- [Educational Attainment in Pen Mar, PA: 29.4% Hold a Bachelor's](educational-attainment-pen-mar-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pen-mar-pa>
+- [Educational Attainment in Pendergrass, GA: 32.1% Hold a Bachelor's](educational-attainment-pendergrass-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pendergrass-ga>
+- [Educational Attainment in Pendleton, IN: 33.6% Hold a Bachelor's](educational-attainment-pendleton-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pendleton-in>
+- [Educational Attainment in Pendleton, TX: 15.9% Hold a Bachelor's](educational-attainment-pendleton-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pendleton-tx>
+- [Educational Attainment in Penitas, TX: 11.7% Hold a Bachelor's](educational-attainment-penitas-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/penitas-tx>
+- [Educational Attainment in Penn Farms, PA: 58.1% Hold a Bachelor's](educational-attainment-penn-farms-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/penn-farms-pa>
+- [Educational Attainment in Penn Valley, CA: 18.1% Hold a Bachelor's](educational-attainment-penn-valley-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/penn-valley-ca>
+- [Educational Attainment in Pennsboro, WV: 10.5% Hold a Bachelor's](educational-attainment-pennsboro-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pennsboro-wv>
+- [Educational Attainment in Penrose, CO: 31.4% Hold a Bachelor's](educational-attainment-penrose-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/penrose-co>
+- [Educational Attainment in Pensacola, FL: 43.0% Hold a Bachelor's](educational-attainment-pensacola-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pensacola-fl>
+- [Educational Attainment in Peosta, IA: 42.6% Hold a Bachelor's](educational-attainment-peosta-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/peosta-ia>
+- [Educational Attainment in Peotone, IL: 35.3% Hold a Bachelor's](educational-attainment-peotone-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/peotone-il>
+- [Educational Attainment in Pepeekeo, HI: 30.5% Hold a Bachelor's](educational-attainment-pepeekeo-hi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pepeekeo-hi>
+- [Educational Attainment in Peppermill Village, MD: 20.9% Hold a Bachelor's](educational-attainment-peppermill-village-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/peppermill-village-md>
+- [Educational Attainment in Pequot Lakes, MN: 30.0% Hold a Bachelor's](educational-attainment-pequot-lakes-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pequot-lakes-mn>
+- [Educational Attainment in Perdido Beach, AL: 31.5% Hold a Bachelor's](educational-attainment-perdido-beach-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perdido-beach-al>
+- [Educational Attainment in Perkins, OK: 21.1% Hold a Bachelor's](educational-attainment-perkins-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perkins-ok>
+- [Educational Attainment in Perry Heights, OH: 16.4% Hold a Bachelor's](educational-attainment-perry-heights-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perry-heights-oh>
+- [Educational Attainment in Perry, KS: 23.2% Hold a Bachelor's](educational-attainment-perry-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perry-ks>
+- [Educational Attainment in Perry, LA: 37.1% Hold a Bachelor's](educational-attainment-perry-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perry-la>
+- [Educational Attainment in Perry, MI: 23.1% Hold a Bachelor's](educational-attainment-perry-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perry-mi>
+- [Educational Attainment in Perry, MO: 16.2% Hold a Bachelor's](educational-attainment-perry-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perry-mo>
+- [Educational Attainment in Perry, NY: 23.3% Hold a Bachelor's](educational-attainment-perry-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perry-ny>
+- [Educational Attainment in Perry, OH: 31.1% Hold a Bachelor's](educational-attainment-perry-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perry-oh>
+- [Educational Attainment in Perryopolis, PA: 26.4% Hold a Bachelor's](educational-attainment-perryopolis-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perryopolis-pa>
+- [Educational Attainment in Peshtigo, WI: 23.0% Hold a Bachelor's](educational-attainment-peshtigo-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/peshtigo-wi>
+- [Educational Attainment in Petaluma, CA: 43.8% Hold a Bachelor's](educational-attainment-petaluma-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/petaluma-ca>
+- [Educational Attainment in Petersburg, IL: 30.6% Hold a Bachelor's](educational-attainment-petersburg-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/petersburg-il>
+- [Educational Attainment in Petersburg, WV: 14.4% Hold a Bachelor's](educational-attainment-petersburg-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/petersburg-wv>
+- [Educational Attainment in Petoskey, MI: 53.4% Hold a Bachelor's](educational-attainment-petoskey-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/petoskey-mi>
+- [Educational Attainment in Pevely, MO: 18.4% Hold a Bachelor's](educational-attainment-pevely-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pevely-mo>
+- [Educational Attainment in Pewaukee, WI: 42.0% Hold a Bachelor's](educational-attainment-pewaukee-wi-5562250.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pewaukee-wi-5562250>
+- [Educational Attainment in Pflugerville, TX: 43.0% Hold a Bachelor's](educational-attainment-pflugerville-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pflugerville-tx>
+- [Educational Attainment in Phelan, CA: 12.4% Hold a Bachelor's](educational-attainment-phelan-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/phelan-ca>
+- [Educational Attainment in Phelps, NY: 26.7% Hold a Bachelor's](educational-attainment-phelps-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/phelps-ny>
+- [Educational Attainment in Phil Campbell, AL: 9.7% Hold a Bachelor's](educational-attainment-phil-campbell-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/phil-campbell-al>
+- [Educational Attainment in Phillipsburg, NJ: 24.6% Hold a Bachelor's](educational-attainment-phillipsburg-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/phillipsburg-nj>
+- [Educational Attainment in Philmont, NY: 20.3% Hold a Bachelor's](educational-attainment-philmont-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/philmont-ny>
+- [Educational Attainment in Philomath, OR: 50.6% Hold a Bachelor's](educational-attainment-philomath-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/philomath-or>
+- [Educational Attainment in Philpot, KY: 42.4% Hold a Bachelor's](educational-attainment-philpot-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/philpot-ky>
+- [Educational Attainment in Phoenix, OR: 31.4% Hold a Bachelor's](educational-attainment-phoenix-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/phoenix-or>
+- [Educational Attainment in Pickens, MS: 14.0% Hold a Bachelor's](educational-attainment-pickens-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pickens-ms>
+- [Educational Attainment in Pickens, SC: 19.8% Hold a Bachelor's](educational-attainment-pickens-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pickens-sc>
+- [Educational Attainment in Piedmont, MO: 11.4% Hold a Bachelor's](educational-attainment-piedmont-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/piedmont-mo>
+- [Educational Attainment in Pierce City, MO: 5.8% Hold a Bachelor's](educational-attainment-pierce-city-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pierce-city-mo>
+- [Educational Attainment in Pierce, CO: 27.3% Hold a Bachelor's](educational-attainment-pierce-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pierce-co>
+- [Educational Attainment in Pigeon, MI: 24.3% Hold a Bachelor's](educational-attainment-pigeon-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pigeon-mi>
+- [Educational Attainment in Piketon, OH: 15.2% Hold a Bachelor's](educational-attainment-piketon-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/piketon-oh>
+- [Educational Attainment in Pilot Mountain, NC: 23.6% Hold a Bachelor's](educational-attainment-pilot-mountain-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pilot-mountain-nc>
+- [Educational Attainment in Pima, AZ: 15.3% Hold a Bachelor's](educational-attainment-pima-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pima-az>
+- [Educational Attainment in Pinconning, MI: 26.4% Hold a Bachelor's](educational-attainment-pinconning-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pinconning-mi>
+- [Educational Attainment in Pine, AZ: 29.2% Hold a Bachelor's](educational-attainment-pine-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-az>
+- [Educational Attainment in Pine Beach, NJ: 50.7% Hold a Bachelor's](educational-attainment-pine-beach-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-beach-nj>
+- [Educational Attainment in Pine Canyon, CA: 20.5% Hold a Bachelor's](educational-attainment-pine-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-canyon-ca>
+- [Educational Attainment in Pine Grove Mills, PA: 60.3% Hold a Bachelor's](educational-attainment-pine-grove-mills-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-grove-mills-pa>
+- [Educational Attainment in Pine Grove, PA: 15.0% Hold a Bachelor's](educational-attainment-pine-grove-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-grove-pa>
+- [Educational Attainment in Pine Harbor, TX: 17.4% Hold a Bachelor's](educational-attainment-pine-harbor-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-harbor-tx>
+- [Educational Attainment in Pine Hill, NJ: 21.5% Hold a Bachelor's](educational-attainment-pine-hill-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-hill-nj>
+- [Educational Attainment in Pine Island Center, FL: 23.9% Hold a Bachelor's](educational-attainment-pine-island-center-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-island-center-fl>
+- [Educational Attainment in Pine Knot, KY: 1.9% Hold a Bachelor's](educational-attainment-pine-knot-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-knot-ky>
+- [Educational Attainment in Pine Lake Park, NJ: 26.0% Hold a Bachelor's](educational-attainment-pine-lake-park-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-lake-park-nj>
+- [Educational Attainment in Pine Lakes, FL: 21.0% Hold a Bachelor's](educational-attainment-pine-lakes-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-lakes-fl>
+- [Educational Attainment in Pine Mountain, GA: 45.0% Hold a Bachelor's](educational-attainment-pine-mountain-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-mountain-ga>
+- [Educational Attainment in Pine Ridge CDP (Citrus County), FL](educational-attainment-pine-ridge-cdp-citrus-county-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-ridge-cdp-citrus-county-fl>
+- [Educational Attainment in Pine Ridge, PA: 21.6% Hold a Bachelor's](educational-attainment-pine-ridge-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-ridge-pa>
+- [Educational Attainment in Pine Run, PA: 29.9% Hold a Bachelor's](educational-attainment-pine-run-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pine-run-pa>
+- [Educational Attainment in Pineland, TX: 13.9% Hold a Bachelor's](educational-attainment-pineland-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pineland-tx>
+- [Educational Attainment in Pinewood, FL: 10.6% Hold a Bachelor's](educational-attainment-pinewood-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pinewood-fl>
+- [Educational Attainment in Piney Green, NC: 24.2% Hold a Bachelor's](educational-attainment-piney-green-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/piney-green-nc>
+- [Educational Attainment in Pingree Grove, IL: 42.9% Hold a Bachelor's](educational-attainment-pingree-grove-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pingree-grove-il>
+- [Educational Attainment in Pinon, AZ: 8.1% Hold a Bachelor's](educational-attainment-pinon-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pinon-az>
+- [Educational Attainment in Piñon Hills, CA: 17.0% Hold a Bachelor's](educational-attainment-pinon-hills-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pinon-hills-ca>
+- [Educational Attainment in Pioche, NV: 15.4% Hold a Bachelor's](educational-attainment-pioche-nv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pioche-nv>
+- [Educational Attainment in Pioneer, CA: 29.5% Hold a Bachelor's](educational-attainment-pioneer-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pioneer-ca>
+- [Educational Attainment in Pioneer, OH: 16.1% Hold a Bachelor's](educational-attainment-pioneer-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pioneer-oh>
+- [Educational Attainment in Piperton, TN: 46.0% Hold a Bachelor's](educational-attainment-piperton-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/piperton-tn>
+- [Educational Attainment in Pistakee Highlands, IL: 21.1% Hold a Bachelor's](educational-attainment-pistakee-highlands-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pistakee-highlands-il>
+- [Educational Attainment in Pitman, NJ: 43.7% Hold a Bachelor's](educational-attainment-pitman-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pitman-nj>
+- [Educational Attainment in Pittsburg, CA: 23.6% Hold a Bachelor's](educational-attainment-pittsburg-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pittsburg-ca>
+- [Educational Attainment in Pixley, CA: 7.1% Hold a Bachelor's](educational-attainment-pixley-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pixley-ca>
+- [Educational Attainment in Placerville, CA: 23.4% Hold a Bachelor's](educational-attainment-placerville-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/placerville-ca>
+- [Educational Attainment in Plain City, OH: 43.5% Hold a Bachelor's](educational-attainment-plain-city-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plain-city-oh>
+- [Educational Attainment in Plain Dealing, LA: 12.5% Hold a Bachelor's](educational-attainment-plain-dealing-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plain-dealing-la>
+- [Educational Attainment in Plains, TX: 11.2% Hold a Bachelor's](educational-attainment-plains-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plains-tx>
+- [Educational Attainment in Plainwell, MI: 21.2% Hold a Bachelor's](educational-attainment-plainwell-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plainwell-mi>
+- [Educational Attainment in Plandome Heights, NY: 84.0% Hold a Bachelor's](educational-attainment-plandome-heights-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plandome-heights-ny>
+- [Educational Attainment in Plantation, FL: 42.0% Hold a Bachelor's](educational-attainment-plantation-fl-1257450.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plantation-fl-1257450>
+- [Educational Attainment in Plantation Mobile Home Park, FL](educational-attainment-plantation-mobile-home-park-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plantation-mobile-home-park-fl>
+- [Educational Attainment in Plaquemine, LA: 17.2% Hold a Bachelor's](educational-attainment-plaquemine-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plaquemine-la>
+- [Educational Attainment in Plattekill, NY: 12.8% Hold a Bachelor's](educational-attainment-plattekill-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plattekill-ny>
+- [Educational Attainment in Platteville, WI: 43.7% Hold a Bachelor's](educational-attainment-platteville-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/platteville-wi>
+- [Educational Attainment in Plattsburgh, NY: 40.4% Hold a Bachelor's](educational-attainment-plattsburgh-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plattsburgh-ny>
+- [Educational Attainment in Plattsville, CT: 75.1% Hold a Bachelor's](educational-attainment-plattsville-ct.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plattsville-ct>
+- [Educational Attainment in Pleasant Hill, CA: 54.6% Hold a Bachelor's](educational-attainment-pleasant-hill-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pleasant-hill-ca>
+- [Educational Attainment in Pleasant Hill, IL: 11.0% Hold a Bachelor's](educational-attainment-pleasant-hill-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pleasant-hill-il>
+- [Educational Attainment in Pleasant Hill, OH: 20.7% Hold a Bachelor's](educational-attainment-pleasant-hill-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pleasant-hill-oh>
+- [Educational Attainment in Pleasant Hills, OH: 41.8% Hold a Bachelor's](educational-attainment-pleasant-hills-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pleasant-hills-oh>
+- [Educational Attainment in Pleasant Valley, MO: 24.7% Hold a Bachelor's](educational-attainment-pleasant-valley-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pleasant-valley-mo>
+- [Educational Attainment in Pleasanton, TX: 21.2% Hold a Bachelor's](educational-attainment-pleasanton-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pleasanton-tx>
+- [Educational Attainment in Pleasantville, NY: 70.6% Hold a Bachelor's](educational-attainment-pleasantville-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pleasantville-ny>
+- [Educational Attainment in Plumerville, AR: 19.9% Hold a Bachelor's](educational-attainment-plumerville-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plumerville-ar>
+- [Educational Attainment in Plymouth, MA: 39.0% Hold a Bachelor's](educational-attainment-plymouth-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plymouth-ma>
+- [Educational Attainment in Plymouth, OH: 17.5% Hold a Bachelor's](educational-attainment-plymouth-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plymouth-oh>
+- [Educational Attainment in Plymouth, WI: 24.7% Hold a Bachelor's](educational-attainment-plymouth-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plymouth-wi>
+- [Educational Attainment in Plymptonville, PA: 15.3% Hold a Bachelor's](educational-attainment-plymptonville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/plymptonville-pa>
+- [Educational Attainment in Pocahontas, IA: 19.0% Hold a Bachelor's](educational-attainment-pocahontas-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pocahontas-ia>
+- [Educational Attainment in Pocahontas, IL: 12.6% Hold a Bachelor's](educational-attainment-pocahontas-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pocahontas-il>
+- [Educational Attainment in Pocasset, MA: 44.1% Hold a Bachelor's](educational-attainment-pocasset-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pocasset-ma>
+- [Educational Attainment in Pocomoke City, MD: 20.9% Hold a Bachelor's](educational-attainment-pocomoke-city-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pocomoke-city-md>
+- [Educational Attainment in Pocono Pines, PA: 44.8% Hold a Bachelor's](educational-attainment-pocono-pines-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pocono-pines-pa>
+- [Educational Attainment in Pocono Ranch Lands, PA: 39.7% Hold a Bachelor's](educational-attainment-pocono-ranch-lands-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pocono-ranch-lands-pa>
+- [Educational Attainment in Pocono Springs, PA: 16.0% Hold a Bachelor's](educational-attainment-pocono-springs-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pocono-springs-pa>
+- [Educational Attainment in Pocono Woodland Lakes, PA: 36.0% Hold a Bachelor's](educational-attainment-pocono-woodland-lakes-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pocono-woodland-lakes-pa>
+- [Educational Attainment in Poetry, TX: 33.0% Hold a Bachelor's](educational-attainment-poetry-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/poetry-tx>
+- [Educational Attainment in Point Lookout, NY: 52.6% Hold a Bachelor's](educational-attainment-point-lookout-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/point-lookout-ny>
+- [Educational Attainment in Point of Rocks, MD: 44.8% Hold a Bachelor's](educational-attainment-point-of-rocks-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/point-of-rocks-md>
+- [Educational Attainment in Point Pleasant Beach, NJ: 59.6% Hold a Bachelor's](educational-attainment-point-pleasant-beach-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/point-pleasant-beach-nj>
+- [Educational Attainment in Point Pleasant, NJ: 50.0% Hold a Bachelor's](educational-attainment-point-pleasant-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/point-pleasant-nj>
+- [Educational Attainment in Point Venture, TX: 54.5% Hold a Bachelor's](educational-attainment-point-venture-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/point-venture-tx>
+- [Educational Attainment in Poipu, HI: 50.5% Hold a Bachelor's](educational-attainment-poipu-hi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/poipu-hi>
+- [Educational Attainment in Polk City, FL: 22.5% Hold a Bachelor's](educational-attainment-polk-city-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/polk-city-fl>
+- [Educational Attainment in Polk City, IA: 44.2% Hold a Bachelor's](educational-attainment-polk-city-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/polk-city-ia>
+- [Educational Attainment in Pomeroy, WA: 21.1% Hold a Bachelor's](educational-attainment-pomeroy-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pomeroy-wa>
+- [Educational Attainment in Pomona, KS: 17.4% Hold a Bachelor's](educational-attainment-pomona-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pomona-ks>
+- [Educational Attainment in Pomona, NJ: 34.2% Hold a Bachelor's](educational-attainment-pomona-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pomona-nj>
+- [Educational Attainment in Ponce Inlet, FL: 51.1% Hold a Bachelor's](educational-attainment-ponce-inlet-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ponce-inlet-fl>
+- [Educational Attainment in Pond Creek, OK: 18.4% Hold a Bachelor's](educational-attainment-pond-creek-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pond-creek-ok>
+- [Educational Attainment in Ponderosa Park, CO: 43.1% Hold a Bachelor's](educational-attainment-ponderosa-park-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ponderosa-park-co>
+- [Educational Attainment in Ponderosa Pines, MT: 24.8% Hold a Bachelor's](educational-attainment-ponderosa-pines-mt.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ponderosa-pines-mt>
+- [Educational Attainment in Pontoon Beach, IL: 15.5% Hold a Bachelor's](educational-attainment-pontoon-beach-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pontoon-beach-il>
+- [Educational Attainment in Poplar-Cotton Center, CA: 4.2% Hold a Bachelor's](educational-attainment-poplar-cotton-center-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/poplar-cotton-center-ca>
+- [Educational Attainment in Port Arthur, TX: 12.8% Hold a Bachelor's](educational-attainment-port-arthur-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-arthur-tx>
+- [Educational Attainment in Port Barre, LA: 7.2% Hold a Bachelor's](educational-attainment-port-barre-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-barre-la>
+- [Educational Attainment in Port Byron, NY: 10.8% Hold a Bachelor's](educational-attainment-port-byron-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-byron-ny>
+- [Educational Attainment in Port Carbon, PA: 13.0% Hold a Bachelor's](educational-attainment-port-carbon-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-carbon-pa>
+- [Educational Attainment in Port Dickinson, NY: 35.3% Hold a Bachelor's](educational-attainment-port-dickinson-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-dickinson-ny>
+- [Educational Attainment in Port Gibson, MS: 26.1% Hold a Bachelor's](educational-attainment-port-gibson-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-gibson-ms>
+- [Educational Attainment in Port Gibson, NY: 25.0% Hold a Bachelor's](educational-attainment-port-gibson-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-gibson-ny>
+- [Educational Attainment in Port Hadlock-Irondale, WA: 24.7% Hold a Bachelor's](educational-attainment-port-hadlock-irondale-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-hadlock-irondale-wa>
+- [Educational Attainment in Port Jefferson Station, NY: 41.7% Hold a Bachelor's](educational-attainment-port-jefferson-station-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-jefferson-station-ny>
+- [Educational Attainment in Port Jervis, NY: 15.8% Hold a Bachelor's](educational-attainment-port-jervis-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-jervis-ny>
+- [Educational Attainment in Port Ludlow, WA: 52.6% Hold a Bachelor's](educational-attainment-port-ludlow-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-ludlow-wa>
+- [Educational Attainment in Port Neches, TX: 26.1% Hold a Bachelor's](educational-attainment-port-neches-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-neches-tx>
+- [Educational Attainment in Port O'Connor, TX: 41.5% Hold a Bachelor's](educational-attainment-port-oconnor-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-oconnor-tx>
+- [Educational Attainment in Port Orford, OR: 32.3% Hold a Bachelor's](educational-attainment-port-orford-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-orford-or>
+- [Educational Attainment in Port Republic, NJ: 32.2% Hold a Bachelor's](educational-attainment-port-republic-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-republic-nj>
+- [Educational Attainment in Port Royal, PA: 8.0% Hold a Bachelor's](educational-attainment-port-royal-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-royal-pa>
+- [Educational Attainment in Port St. Joe, FL: 35.6% Hold a Bachelor's](educational-attainment-port-st-joe-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-st-joe-fl>
+- [Educational Attainment in Port Sulphur, LA: 8.8% Hold a Bachelor's](educational-attainment-port-sulphur-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-sulphur-la>
+- [Educational Attainment in Port Vincent, LA: 11.2% Hold a Bachelor's](educational-attainment-port-vincent-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-vincent-la>
+- [Educational Attainment in Port Washington, WI: 40.1% Hold a Bachelor's](educational-attainment-port-washington-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/port-washington-wi>
+- [Educational Attainment in Porters Neck, NC: 66.5% Hold a Bachelor's](educational-attainment-porters-neck-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/porters-neck-nc>
+- [Educational Attainment in Portville, NY: 28.1% Hold a Bachelor's](educational-attainment-portville-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/portville-ny>
+- [Educational Attainment in Postville, IA: 14.2% Hold a Bachelor's](educational-attainment-postville-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/postville-ia>
+- [Educational Attainment in Potomac Mills, VA: 41.1% Hold a Bachelor's](educational-attainment-potomac-mills-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/potomac-mills-va>
+- [Educational Attainment in Potosi, TX: 41.7% Hold a Bachelor's](educational-attainment-potosi-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/potosi-tx>
+- [Educational Attainment in Pottsboro, TX: 24.7% Hold a Bachelor's](educational-attainment-pottsboro-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pottsboro-tx>
+- [Educational Attainment in Pottsgrove, PA: 29.7% Hold a Bachelor's](educational-attainment-pottsgrove-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pottsgrove-pa>
+- [Educational Attainment in Poultney, VT: 38.4% Hold a Bachelor's](educational-attainment-poultney-vt.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/poultney-vt>
+- [Educational Attainment in Poway, CA: 54.2% Hold a Bachelor's](educational-attainment-poway-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/poway-ca>
+- [Educational Attainment in Powderly, TX: 14.2% Hold a Bachelor's](educational-attainment-powderly-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/powderly-tx>
+- [Educational Attainment in Powdersville, SC: 36.5% Hold a Bachelor's](educational-attainment-powdersville-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/powdersville-sc>
+- [Educational Attainment in Powells Crossroads, TN: 14.0% Hold a Bachelor's](educational-attainment-powells-crossroads-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/powells-crossroads-tn>
+- [Educational Attainment in Poydras, LA: 11.7% Hold a Bachelor's](educational-attainment-poydras-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/poydras-la>
+- [Educational Attainment in Prague, OK: 13.2% Hold a Bachelor's](educational-attainment-prague-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prague-ok>
+- [Educational Attainment in Prairie du Chien, WI: 16.1% Hold a Bachelor's](educational-attainment-prairie-du-chien-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prairie-du-chien-wi>
+- [Educational Attainment in Pray, MT: 30.7% Hold a Bachelor's](educational-attainment-pray-mt.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pray-mt>
+- [Educational Attainment in Prescott, AR: 17.3% Hold a Bachelor's](educational-attainment-prescott-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prescott-ar>
+- [Educational Attainment in Presquille, LA: 19.5% Hold a Bachelor's](educational-attainment-presquille-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/presquille-la>
+- [Educational Attainment in Preston, MD: 25.2% Hold a Bachelor's](educational-attainment-preston-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/preston-md>
+- [Educational Attainment in Priceville, AL: 39.8% Hold a Bachelor's](educational-attainment-priceville-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/priceville-al>
+- [Educational Attainment in Primera, TX: 22.9% Hold a Bachelor's](educational-attainment-primera-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/primera-tx>
+- [Educational Attainment in Primghar, IA: 20.9% Hold a Bachelor's](educational-attainment-primghar-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/primghar-ia>
+- [Educational Attainment in Prince's Lakes, IN: 19.7% Hold a Bachelor's](educational-attainment-princes-lakes-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/princes-lakes-in>
+- [Educational Attainment in Princeton, IL: 26.3% Hold a Bachelor's](educational-attainment-princeton-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/princeton-il>
+- [Educational Attainment in Princeton Junction, NJ: 78.9% Hold a Bachelor's](educational-attainment-princeton-junction-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/princeton-junction-nj>
+- [Educational Attainment in Princeton, KY: 16.7% Hold a Bachelor's](educational-attainment-princeton-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/princeton-ky>
+- [Educational Attainment in Princeton Meadows, NJ: 79.5% Hold a Bachelor's](educational-attainment-princeton-meadows-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/princeton-meadows-nj>
+- [Educational Attainment in Princeton, TX: 28.6% Hold a Bachelor's](educational-attainment-princeton-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/princeton-tx>
+- [Educational Attainment in Progreso, TX: 12.1% Hold a Bachelor's](educational-attainment-progreso-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/progreso-tx>
+- [Educational Attainment in Prospect, OR: 16.4% Hold a Bachelor's](educational-attainment-prospect-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prospect-or>
+- [Educational Attainment in Prospect, PA: 22.2% Hold a Bachelor's](educational-attainment-prospect-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prospect-pa>
+- [Educational Attainment in Prospect Park, NJ: 31.1% Hold a Bachelor's](educational-attainment-prospect-park-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prospect-park-nj>
+- [Educational Attainment in Prospect Park, PA: 22.9% Hold a Bachelor's](educational-attainment-prospect-park-pa-4262792.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prospect-park-pa-4262792>
+- [Educational Attainment in Prosperity, SC: 16.6% Hold a Bachelor's](educational-attainment-prosperity-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prosperity-sc>
+- [Educational Attainment in Prosperity, WV: 27.0% Hold a Bachelor's](educational-attainment-prosperity-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prosperity-wv>
+- [Educational Attainment in Prosser, WA: 23.3% Hold a Bachelor's](educational-attainment-prosser-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/prosser-wa>
+- [Educational Attainment in Providence, UT: 51.7% Hold a Bachelor's](educational-attainment-providence-ut.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/providence-ut>
+- [Educational Attainment in Provincetown, MA: 61.6% Hold a Bachelor's](educational-attainment-provincetown-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/provincetown-ma>
+- [Educational Attainment in Puget Island, WA: 25.6% Hold a Bachelor's](educational-attainment-puget-island-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/puget-island-wa>
+- [Educational Attainment in Pumpkin Center, NC: 23.5% Hold a Bachelor's](educational-attainment-pumpkin-center-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pumpkin-center-nc>
+- [Educational Attainment in Putney, GA: 24.6% Hold a Bachelor's](educational-attainment-putney-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/putney-ga>
+- [Educational Attainment in Pylesville, MD: 26.7% Hold a Bachelor's](educational-attainment-pylesville-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pylesville-md>
+- [Educational Attainment in Quail Ridge, FL: 35.3% Hold a Bachelor's](educational-attainment-quail-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quail-ridge-fl>
+- [Educational Attainment in Quantico Base, VA: 44.9% Hold a Bachelor's](educational-attainment-quantico-base-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quantico-base-va>
+- [Educational Attainment in Quarryville, PA: 26.6% Hold a Bachelor's](educational-attainment-quarryville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quarryville-pa>
+- [Educational Attainment in Quartz Hill, CA: 17.6% Hold a Bachelor's](educational-attainment-quartz-hill-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quartz-hill-ca>
+- [Educational Attainment in Quentin, PA: 20.3% Hold a Bachelor's](educational-attainment-quentin-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quentin-pa>
+- [Educational Attainment in Quinby, SC: 20.2% Hold a Bachelor's](educational-attainment-quinby-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quinby-sc>
+- [Educational Attainment in Quincy, FL: 19.3% Hold a Bachelor's](educational-attainment-quincy-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quincy-fl>
+- [Educational Attainment in Quincy, WA: 18.5% Hold a Bachelor's](educational-attainment-quincy-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quincy-wa>
+- [Educational Attainment in Quinhagak, AK: 3.1% Hold a Bachelor's](educational-attainment-quinhagak-ak.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quinhagak-ak>
+- [Educational Attainment in Quinlan, TX: 14.5% Hold a Bachelor's](educational-attainment-quinlan-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quinlan-tx>
+- [Educational Attainment in Quitman, MS: 21.5% Hold a Bachelor's](educational-attainment-quitman-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quitman-ms>
+- [Educational Attainment in Quonochontaug, RI: 72.1% Hold a Bachelor's](educational-attainment-quonochontaug-ri.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/quonochontaug-ri>
+- [Educational Attainment in Radisson, NY: 52.1% Hold a Bachelor's](educational-attainment-radisson-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/radisson-ny>
+- [Educational Attainment in Raeford, NC: 23.6% Hold a Bachelor's](educational-attainment-raeford-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/raeford-nc>
+- [Educational Attainment in Rainbow, CA: 34.1% Hold a Bachelor's](educational-attainment-rainbow-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rainbow-ca>
+- [Educational Attainment in Rainbow City, AL: 20.8% Hold a Bachelor's](educational-attainment-rainbow-city-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rainbow-city-al>
+- [Educational Attainment in Rainelle, WV: 12.6% Hold a Bachelor's](educational-attainment-rainelle-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rainelle-wv>
+- [Educational Attainment in Rainier, OR: 15.6% Hold a Bachelor's](educational-attainment-rainier-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rainier-or>
+- [Educational Attainment in Ramona, CA: 25.4% Hold a Bachelor's](educational-attainment-ramona-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ramona-ca>
+- [Educational Attainment in Ramtown, NJ: 48.1% Hold a Bachelor's](educational-attainment-ramtown-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ramtown-nj>
+- [Educational Attainment in Rancho Cordova, CA: 32.1% Hold a Bachelor's](educational-attainment-rancho-cordova-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rancho-cordova-ca>
+- [Educational Attainment in Rancho Mirage, CA: 48.6% Hold a Bachelor's](educational-attainment-rancho-mirage-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rancho-mirage-ca>
+- [Educational Attainment in Rancho Mission Viejo, CA: 62.9% Hold a Bachelor's](educational-attainment-rancho-mission-viejo-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rancho-mission-viejo-ca>
+- [Educational Attainment in Rancho San Diego, CA: 45.7% Hold a Bachelor's](educational-attainment-rancho-san-diego-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rancho-san-diego-ca>
+- [Educational Attainment in Rancho Tehama Reserve, CA: 11.4% Hold a Bachelor's](educational-attainment-rancho-tehama-reserve-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rancho-tehama-reserve-ca>
+- [Educational Attainment in Rand, WV: 25.3% Hold a Bachelor's](educational-attainment-rand-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rand-wv>
+- [Educational Attainment in Randleman, NC: 14.0% Hold a Bachelor's](educational-attainment-randleman-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/randleman-nc>
+- [Educational Attainment in Randolph, NY: 21.9% Hold a Bachelor's](educational-attainment-randolph-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/randolph-ny>
+- [Educational Attainment in Rangely, CO: 18.4% Hold a Bachelor's](educational-attainment-rangely-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rangely-co>
+- [Educational Attainment in Ransom Canyon, TX: 49.1% Hold a Bachelor's](educational-attainment-ransom-canyon-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ransom-canyon-tx>
+- [Educational Attainment in Ransomville, NY: 19.1% Hold a Bachelor's](educational-attainment-ransomville-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ransomville-ny>
+- [Educational Attainment in Rapids, NY: 42.5% Hold a Bachelor's](educational-attainment-rapids-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rapids-ny>
+- [Educational Attainment in Rarity Bay, TN: 52.4% Hold a Bachelor's](educational-attainment-rarity-bay-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rarity-bay-tn>
+- [Educational Attainment in Raubsville, PA: 28.4% Hold a Bachelor's](educational-attainment-raubsville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/raubsville-pa>
+- [Educational Attainment in Raven, VA: 28.1% Hold a Bachelor's](educational-attainment-raven-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/raven-va>
+- [Educational Attainment in Ravena, NY: 24.4% Hold a Bachelor's](educational-attainment-ravena-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ravena-ny>
+- [Educational Attainment in Ravenna, OH: 20.6% Hold a Bachelor's](educational-attainment-ravenna-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ravenna-oh>
+- [Educational Attainment in Ravensworth, VA: 52.1% Hold a Bachelor's](educational-attainment-ravensworth-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ravensworth-va>
+- [Educational Attainment in Raymond, IA: 19.0% Hold a Bachelor's](educational-attainment-raymond-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/raymond-ia>
+- [Educational Attainment in Raymond, WA: 20.3% Hold a Bachelor's](educational-attainment-raymond-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/raymond-wa>
+- [Educational Attainment in Raymond, WI: 31.6% Hold a Bachelor's](educational-attainment-raymond-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/raymond-wi>
+- [Educational Attainment in Reading, MA: 66.3% Hold a Bachelor's](educational-attainment-reading-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reading-ma>
+- [Educational Attainment in Reading, OH: 24.5% Hold a Bachelor's](educational-attainment-reading-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reading-oh>
+- [Educational Attainment in Reamstown, PA: 29.1% Hold a Bachelor's](educational-attainment-reamstown-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reamstown-pa>
+- [Educational Attainment in Red Boiling Springs, TN: 14.2% Hold a Bachelor's](educational-attainment-red-boiling-springs-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/red-boiling-springs-tn>
+- [Educational Attainment in Red Chute, LA: 34.3% Hold a Bachelor's](educational-attainment-red-chute-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/red-chute-la>
+- [Educational Attainment in Red Cross, NC: 12.8% Hold a Bachelor's](educational-attainment-red-cross-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/red-cross-nc>
+- [Educational Attainment in Red Lake, MN: 11.8% Hold a Bachelor's](educational-attainment-red-lake-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/red-lake-mn>
+- [Educational Attainment in Red Oak, IA: 17.7% Hold a Bachelor's](educational-attainment-red-oak-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/red-oak-ia>
+- [Educational Attainment in Red Springs, NC: 18.0% Hold a Bachelor's](educational-attainment-red-springs-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/red-springs-nc>
+- [Educational Attainment in Redondo Beach, CA: 67.0% Hold a Bachelor's](educational-attainment-redondo-beach-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/redondo-beach-ca>
+- [Educational Attainment in Redway, CA: 0.0% Hold a Bachelor's](educational-attainment-redway-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/redway-ca>
+- [Educational Attainment in Redwood, OR: 19.4% Hold a Bachelor's](educational-attainment-redwood-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/redwood-or>
+- [Educational Attainment in Redwood, TX: 10.4% Hold a Bachelor's](educational-attainment-redwood-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/redwood-tx>
+- [Educational Attainment in Reedley, CA: 16.0% Hold a Bachelor's](educational-attainment-reedley-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reedley-ca>
+- [Educational Attainment in Reedsburg, WI: 26.6% Hold a Bachelor's](educational-attainment-reedsburg-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reedsburg-wi>
+- [Educational Attainment in Reidland, KY: 31.9% Hold a Bachelor's](educational-attainment-reidland-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reidland-ky>
+- [Educational Attainment in Reidsville, NC: 21.8% Hold a Bachelor's](educational-attainment-reidsville-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reidsville-nc>
+- [Educational Attainment in Remsenburg-Speonk, NY: 60.6% Hold a Bachelor's](educational-attainment-remsenburg-speonk-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/remsenburg-speonk-ny>
+- [Educational Attainment in Renaissance at Monroe, NJ: 56.8% Hold a Bachelor's](educational-attainment-renaissance-at-monroe-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/renaissance-at-monroe-nj>
+- [Educational Attainment in Rendon, TX: 31.0% Hold a Bachelor's](educational-attainment-rendon-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rendon-tx>
+- [Educational Attainment in Reno, OH: 19.9% Hold a Bachelor's](educational-attainment-reno-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reno-oh>
+- [Educational Attainment in Renova, MS: 19.1% Hold a Bachelor's](educational-attainment-renova-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/renova-ms>
+- [Educational Attainment in Republic, PA: 17.7% Hold a Bachelor's](educational-attainment-republic-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/republic-pa>
+- [Educational Attainment in Republic, WA: 22.4% Hold a Bachelor's](educational-attainment-republic-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/republic-wa>
+- [Educational Attainment in Reserve, LA: 10.3% Hold a Bachelor's](educational-attainment-reserve-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/reserve-la>
+- [Educational Attainment in Rheems, PA: 33.8% Hold a Bachelor's](educational-attainment-rheems-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rheems-pa>
+- [Educational Attainment in Rhinecliff, NY: 66.8% Hold a Bachelor's](educational-attainment-rhinecliff-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rhinecliff-ny>
+- [Educational Attainment in Rib Lake, WI: 21.5% Hold a Bachelor's](educational-attainment-rib-lake-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rib-lake-wi>
+- [Educational Attainment in Rib Mountain, WI: 43.3% Hold a Bachelor's](educational-attainment-rib-mountain-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rib-mountain-wi>
+- [Educational Attainment in Ricardo, TX: 28.1% Hold a Bachelor's](educational-attainment-ricardo-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ricardo-tx>
+- [Educational Attainment in Rice Lake, MN: 33.9% Hold a Bachelor's](educational-attainment-rice-lake-mn-2754060.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rice-lake-mn-2754060>
+- [Educational Attainment in Rice, TX: 10.6% Hold a Bachelor's](educational-attainment-rice-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rice-tx>
+- [Educational Attainment in Riceville, IA: 17.6% Hold a Bachelor's](educational-attainment-riceville-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riceville-ia>
+- [Educational Attainment in Rich Square, NC: 14.4% Hold a Bachelor's](educational-attainment-rich-square-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rich-square-nc>
+- [Educational Attainment in Richardton, ND: 22.2% Hold a Bachelor's](educational-attainment-richardton-nd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richardton-nd>
+- [Educational Attainment in Richfield, NC: 26.6% Hold a Bachelor's](educational-attainment-richfield-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richfield-nc>
+- [Educational Attainment in Richland, GA: 12.3% Hold a Bachelor's](educational-attainment-richland-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richland-ga>
+- [Educational Attainment in Richland, PA: 18.5% Hold a Bachelor's](educational-attainment-richland-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richland-pa>
+- [Educational Attainment in Richlands, VA: 13.5% Hold a Bachelor's](educational-attainment-richlands-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richlands-va>
+- [Educational Attainment in Richlandtown, PA: 31.9% Hold a Bachelor's](educational-attainment-richlandtown-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richlandtown-pa>
+- [Educational Attainment in Richmond Heights, FL: 24.0% Hold a Bachelor's](educational-attainment-richmond-heights-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richmond-heights-fl>
+- [Educational Attainment in Richmond, MI: 25.1% Hold a Bachelor's](educational-attainment-richmond-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richmond-mi>
+- [Educational Attainment in Richmond, MO: 13.2% Hold a Bachelor's](educational-attainment-richmond-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richmond-mo>
+- [Educational Attainment in Richmond, TX: 18.9% Hold a Bachelor's](educational-attainment-richmond-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richmond-tx>
+- [Educational Attainment in Richville, OH: 14.2% Hold a Bachelor's](educational-attainment-richville-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/richville-oh>
+- [Educational Attainment in Ridge Manor, FL: 22.1% Hold a Bachelor's](educational-attainment-ridge-manor-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridge-manor-fl>
+- [Educational Attainment in Ridge Wood Heights, FL: 34.5% Hold a Bachelor's](educational-attainment-ridge-wood-heights-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridge-wood-heights-fl>
+- [Educational Attainment in Ridgecrest, CA: 30.9% Hold a Bachelor's](educational-attainment-ridgecrest-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridgecrest-ca>
+- [Educational Attainment in Ridgefield, NJ: 46.5% Hold a Bachelor's](educational-attainment-ridgefield-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridgefield-nj>
+- [Educational Attainment in Ridgefield Park, NJ: 34.5% Hold a Bachelor's](educational-attainment-ridgefield-park-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridgefield-park-nj>
+- [Educational Attainment in Ridgely, TN: 12.1% Hold a Bachelor's](educational-attainment-ridgely-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridgely-tn>
+- [Educational Attainment in Ridgeside, TN: 72.3% Hold a Bachelor's](educational-attainment-ridgeside-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridgeside-tn>
+- [Educational Attainment in Ridgetop, TN: 28.0% Hold a Bachelor's](educational-attainment-ridgetop-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridgetop-tn>
+- [Educational Attainment in Ridgway, IL: 17.9% Hold a Bachelor's](educational-attainment-ridgway-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ridgway-il>
+- [Educational Attainment in Riegelsville, PA: 41.9% Hold a Bachelor's](educational-attainment-riegelsville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riegelsville-pa>
+- [Educational Attainment in Riegelwood, NC: 4.2% Hold a Bachelor's](educational-attainment-riegelwood-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riegelwood-nc>
+- [Educational Attainment in Rifle, CO: 19.4% Hold a Bachelor's](educational-attainment-rifle-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rifle-co>
+- [Educational Attainment in Rifton, NY: 21.0% Hold a Bachelor's](educational-attainment-rifton-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rifton-ny>
+- [Educational Attainment in Rimersburg, PA: 13.8% Hold a Bachelor's](educational-attainment-rimersburg-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rimersburg-pa>
+- [Educational Attainment in Ringling, OK: 10.2% Hold a Bachelor's](educational-attainment-ringling-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ringling-ok>
+- [Educational Attainment in Ringoes, NJ: 34.6% Hold a Bachelor's](educational-attainment-ringoes-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ringoes-nj>
+- [Educational Attainment in Ringwood, NJ: 52.5% Hold a Bachelor's](educational-attainment-ringwood-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ringwood-nj>
+- [Educational Attainment in Rio del Mar, CA: 65.2% Hold a Bachelor's](educational-attainment-rio-del-mar-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rio-del-mar-ca>
+- [Educational Attainment in Rio Dell, CA: 10.7% Hold a Bachelor's](educational-attainment-rio-dell-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rio-dell-ca>
+- [Educational Attainment in Rio Grande City, TX: 18.8% Hold a Bachelor's](educational-attainment-rio-grande-city-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rio-grande-city-tx>
+- [Educational Attainment in Rio Grande, NJ: 29.2% Hold a Bachelor's](educational-attainment-rio-grande-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rio-grande-nj>
+- [Educational Attainment in Rio Rancho Estates, NM: 16.0% Hold a Bachelor's](educational-attainment-rio-rancho-estates-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rio-rancho-estates-nm>
+- [Educational Attainment in Rio, VA: 31.2% Hold a Bachelor's](educational-attainment-rio-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rio-va>
+- [Educational Attainment in Rio Vista, TX: 11.7% Hold a Bachelor's](educational-attainment-rio-vista-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rio-vista-tx>
+- [Educational Attainment in River Edge, NJ: 66.8% Hold a Bachelor's](educational-attainment-river-edge-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/river-edge-nj>
+- [Educational Attainment in River Park, FL: 21.2% Hold a Bachelor's](educational-attainment-river-park-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/river-park-fl>
+- [Educational Attainment in River Road, NC: 26.5% Hold a Bachelor's](educational-attainment-river-road-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/river-road-nc>
+- [Educational Attainment in Riverdale Park, MD: 33.7% Hold a Bachelor's](educational-attainment-riverdale-park-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riverdale-park-md>
+- [Educational Attainment in Riverhead, NY: 19.1% Hold a Bachelor's](educational-attainment-riverhead-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riverhead-ny>
+- [Educational Attainment in Riverside, AL: 21.3% Hold a Bachelor's](educational-attainment-riverside-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riverside-al>
+- [Educational Attainment in Riverside, NY: 32.9% Hold a Bachelor's](educational-attainment-riverside-ny-3662066.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riverside-ny-3662066>
+- [Educational Attainment in Riverside, OH: 22.5% Hold a Bachelor's](educational-attainment-riverside-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riverside-oh>
+- [Educational Attainment in Riverton, NJ: 47.1% Hold a Bachelor's](educational-attainment-riverton-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/riverton-nj>
+- [Educational Attainment in Roachdale, IN: 12.9% Hold a Bachelor's](educational-attainment-roachdale-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roachdale-in>
+- [Educational Attainment in Roanoke, IN: 30.2% Hold a Bachelor's](educational-attainment-roanoke-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roanoke-in>
+- [Educational Attainment in Roanoke, TX: 47.1% Hold a Bachelor's](educational-attainment-roanoke-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roanoke-tx>
+- [Educational Attainment in Roaring Spring, PA: 21.1% Hold a Bachelor's](educational-attainment-roaring-spring-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roaring-spring-pa>
+- [Educational Attainment in Robert Lee, TX: 11.6% Hold a Bachelor's](educational-attainment-robert-lee-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/robert-lee-tx>
+- [Educational Attainment in Roberts, WI: 22.9% Hold a Bachelor's](educational-attainment-roberts-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roberts-wi>
+- [Educational Attainment in Robinwood, MD: 30.1% Hold a Bachelor's](educational-attainment-robinwood-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/robinwood-md>
+- [Educational Attainment in Roche Harbor, WA: 55.6% Hold a Bachelor's](educational-attainment-roche-harbor-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roche-harbor-wa>
+- [Educational Attainment in Rochelle, GA: 20.5% Hold a Bachelor's](educational-attainment-rochelle-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rochelle-ga>
+- [Educational Attainment in Rochester, IL: 47.9% Hold a Bachelor's](educational-attainment-rochester-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rochester-il>
+- [Educational Attainment in Rochester, IN: 18.3% Hold a Bachelor's](educational-attainment-rochester-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rochester-in>
+- [Educational Attainment in Rochester, WI: 32.1% Hold a Bachelor's](educational-attainment-rochester-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rochester-wi>
+- [Educational Attainment in Rock Creek, MN: 18.0% Hold a Bachelor's](educational-attainment-rock-creek-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rock-creek-mn>
+- [Educational Attainment in Rock Falls, IL: 13.4% Hold a Bachelor's](educational-attainment-rock-falls-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rock-falls-il>
+- [Educational Attainment in Rock Hall, MD: 31.2% Hold a Bachelor's](educational-attainment-rock-hall-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rock-hall-md>
+- [Educational Attainment in Rockdale, TX: 19.7% Hold a Bachelor's](educational-attainment-rockdale-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockdale-tx>
+- [Educational Attainment in Rockford, IA: 18.4% Hold a Bachelor's](educational-attainment-rockford-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockford-ia>
+- [Educational Attainment in Rockford, MI: 54.2% Hold a Bachelor's](educational-attainment-rockford-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockford-mi>
+- [Educational Attainment in Rockford, OH: 21.9% Hold a Bachelor's](educational-attainment-rockford-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockford-oh>
+- [Educational Attainment in Rocklin, CA: 48.0% Hold a Bachelor's](educational-attainment-rocklin-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rocklin-ca>
+- [Educational Attainment in Rockmart, GA: 20.5% Hold a Bachelor's](educational-attainment-rockmart-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockmart-ga>
+- [Educational Attainment in Rockport, MA: 57.1% Hold a Bachelor's](educational-attainment-rockport-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockport-ma>
+- [Educational Attainment in Rockport, TX: 40.6% Hold a Bachelor's](educational-attainment-rockport-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockport-tx>
+- [Educational Attainment in Rockville Centre, NY: 63.9% Hold a Bachelor's](educational-attainment-rockville-centre-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockville-centre-ny>
+- [Educational Attainment in Rockville, MN: 30.9% Hold a Bachelor's](educational-attainment-rockville-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockville-mn>
+- [Educational Attainment in Rockwall, TX: 48.6% Hold a Bachelor's](educational-attainment-rockwall-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockwall-tx>
+- [Educational Attainment in Rockwell, AR: 29.9% Hold a Bachelor's](educational-attainment-rockwell-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockwell-ar>
+- [Educational Attainment in Rockwood, PA: 11.7% Hold a Bachelor's](educational-attainment-rockwood-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rockwood-pa>
+- [Educational Attainment in Rocky Point, NC: 7.5% Hold a Bachelor's](educational-attainment-rocky-point-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rocky-point-nc>
+- [Educational Attainment in Rocky Point, NY: 36.5% Hold a Bachelor's](educational-attainment-rocky-point-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rocky-point-ny>
+- [Educational Attainment in Rocky Top, TN: 6.2% Hold a Bachelor's](educational-attainment-rocky-top-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rocky-top-tn>
+- [Educational Attainment in Rodanthe, NC: 28.2% Hold a Bachelor's](educational-attainment-rodanthe-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rodanthe-nc>
+- [Educational Attainment in Rodney Village, DE: 19.0% Hold a Bachelor's](educational-attainment-rodney-village-de.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rodney-village-de>
+- [Educational Attainment in Roebuck, SC: 25.0% Hold a Bachelor's](educational-attainment-roebuck-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roebuck-sc>
+- [Educational Attainment in Rogers, TX: 5.9% Hold a Bachelor's](educational-attainment-rogers-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rogers-tx>
+- [Educational Attainment in Rogersville, MO: 31.0% Hold a Bachelor's](educational-attainment-rogersville-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rogersville-mo>
+- [Educational Attainment in Rogue River, OR: 21.2% Hold a Bachelor's](educational-attainment-rogue-river-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rogue-river-or>
+- [Educational Attainment in Rohnert Park, CA: 30.5% Hold a Bachelor's](educational-attainment-rohnert-park-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rohnert-park-ca>
+- [Educational Attainment in Rolling Hills, KY: 47.5% Hold a Bachelor's](educational-attainment-rolling-hills-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rolling-hills-ky>
+- [Educational Attainment in Rolling Meadows, IL: 43.7% Hold a Bachelor's](educational-attainment-rolling-meadows-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rolling-meadows-il>
+- [Educational Attainment in Rollingwood, CA: 15.1% Hold a Bachelor's](educational-attainment-rollingwood-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rollingwood-ca>
+- [Educational Attainment in Ronceverte, WV: 17.3% Hold a Bachelor's](educational-attainment-ronceverte-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ronceverte-wv>
+- [Educational Attainment in Ronkonkoma, NY: 33.5% Hold a Bachelor's](educational-attainment-ronkonkoma-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ronkonkoma-ny>
+- [Educational Attainment in Roodhouse, IL: 10.3% Hold a Bachelor's](educational-attainment-roodhouse-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roodhouse-il>
+- [Educational Attainment in Roosevelt Estates, AZ: 12.0% Hold a Bachelor's](educational-attainment-roosevelt-estates-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roosevelt-estates-az>
+- [Educational Attainment in Roscoe, TX: 12.7% Hold a Bachelor's](educational-attainment-roscoe-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roscoe-tx>
+- [Educational Attainment in Rose Hill CDP (Fairfax County), VA](educational-attainment-rose-hill-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rose-hill-cdp-fairfax-county-va>
+- [Educational Attainment in Rose Hill, KS: 40.8% Hold a Bachelor's](educational-attainment-rose-hill-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rose-hill-ks>
+- [Educational Attainment in Rose Hill, NC: 13.1% Hold a Bachelor's](educational-attainment-rose-hill-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rose-hill-nc>
+- [Educational Attainment in Rose Lodge, OR: 26.3% Hold a Bachelor's](educational-attainment-rose-lodge-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rose-lodge-or>
+- [Educational Attainment in Rosedale, CA: 41.2% Hold a Bachelor's](educational-attainment-rosedale-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rosedale-ca>
+- [Educational Attainment in Roseland, FL: 12.7% Hold a Bachelor's](educational-attainment-roseland-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roseland-fl>
+- [Educational Attainment in Roselle Park, NJ: 38.5% Hold a Bachelor's](educational-attainment-roselle-park-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roselle-park-nj>
+- [Educational Attainment in Rosemount, OH: 25.7% Hold a Bachelor's](educational-attainment-rosemount-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rosemount-oh>
+- [Educational Attainment in Rosenberg, TX: 20.3% Hold a Bachelor's](educational-attainment-rosenberg-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rosenberg-tx>
+- [Educational Attainment in Rosendale, WI: 23.6% Hold a Bachelor's](educational-attainment-rosendale-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rosendale-wi>
+- [Educational Attainment in Roslyn Estates, NY: 80.0% Hold a Bachelor's](educational-attainment-roslyn-estates-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roslyn-estates-ny>
+- [Educational Attainment in Roslyn Harbor, NY: 70.0% Hold a Bachelor's](educational-attainment-roslyn-harbor-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roslyn-harbor-ny>
+- [Educational Attainment in Roslyn, PA: 38.5% Hold a Bachelor's](educational-attainment-roslyn-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roslyn-pa>
+- [Educational Attainment in Roslyn, WA: 38.4% Hold a Bachelor's](educational-attainment-roslyn-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roslyn-wa>
+- [Educational Attainment in Ross, IN: 16.0% Hold a Bachelor's](educational-attainment-ross-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ross-in>
+- [Educational Attainment in Rossmoor, NJ: 37.9% Hold a Bachelor's](educational-attainment-rossmoor-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rossmoor-nj>
+- [Educational Attainment in Rossville, TN: 32.1% Hold a Bachelor's](educational-attainment-rossville-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rossville-tn>
+- [Educational Attainment in Rothschild, WI: 33.6% Hold a Bachelor's](educational-attainment-rothschild-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rothschild-wi>
+- [Educational Attainment in Rotterdam, NY: 32.0% Hold a Bachelor's](educational-attainment-rotterdam-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rotterdam-ny>
+- [Educational Attainment in Roulette, PA: 10.2% Hold a Bachelor's](educational-attainment-roulette-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roulette-pa>
+- [Educational Attainment in Round Hill Village, NV: 54.4% Hold a Bachelor's](educational-attainment-round-hill-village-nv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/round-hill-village-nv>
+- [Educational Attainment in Round Lake, IL: 41.5% Hold a Bachelor's](educational-attainment-round-lake-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/round-lake-il>
+- [Educational Attainment in Round Top, NY: 42.2% Hold a Bachelor's](educational-attainment-round-top-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/round-top-ny>
+- [Educational Attainment in Rouzerville, PA: 0.0% Hold a Bachelor's](educational-attainment-rouzerville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rouzerville-pa>
+- [Educational Attainment in Rowland Heights, CA: 36.1% Hold a Bachelor's](educational-attainment-rowland-heights-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rowland-heights-ca>
+- [Educational Attainment in Roy, WA: 18.9% Hold a Bachelor's](educational-attainment-roy-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/roy-wa>
+- [Educational Attainment in Royal Hawaiian Estates, HI: 30.6% Hold a Bachelor's](educational-attainment-royal-hawaiian-estates-hi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/royal-hawaiian-estates-hi>
+- [Educational Attainment in Royal Palm Beach, FL: 37.4% Hold a Bachelor's](educational-attainment-royal-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/royal-palm-beach-fl>
+- [Educational Attainment in Royalton, MN: 16.3% Hold a Bachelor's](educational-attainment-royalton-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/royalton-mn>
+- [Educational Attainment in Royersford, PA: 29.3% Hold a Bachelor's](educational-attainment-royersford-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/royersford-pa>
+- [Educational Attainment in Royse City, TX: 28.8% Hold a Bachelor's](educational-attainment-royse-city-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/royse-city-tx>
+- [Educational Attainment in Ruidoso Downs, NM: 21.5% Hold a Bachelor's](educational-attainment-ruidoso-downs-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ruidoso-downs-nm>
+- [Educational Attainment in Ruleville, MS: 13.1% Hold a Bachelor's](educational-attainment-ruleville-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ruleville-ms>
+- [Educational Attainment in Runaway Bay, TX: 33.5% Hold a Bachelor's](educational-attainment-runaway-bay-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/runaway-bay-tx>
+- [Educational Attainment in Running Springs, CA: 30.5% Hold a Bachelor's](educational-attainment-running-springs-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/running-springs-ca>
+- [Educational Attainment in Rupert, WV: 3.9% Hold a Bachelor's](educational-attainment-rupert-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rupert-wv>
+- [Educational Attainment in Rural Hill, TN: 28.2% Hold a Bachelor's](educational-attainment-rural-hill-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rural-hill-tn>
+- [Educational Attainment in Rush Springs, OK: 13.5% Hold a Bachelor's](educational-attainment-rush-springs-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rush-springs-ok>
+- [Educational Attainment in Ruskin, FL: 22.4% Hold a Bachelor's](educational-attainment-ruskin-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ruskin-fl>
+- [Educational Attainment in Russell, GA: 4.8% Hold a Bachelor's](educational-attainment-russell-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/russell-ga>
+- [Educational Attainment in Russell, KY: 35.9% Hold a Bachelor's](educational-attainment-russell-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/russell-ky>
+- [Educational Attainment in Russell, PA: 34.7% Hold a Bachelor's](educational-attainment-russell-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/russell-pa>
+- [Educational Attainment in Russell Springs, KY: 28.1% Hold a Bachelor's](educational-attainment-russell-springs-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/russell-springs-ky>
+- [Educational Attainment in Russellville, KY: 14.1% Hold a Bachelor's](educational-attainment-russellville-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/russellville-ky>
+- [Educational Attainment in Russiaville, IN: 19.0% Hold a Bachelor's](educational-attainment-russiaville-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/russiaville-in>
+- [Educational Attainment in Ruston, WA: 61.5% Hold a Bachelor's](educational-attainment-ruston-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ruston-wa>
+- [Educational Attainment in Rutland, MA: 44.0% Hold a Bachelor's](educational-attainment-rutland-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rutland-ma>
+- [Educational Attainment in Rutledge, PA: 56.2% Hold a Bachelor's](educational-attainment-rutledge-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rutledge-pa>
+- [Educational Attainment in Rye Brook, NY: 80.1% Hold a Bachelor's](educational-attainment-rye-brook-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/rye-brook-ny>
+- [Educational Attainment in Ryland Heights, KY: 19.0% Hold a Bachelor's](educational-attainment-ryland-heights-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ryland-heights-ky>
+- [Educational Attainment in Sabinal, TX: 17.0% Hold a Bachelor's](educational-attainment-sabinal-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sabinal-tx>
+- [Educational Attainment in Sadsburyville, PA: 39.9% Hold a Bachelor's](educational-attainment-sadsburyville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sadsburyville-pa>
+- [Educational Attainment in Safety Harbor, FL: 48.6% Hold a Bachelor's](educational-attainment-safety-harbor-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/safety-harbor-fl>
+- [Educational Attainment in Sagamore, MA: 48.9% Hold a Bachelor's](educational-attainment-sagamore-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sagamore-ma>
+- [Educational Attainment in Saginaw, TX: 24.7% Hold a Bachelor's](educational-attainment-saginaw-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saginaw-tx>
+- [Educational Attainment in Saks, AL: 17.9% Hold a Bachelor's](educational-attainment-saks-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saks-al>
+- [Educational Attainment in Salado, TX: 60.2% Hold a Bachelor's](educational-attainment-salado-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salado-tx>
+- [Educational Attainment in Salamanca, NY: 15.7% Hold a Bachelor's](educational-attainment-salamanca-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salamanca-ny>
+- [Educational Attainment in Salamatof, AK: 12.2% Hold a Bachelor's](educational-attainment-salamatof-ak.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salamatof-ak>
+- [Educational Attainment in Salem, KY: 14.8% Hold a Bachelor's](educational-attainment-salem-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salem-ky>
+- [Educational Attainment in Salem, NJ: 15.0% Hold a Bachelor's](educational-attainment-salem-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salem-nj>
+- [Educational Attainment in Salem, NM: 2.5% Hold a Bachelor's](educational-attainment-salem-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salem-nm>
+- [Educational Attainment in Salem, NY: 28.7% Hold a Bachelor's](educational-attainment-salem-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salem-ny>
+- [Educational Attainment in Salem, SD: 26.6% Hold a Bachelor's](educational-attainment-salem-sd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salem-sd>
+- [Educational Attainment in Salida, CA: 19.6% Hold a Bachelor's](educational-attainment-salida-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salida-ca>
+- [Educational Attainment in Salida, CO: 53.5% Hold a Bachelor's](educational-attainment-salida-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salida-co>
+- [Educational Attainment in Salisbury, MA: 50.6% Hold a Bachelor's](educational-attainment-salisbury-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salisbury-ma>
+- [Educational Attainment in Salton City, CA: 7.4% Hold a Bachelor's](educational-attainment-salton-city-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salton-city-ca>
+- [Educational Attainment in Salunga, PA: 38.3% Hold a Bachelor's](educational-attainment-salunga-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/salunga-pa>
+- [Educational Attainment in San Anselmo, CA: 70.6% Hold a Bachelor's](educational-attainment-san-anselmo-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-anselmo-ca>
+- [Educational Attainment in San Augustine, TX: 12.4% Hold a Bachelor's](educational-attainment-san-augustine-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-augustine-tx>
+- [Educational Attainment in San Buenaventura (Ventura), CA](educational-attainment-san-buenaventura-ventura-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-buenaventura-ventura-ca>
+- [Educational Attainment in San Carlos Park, FL: 28.9% Hold a Bachelor's](educational-attainment-san-carlos-park-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-carlos-park-fl>
+- [Educational Attainment in San Carlos, TX: 9.9% Hold a Bachelor's](educational-attainment-san-carlos-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-carlos-tx>
+- [Educational Attainment in San Clemente, CA: 53.8% Hold a Bachelor's](educational-attainment-san-clemente-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-clemente-ca>
+- [Educational Attainment in San Elizario, TX: 5.7% Hold a Bachelor's](educational-attainment-san-elizario-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-elizario-tx>
+- [Educational Attainment in San Felipe Pueblo, NM: 11.6% Hold a Bachelor's](educational-attainment-san-felipe-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-felipe-pueblo-nm>
+- [Educational Attainment in San Felipe, TX: 14.9% Hold a Bachelor's](educational-attainment-san-felipe-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-felipe-tx>
+- [Educational Attainment in San Jose CDP (Rio Arriba County), NM](educational-attainment-san-jose-cdp-rio-arriba-county-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-jose-cdp-rio-arriba-county-nm>
+- [Educational Attainment in San Juan Bautista, CA: 39.5% Hold a Bachelor's](educational-attainment-san-juan-bautista-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-juan-bautista-ca>
+- [Educational Attainment in San Miguel CDP (Contra Costa County), CA](educational-attainment-san-miguel-cdp-contra-costa-county-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-miguel-cdp-contra-costa-county-ca>
+- [Educational Attainment in San Miguel, NM: 4.4% Hold a Bachelor's](educational-attainment-san-miguel-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-miguel-nm>
+- [Educational Attainment in San Saba, TX: 15.8% Hold a Bachelor's](educational-attainment-san-saba-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/san-saba-tx>
+- [Educational Attainment in Sanborn, IA: 23.8% Hold a Bachelor's](educational-attainment-sanborn-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sanborn-ia>
+- [Educational Attainment in Sand Hill, PA: 22.8% Hold a Bachelor's](educational-attainment-sand-hill-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sand-hill-pa>
+- [Educational Attainment in Sand Lake, MI: 18.4% Hold a Bachelor's](educational-attainment-sand-lake-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sand-lake-mi>
+- [Educational Attainment in Sand Ridge, NY: 24.3% Hold a Bachelor's](educational-attainment-sand-ridge-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sand-ridge-ny>
+- [Educational Attainment in Sanderson, TX: 17.0% Hold a Bachelor's](educational-attainment-sanderson-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sanderson-tx>
+- [Educational Attainment in Sandusky, OH: 22.0% Hold a Bachelor's](educational-attainment-sandusky-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sandusky-oh>
+- [Educational Attainment in Sandy Lake, PA: 49.8% Hold a Bachelor's](educational-attainment-sandy-lake-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sandy-lake-pa>
+- [Educational Attainment in Sandy Oaks, TX: 9.9% Hold a Bachelor's](educational-attainment-sandy-oaks-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sandy-oaks-tx>
+- [Educational Attainment in Sanford, CO: 37.3% Hold a Bachelor's](educational-attainment-sanford-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sanford-co>
+- [Educational Attainment in Sanford, MI: 39.6% Hold a Bachelor's](educational-attainment-sanford-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sanford-mi>
+- [Educational Attainment in Sangaree, SC: 17.3% Hold a Bachelor's](educational-attainment-sangaree-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sangaree-sc>
+- [Educational Attainment in Sanger, CA: 13.5% Hold a Bachelor's](educational-attainment-sanger-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sanger-ca>
+- [Educational Attainment in Sanger, TX: 25.6% Hold a Bachelor's](educational-attainment-sanger-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sanger-tx>
+- [Educational Attainment in Sans Souci, SC: 28.4% Hold a Bachelor's](educational-attainment-sans-souci-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sans-souci-sc>
+- [Educational Attainment in Santa Ana Pueblo, NM: 13.2% Hold a Bachelor's](educational-attainment-santa-ana-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-ana-pueblo-nm>
+- [Educational Attainment in Santa Barbara, CA: 51.9% Hold a Bachelor's](educational-attainment-santa-barbara-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-barbara-ca>
+- [Educational Attainment in Santa Clara, NM: 14.3% Hold a Bachelor's](educational-attainment-santa-clara-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-clara-nm>
+- [Educational Attainment in Santa Clara, OR: 30.1% Hold a Bachelor's](educational-attainment-santa-clara-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-clara-or>
+- [Educational Attainment in Santa Cruz, CA: 57.6% Hold a Bachelor's](educational-attainment-santa-cruz-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-cruz-ca>
+- [Educational Attainment in Santa Fe Foothills, NM: 78.4% Hold a Bachelor's](educational-attainment-santa-fe-foothills-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-fe-foothills-nm>
+- [Educational Attainment in Santa Fe Springs, CA: 23.0% Hold a Bachelor's](educational-attainment-santa-fe-springs-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-fe-springs-ca>
+- [Educational Attainment in Santa Margarita, CA: 34.4% Hold a Bachelor's](educational-attainment-santa-margarita-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-margarita-ca>
+- [Educational Attainment in Santa Paula, CA: 15.1% Hold a Bachelor's](educational-attainment-santa-paula-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-paula-ca>
+- [Educational Attainment in Santa Rita Ranch, TX: 56.3% Hold a Bachelor's](educational-attainment-santa-rita-ranch-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-rita-ranch-tx>
+- [Educational Attainment in Santa Rosa, TX: 12.1% Hold a Bachelor's](educational-attainment-santa-rosa-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/santa-rosa-tx>
+- [Educational Attainment in Sappington, MO: 46.4% Hold a Bachelor's](educational-attainment-sappington-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sappington-mo>
+- [Educational Attainment in Saranac Lake, NY: 46.8% Hold a Bachelor's](educational-attainment-saranac-lake-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saranac-lake-ny>
+- [Educational Attainment in Saranap, CA: 70.6% Hold a Bachelor's](educational-attainment-saranap-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saranap-ca>
+- [Educational Attainment in Sardinia, OH: 15.2% Hold a Bachelor's](educational-attainment-sardinia-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sardinia-oh>
+- [Educational Attainment in Saticoy, CA: 14.3% Hold a Bachelor's](educational-attainment-saticoy-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saticoy-ca>
+- [Educational Attainment in Satsuma, AL: 27.8% Hold a Bachelor's](educational-attainment-satsuma-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/satsuma-al>
+- [Educational Attainment in Saucier, MS: 6.4% Hold a Bachelor's](educational-attainment-saucier-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saucier-ms>
+- [Educational Attainment in Saugerties, NY: 26.0% Hold a Bachelor's](educational-attainment-saugerties-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saugerties-ny>
+- [Educational Attainment in Saukville, WI: 32.8% Hold a Bachelor's](educational-attainment-saukville-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saukville-wi>
+- [Educational Attainment in Sault Ste. Marie, MI: 27.0% Hold a Bachelor's](educational-attainment-sault-ste-marie-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sault-ste-marie-mi>
+- [Educational Attainment in Sausalito, CA: 76.5% Hold a Bachelor's](educational-attainment-sausalito-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sausalito-ca>
+- [Educational Attainment in Sautee-Nacoochee, GA: 38.1% Hold a Bachelor's](educational-attainment-sautee-nacoochee-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sautee-nacoochee-ga>
+- [Educational Attainment in Savannah, TX: 35.4% Hold a Bachelor's](educational-attainment-savannah-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/savannah-tx>
+- [Educational Attainment in Saxon, SC: 13.9% Hold a Bachelor's](educational-attainment-saxon-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saxon-sc>
+- [Educational Attainment in Saybrook Manor, CT: 51.2% Hold a Bachelor's](educational-attainment-saybrook-manor-ct.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saybrook-manor-ct>
+- [Educational Attainment in Saylorsburg, PA: 5.8% Hold a Bachelor's](educational-attainment-saylorsburg-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/saylorsburg-pa>
+- [Educational Attainment in Scandia, MN: 40.9% Hold a Bachelor's](educational-attainment-scandia-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scandia-mn>
+- [Educational Attainment in Schiller Park, IL: 26.2% Hold a Bachelor's](educational-attainment-schiller-park-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/schiller-park-il>
+- [Educational Attainment in Schleswig, IA: 17.7% Hold a Bachelor's](educational-attainment-schleswig-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/schleswig-ia>
+- [Educational Attainment in Schoharie, NY: 26.5% Hold a Bachelor's](educational-attainment-schoharie-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/schoharie-ny>
+- [Educational Attainment in Schoolcraft, MI: 30.8% Hold a Bachelor's](educational-attainment-schoolcraft-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/schoolcraft-mi>
+- [Educational Attainment in Schroon Lake, NY: 32.9% Hold a Bachelor's](educational-attainment-schroon-lake-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/schroon-lake-ny>
+- [Educational Attainment in Schulenburg, TX: 15.1% Hold a Bachelor's](educational-attainment-schulenburg-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/schulenburg-tx>
+- [Educational Attainment in Schuylerville, NY: 29.4% Hold a Bachelor's](educational-attainment-schuylerville-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/schuylerville-ny>
+- [Educational Attainment in Schuylkill Haven, PA: 20.2% Hold a Bachelor's](educational-attainment-schuylkill-haven-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/schuylkill-haven-pa>
+- [Educational Attainment in Sciotodale, OH: 19.0% Hold a Bachelor's](educational-attainment-sciotodale-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sciotodale-oh>
+- [Educational Attainment in Scituate, MA: 64.7% Hold a Bachelor's](educational-attainment-scituate-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scituate-ma>
+- [Educational Attainment in Scobey, MT: 21.7% Hold a Bachelor's](educational-attainment-scobey-mt.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scobey-mt>
+- [Educational Attainment in Scotchtown, NY: 31.5% Hold a Bachelor's](educational-attainment-scotchtown-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scotchtown-ny>
+- [Educational Attainment in Scotland Neck, NC: 15.0% Hold a Bachelor's](educational-attainment-scotland-neck-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scotland-neck-nc>
+- [Educational Attainment in Scotland, PA: 19.3% Hold a Bachelor's](educational-attainment-scotland-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scotland-pa>
+- [Educational Attainment in Scott, LA: 22.3% Hold a Bachelor's](educational-attainment-scott-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scott-la>
+- [Educational Attainment in Scottdale, GA: 53.1% Hold a Bachelor's](educational-attainment-scottdale-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scottdale-ga>
+- [Educational Attainment in Scottsville, KY: 13.8% Hold a Bachelor's](educational-attainment-scottsville-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/scottsville-ky>
+- [Educational Attainment in Sea Breeze, NC: 31.4% Hold a Bachelor's](educational-attainment-sea-breeze-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sea-breeze-nc>
+- [Educational Attainment in Sea Cliff, NY: 61.3% Hold a Bachelor's](educational-attainment-sea-cliff-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sea-cliff-ny>
+- [Educational Attainment in Sea Ranch, CA: 74.3% Hold a Bachelor's](educational-attainment-sea-ranch-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sea-ranch-ca>
+- [Educational Attainment in Seabrook Farms, NJ: 19.8% Hold a Bachelor's](educational-attainment-seabrook-farms-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seabrook-farms-nj>
+- [Educational Attainment in Seabrook, TX: 40.8% Hold a Bachelor's](educational-attainment-seabrook-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seabrook-tx>
+- [Educational Attainment in Seacliff, CA: 45.1% Hold a Bachelor's](educational-attainment-seacliff-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seacliff-ca>
+- [Educational Attainment in Seagraves, TX: 13.2% Hold a Bachelor's](educational-attainment-seagraves-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seagraves-tx>
+- [Educational Attainment in Seaman, OH: 9.0% Hold a Bachelor's](educational-attainment-seaman-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seaman-oh>
+- [Educational Attainment in Searingtown, NY: 70.8% Hold a Bachelor's](educational-attainment-searingtown-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/searingtown-ny>
+- [Educational Attainment in Seaside Park, NJ: 53.6% Hold a Bachelor's](educational-attainment-seaside-park-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seaside-park-nj>
+- [Educational Attainment in Sebastian, TX: 1.7% Hold a Bachelor's](educational-attainment-sebastian-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sebastian-tx>
+- [Educational Attainment in Sedalia, NC: 23.2% Hold a Bachelor's](educational-attainment-sedalia-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sedalia-nc>
+- [Educational Attainment in Sedgwick, KS: 29.0% Hold a Bachelor's](educational-attainment-sedgwick-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sedgwick-ks>
+- [Educational Attainment in Sedro-Woolley, WA: 20.1% Hold a Bachelor's](educational-attainment-sedro-woolley-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sedro-woolley-wa>
+- [Educational Attainment in Seffner, FL: 32.3% Hold a Bachelor's](educational-attainment-seffner-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seffner-fl>
+- [Educational Attainment in Seis Lagos, TX: 74.5% Hold a Bachelor's](educational-attainment-seis-lagos-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seis-lagos-tx>
+- [Educational Attainment in Selah, WA: 25.5% Hold a Bachelor's](educational-attainment-selah-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/selah-wa>
+- [Educational Attainment in Selden, NY: 27.8% Hold a Bachelor's](educational-attainment-selden-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/selden-ny>
+- [Educational Attainment in Selinsgrove, PA: 33.9% Hold a Bachelor's](educational-attainment-selinsgrove-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/selinsgrove-pa>
+- [Educational Attainment in Sellersville, PA: 34.6% Hold a Bachelor's](educational-attainment-sellersville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sellersville-pa>
+- [Educational Attainment in Selma, NC: 13.8% Hold a Bachelor's](educational-attainment-selma-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/selma-nc>
+- [Educational Attainment in Selma, TX: 36.6% Hold a Bachelor's](educational-attainment-selma-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/selma-tx>
+- [Educational Attainment in Seneca Falls, NY: 25.8% Hold a Bachelor's](educational-attainment-seneca-falls-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seneca-falls-ny>
+- [Educational Attainment in Seneca, KS: 23.6% Hold a Bachelor's](educational-attainment-seneca-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seneca-ks>
+- [Educational Attainment in Seneca, SC: 29.1% Hold a Bachelor's](educational-attainment-seneca-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seneca-sc>
+- [Educational Attainment in Senoia, GA: 45.8% Hold a Bachelor's](educational-attainment-senoia-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/senoia-ga>
+- [Educational Attainment in Sentinel, OK: 40.3% Hold a Bachelor's](educational-attainment-sentinel-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sentinel-ok>
+- [Educational Attainment in Sequim, WA: 34.2% Hold a Bachelor's](educational-attainment-sequim-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sequim-wa>
+- [Educational Attainment in Sewall's Point, FL: 60.2% Hold a Bachelor's](educational-attainment-sewalls-point-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sewalls-point-fl>
+- [Educational Attainment in Sewanee, TN: 77.5% Hold a Bachelor's](educational-attainment-sewanee-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sewanee-tn>
+- [Educational Attainment in Seymour, TX: 19.4% Hold a Bachelor's](educational-attainment-seymour-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/seymour-tx>
+- [Educational Attainment in Shadeland, IN: 29.9% Hold a Bachelor's](educational-attainment-shadeland-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shadeland-in>
+- [Educational Attainment in Shady Cove, OR: 19.9% Hold a Bachelor's](educational-attainment-shady-cove-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shady-cove-or>
+- [Educational Attainment in Shadybrook, TX: 19.9% Hold a Bachelor's](educational-attainment-shadybrook-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shadybrook-tx>
+- [Educational Attainment in Shadyside, OH: 21.0% Hold a Bachelor's](educational-attainment-shadyside-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shadyside-oh>
+- [Educational Attainment in Shandon, CA: 7.6% Hold a Bachelor's](educational-attainment-shandon-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shandon-ca>
+- [Educational Attainment in Shannon, GA: 21.6% Hold a Bachelor's](educational-attainment-shannon-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shannon-ga>
+- [Educational Attainment in Shannon Hills, AR: 19.8% Hold a Bachelor's](educational-attainment-shannon-hills-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shannon-hills-ar>
+- [Educational Attainment in Shannon, IL: 16.7% Hold a Bachelor's](educational-attainment-shannon-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shannon-il>
+- [Educational Attainment in Shannon, MS: 13.8% Hold a Bachelor's](educational-attainment-shannon-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shannon-ms>
+- [Educational Attainment in Shanor-Northvue, PA: 35.0% Hold a Bachelor's](educational-attainment-shanor-northvue-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shanor-northvue-pa>
+- [Educational Attainment in Sharon Center, OH: 19.5% Hold a Bachelor's](educational-attainment-sharon-center-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sharon-center-oh>
+- [Educational Attainment in Sharon, CT: 65.4% Hold a Bachelor's](educational-attainment-sharon-ct.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sharon-ct>
+- [Educational Attainment in Sharon, PA: 18.4% Hold a Bachelor's](educational-attainment-sharon-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sharon-pa>
+- [Educational Attainment in Sharon, TN: 19.9% Hold a Bachelor's](educational-attainment-sharon-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sharon-tn>
+- [Educational Attainment in Sharon, WI: 15.0% Hold a Bachelor's](educational-attainment-sharon-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sharon-wi>
+- [Educational Attainment in Sharonville, OH: 34.6% Hold a Bachelor's](educational-attainment-sharonville-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sharonville-oh>
+- [Educational Attainment in Sharpsburg, PA: 33.5% Hold a Bachelor's](educational-attainment-sharpsburg-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sharpsburg-pa>
+- [Educational Attainment in Shattuck, OK: 18.5% Hold a Bachelor's](educational-attainment-shattuck-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shattuck-ok>
+- [Educational Attainment in Shavano Park, TX: 70.5% Hold a Bachelor's](educational-attainment-shavano-park-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shavano-park-tx>
+- [Educational Attainment in Shavertown, PA: 50.3% Hold a Bachelor's](educational-attainment-shavertown-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shavertown-pa>
+- [Educational Attainment in Shaw, MS: 16.3% Hold a Bachelor's](educational-attainment-shaw-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shaw-ms>
+- [Educational Attainment in Shawano, WI: 20.4% Hold a Bachelor's](educational-attainment-shawano-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shawano-wi>
+- [Educational Attainment in Shawnee Hills, OH: 56.6% Hold a Bachelor's](educational-attainment-shawnee-hills-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shawnee-hills-oh>
+- [Educational Attainment in Shawnee Hills, OH: 34.7% Hold a Bachelor's](educational-attainment-shawnee-hills-oh-3971983.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shawnee-hills-oh-3971983>
+- [Educational Attainment in Shawneeland, VA: 25.0% Hold a Bachelor's](educational-attainment-shawneeland-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shawneeland-va>
+- [Educational Attainment in Sheffield, IA: 17.8% Hold a Bachelor's](educational-attainment-sheffield-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheffield-ia>
+- [Educational Attainment in Sheffield Lake, OH: 18.2% Hold a Bachelor's](educational-attainment-sheffield-lake-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheffield-lake-oh>
+- [Educational Attainment in Sheffield, OH: 42.7% Hold a Bachelor's](educational-attainment-sheffield-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheffield-oh>
+- [Educational Attainment in Shelburn, IN: 8.4% Hold a Bachelor's](educational-attainment-shelburn-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shelburn-in>
+- [Educational Attainment in Shelby, AL: 20.0% Hold a Bachelor's](educational-attainment-shelby-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shelby-al>
+- [Educational Attainment in Sheldon, TX: 7.3% Hold a Bachelor's](educational-attainment-sheldon-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheldon-tx>
+- [Educational Attainment in Shell Lake, WI: 32.0% Hold a Bachelor's](educational-attainment-shell-lake-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shell-lake-wi>
+- [Educational Attainment in Shell Valley, ND: 18.7% Hold a Bachelor's](educational-attainment-shell-valley-nd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shell-valley-nd>
+- [Educational Attainment in Shellsburg, IA: 12.6% Hold a Bachelor's](educational-attainment-shellsburg-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shellsburg-ia>
+- [Educational Attainment in Shelton, NE: 17.8% Hold a Bachelor's](educational-attainment-shelton-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shelton-ne>
+- [Educational Attainment in Shelton, WA: 18.1% Hold a Bachelor's](educational-attainment-shelton-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shelton-wa>
+- [Educational Attainment in Shenandoah Farms, VA: 22.6% Hold a Bachelor's](educational-attainment-shenandoah-farms-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shenandoah-farms-va>
+- [Educational Attainment in Shenandoah, IA: 18.3% Hold a Bachelor's](educational-attainment-shenandoah-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shenandoah-ia>
+- [Educational Attainment in Shenandoah Junction, WV: 8.6% Hold a Bachelor's](educational-attainment-shenandoah-junction-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shenandoah-junction-wv>
+- [Educational Attainment in Sherburn, MN: 17.7% Hold a Bachelor's](educational-attainment-sherburn-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sherburn-mn>
+- [Educational Attainment in Sheridan, CA: 29.1% Hold a Bachelor's](educational-attainment-sheridan-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheridan-ca>
+- [Educational Attainment in Sheridan County, ND: 18.9% Hold a Bachelor's](educational-attainment-sheridan-county-nd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheridan-county-nd>
+- [Educational Attainment in Sheridan County, NE: 24.2% Hold a Bachelor's](educational-attainment-sheridan-county-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheridan-county-ne>
+- [Educational Attainment in Sheridan, IN: 23.7% Hold a Bachelor's](educational-attainment-sheridan-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheridan-in>
+- [Educational Attainment in Sheridan, WY: 29.0% Hold a Bachelor's](educational-attainment-sheridan-wy.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sheridan-wy>
+- [Educational Attainment in Sherman, IL: 49.5% Hold a Bachelor's](educational-attainment-sherman-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sherman-il>
+- [Educational Attainment in Sherman, TX: 24.2% Hold a Bachelor's](educational-attainment-sherman-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sherman-tx>
+- [Educational Attainment in Sherwood, OR: 49.9% Hold a Bachelor's](educational-attainment-sherwood-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sherwood-or>
+- [Educational Attainment in Sherwood, WI: 43.3% Hold a Bachelor's](educational-attainment-sherwood-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sherwood-wi>
+- [Educational Attainment in Shiawassee County, MI: 20.0% Hold a Bachelor's](educational-attainment-shiawassee-county-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shiawassee-county-mi>
+- [Educational Attainment in Shiloh, PA: 25.8% Hold a Bachelor's](educational-attainment-shiloh-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shiloh-pa>
+- [Educational Attainment in Shinnston, WV: 26.1% Hold a Bachelor's](educational-attainment-shinnston-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shinnston-wv>
+- [Educational Attainment in Shiocton, WI: 8.3% Hold a Bachelor's](educational-attainment-shiocton-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shiocton-wi>
+- [Educational Attainment in Shipshewana, IN: 9.7% Hold a Bachelor's](educational-attainment-shipshewana-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shipshewana-in>
+- [Educational Attainment in Shiremanstown, PA: 35.9% Hold a Bachelor's](educational-attainment-shiremanstown-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shiremanstown-pa>
+- [Educational Attainment in Shirley, IN: 7.1% Hold a Bachelor's](educational-attainment-shirley-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shirley-in>
+- [Educational Attainment in Shirley, MA: 47.4% Hold a Bachelor's](educational-attainment-shirley-ma.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shirley-ma>
+- [Educational Attainment in Shirley, NY: 18.9% Hold a Bachelor's](educational-attainment-shirley-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shirley-ny>
+- [Educational Attainment in Shoemakersville, PA: 20.6% Hold a Bachelor's](educational-attainment-shoemakersville-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shoemakersville-pa>
+- [Educational Attainment in Shoreacres, TX: 27.9% Hold a Bachelor's](educational-attainment-shoreacres-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shoreacres-tx>
+- [Educational Attainment in Shorewood Forest, IN: 46.7% Hold a Bachelor's](educational-attainment-shorewood-forest-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shorewood-forest-in>
+- [Educational Attainment in Short Hills, NJ: 92.6% Hold a Bachelor's](educational-attainment-short-hills-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/short-hills-nj>
+- [Educational Attainment in Shoshone County, ID: 12.7% Hold a Bachelor's](educational-attainment-shoshone-county-id.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shoshone-county-id>
+- [Educational Attainment in Shreveport, LA: 28.5% Hold a Bachelor's](educational-attainment-shreveport-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shreveport-la>
+- [Educational Attainment in Shueyville, IA: 45.5% Hold a Bachelor's](educational-attainment-shueyville-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/shueyville-ia>
+- [Educational Attainment in Sidney, OH: 18.6% Hold a Bachelor's](educational-attainment-sidney-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sidney-oh>
+- [Educational Attainment in Sierra View, PA: 20.4% Hold a Bachelor's](educational-attainment-sierra-view-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sierra-view-pa>
+- [Educational Attainment in Sierra Vista Southeast, AZ: 32.7% Hold a Bachelor's](educational-attainment-sierra-vista-southeast-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sierra-vista-southeast-az>
+- [Educational Attainment in Signal Mountain, TN: 72.8% Hold a Bachelor's](educational-attainment-signal-mountain-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/signal-mountain-tn>
+- [Educational Attainment in Sigourney, IA: 22.8% Hold a Bachelor's](educational-attainment-sigourney-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sigourney-ia>
+- [Educational Attainment in Sikeston, MO: 27.5% Hold a Bachelor's](educational-attainment-sikeston-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sikeston-mo>
+- [Educational Attainment in Silkworth, PA: 26.9% Hold a Bachelor's](educational-attainment-silkworth-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silkworth-pa>
+- [Educational Attainment in Silver Creek, NY: 28.9% Hold a Bachelor's](educational-attainment-silver-creek-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-creek-ny>
+- [Educational Attainment in Silver Hill, MD: 17.3% Hold a Bachelor's](educational-attainment-silver-hill-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-hill-md>
+- [Educational Attainment in Silver Lake, FL: 33.7% Hold a Bachelor's](educational-attainment-silver-lake-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-lake-fl>
+- [Educational Attainment in Silver Lake, NC: 32.2% Hold a Bachelor's](educational-attainment-silver-lake-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-lake-nc>
+- [Educational Attainment in Silver Lake, OH: 58.5% Hold a Bachelor's](educational-attainment-silver-lake-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-lake-oh>
+- [Educational Attainment in Silver Lakes, CA: 24.8% Hold a Bachelor's](educational-attainment-silver-lakes-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-lakes-ca>
+- [Educational Attainment in Silver Ridge, NJ: 15.1% Hold a Bachelor's](educational-attainment-silver-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-ridge-nj>
+- [Educational Attainment in Silver Springs, NV: 11.3% Hold a Bachelor's](educational-attainment-silver-springs-nv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-springs-nv>
+- [Educational Attainment in Silver Springs Shores East, FL](educational-attainment-silver-springs-shores-east-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silver-springs-shores-east-fl>
+- [Educational Attainment in Silverdale, PA: 28.1% Hold a Bachelor's](educational-attainment-silverdale-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silverdale-pa>
+- [Educational Attainment in Silverdale, WA: 36.3% Hold a Bachelor's](educational-attainment-silverdale-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silverdale-wa>
+- [Educational Attainment in Silverthorne, CO: 56.2% Hold a Bachelor's](educational-attainment-silverthorne-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silverthorne-co>
+- [Educational Attainment in Silverton, OH: 39.1% Hold a Bachelor's](educational-attainment-silverton-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/silverton-oh>
+- [Educational Attainment in Simpson County, KY: 18.8% Hold a Bachelor's](educational-attainment-simpson-county-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/simpson-county-ky>
+- [Educational Attainment in Simpsonville, SC: 37.9% Hold a Bachelor's](educational-attainment-simpsonville-sc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/simpsonville-sc>
+- [Educational Attainment in Simsbury Center, CT: 70.1% Hold a Bachelor's](educational-attainment-simsbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/simsbury-center-ct>
+- [Educational Attainment in Singac, NJ: 44.0% Hold a Bachelor's](educational-attainment-singac-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/singac-nj>
+- [Educational Attainment in Sioux County, ND: 16.3% Hold a Bachelor's](educational-attainment-sioux-county-nd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sioux-county-nd>
+- [Educational Attainment in Sioux County, NE: 22.4% Hold a Bachelor's](educational-attainment-sioux-county-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sioux-county-ne>
+- [Educational Attainment in Sister Bay, WI: 51.3% Hold a Bachelor's](educational-attainment-sister-bay-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sister-bay-wi>
+- [Educational Attainment in Sistersville, WV: 16.6% Hold a Bachelor's](educational-attainment-sistersville-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sistersville-wv>
+- [Educational Attainment in Sixteen Mile Stand, OH: 74.4% Hold a Bachelor's](educational-attainment-sixteen-mile-stand-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sixteen-mile-stand-oh>
+- [Educational Attainment in Skagway Municipality, AK: 28.5% Hold a Bachelor's](educational-attainment-skagway-municipality-ak.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/skagway-municipality-ak>
+- [Educational Attainment in Skidmore, TX: 9.4% Hold a Bachelor's](educational-attainment-skidmore-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/skidmore-tx>
+- [Educational Attainment in Skidway Lake, MI: 7.5% Hold a Bachelor's](educational-attainment-skidway-lake-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/skidway-lake-mi>
+- [Educational Attainment in Sky Lake, FL: 12.1% Hold a Bachelor's](educational-attainment-sky-lake-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sky-lake-fl>
+- [Educational Attainment in Slatington, PA: 13.0% Hold a Bachelor's](educational-attainment-slatington-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/slatington-pa>
+- [Educational Attainment in Slayton, MN: 30.0% Hold a Bachelor's](educational-attainment-slayton-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/slayton-mn>
+- [Educational Attainment in Sleepy Eye, MN: 19.1% Hold a Bachelor's](educational-attainment-sleepy-eye-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sleepy-eye-mn>
+- [Educational Attainment in Sleepy Hollow, CA: 80.2% Hold a Bachelor's](educational-attainment-sleepy-hollow-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sleepy-hollow-ca>
+- [Educational Attainment in Sleepy Hollow, IL: 47.2% Hold a Bachelor's](educational-attainment-sleepy-hollow-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sleepy-hollow-il>
+- [Educational Attainment in Sleepy Hollow, WY: 15.1% Hold a Bachelor's](educational-attainment-sleepy-hollow-wy.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sleepy-hollow-wy>
+- [Educational Attainment in Sloan, IA: 27.8% Hold a Bachelor's](educational-attainment-sloan-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sloan-ia>
+- [Educational Attainment in Slope County, ND: 29.3% Hold a Bachelor's](educational-attainment-slope-county-nd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/slope-county-nd>
+- [Educational Attainment in Slovan, PA: 12.2% Hold a Bachelor's](educational-attainment-slovan-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/slovan-pa>
+- [Educational Attainment in Smackover, AR: 22.4% Hold a Bachelor's](educational-attainment-smackover-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/smackover-ar>
+- [Educational Attainment in Smallwood, NY: 35.4% Hold a Bachelor's](educational-attainment-smallwood-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/smallwood-ny>
+- [Educational Attainment in Smith Center, KS: 20.2% Hold a Bachelor's](educational-attainment-smith-center-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/smith-center-ks>
+- [Educational Attainment in Smith County, KS: 25.6% Hold a Bachelor's](educational-attainment-smith-county-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/smith-county-ks>
+- [Educational Attainment in Smith County, MS: 15.6% Hold a Bachelor's](educational-attainment-smith-county-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/smith-county-ms>
+- [Educational Attainment in Smithers, WV: 22.7% Hold a Bachelor's](educational-attainment-smithers-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/smithers-wv>
+- [Educational Attainment in Smithfield, VA: 36.9% Hold a Bachelor's](educational-attainment-smithfield-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/smithfield-va>
+- [Educational Attainment in Smithville-Sanders, IN: 38.4% Hold a Bachelor's](educational-attainment-smithville-sanders-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/smithville-sanders-in>
+- [Educational Attainment in Sneads Ferry, NC: 24.7% Hold a Bachelor's](educational-attainment-sneads-ferry-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/sneads-ferry-nc>
+- [Educational Attainment in Snohomish County, WA: 38.2% Hold a Bachelor's](educational-attainment-snohomish-county-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/snohomish-county-wa>
+- [Educational Attainment in Snohomish, WA: 34.4% Hold a Bachelor's](educational-attainment-snohomish-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/snohomish-wa>
+- [Educational Attainment in Snow Hill, MD: 21.5% Hold a Bachelor's](educational-attainment-snow-hill-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/snow-hill-md>
+- [Educational Attainment in Snowflake, AZ: 28.7% Hold a Bachelor's](educational-attainment-snowflake-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/snowflake-az>
