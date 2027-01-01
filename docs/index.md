@@ -70000,3 +70000,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Value Distribution in ZIP Code 06514 (Hamden, CT)](home-value-distribution-06514.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06514>
 - [Home Value Distribution in ZIP Code 06515 (New Haven, CT)](home-value-distribution-06515.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06515>
 - [Home Value Distribution in ZIP Code 06519 (New Haven, CT)](home-value-distribution-06519.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06519>
+- [Home Value Distribution in ZIP Code 06615 (Stratford, CT)](home-value-distribution-06615.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06615>
+- [Home Value Distribution in ZIP Code 06704 (Waterbury, CT)](home-value-distribution-06704.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06704>
+- [Home Value Distribution in ZIP Code 06706 (Waterbury, CT)](home-value-distribution-06706.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06706>
+- [Home Value Distribution in ZIP Code 06712 (Prospect, CT)](home-value-distribution-06712.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06712>
+- [Home Value Distribution in ZIP Code 06752 (Bridgewater, CT)](home-value-distribution-06752.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06752>
+- [Home Value Distribution in ZIP Code 06754 (Cornwall Bridge, CT)](home-value-distribution-06754.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06754>
+- [Home Value Distribution in ZIP Code 06762 (Middlebury, CT)](home-value-distribution-06762.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06762>
+- [Home Value Distribution in ZIP Code 06777 (New Preston Marble Dale, CT)](home-value-distribution-06777.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06777>
+- [Home Value Distribution in ZIP Code 06779 (Oakville, CT)](home-value-distribution-06779.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06779>
+- [Home Value Distribution in ZIP Code 06791 (Harwinton, CT)](home-value-distribution-06791.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06791>
+- [Home Value Distribution in ZIP Code 06795 (Watertown, CT)](home-value-distribution-06795.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06795>
+- [Home Value Distribution in ZIP Code 06798 (Woodbury, CT)](home-value-distribution-06798.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06798>
+- [Home Value Distribution in ZIP Code 06824 (Fairfield, CT)](home-value-distribution-06824.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06824>
+- [Home Value Distribution in ZIP Code 06851 (Norwalk, CT)](home-value-distribution-06851.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06851>
+- [Home Value Distribution in ZIP Code 06883 (Weston, CT)](home-value-distribution-06883.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06883>
+- [Home Value Distribution in ZIP Code 06890 (Southport, CT)](home-value-distribution-06890.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06890>
+- [Home Value Distribution in ZIP Code 06905 (Stamford, CT)](home-value-distribution-06905.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06905>
+- [Home Value Distribution in ZIP Code 06906 (Stamford, CT)](home-value-distribution-06906.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06906>
+- [Home Value Distribution in ZIP Code 07002 (Bayonne, NJ)](home-value-distribution-07002.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07002>
+- [Home Value Distribution in ZIP Code 07003 (Bloomfield, NJ)](home-value-distribution-07003.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07003>
+- [Home Value Distribution in ZIP Code 07006 (Caldwell, NJ)](home-value-distribution-07006.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07006>
+- [Home Value Distribution in ZIP Code 07008 (Carteret, NJ)](home-value-distribution-07008.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07008>
+- [Home Value Distribution in ZIP Code 07009 (Cedar Grove, NJ)](home-value-distribution-07009.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07009>
+- [Home Value Distribution in ZIP Code 07011 (Clifton, NJ)](home-value-distribution-07011.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07011>
+- [Home Value Distribution in ZIP Code 07022 (Fairview, NJ)](home-value-distribution-07022.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07022>
+- [Home Value Distribution in ZIP Code 07034 (Lake Hiawatha, NJ)](home-value-distribution-07034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07034>
+- [Home Value Distribution in ZIP Code 07035 (Lincoln Park, NJ)](home-value-distribution-07035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07035>
+- [Home Value Distribution in ZIP Code 07054 (Parsippany, NJ)](home-value-distribution-07054.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07054>
+- [Home Value Distribution in ZIP Code 07060 (Plainfield, NJ)](home-value-distribution-07060.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07060>
+- [Home Value Distribution in ZIP Code 07064 (Port Reading, NJ)](home-value-distribution-07064.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07064>
+- [Home Value Distribution in ZIP Code 07065 (Rahway, NJ)](home-value-distribution-07065.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07065>
+- [Home Value Distribution in ZIP Code 07066 (Clark, NJ)](home-value-distribution-07066.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07066>
+- [Home Value Distribution in ZIP Code 07072 (Carlstadt, NJ)](home-value-distribution-07072.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07072>
+- [Home Value Distribution in ZIP Code 07078 (Short Hills, NJ)](home-value-distribution-07078.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07078>
+- [Home Value Distribution in ZIP Code 07081 (Springfield, NJ)](home-value-distribution-07081.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07081>
+- [Home Value Distribution in ZIP Code 07086 (Weehawken, NJ)](home-value-distribution-07086.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07086>
+- [Home Value Distribution in ZIP Code 07088 (Vauxhall, NJ)](home-value-distribution-07088.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07088>
+- [Home Value Distribution in ZIP Code 07094 (Secaucus, NJ)](home-value-distribution-07094.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07094>
+- [Home Value Distribution in ZIP Code 07105 (Newark, NJ)](home-value-distribution-07105.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07105>
+- [Home Value Distribution in ZIP Code 07108 (Newark, NJ)](home-value-distribution-07108.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07108>
+- [Home Value Distribution in ZIP Code 07112 (Newark, NJ)](home-value-distribution-07112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07112>
+- [Home Value Distribution in ZIP Code 07114 (Newark, NJ)](home-value-distribution-07114.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07114>
+- [Home Value Distribution in ZIP Code 07205 (Hillside, NJ)](home-value-distribution-07205.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07205>
+- [Home Value Distribution in ZIP Code 07206 (Elizabethport, NJ)](home-value-distribution-07206.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07206>
+- [Home Value Distribution in ZIP Code 07208 (Elizabeth, NJ)](home-value-distribution-07208.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07208>
+- [Home Value Distribution in ZIP Code 07306 (Jersey City, NJ)](home-value-distribution-07306.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07306>
+- [Home Value Distribution in ZIP Code 07407 (Elmwood Park, NJ)](home-value-distribution-07407.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07407>
+- [Home Value Distribution in ZIP Code 07418 (Glenwood, NJ)](home-value-distribution-07418.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07418>
+- [Home Value Distribution in ZIP Code 07419 (Hamburg, NJ)](home-value-distribution-07419.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07419>
+- [Home Value Distribution in ZIP Code 07422 (Highland Lakes, NJ)](home-value-distribution-07422.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07422>
+- [Home Value Distribution in ZIP Code 07424 (Little Falls, NJ)](home-value-distribution-07424.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07424>
+- [Home Value Distribution in ZIP Code 07436 (Oakland, NJ)](home-value-distribution-07436.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07436>
+- [Home Value Distribution in ZIP Code 07440 (Pequannock, NJ)](home-value-distribution-07440.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07440>
+- [Home Value Distribution in ZIP Code 07452 (Glen Rock, NJ)](home-value-distribution-07452.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07452>
+- [Home Value Distribution in ZIP Code 07456 (Ringwood, NJ)](home-value-distribution-07456.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07456>
+- [Home Value Distribution in ZIP Code 07457 (Riverdale, NJ)](home-value-distribution-07457.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07457>
+- [Home Value Distribution in ZIP Code 07463 (Waldwick, NJ)](home-value-distribution-07463.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07463>
+- [Home Value Distribution in ZIP Code 07465 (Wanaque, NJ)](home-value-distribution-07465.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07465>
+- [Home Value Distribution in ZIP Code 07502 (Paterson, NJ)](home-value-distribution-07502.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07502>
+- [Home Value Distribution in ZIP Code 07506 (Hawthorne, NJ)](home-value-distribution-07506.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07506>
+- [Home Value Distribution in ZIP Code 07508 (Haledon, NJ)](home-value-distribution-07508.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07508>
+- [Home Value Distribution in ZIP Code 07513 (Paterson, NJ)](home-value-distribution-07513.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07513>
+- [Home Value Distribution in ZIP Code 07621 (Bergenfield, NJ)](home-value-distribution-07621.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07621>
+- [Home Value Distribution in ZIP Code 07626 (Cresskill, NJ)](home-value-distribution-07626.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07626>
+- [Home Value Distribution in ZIP Code 07630 (Emerson, NJ)](home-value-distribution-07630.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07630>
+- [Home Value Distribution in ZIP Code 07640 (Harrington Park, NJ)](home-value-distribution-07640.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07640>
+- [Home Value Distribution in ZIP Code 07641 (Haworth, NJ)](home-value-distribution-07641.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07641>
+- [Home Value Distribution in ZIP Code 07646 (New Milford, NJ)](home-value-distribution-07646.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07646>
+- [Home Value Distribution in ZIP Code 07652 (Paramus, NJ)](home-value-distribution-07652.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07652>
+- [Home Value Distribution in ZIP Code 07656 (Park Ridge, NJ)](home-value-distribution-07656.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07656>
+- [Home Value Distribution in ZIP Code 07657 (Ridgefield, NJ)](home-value-distribution-07657.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07657>
+- [Home Value Distribution in ZIP Code 07661 (River Edge, NJ)](home-value-distribution-07661.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07661>
+- [Home Value Distribution in ZIP Code 07663 (Saddle Brook, NJ)](home-value-distribution-07663.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07663>
+- [Home Value Distribution in ZIP Code 07677 (Woodcliff Lake, NJ)](home-value-distribution-07677.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07677>
+- [Home Value Distribution in ZIP Code 07701 (Red Bank, NJ)](home-value-distribution-07701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07701>
+- [Home Value Distribution in ZIP Code 07702 (Shrewsbury, NJ)](home-value-distribution-07702.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07702>
+- [Home Value Distribution in ZIP Code 07704 (Fair Haven, NJ)](home-value-distribution-07704.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07704>
+- [Home Value Distribution in ZIP Code 07712 (Asbury Park, NJ)](home-value-distribution-07712.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07712>
+- [Home Value Distribution in ZIP Code 07722 (Colts Neck, NJ)](home-value-distribution-07722.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07722>
+- [Home Value Distribution in ZIP Code 07724 (Eatontown, NJ)](home-value-distribution-07724.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07724>
+- [Home Value Distribution in ZIP Code 07727 (Farmingdale, NJ)](home-value-distribution-07727.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07727>
+- [Home Value Distribution in ZIP Code 07728 (Freehold, NJ)](home-value-distribution-07728.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07728>
+- [Home Value Distribution in ZIP Code 07730 (Hazlet, NJ)](home-value-distribution-07730.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07730>
+- [Home Value Distribution in ZIP Code 07731 (Howell, NJ)](home-value-distribution-07731.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07731>
+- [Home Value Distribution in ZIP Code 07733 (Holmdel, NJ)](home-value-distribution-07733.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07733>
+- [Home Value Distribution in ZIP Code 07734 (Keansburg, NJ)](home-value-distribution-07734.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07734>
+- [Home Value Distribution in ZIP Code 07737 (Leonardo, NJ)](home-value-distribution-07737.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07737>
+- [Home Value Distribution in ZIP Code 07738 (Lincroft, NJ)](home-value-distribution-07738.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07738>
+- [Home Value Distribution in ZIP Code 07747 (Matawan, NJ)](home-value-distribution-07747.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07747>
+- [Home Value Distribution in ZIP Code 07748 (Middletown, NJ)](home-value-distribution-07748.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07748>
+- [Home Value Distribution in ZIP Code 07750 (Monmouth Beach, NJ)](home-value-distribution-07750.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07750>
+- [Home Value Distribution in ZIP Code 07755 (Oakhurst, NJ)](home-value-distribution-07755.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07755>
+- [Home Value Distribution in ZIP Code 07758 (Port Monmouth, NJ)](home-value-distribution-07758.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07758>
+- [Home Value Distribution in ZIP Code 07762 (Spring Lake, NJ)](home-value-distribution-07762.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07762>
+- [Home Value Distribution in ZIP Code 07826 (Branchville, NJ)](home-value-distribution-07826.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07826>
+- [Home Value Distribution in ZIP Code 07836 (Flanders, NJ)](home-value-distribution-07836.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07836>
+- [Home Value Distribution in ZIP Code 07849 (Lake Hopatcong, NJ)](home-value-distribution-07849.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07849>
+- [Home Value Distribution in ZIP Code 07852 (Ledgewood, NJ)](home-value-distribution-07852.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07852>
+- [Home Value Distribution in ZIP Code 07885 (Wharton, NJ)](home-value-distribution-07885.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07885>
+- [Home Value Distribution in ZIP Code 07924 (Bernardsville, NJ)](home-value-distribution-07924.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07924>
+- [Home Value Distribution in ZIP Code 07927 (Cedar Knolls, NJ)](home-value-distribution-07927.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07927>
+- [Home Value Distribution in ZIP Code 07930 (Chester, NJ)](home-value-distribution-07930.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07930>
+- [Home Value Distribution in ZIP Code 07946 (Millington, NJ)](home-value-distribution-07946.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07946>
+- [Home Value Distribution in ZIP Code 07950 (Morris Plains, NJ)](home-value-distribution-07950.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07950>
+- [Home Value Distribution in ZIP Code 07981 (Whippany, NJ)](home-value-distribution-07981.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/07981>
+- [Home Value Distribution in ZIP Code 08002 (Cherry Hill, NJ)](home-value-distribution-08002.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08002>
+- [Home Value Distribution in ZIP Code 08004 (Atco, NJ)](home-value-distribution-08004.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08004>
+- [Home Value Distribution in ZIP Code 08008 (Beach Haven, NJ)](home-value-distribution-08008.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08008>
+- [Home Value Distribution in ZIP Code 08012 (Blackwood, NJ)](home-value-distribution-08012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08012>
+- [Home Value Distribution in ZIP Code 08015 (Browns Mills, NJ)](home-value-distribution-08015.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08015>
+- [Home Value Distribution in ZIP Code 08029 (Glendora, NJ)](home-value-distribution-08029.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08029>
+- [Home Value Distribution in ZIP Code 08033 (Haddonfield, NJ)](home-value-distribution-08033.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08033>
+- [Home Value Distribution in ZIP Code 08034 (Cherry Hill, NJ)](home-value-distribution-08034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08034>
+- [Home Value Distribution in ZIP Code 08054 (Mount Laurel, NJ)](home-value-distribution-08054.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08054>
+- [Home Value Distribution in ZIP Code 08056 (Mickleton, NJ)](home-value-distribution-08056.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08056>
+- [Home Value Distribution in ZIP Code 08059 (Mount Ephraim, NJ)](home-value-distribution-08059.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08059>
+- [Home Value Distribution in ZIP Code 08066 (Paulsboro, NJ)](home-value-distribution-08066.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08066>
+- [Home Value Distribution in ZIP Code 08068 (Pemberton, NJ)](home-value-distribution-08068.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08068>
+- [Home Value Distribution in ZIP Code 08070 (Pennsville, NJ)](home-value-distribution-08070.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08070>
+- [Home Value Distribution in ZIP Code 08071 (Pitman, NJ)](home-value-distribution-08071.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08071>
+- [Home Value Distribution in ZIP Code 08084 (Stratford, NJ)](home-value-distribution-08084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08084>
+- [Home Value Distribution in ZIP Code 08087 (Tuckerton, NJ)](home-value-distribution-08087.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08087>
+- [Home Value Distribution in ZIP Code 08102 (Camden, NJ)](home-value-distribution-08102.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08102>
+- [Home Value Distribution in ZIP Code 08104 (Camden, NJ)](home-value-distribution-08104.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08104>
+- [Home Value Distribution in ZIP Code 08201 (Absecon, NJ)](home-value-distribution-08201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08201>
+- [Home Value Distribution in ZIP Code 08210 (Cape May Court House, NJ)](home-value-distribution-08210.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08210>
+- [Home Value Distribution in ZIP Code 08221 (Linwood, NJ)](home-value-distribution-08221.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08221>
+- [Home Value Distribution in ZIP Code 08223 (Marmora, NJ)](home-value-distribution-08223.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08223>
+- [Home Value Distribution in ZIP Code 08225 (Northfield, NJ)](home-value-distribution-08225.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08225>
+- [Home Value Distribution in ZIP Code 08234 (Egg Harbor Township, NJ)](home-value-distribution-08234.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08234>
+- [Home Value Distribution in ZIP Code 08302 (Bridgeton, NJ)](home-value-distribution-08302.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08302>
+- [Home Value Distribution in ZIP Code 08311 (Cedarville, NJ)](home-value-distribution-08311.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08311>
+- [Home Value Distribution in ZIP Code 08322 (Franklinville, NJ)](home-value-distribution-08322.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08322>
+- [Home Value Distribution in ZIP Code 08344 (Newfield, NJ)](home-value-distribution-08344.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08344>
+- [Home Value Distribution in ZIP Code 08360 (Vineland, NJ)](home-value-distribution-08360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08360>
+- [Home Value Distribution in ZIP Code 08402 (Margate City, NJ)](home-value-distribution-08402.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08402>
+- [Home Value Distribution in ZIP Code 08406 (Ventnor City, NJ)](home-value-distribution-08406.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08406>
+- [Home Value Distribution in ZIP Code 08501 (Allentown, NJ)](home-value-distribution-08501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08501>
+- [Home Value Distribution in ZIP Code 08502 (Belle Mead, NJ)](home-value-distribution-08502.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08502>
+- [Home Value Distribution in ZIP Code 08510 (Millstone Township, NJ)](home-value-distribution-08510.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08510>
+- [Home Value Distribution in ZIP Code 08514 (Cream Ridge, NJ)](home-value-distribution-08514.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08514>
+- [Home Value Distribution in ZIP Code 08518 (Florence, NJ)](home-value-distribution-08518.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08518>
+- [Home Value Distribution in ZIP Code 08520 (Hightstown, NJ)](home-value-distribution-08520.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08520>
+- [Home Value Distribution in ZIP Code 08530 (Lambertville, NJ)](home-value-distribution-08530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08530>
+- [Home Value Distribution in ZIP Code 08533 (New Egypt, NJ)](home-value-distribution-08533.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08533>
+- [Home Value Distribution in ZIP Code 08536 (Plainsboro, NJ)](home-value-distribution-08536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08536>
+- [Home Value Distribution in ZIP Code 08558 (Skillman, NJ)](home-value-distribution-08558.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08558>
+- [Home Value Distribution in ZIP Code 08560 (Titusville, NJ)](home-value-distribution-08560.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08560>
+- [Home Value Distribution in ZIP Code 08562 (Wrightstown, NJ)](home-value-distribution-08562.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08562>
+- [Home Value Distribution in ZIP Code 08611 (Trenton, NJ)](home-value-distribution-08611.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08611>
+- [Home Value Distribution in ZIP Code 08628 (Trenton, NJ)](home-value-distribution-08628.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08628>
+- [Home Value Distribution in ZIP Code 08638 (Trenton, NJ)](home-value-distribution-08638.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08638>
+- [Home Value Distribution in ZIP Code 08691 (Trenton, NJ)](home-value-distribution-08691.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08691>
+- [Home Value Distribution in ZIP Code 08722 (Beachwood, NJ)](home-value-distribution-08722.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08722>
+- [Home Value Distribution in ZIP Code 08735 (Lavallette, NJ)](home-value-distribution-08735.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08735>
+- [Home Value Distribution in ZIP Code 08738 (Mantoloking, NJ)](home-value-distribution-08738.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08738>
+- [Home Value Distribution in ZIP Code 08740 (Ocean Gate, NJ)](home-value-distribution-08740.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08740>
+- [Home Value Distribution in ZIP Code 08751 (Seaside Heights, NJ)](home-value-distribution-08751.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08751>
+- [Home Value Distribution in ZIP Code 08757 (Toms River, NJ)](home-value-distribution-08757.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08757>
+- [Home Value Distribution in ZIP Code 08802 (Asbury, NJ)](home-value-distribution-08802.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08802>
+- [Home Value Distribution in ZIP Code 08810 (Dayton, NJ)](home-value-distribution-08810.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08810>
+- [Home Value Distribution in ZIP Code 08812 (Dunellen, NJ)](home-value-distribution-08812.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08812>
+- [Home Value Distribution in ZIP Code 08822 (Flemington, NJ)](home-value-distribution-08822.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08822>
+- [Home Value Distribution in ZIP Code 08824 (Kendall Park, NJ)](home-value-distribution-08824.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08824>
+- [Home Value Distribution in ZIP Code 08826 (Glen Gardner, NJ)](home-value-distribution-08826.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08826>
+- [Home Value Distribution in ZIP Code 08828 (Helmetta, NJ)](home-value-distribution-08828.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08828>
+- [Home Value Distribution in ZIP Code 08829 (High Bridge, NJ)](home-value-distribution-08829.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08829>
+- [Home Value Distribution in ZIP Code 08836 (Martinsville, NJ)](home-value-distribution-08836.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08836>
+- [Home Value Distribution in ZIP Code 08846 (Middlesex, NJ)](home-value-distribution-08846.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08846>
+- [Home Value Distribution in ZIP Code 08848 (Milford, NJ)](home-value-distribution-08848.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08848>
+- [Home Value Distribution in ZIP Code 08850 (Milltown, NJ)](home-value-distribution-08850.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08850>
+- [Home Value Distribution in ZIP Code 08852 (Monmouth Junction, NJ)](home-value-distribution-08852.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08852>
+- [Home Value Distribution in ZIP Code 08859 (Parlin, NJ)](home-value-distribution-08859.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08859>
+- [Home Value Distribution in ZIP Code 08869 (Raritan, NJ)](home-value-distribution-08869.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08869>
+- [Home Value Distribution in ZIP Code 08872 (Sayreville, NJ)](home-value-distribution-08872.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08872>
+- [Home Value Distribution in ZIP Code 08889 (Whitehouse Station, NJ)](home-value-distribution-08889.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/08889>
+- [Home Value Distribution in ZIP Code 10010 (New York, NY)](home-value-distribution-10010.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10010>
+- [Home Value Distribution in ZIP Code 10017 (New York, NY)](home-value-distribution-10017.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10017>
+- [Home Value Distribution in ZIP Code 10019 (New York, NY)](home-value-distribution-10019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10019>
+- [Home Value Distribution in ZIP Code 10022 (New York, NY)](home-value-distribution-10022.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10022>
+- [Home Value Distribution in ZIP Code 10024 (New York, NY)](home-value-distribution-10024.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10024>
+- [Home Value Distribution in ZIP Code 10029 (New York, NY)](home-value-distribution-10029.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10029>
+- [Home Value Distribution in ZIP Code 10030 (New York, NY)](home-value-distribution-10030.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10030>
+- [Home Value Distribution in ZIP Code 10035 (New York, NY)](home-value-distribution-10035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10035>
+- [Home Value Distribution in ZIP Code 10036 (New York, NY)](home-value-distribution-10036.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10036>
+- [Home Value Distribution in ZIP Code 10039 (New York, NY)](home-value-distribution-10039.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10039>
+- [Home Value Distribution in ZIP Code 10069 (New York, NY)](home-value-distribution-10069.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10069>
+- [Home Value Distribution in ZIP Code 10128 (New York, NY)](home-value-distribution-10128.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10128>
+- [Home Value Distribution in ZIP Code 10302 (Staten Island, NY)](home-value-distribution-10302.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10302>
+- [Home Value Distribution in ZIP Code 10303 (Staten Island, NY)](home-value-distribution-10303.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10303>
+- [Home Value Distribution in ZIP Code 10305 (Staten Island, NY)](home-value-distribution-10305.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10305>
+- [Home Value Distribution in ZIP Code 10310 (Staten Island, NY)](home-value-distribution-10310.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10310>
+- [Home Value Distribution in ZIP Code 10455 (Bronx, NY)](home-value-distribution-10455.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10455>
+- [Home Value Distribution in ZIP Code 10461 (Bronx, NY)](home-value-distribution-10461.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10461>
+- [Home Value Distribution in ZIP Code 10464 (Bronx, NY)](home-value-distribution-10464.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10464>
+- [Home Value Distribution in ZIP Code 10473 (Bronx, NY)](home-value-distribution-10473.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10473>
+- [Home Value Distribution in ZIP Code 10475 (Bronx, NY)](home-value-distribution-10475.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10475>
+- [Home Value Distribution in ZIP Code 10502 (Ardsley, NY)](home-value-distribution-10502.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10502>
+- [Home Value Distribution in ZIP Code 10504 (Armonk, NY)](home-value-distribution-10504.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10504>
+- [Home Value Distribution in ZIP Code 10507 (Bedford Hills, NY)](home-value-distribution-10507.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10507>
+- [Home Value Distribution in ZIP Code 10514 (Chappaqua, NY)](home-value-distribution-10514.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10514>
+- [Home Value Distribution in ZIP Code 10522 (Dobbs Ferry, NY)](home-value-distribution-10522.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10522>
+- [Home Value Distribution in ZIP Code 10530 (Hartsdale, NY)](home-value-distribution-10530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10530>
+- [Home Value Distribution in ZIP Code 10532 (Hawthorne, NY)](home-value-distribution-10532.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10532>
+- [Home Value Distribution in ZIP Code 10536 (Katonah, NY)](home-value-distribution-10536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10536>
+- [Home Value Distribution in ZIP Code 10549 (Mount Kisco, NY)](home-value-distribution-10549.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10549>
+- [Home Value Distribution in ZIP Code 10550 (Mount Vernon, NY)](home-value-distribution-10550.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10550>
+- [Home Value Distribution in ZIP Code 10553 (Mount Vernon, NY)](home-value-distribution-10553.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10553>
+- [Home Value Distribution in ZIP Code 10560 (North Salem, NY)](home-value-distribution-10560.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10560>
+- [Home Value Distribution in ZIP Code 10567 (Cortlandt Manor, NY)](home-value-distribution-10567.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10567>
+- [Home Value Distribution in ZIP Code 10570 (Pleasantville, NY)](home-value-distribution-10570.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10570>
+- [Home Value Distribution in ZIP Code 10576 (Pound Ridge, NY)](home-value-distribution-10576.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10576>
+- [Home Value Distribution in ZIP Code 10577 (Purchase, NY)](home-value-distribution-10577.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10577>
+- [Home Value Distribution in ZIP Code 10580 (Rye, NY)](home-value-distribution-10580.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10580>
+- [Home Value Distribution in ZIP Code 10589 (Somers, NY)](home-value-distribution-10589.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10589>
+- [Home Value Distribution in ZIP Code 10595 (Valhalla, NY)](home-value-distribution-10595.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10595>
+- [Home Value Distribution in ZIP Code 10601 (White Plains, NY)](home-value-distribution-10601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10601>
+- [Home Value Distribution in ZIP Code 10603 (White Plains, NY)](home-value-distribution-10603.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10603>
+- [Home Value Distribution in ZIP Code 10605 (White Plains, NY)](home-value-distribution-10605.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10605>
+- [Home Value Distribution in ZIP Code 10606 (White Plains, NY)](home-value-distribution-10606.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10606>
+- [Home Value Distribution in ZIP Code 10607 (White Plains, NY)](home-value-distribution-10607.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10607>
+- [Home Value Distribution in ZIP Code 10701 (Yonkers, NY)](home-value-distribution-10701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10701>
+- [Home Value Distribution in ZIP Code 10705 (Yonkers, NY)](home-value-distribution-10705.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10705>
+- [Home Value Distribution in ZIP Code 10707 (Tuckahoe, NY)](home-value-distribution-10707.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10707>
+- [Home Value Distribution in ZIP Code 10710 (Yonkers, NY)](home-value-distribution-10710.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10710>
+- [Home Value Distribution in ZIP Code 10919 (Circleville, NY)](home-value-distribution-10919.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10919>
+- [Home Value Distribution in ZIP Code 10921 (Florida, NY)](home-value-distribution-10921.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10921>
+- [Home Value Distribution in ZIP Code 10941 (Middletown, NY)](home-value-distribution-10941.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10941>
+- [Home Value Distribution in ZIP Code 10956 (New City, NY)](home-value-distribution-10956.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10956>
+- [Home Value Distribution in ZIP Code 10958 (New Hampton, NY)](home-value-distribution-10958.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10958>
+- [Home Value Distribution in ZIP Code 10962 (Orangeburg, NY)](home-value-distribution-10962.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10962>
+- [Home Value Distribution in ZIP Code 10965 (Pearl River, NY)](home-value-distribution-10965.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10965>
+- [Home Value Distribution in ZIP Code 10968 (Piermont, NY)](home-value-distribution-10968.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10968>
+- [Home Value Distribution in ZIP Code 10970 (Pomona, NY)](home-value-distribution-10970.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10970>
+- [Home Value Distribution in ZIP Code 10973 (Slate Hill, NY)](home-value-distribution-10973.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10973>
+- [Home Value Distribution in ZIP Code 10984 (Thiells, NY)](home-value-distribution-10984.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10984>
+- [Home Value Distribution in ZIP Code 10989 (Valley Cottage, NY)](home-value-distribution-10989.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10989>
+- [Home Value Distribution in ZIP Code 10990 (Warwick, NY)](home-value-distribution-10990.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10990>
+- [Home Value Distribution in ZIP Code 10993 (West Haverstraw, NY)](home-value-distribution-10993.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10993>
+- [Home Value Distribution in ZIP Code 10998 (Westtown, NY)](home-value-distribution-10998.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/10998>
+- [Home Value Distribution in ZIP Code 11001 (Floral Park, NY)](home-value-distribution-11001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11001>
+- [Home Value Distribution in ZIP Code 11010 (Franklin Square, NY)](home-value-distribution-11010.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11010>
+- [Home Value Distribution in ZIP Code 11021 (Great Neck, NY)](home-value-distribution-11021.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11021>
+- [Home Value Distribution in ZIP Code 11040 (New Hyde Park, NY)](home-value-distribution-11040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11040>
+- [Home Value Distribution in ZIP Code 11101 (Long Island City, NY)](home-value-distribution-11101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11101>
+- [Home Value Distribution in ZIP Code 11102 (Astoria, NY)](home-value-distribution-11102.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11102>
+- [Home Value Distribution in ZIP Code 11106 (Astoria, NY)](home-value-distribution-11106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11106>
+- [Home Value Distribution in ZIP Code 11109 (Long Island City, NY)](home-value-distribution-11109.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11109>
+- [Home Value Distribution in ZIP Code 11212 (Brooklyn, NY)](home-value-distribution-11212.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11212>
+- [Home Value Distribution in ZIP Code 11215 (Brooklyn, NY)](home-value-distribution-11215.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11215>
+- [Home Value Distribution in ZIP Code 11217 (Brooklyn, NY)](home-value-distribution-11217.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11217>
+- [Home Value Distribution in ZIP Code 11232 (Brooklyn, NY)](home-value-distribution-11232.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11232>
+- [Home Value Distribution in ZIP Code 11234 (Brooklyn, NY)](home-value-distribution-11234.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11234>
+- [Home Value Distribution in ZIP Code 11354 (Flushing, NY)](home-value-distribution-11354.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11354>
+- [Home Value Distribution in ZIP Code 11360 (Bayside, NY)](home-value-distribution-11360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11360>
+- [Home Value Distribution in ZIP Code 11362 (Little Neck, NY)](home-value-distribution-11362.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11362>
+- [Home Value Distribution in ZIP Code 11365 (Fresh Meadows, NY)](home-value-distribution-11365.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11365>
+- [Home Value Distribution in ZIP Code 11370 (East Elmhurst, NY)](home-value-distribution-11370.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11370>
+- [Home Value Distribution in ZIP Code 11373 (Elmhurst, NY)](home-value-distribution-11373.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11373>
+- [Home Value Distribution in ZIP Code 11411 (Cambria Heights, NY)](home-value-distribution-11411.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11411>
+- [Home Value Distribution in ZIP Code 11413 (Springfield Gardens, NY)](home-value-distribution-11413.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11413>
+- [Home Value Distribution in ZIP Code 11422 (Rosedale, NY)](home-value-distribution-11422.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11422>
+- [Home Value Distribution in ZIP Code 11426 (Bellerose, NY)](home-value-distribution-11426.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11426>
+- [Home Value Distribution in ZIP Code 11427 (Queens Village, NY)](home-value-distribution-11427.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11427>
+- [Home Value Distribution in ZIP Code 11433 (Jamaica, NY)](home-value-distribution-11433.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11433>
+- [Home Value Distribution in ZIP Code 11507 (Albertson, NY)](home-value-distribution-11507.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11507>
+- [Home Value Distribution in ZIP Code 11545 (Glen Head, NY)](home-value-distribution-11545.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11545>
+- [Home Value Distribution in ZIP Code 11553 (Uniondale, NY)](home-value-distribution-11553.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11553>
+- [Home Value Distribution in ZIP Code 11557 (Hewlett, NY)](home-value-distribution-11557.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11557>
+- [Home Value Distribution in ZIP Code 11558 (Island Park, NY)](home-value-distribution-11558.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11558>
+- [Home Value Distribution in ZIP Code 11565 (Malverne, NY)](home-value-distribution-11565.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11565>
+- [Home Value Distribution in ZIP Code 11568 (Old Westbury, NY)](home-value-distribution-11568.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11568>
+- [Home Value Distribution in ZIP Code 11577 (Roslyn Heights, NY)](home-value-distribution-11577.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11577>
+- [Home Value Distribution in ZIP Code 11579 (Sea Cliff, NY)](home-value-distribution-11579.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11579>
+- [Home Value Distribution in ZIP Code 11580 (Valley Stream, NY)](home-value-distribution-11580.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11580>
+- [Home Value Distribution in ZIP Code 11693 (Far Rockaway, NY)](home-value-distribution-11693.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11693>
+- [Home Value Distribution in ZIP Code 11701 (Amityville, NY)](home-value-distribution-11701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11701>
+- [Home Value Distribution in ZIP Code 11709 (Bayville, NY)](home-value-distribution-11709.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11709>
+- [Home Value Distribution in ZIP Code 11713 (Bellport, NY)](home-value-distribution-11713.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11713>
+- [Home Value Distribution in ZIP Code 11715 (Blue Point, NY)](home-value-distribution-11715.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11715>
+- [Home Value Distribution in ZIP Code 11719 (Brookhaven, NY)](home-value-distribution-11719.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11719>
+- [Home Value Distribution in ZIP Code 11720 (Centereach, NY)](home-value-distribution-11720.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11720>
+- [Home Value Distribution in ZIP Code 11722 (Central Islip, NY)](home-value-distribution-11722.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11722>
+- [Home Value Distribution in ZIP Code 11729 (Deer Park, NY)](home-value-distribution-11729.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11729>
+- [Home Value Distribution in ZIP Code 11742 (Holtsville, NY)](home-value-distribution-11742.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11742>
+- [Home Value Distribution in ZIP Code 11755 (Lake Grove, NY)](home-value-distribution-11755.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11755>
+- [Home Value Distribution in ZIP Code 11756 (Levittown, NY)](home-value-distribution-11756.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11756>
+- [Home Value Distribution in ZIP Code 11758 (Massapequa, NY)](home-value-distribution-11758.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11758>
+- [Home Value Distribution in ZIP Code 11763 (Medford, NY)](home-value-distribution-11763.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11763>
+- [Home Value Distribution in ZIP Code 11766 (Mount Sinai, NY)](home-value-distribution-11766.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11766>
+- [Home Value Distribution in ZIP Code 11768 (Northport, NY)](home-value-distribution-11768.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11768>
+- [Home Value Distribution in ZIP Code 11769 (Oakdale, NY)](home-value-distribution-11769.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11769>
+- [Home Value Distribution in ZIP Code 11771 (Oyster Bay, NY)](home-value-distribution-11771.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11771>
+- [Home Value Distribution in ZIP Code 11776 (Port Jefferson Station, NY)](home-value-distribution-11776.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11776>
+- [Home Value Distribution in ZIP Code 11782 (Sayville, NY)](home-value-distribution-11782.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11782>
+- [Home Value Distribution in ZIP Code 11783 (Seaford, NY)](home-value-distribution-11783.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11783>
+- [Home Value Distribution in ZIP Code 11784 (Selden, NY)](home-value-distribution-11784.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11784>
+- [Home Value Distribution in ZIP Code 11786 (Shoreham, NY)](home-value-distribution-11786.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11786>
+- [Home Value Distribution in ZIP Code 11787 (Smithtown, NY)](home-value-distribution-11787.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11787>
+- [Home Value Distribution in ZIP Code 11791 (Syosset, NY)](home-value-distribution-11791.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11791>
+- [Home Value Distribution in ZIP Code 11792 (Wading River, NY)](home-value-distribution-11792.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11792>
+- [Home Value Distribution in ZIP Code 11793 (Wantagh, NY)](home-value-distribution-11793.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11793>
+- [Home Value Distribution in ZIP Code 11796 (West Sayville, NY)](home-value-distribution-11796.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11796>
+- [Home Value Distribution in ZIP Code 11797 (Woodbury, NY)](home-value-distribution-11797.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11797>
+- [Home Value Distribution in ZIP Code 11803 (Plainview, NY)](home-value-distribution-11803.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11803>
+- [Home Value Distribution in ZIP Code 11933 (Calverton, NY)](home-value-distribution-11933.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11933>
+- [Home Value Distribution in ZIP Code 11935 (Cutchogue, NY)](home-value-distribution-11935.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11935>
+- [Home Value Distribution in ZIP Code 11937 (East Hampton, NY)](home-value-distribution-11937.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11937>
+- [Home Value Distribution in ZIP Code 11939 (East Marion, NY)](home-value-distribution-11939.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11939>
+- [Home Value Distribution in ZIP Code 11941 (Eastport, NY)](home-value-distribution-11941.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11941>
+- [Home Value Distribution in ZIP Code 11942 (East Quogue, NY)](home-value-distribution-11942.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11942>
+- [Home Value Distribution in ZIP Code 11949 (Manorville, NY)](home-value-distribution-11949.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11949>
+- [Home Value Distribution in ZIP Code 11950 (Mastic, NY)](home-value-distribution-11950.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11950>
+- [Home Value Distribution in ZIP Code 11953 (Middle Island, NY)](home-value-distribution-11953.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11953>
+- [Home Value Distribution in ZIP Code 11954 (Montauk, NY)](home-value-distribution-11954.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11954>
+- [Home Value Distribution in ZIP Code 11955 (Moriches, NY)](home-value-distribution-11955.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11955>
+- [Home Value Distribution in ZIP Code 11961 (Ridge, NY)](home-value-distribution-11961.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/11961>
+- [Home Value Distribution in ZIP Code 12010 (Amsterdam, NY)](home-value-distribution-12010.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12010>
+- [Home Value Distribution in ZIP Code 12019 (Ballston Lake, NY)](home-value-distribution-12019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12019>
+- [Home Value Distribution in ZIP Code 12037 (Chatham, NY)](home-value-distribution-12037.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12037>
+- [Home Value Distribution in ZIP Code 12051 (Coxsackie, NY)](home-value-distribution-12051.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12051>
+- [Home Value Distribution in ZIP Code 12059 (East Berne, NY)](home-value-distribution-12059.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12059>
+- [Home Value Distribution in ZIP Code 12061 (East Greenbush, NY)](home-value-distribution-12061.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12061>
+- [Home Value Distribution in ZIP Code 12065 (Clifton Park, NY)](home-value-distribution-12065.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12065>
+- [Home Value Distribution in ZIP Code 12077 (Glenmont, NY)](home-value-distribution-12077.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12077>
+- [Home Value Distribution in ZIP Code 12078 (Gloversville, NY)](home-value-distribution-12078.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12078>
+- [Home Value Distribution in ZIP Code 12084 (Guilderland, NY)](home-value-distribution-12084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12084>
+- [Home Value Distribution in ZIP Code 12094 (Johnsonville, NY)](home-value-distribution-12094.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12094>
+- [Home Value Distribution in ZIP Code 12106 (Kinderhook, NY)](home-value-distribution-12106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12106>
+- [Home Value Distribution in ZIP Code 12123 (Nassau, NY)](home-value-distribution-12123.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12123>
+- [Home Value Distribution in ZIP Code 12148 (Rexford, NY)](home-value-distribution-12148.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12148>
+- [Home Value Distribution in ZIP Code 12155 (Schenevus, NY)](home-value-distribution-12155.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12155>
+- [Home Value Distribution in ZIP Code 12157 (Schoharie, NY)](home-value-distribution-12157.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12157>
+- [Home Value Distribution in ZIP Code 12166 (Sprakers, NY)](home-value-distribution-12166.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12166>
+- [Home Value Distribution in ZIP Code 12180 (Troy, NY)](home-value-distribution-12180.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12180>
+- [Home Value Distribution in ZIP Code 12184 (Valatie, NY)](home-value-distribution-12184.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12184>
+- [Home Value Distribution in ZIP Code 12186 (Voorheesville, NY)](home-value-distribution-12186.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12186>
+- [Home Value Distribution in ZIP Code 12188 (Waterford, NY)](home-value-distribution-12188.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12188>
+- [Home Value Distribution in ZIP Code 12202 (Albany, NY)](home-value-distribution-12202.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12202>
+- [Home Value Distribution in ZIP Code 12211 (Albany, NY)](home-value-distribution-12211.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12211>
+- [Home Value Distribution in ZIP Code 12302 (Schenectady, NY)](home-value-distribution-12302.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12302>
+- [Home Value Distribution in ZIP Code 12303 (Schenectady, NY)](home-value-distribution-12303.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12303>
+- [Home Value Distribution in ZIP Code 12306 (Schenectady, NY)](home-value-distribution-12306.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12306>
+- [Home Value Distribution in ZIP Code 12309 (Schenectady, NY)](home-value-distribution-12309.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12309>
+- [Home Value Distribution in ZIP Code 12404 (Accord, NY)](home-value-distribution-12404.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12404>
+- [Home Value Distribution in ZIP Code 12413 (Cairo, NY)](home-value-distribution-12413.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12413>
+- [Home Value Distribution in ZIP Code 12428 (Ellenville, NY)](home-value-distribution-12428.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12428>
+- [Home Value Distribution in ZIP Code 12449 (Lake Katrine, NY)](home-value-distribution-12449.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12449>
+- [Home Value Distribution in ZIP Code 12458 (Napanoch, NY)](home-value-distribution-12458.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12458>
+- [Home Value Distribution in ZIP Code 12466 (Port Ewen, NY)](home-value-distribution-12466.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12466>
+- [Home Value Distribution in ZIP Code 12481 (Shokan, NY)](home-value-distribution-12481.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12481>
+- [Home Value Distribution in ZIP Code 12491 (West Hurley, NY)](home-value-distribution-12491.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12491>
+- [Home Value Distribution in ZIP Code 12498 (Woodstock, NY)](home-value-distribution-12498.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12498>
+- [Home Value Distribution in ZIP Code 12508 (Beacon, NY)](home-value-distribution-12508.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12508>
+- [Home Value Distribution in ZIP Code 12514 (Clinton Corners, NY)](home-value-distribution-12514.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12514>
+- [Home Value Distribution in ZIP Code 12518 (Cornwall, NY)](home-value-distribution-12518.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12518>
+- [Home Value Distribution in ZIP Code 12520 (Cornwall On Hudson, NY)](home-value-distribution-12520.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12520>
+- [Home Value Distribution in ZIP Code 12521 (Craryville, NY)](home-value-distribution-12521.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12521>
+- [Home Value Distribution in ZIP Code 12522 (Dover Plains, NY)](home-value-distribution-12522.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12522>
+- [Home Value Distribution in ZIP Code 12526 (Germantown, NY)](home-value-distribution-12526.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12526>
+- [Home Value Distribution in ZIP Code 12533 (Hopewell Junction, NY)](home-value-distribution-12533.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12533>
+- [Home Value Distribution in ZIP Code 12538 (Hyde Park, NY)](home-value-distribution-12538.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12538>
+- [Home Value Distribution in ZIP Code 12540 (Lagrangeville, NY)](home-value-distribution-12540.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12540>
+- [Home Value Distribution in ZIP Code 12542 (Marlboro, NY)](home-value-distribution-12542.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12542>
+- [Home Value Distribution in ZIP Code 12547 (Milton, NY)](home-value-distribution-12547.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12547>
+- [Home Value Distribution in ZIP Code 12553 (New Windsor, NY)](home-value-distribution-12553.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12553>
+- [Home Value Distribution in ZIP Code 12561 (New Paltz, NY)](home-value-distribution-12561.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12561>
+- [Home Value Distribution in ZIP Code 12566 (Pine Bush, NY)](home-value-distribution-12566.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12566>
+- [Home Value Distribution in ZIP Code 12569 (Pleasant Valley, NY)](home-value-distribution-12569.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12569>
+- [Home Value Distribution in ZIP Code 12580 (Staatsburg, NY)](home-value-distribution-12580.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12580>
+- [Home Value Distribution in ZIP Code 12586 (Walden, NY)](home-value-distribution-12586.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12586>
+- [Home Value Distribution in ZIP Code 12603 (Poughkeepsie, NY)](home-value-distribution-12603.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12603>
+- [Home Value Distribution in ZIP Code 12719 (Barryville, NY)](home-value-distribution-12719.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12719>
+- [Home Value Distribution in ZIP Code 12721 (Bloomingburg, NY)](home-value-distribution-12721.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12721>
+- [Home Value Distribution in ZIP Code 12723 (Callicoon, NY)](home-value-distribution-12723.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12723>
+- [Home Value Distribution in ZIP Code 12737 (Glen Spey, NY)](home-value-distribution-12737.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12737>
+- [Home Value Distribution in ZIP Code 12758 (Livingston Manor, NY)](home-value-distribution-12758.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12758>
+- [Home Value Distribution in ZIP Code 12771 (Port Jervis, NY)](home-value-distribution-12771.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12771>
+- [Home Value Distribution in ZIP Code 12801 (Glens Falls, NY)](home-value-distribution-12801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12801>
+- [Home Value Distribution in ZIP Code 12803 (South Glens Falls, NY)](home-value-distribution-12803.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12803>
+- [Home Value Distribution in ZIP Code 12804 (Queensbury, NY)](home-value-distribution-12804.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12804>
+- [Home Value Distribution in ZIP Code 12809 (Argyle, NY)](home-value-distribution-12809.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12809>
+- [Home Value Distribution in ZIP Code 12817 (Chestertown, NY)](home-value-distribution-12817.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12817>
+- [Home Value Distribution in ZIP Code 12831 (Gansevoort, NY)](home-value-distribution-12831.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12831>
+- [Home Value Distribution in ZIP Code 12833 (Greenfield Center, NY)](home-value-distribution-12833.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12833>
+- [Home Value Distribution in ZIP Code 12859 (Porter Corners, NY)](home-value-distribution-12859.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12859>
+- [Home Value Distribution in ZIP Code 12866 (Saratoga Springs, NY)](home-value-distribution-12866.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12866>
+- [Home Value Distribution in ZIP Code 12887 (Whitehall, NY)](home-value-distribution-12887.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12887>
+- [Home Value Distribution in ZIP Code 12910 (Altona, NY)](home-value-distribution-12910.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12910>
+- [Home Value Distribution in ZIP Code 12916 (Brushton, NY)](home-value-distribution-12916.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12916>
+- [Home Value Distribution in ZIP Code 12919 (Champlain, NY)](home-value-distribution-12919.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12919>
+- [Home Value Distribution in ZIP Code 12921 (Chazy, NY)](home-value-distribution-12921.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12921>
+- [Home Value Distribution in ZIP Code 12932 (Elizabethtown, NY)](home-value-distribution-12932.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12932>
+- [Home Value Distribution in ZIP Code 12957 (Moira, NY)](home-value-distribution-12957.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12957>
+- [Home Value Distribution in ZIP Code 12958 (Mooers, NY)](home-value-distribution-12958.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12958>
+- [Home Value Distribution in ZIP Code 12966 (North Bangor, NY)](home-value-distribution-12966.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12966>
+- [Home Value Distribution in ZIP Code 12974 (Port Henry, NY)](home-value-distribution-12974.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12974>
+- [Home Value Distribution in ZIP Code 12979 (Rouses Point, NY)](home-value-distribution-12979.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12979>
+- [Home Value Distribution in ZIP Code 12986 (Tupper Lake, NY)](home-value-distribution-12986.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12986>
+- [Home Value Distribution in ZIP Code 12992 (West Chazy, NY)](home-value-distribution-12992.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/12992>
+- [Home Value Distribution in ZIP Code 13021 (Auburn, NY)](home-value-distribution-13021.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13021>
+- [Home Value Distribution in ZIP Code 13032 (Canastota, NY)](home-value-distribution-13032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13032>
+- [Home Value Distribution in ZIP Code 13036 (Central Square, NY)](home-value-distribution-13036.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13036>
+- [Home Value Distribution in ZIP Code 13037 (Chittenango, NY)](home-value-distribution-13037.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13037>
+- [Home Value Distribution in ZIP Code 13040 (Cincinnatus, NY)](home-value-distribution-13040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13040>
+- [Home Value Distribution in ZIP Code 13045 (Cortland, NY)](home-value-distribution-13045.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13045>
+- [Home Value Distribution in ZIP Code 13052 (De Ruyter, NY)](home-value-distribution-13052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13052>
+- [Home Value Distribution in ZIP Code 13053 (Dryden, NY)](home-value-distribution-13053.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13053>
+- [Home Value Distribution in ZIP Code 13057 (East Syracuse, NY)](home-value-distribution-13057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13057>
+- [Home Value Distribution in ZIP Code 13073 (Groton, NY)](home-value-distribution-13073.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13073>
+- [Home Value Distribution in ZIP Code 13074 (Hannibal, NY)](home-value-distribution-13074.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13074>
+- [Home Value Distribution in ZIP Code 13077 (Homer, NY)](home-value-distribution-13077.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13077>
+- [Home Value Distribution in ZIP Code 13080 (Jordan, NY)](home-value-distribution-13080.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13080>
+- [Home Value Distribution in ZIP Code 13083 (Lacona, NY)](home-value-distribution-13083.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13083>
+- [Home Value Distribution in ZIP Code 13084 (La Fayette, NY)](home-value-distribution-13084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13084>
+- [Home Value Distribution in ZIP Code 13092 (Locke, NY)](home-value-distribution-13092.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13092>
+- [Home Value Distribution in ZIP Code 13101 (Mc Graw, NY)](home-value-distribution-13101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13101>
+- [Home Value Distribution in ZIP Code 13104 (Manlius, NY)](home-value-distribution-13104.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13104>
+- [Home Value Distribution in ZIP Code 13108 (Marcellus, NY)](home-value-distribution-13108.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13108>
+- [Home Value Distribution in ZIP Code 13112 (Memphis, NY)](home-value-distribution-13112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13112>
+- [Home Value Distribution in ZIP Code 13116 (Minoa, NY)](home-value-distribution-13116.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13116>
+- [Home Value Distribution in ZIP Code 13131 (Parish, NY)](home-value-distribution-13131.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13131>
+- [Home Value Distribution in ZIP Code 13135 (Phoenix, NY)](home-value-distribution-13135.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13135>
+- [Home Value Distribution in ZIP Code 13146 (Savannah, NY)](home-value-distribution-13146.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13146>
+- [Home Value Distribution in ZIP Code 13156 (Sterling, NY)](home-value-distribution-13156.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13156>
+- [Home Value Distribution in ZIP Code 13203 (Syracuse, NY)](home-value-distribution-13203.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13203>
+- [Home Value Distribution in ZIP Code 13209 (Syracuse, NY)](home-value-distribution-13209.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13209>
+- [Home Value Distribution in ZIP Code 13308 (Blossvale, NY)](home-value-distribution-13308.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13308>
+- [Home Value Distribution in ZIP Code 13326 (Cooperstown, NY)](home-value-distribution-13326.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13326>
+- [Home Value Distribution in ZIP Code 13328 (Deansboro, NY)](home-value-distribution-13328.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13328>
+- [Home Value Distribution in ZIP Code 13329 (Dolgeville, NY)](home-value-distribution-13329.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13329>
+- [Home Value Distribution in ZIP Code 13340 (Frankfort, NY)](home-value-distribution-13340.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13340>
+- [Home Value Distribution in ZIP Code 13350 (Herkimer, NY)](home-value-distribution-13350.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13350>
+- [Home Value Distribution in ZIP Code 13365 (Little Falls, NY)](home-value-distribution-13365.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13365>
+- [Home Value Distribution in ZIP Code 13408 (Morrisville, NY)](home-value-distribution-13408.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13408>
+- [Home Value Distribution in ZIP Code 13424 (Oriskany, NY)](home-value-distribution-13424.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13424>
+- [Home Value Distribution in ZIP Code 13439 (Richfield Springs, NY)](home-value-distribution-13439.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13439>
+- [Home Value Distribution in ZIP Code 13478 (Verona, NY)](home-value-distribution-13478.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13478>
+- [Home Value Distribution in ZIP Code 13495 (Yorkville, NY)](home-value-distribution-13495.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13495>
+- [Home Value Distribution in ZIP Code 13502 (Utica, NY)](home-value-distribution-13502.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13502>
+- [Home Value Distribution in ZIP Code 13612 (Black River, NY)](home-value-distribution-13612.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13612>
+- [Home Value Distribution in ZIP Code 13620 (Castorland, NY)](home-value-distribution-13620.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13620>
+- [Home Value Distribution in ZIP Code 13624 (Clayton, NY)](home-value-distribution-13624.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13624>
+- [Home Value Distribution in ZIP Code 13642 (Gouverneur, NY)](home-value-distribution-13642.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13642>
+- [Home Value Distribution in ZIP Code 13650 (Henderson, NY)](home-value-distribution-13650.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13650>
+- [Home Value Distribution in ZIP Code 13652 (Hermon, NY)](home-value-distribution-13652.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13652>
+- [Home Value Distribution in ZIP Code 13655 (Hogansburg, NY)](home-value-distribution-13655.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13655>
+- [Home Value Distribution in ZIP Code 13661 (Mannsville, NY)](home-value-distribution-13661.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13661>
+- [Home Value Distribution in ZIP Code 13662 (Massena, NY)](home-value-distribution-13662.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13662>
+- [Home Value Distribution in ZIP Code 13667 (Norfolk, NY)](home-value-distribution-13667.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13667>
+- [Home Value Distribution in ZIP Code 13669 (Ogdensburg, NY)](home-value-distribution-13669.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13669>
+- [Home Value Distribution in ZIP Code 13673 (Philadelphia, NY)](home-value-distribution-13673.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13673>
+- [Home Value Distribution in ZIP Code 13691 (Theresa, NY)](home-value-distribution-13691.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13691>
+- [Home Value Distribution in ZIP Code 13743 (Candor, NY)](home-value-distribution-13743.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13743>
+- [Home Value Distribution in ZIP Code 13746 (Chenango Forks, NY)](home-value-distribution-13746.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13746>
+- [Home Value Distribution in ZIP Code 13753 (Delhi, NY)](home-value-distribution-13753.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13753>
+- [Home Value Distribution in ZIP Code 13754 (Deposit, NY)](home-value-distribution-13754.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13754>
+- [Home Value Distribution in ZIP Code 13775 (Franklin, NY)](home-value-distribution-13775.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13775>
+- [Home Value Distribution in ZIP Code 13787 (Harpursville, NY)](home-value-distribution-13787.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13787>
+- [Home Value Distribution in ZIP Code 13790 (Johnson City, NY)](home-value-distribution-13790.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13790>
+- [Home Value Distribution in ZIP Code 13811 (Newark Valley, NY)](home-value-distribution-13811.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13811>
+- [Home Value Distribution in ZIP Code 13830 (Oxford, NY)](home-value-distribution-13830.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13830>
+- [Home Value Distribution in ZIP Code 13833 (Port Crane, NY)](home-value-distribution-13833.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13833>
+- [Home Value Distribution in ZIP Code 13838 (Sidney, NY)](home-value-distribution-13838.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13838>
+- [Home Value Distribution in ZIP Code 13862 (Whitney Point, NY)](home-value-distribution-13862.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13862>
+- [Home Value Distribution in ZIP Code 13865 (Windsor, NY)](home-value-distribution-13865.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13865>
+- [Home Value Distribution in ZIP Code 13903 (Binghamton, NY)](home-value-distribution-13903.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/13903>
+- [Home Value Distribution in ZIP Code 14004 (Alden, NY)](home-value-distribution-14004.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14004>
+- [Home Value Distribution in ZIP Code 14005 (Alexander, NY)](home-value-distribution-14005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14005>
+- [Home Value Distribution in ZIP Code 14040 (Darien Center, NY)](home-value-distribution-14040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14040>
+- [Home Value Distribution in ZIP Code 14057 (Eden, NY)](home-value-distribution-14057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14057>
+- [Home Value Distribution in ZIP Code 14059 (Elma, NY)](home-value-distribution-14059.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14059>
+- [Home Value Distribution in ZIP Code 14062 (Forestville, NY)](home-value-distribution-14062.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14062>
+- [Home Value Distribution in ZIP Code 14063 (Fredonia, NY)](home-value-distribution-14063.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14063>
+- [Home Value Distribution in ZIP Code 14080 (Holland, NY)](home-value-distribution-14080.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14080>
+- [Home Value Distribution in ZIP Code 14092 (Lewiston, NY)](home-value-distribution-14092.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14092>
+- [Home Value Distribution in ZIP Code 14125 (Oakfield, NY)](home-value-distribution-14125.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14125>
+- [Home Value Distribution in ZIP Code 14136 (Silver Creek, NY)](home-value-distribution-14136.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14136>
+- [Home Value Distribution in ZIP Code 14139 (South Wales, NY)](home-value-distribution-14139.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14139>
+- [Home Value Distribution in ZIP Code 14150 (Tonawanda, NY)](home-value-distribution-14150.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14150>
+- [Home Value Distribution in ZIP Code 14170 (West Falls, NY)](home-value-distribution-14170.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14170>
+- [Home Value Distribution in ZIP Code 14174 (Youngstown, NY)](home-value-distribution-14174.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14174>
+- [Home Value Distribution in ZIP Code 14209 (Buffalo, NY)](home-value-distribution-14209.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14209>
+- [Home Value Distribution in ZIP Code 14210 (Buffalo, NY)](home-value-distribution-14210.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14210>
+- [Home Value Distribution in ZIP Code 14211 (Buffalo, NY)](home-value-distribution-14211.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14211>
+- [Home Value Distribution in ZIP Code 14214 (Buffalo, NY)](home-value-distribution-14214.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14214>
+- [Home Value Distribution in ZIP Code 14219 (Buffalo, NY)](home-value-distribution-14219.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14219>
+- [Home Value Distribution in ZIP Code 14221 (Buffalo, NY)](home-value-distribution-14221.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14221>
+- [Home Value Distribution in ZIP Code 14224 (Buffalo, NY)](home-value-distribution-14224.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14224>
+- [Home Value Distribution in ZIP Code 14226 (Buffalo, NY)](home-value-distribution-14226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14226>
+- [Home Value Distribution in ZIP Code 14227 (Buffalo, NY)](home-value-distribution-14227.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14227>
+- [Home Value Distribution in ZIP Code 14301 (Niagara Falls, NY)](home-value-distribution-14301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14301>
+- [Home Value Distribution in ZIP Code 14305 (Niagara Falls, NY)](home-value-distribution-14305.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14305>
+- [Home Value Distribution in ZIP Code 14411 (Albion, NY)](home-value-distribution-14411.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14411>
+- [Home Value Distribution in ZIP Code 14427 (Castile, NY)](home-value-distribution-14427.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14427>
+- [Home Value Distribution in ZIP Code 14435 (Conesus, NY)](home-value-distribution-14435.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14435>
+- [Home Value Distribution in ZIP Code 14456 (Geneva, NY)](home-value-distribution-14456.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14456>
+- [Home Value Distribution in ZIP Code 14466 (Hemlock, NY)](home-value-distribution-14466.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14466>
+- [Home Value Distribution in ZIP Code 14467 (Henrietta, NY)](home-value-distribution-14467.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14467>
+- [Home Value Distribution in ZIP Code 14468 (Hilton, NY)](home-value-distribution-14468.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14468>
+- [Home Value Distribution in ZIP Code 14469 (Bloomfield, NY)](home-value-distribution-14469.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14469>
+- [Home Value Distribution in ZIP Code 14472 (Honeoye Falls, NY)](home-value-distribution-14472.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14472>
+- [Home Value Distribution in ZIP Code 14476 (Kendall, NY)](home-value-distribution-14476.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14476>
+- [Home Value Distribution in ZIP Code 14477 (Kent, NY)](home-value-distribution-14477.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14477>
+- [Home Value Distribution in ZIP Code 14481 (Leicester, NY)](home-value-distribution-14481.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14481>
+- [Home Value Distribution in ZIP Code 14502 (Macedon, NY)](home-value-distribution-14502.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14502>
+- [Home Value Distribution in ZIP Code 14505 (Marion, NY)](home-value-distribution-14505.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14505>
+- [Home Value Distribution in ZIP Code 14525 (Pavilion, NY)](home-value-distribution-14525.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14525>
+- [Home Value Distribution in ZIP Code 14530 (Perry, NY)](home-value-distribution-14530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14530>
+- [Home Value Distribution in ZIP Code 14532 (Phelps, NY)](home-value-distribution-14532.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14532>
+- [Home Value Distribution in ZIP Code 14544 (Rushville, NY)](home-value-distribution-14544.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14544>
+- [Home Value Distribution in ZIP Code 14555 (Sodus Point, NY)](home-value-distribution-14555.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14555>
+- [Home Value Distribution in ZIP Code 14568 (Walworth, NY)](home-value-distribution-14568.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14568>
+- [Home Value Distribution in ZIP Code 14589 (Williamson, NY)](home-value-distribution-14589.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14589>
+- [Home Value Distribution in ZIP Code 14607 (Rochester, NY)](home-value-distribution-14607.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14607>
+- [Home Value Distribution in ZIP Code 14609 (Rochester, NY)](home-value-distribution-14609.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14609>
+- [Home Value Distribution in ZIP Code 14612 (Rochester, NY)](home-value-distribution-14612.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14612>
+- [Home Value Distribution in ZIP Code 14613 (Rochester, NY)](home-value-distribution-14613.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14613>
+- [Home Value Distribution in ZIP Code 14617 (Rochester, NY)](home-value-distribution-14617.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14617>
+- [Home Value Distribution in ZIP Code 14618 (Rochester, NY)](home-value-distribution-14618.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14618>
+- [Home Value Distribution in ZIP Code 14622 (Rochester, NY)](home-value-distribution-14622.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14622>
+- [Home Value Distribution in ZIP Code 14624 (Rochester, NY)](home-value-distribution-14624.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14624>
+- [Home Value Distribution in ZIP Code 14625 (Rochester, NY)](home-value-distribution-14625.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14625>
+- [Home Value Distribution in ZIP Code 14626 (Rochester, NY)](home-value-distribution-14626.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14626>
+- [Home Value Distribution in ZIP Code 14710 (Ashville, NY)](home-value-distribution-14710.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14710>
+- [Home Value Distribution in ZIP Code 14712 (Bemus Point, NY)](home-value-distribution-14712.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14712>
+- [Home Value Distribution in ZIP Code 14718 (Cassadaga, NY)](home-value-distribution-14718.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14718>
+- [Home Value Distribution in ZIP Code 14719 (Cattaraugus, NY)](home-value-distribution-14719.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14719>
+- [Home Value Distribution in ZIP Code 14724 (Clymer, NY)](home-value-distribution-14724.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14724>
+- [Home Value Distribution in ZIP Code 14727 (Cuba, NY)](home-value-distribution-14727.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14727>
+- [Home Value Distribution in ZIP Code 14733 (Falconer, NY)](home-value-distribution-14733.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14733>
+- [Home Value Distribution in ZIP Code 14737 (Franklinville, NY)](home-value-distribution-14737.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14737>
+- [Home Value Distribution in ZIP Code 14739 (Friendship, NY)](home-value-distribution-14739.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14739>
+- [Home Value Distribution in ZIP Code 14741 (Great Valley, NY)](home-value-distribution-14741.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14741>
+- [Home Value Distribution in ZIP Code 14760 (Olean, NY)](home-value-distribution-14760.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14760>
+- [Home Value Distribution in ZIP Code 14770 (Portville, NY)](home-value-distribution-14770.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14770>
+- [Home Value Distribution in ZIP Code 14782 (Sinclairville, NY)](home-value-distribution-14782.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14782>
+- [Home Value Distribution in ZIP Code 14807 (Arkport, NY)](home-value-distribution-14807.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14807>
+- [Home Value Distribution in ZIP Code 14810 (Bath, NY)](home-value-distribution-14810.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14810>
+- [Home Value Distribution in ZIP Code 14813 (Belmont, NY)](home-value-distribution-14813.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14813>
+- [Home Value Distribution in ZIP Code 14818 (Burdett, NY)](home-value-distribution-14818.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14818>
+- [Home Value Distribution in ZIP Code 14837 (Dundee, NY)](home-value-distribution-14837.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14837>
+- [Home Value Distribution in ZIP Code 14840 (Hammondsport, NY)](home-value-distribution-14840.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14840>
+- [Home Value Distribution in ZIP Code 14867 (Newfield, NY)](home-value-distribution-14867.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14867>
+- [Home Value Distribution in ZIP Code 14870 (Painted Post, NY)](home-value-distribution-14870.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14870>
+- [Home Value Distribution in ZIP Code 14880 (Scio, NY)](home-value-distribution-14880.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14880>
+- [Home Value Distribution in ZIP Code 14882 (Lansing, NY)](home-value-distribution-14882.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14882>
+- [Home Value Distribution in ZIP Code 14883 (Spencer, NY)](home-value-distribution-14883.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14883>
+- [Home Value Distribution in ZIP Code 14895 (Wellsville, NY)](home-value-distribution-14895.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14895>
+- [Home Value Distribution in ZIP Code 14903 (Elmira, NY)](home-value-distribution-14903.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14903>
+- [Home Value Distribution in ZIP Code 14904 (Elmira, NY)](home-value-distribution-14904.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/14904>
+- [Home Value Distribution in ZIP Code 15001 (Aliquippa, PA)](home-value-distribution-15001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15001>
+- [Home Value Distribution in ZIP Code 15005 (Baden, PA)](home-value-distribution-15005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15005>
+- [Home Value Distribution in ZIP Code 15009 (Beaver, PA)](home-value-distribution-15009.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15009>
+- [Home Value Distribution in ZIP Code 15015 (Bradfordwoods, PA)](home-value-distribution-15015.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15015>
+- [Home Value Distribution in ZIP Code 15021 (Burgettstown, PA)](home-value-distribution-15021.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15021>
+- [Home Value Distribution in ZIP Code 15025 (Clairton, PA)](home-value-distribution-15025.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15025>
+- [Home Value Distribution in ZIP Code 15026 (Clinton, PA)](home-value-distribution-15026.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15026>
+- [Home Value Distribution in ZIP Code 15042 (Freedom, PA)](home-value-distribution-15042.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15042>
+- [Home Value Distribution in ZIP Code 15071 (Oakdale, PA)](home-value-distribution-15071.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15071>
+- [Home Value Distribution in ZIP Code 15074 (Rochester, PA)](home-value-distribution-15074.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15074>
+- [Home Value Distribution in ZIP Code 15101 (Allison Park, PA)](home-value-distribution-15101.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15101>
+- [Home Value Distribution in ZIP Code 15104 (Braddock, PA)](home-value-distribution-15104.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15104>
+- [Home Value Distribution in ZIP Code 15106 (Carnegie, PA)](home-value-distribution-15106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15106>
+- [Home Value Distribution in ZIP Code 15126 (Imperial, PA)](home-value-distribution-15126.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15126>
+- [Home Value Distribution in ZIP Code 15131 (Mckeesport, PA)](home-value-distribution-15131.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15131>
+- [Home Value Distribution in ZIP Code 15137 (North Versailles, PA)](home-value-distribution-15137.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15137>
+- [Home Value Distribution in ZIP Code 15144 (Springdale, PA)](home-value-distribution-15144.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15144>
+- [Home Value Distribution in ZIP Code 15202 (Pittsburgh, PA)](home-value-distribution-15202.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15202>
+- [Home Value Distribution in ZIP Code 15207 (Pittsburgh, PA)](home-value-distribution-15207.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15207>
+- [Home Value Distribution in ZIP Code 15210 (Pittsburgh, PA)](home-value-distribution-15210.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15210>
+- [Home Value Distribution in ZIP Code 15211 (Pittsburgh, PA)](home-value-distribution-15211.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15211>
+- [Home Value Distribution in ZIP Code 15213 (Pittsburgh, PA)](home-value-distribution-15213.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15213>
+- [Home Value Distribution in ZIP Code 15215 (Pittsburgh, PA)](home-value-distribution-15215.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15215>
+- [Home Value Distribution in ZIP Code 15217 (Pittsburgh, PA)](home-value-distribution-15217.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15217>
+- [Home Value Distribution in ZIP Code 15234 (Pittsburgh, PA)](home-value-distribution-15234.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15234>
+- [Home Value Distribution in ZIP Code 15321 (Cecil, PA)](home-value-distribution-15321.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15321>
+- [Home Value Distribution in ZIP Code 15323 (Claysville, PA)](home-value-distribution-15323.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15323>
+- [Home Value Distribution in ZIP Code 15344 (Jefferson, PA)](home-value-distribution-15344.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15344>
+- [Home Value Distribution in ZIP Code 15345 (Marianna, PA)](home-value-distribution-15345.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15345>
+- [Home Value Distribution in ZIP Code 15349 (Mount Morris, PA)](home-value-distribution-15349.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15349>
+- [Home Value Distribution in ZIP Code 15360 (Scenery Hill, PA)](home-value-distribution-15360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15360>
+- [Home Value Distribution in ZIP Code 15401 (Uniontown, PA)](home-value-distribution-15401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15401>
+- [Home Value Distribution in ZIP Code 15417 (Brownsville, PA)](home-value-distribution-15417.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15417>
+- [Home Value Distribution in ZIP Code 15431 (Dunbar, PA)](home-value-distribution-15431.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15431>
+- [Home Value Distribution in ZIP Code 15437 (Farmington, PA)](home-value-distribution-15437.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15437>
+- [Home Value Distribution in ZIP Code 15438 (Fayette City, PA)](home-value-distribution-15438.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15438>
+- [Home Value Distribution in ZIP Code 15445 (Hopwood, PA)](home-value-distribution-15445.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15445>
+- [Home Value Distribution in ZIP Code 15461 (Masontown, PA)](home-value-distribution-15461.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15461>
+- [Home Value Distribution in ZIP Code 15464 (Mill Run, PA)](home-value-distribution-15464.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15464>
+- [Home Value Distribution in ZIP Code 15468 (New Salem, PA)](home-value-distribution-15468.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15468>
+- [Home Value Distribution in ZIP Code 15469 (Normalville, PA)](home-value-distribution-15469.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15469>
+- [Home Value Distribution in ZIP Code 15478 (Smithfield, PA)](home-value-distribution-15478.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15478>
+- [Home Value Distribution in ZIP Code 15479 (Smithton, PA)](home-value-distribution-15479.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15479>
+- [Home Value Distribution in ZIP Code 15486 (Vanderbilt, PA)](home-value-distribution-15486.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15486>
+- [Home Value Distribution in ZIP Code 15501 (Somerset, PA)](home-value-distribution-15501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15501>
+- [Home Value Distribution in ZIP Code 15530 (Berlin, PA)](home-value-distribution-15530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15530>
+- [Home Value Distribution in ZIP Code 15541 (Friedens, PA)](home-value-distribution-15541.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15541>
+- [Home Value Distribution in ZIP Code 15558 (Salisbury, PA)](home-value-distribution-15558.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15558>
+- [Home Value Distribution in ZIP Code 15559 (Schellsburg, PA)](home-value-distribution-15559.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15559>
+- [Home Value Distribution in ZIP Code 15632 (Export, PA)](home-value-distribution-15632.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15632>
+- [Home Value Distribution in ZIP Code 15636 (Harrison City, PA)](home-value-distribution-15636.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15636>
+- [Home Value Distribution in ZIP Code 15644 (Jeannette, PA)](home-value-distribution-15644.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15644>
+- [Home Value Distribution in ZIP Code 15650 (Latrobe, PA)](home-value-distribution-15650.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15650>
+- [Home Value Distribution in ZIP Code 15665 (Manor, PA)](home-value-distribution-15665.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15665>
+- [Home Value Distribution in ZIP Code 15672 (New Stanton, PA)](home-value-distribution-15672.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15672>
+- [Home Value Distribution in ZIP Code 15679 (Ruffs Dale, PA)](home-value-distribution-15679.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15679>
+- [Home Value Distribution in ZIP Code 15681 (Saltsburg, PA)](home-value-distribution-15681.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15681>
+- [Home Value Distribution in ZIP Code 15697 (Youngwood, PA)](home-value-distribution-15697.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15697>
+- [Home Value Distribution in ZIP Code 15714 (Northern Cambria, PA)](home-value-distribution-15714.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15714>
+- [Home Value Distribution in ZIP Code 15724 (Cherry Tree, PA)](home-value-distribution-15724.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15724>
+- [Home Value Distribution in ZIP Code 15747 (Home, PA)](home-value-distribution-15747.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15747>
+- [Home Value Distribution in ZIP Code 15757 (Mahaffey, PA)](home-value-distribution-15757.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15757>
+- [Home Value Distribution in ZIP Code 15774 (Shelocta, PA)](home-value-distribution-15774.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15774>
+- [Home Value Distribution in ZIP Code 15801 (Du Bois, PA)](home-value-distribution-15801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15801>
+- [Home Value Distribution in ZIP Code 15824 (Brockway, PA)](home-value-distribution-15824.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15824>
+- [Home Value Distribution in ZIP Code 15845 (Johnsonburg, PA)](home-value-distribution-15845.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15845>
+- [Home Value Distribution in ZIP Code 15846 (Kersey, PA)](home-value-distribution-15846.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15846>
+- [Home Value Distribution in ZIP Code 15857 (Saint Marys, PA)](home-value-distribution-15857.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15857>
+- [Home Value Distribution in ZIP Code 15926 (Central City, PA)](home-value-distribution-15926.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15926>
+- [Home Value Distribution in ZIP Code 15931 (Ebensburg, PA)](home-value-distribution-15931.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15931>
+- [Home Value Distribution in ZIP Code 15940 (Loretto, PA)](home-value-distribution-15940.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15940>
+- [Home Value Distribution in ZIP Code 15942 (Mineral Point, PA)](home-value-distribution-15942.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15942>
+- [Home Value Distribution in ZIP Code 15943 (Nanty Glo, PA)](home-value-distribution-15943.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15943>
+- [Home Value Distribution in ZIP Code 15944 (New Florence, PA)](home-value-distribution-15944.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15944>
+- [Home Value Distribution in ZIP Code 15955 (Sidman, PA)](home-value-distribution-15955.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15955>
+- [Home Value Distribution in ZIP Code 15958 (Summerhill, PA)](home-value-distribution-15958.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15958>
+- [Home Value Distribution in ZIP Code 15963 (Windber, PA)](home-value-distribution-15963.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/15963>
+- [Home Value Distribution in ZIP Code 16023 (Cabot, PA)](home-value-distribution-16023.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16023>
+- [Home Value Distribution in ZIP Code 16034 (Fenelton, PA)](home-value-distribution-16034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16034>
+- [Home Value Distribution in ZIP Code 16038 (Harrisville, PA)](home-value-distribution-16038.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16038>
+- [Home Value Distribution in ZIP Code 16049 (Parker, PA)](home-value-distribution-16049.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16049>
+- [Home Value Distribution in ZIP Code 16052 (Prospect, PA)](home-value-distribution-16052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16052>
+- [Home Value Distribution in ZIP Code 16053 (Renfrew, PA)](home-value-distribution-16053.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16053>
+- [Home Value Distribution in ZIP Code 16115 (Darlington, PA)](home-value-distribution-16115.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16115>
+- [Home Value Distribution in ZIP Code 16134 (Jamestown, PA)](home-value-distribution-16134.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16134>
+- [Home Value Distribution in ZIP Code 16137 (Mercer, PA)](home-value-distribution-16137.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16137>
+- [Home Value Distribution in ZIP Code 16141 (New Galilee, PA)](home-value-distribution-16141.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16141>
+- [Home Value Distribution in ZIP Code 16143 (Pulaski, PA)](home-value-distribution-16143.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16143>
+- [Home Value Distribution in ZIP Code 16150 (Sharpsville, PA)](home-value-distribution-16150.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16150>
+- [Home Value Distribution in ZIP Code 16156 (Volant, PA)](home-value-distribution-16156.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16156>
+- [Home Value Distribution in ZIP Code 16159 (West Middlesex, PA)](home-value-distribution-16159.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16159>
+- [Home Value Distribution in ZIP Code 16201 (Kittanning, PA)](home-value-distribution-16201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16201>
+- [Home Value Distribution in ZIP Code 16232 (Knox, PA)](home-value-distribution-16232.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16232>
+- [Home Value Distribution in ZIP Code 16254 (Shippenville, PA)](home-value-distribution-16254.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16254>
+- [Home Value Distribution in ZIP Code 16259 (Templeton, PA)](home-value-distribution-16259.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16259>
+- [Home Value Distribution in ZIP Code 16316 (Conneaut Lake, PA)](home-value-distribution-16316.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16316>
+- [Home Value Distribution in ZIP Code 16323 (Franklin, PA)](home-value-distribution-16323.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16323>
+- [Home Value Distribution in ZIP Code 16335 (Meadville, PA)](home-value-distribution-16335.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16335>
+- [Home Value Distribution in ZIP Code 16341 (Pleasantville, PA)](home-value-distribution-16341.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16341>
+- [Home Value Distribution in ZIP Code 16342 (Polk, PA)](home-value-distribution-16342.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16342>
+- [Home Value Distribution in ZIP Code 16345 (Russell, PA)](home-value-distribution-16345.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16345>
+- [Home Value Distribution in ZIP Code 16350 (Sugar Grove, PA)](home-value-distribution-16350.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16350>
+- [Home Value Distribution in ZIP Code 16351 (Tidioute, PA)](home-value-distribution-16351.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16351>
+- [Home Value Distribution in ZIP Code 16353 (Tionesta, PA)](home-value-distribution-16353.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16353>
+- [Home Value Distribution in ZIP Code 16354 (Titusville, PA)](home-value-distribution-16354.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16354>
+- [Home Value Distribution in ZIP Code 16365 (Warren, PA)](home-value-distribution-16365.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16365>
+- [Home Value Distribution in ZIP Code 16401 (Albion, PA)](home-value-distribution-16401.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16401>
+- [Home Value Distribution in ZIP Code 16403 (Cambridge Springs, PA)](home-value-distribution-16403.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16403>
+- [Home Value Distribution in ZIP Code 16417 (Girard, PA)](home-value-distribution-16417.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16417>
+- [Home Value Distribution in ZIP Code 16423 (Lake City, PA)](home-value-distribution-16423.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16423>
+- [Home Value Distribution in ZIP Code 16438 (Union City, PA)](home-value-distribution-16438.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16438>
+- [Home Value Distribution in ZIP Code 16602 (Altoona, PA)](home-value-distribution-16602.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16602>
+- [Home Value Distribution in ZIP Code 16617 (Bellwood, PA)](home-value-distribution-16617.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16617>
+- [Home Value Distribution in ZIP Code 16625 (Claysburg, PA)](home-value-distribution-16625.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16625>
+- [Home Value Distribution in ZIP Code 16627 (Coalport, PA)](home-value-distribution-16627.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16627>
+- [Home Value Distribution in ZIP Code 16630 (Cresson, PA)](home-value-distribution-16630.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16630>
+- [Home Value Distribution in ZIP Code 16639 (Fallentimber, PA)](home-value-distribution-16639.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16639>
+- [Home Value Distribution in ZIP Code 16641 (Gallitzin, PA)](home-value-distribution-16641.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16641>
+- [Home Value Distribution in ZIP Code 16652 (Huntingdon, PA)](home-value-distribution-16652.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16652>
+- [Home Value Distribution in ZIP Code 16662 (Martinsburg, PA)](home-value-distribution-16662.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16662>
+- [Home Value Distribution in ZIP Code 16678 (Saxton, PA)](home-value-distribution-16678.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16678>
+- [Home Value Distribution in ZIP Code 16822 (Beech Creek, PA)](home-value-distribution-16822.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16822>
+- [Home Value Distribution in ZIP Code 16823 (Bellefonte, PA)](home-value-distribution-16823.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16823>
+- [Home Value Distribution in ZIP Code 16866 (Philipsburg, PA)](home-value-distribution-16866.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16866>
+- [Home Value Distribution in ZIP Code 16870 (Port Matilda, PA)](home-value-distribution-16870.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16870>
+- [Home Value Distribution in ZIP Code 16922 (Galeton, PA)](home-value-distribution-16922.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16922>
+- [Home Value Distribution in ZIP Code 16923 (Genesee, PA)](home-value-distribution-16923.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16923>
+- [Home Value Distribution in ZIP Code 16950 (Westfield, PA)](home-value-distribution-16950.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/16950>
+- [Home Value Distribution in ZIP Code 17004 (Belleville, PA)](home-value-distribution-17004.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17004>
+- [Home Value Distribution in ZIP Code 17009 (Burnham, PA)](home-value-distribution-17009.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17009>
+- [Home Value Distribution in ZIP Code 17011 (Camp Hill, PA)](home-value-distribution-17011.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17011>
+- [Home Value Distribution in ZIP Code 17018 (Dauphin, PA)](home-value-distribution-17018.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17018>
+- [Home Value Distribution in ZIP Code 17032 (Halifax, PA)](home-value-distribution-17032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17032>
+- [Home Value Distribution in ZIP Code 17036 (Hummelstown, PA)](home-value-distribution-17036.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17036>
+- [Home Value Distribution in ZIP Code 17045 (Liverpool, PA)](home-value-distribution-17045.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17045>
+- [Home Value Distribution in ZIP Code 17047 (Loysville, PA)](home-value-distribution-17047.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17047>
+- [Home Value Distribution in ZIP Code 17048 (Lykens, PA)](home-value-distribution-17048.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17048>
+- [Home Value Distribution in ZIP Code 17051 (Mc Veytown, PA)](home-value-distribution-17051.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17051>
+- [Home Value Distribution in ZIP Code 17055 (Mechanicsburg, PA)](home-value-distribution-17055.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17055>
+- [Home Value Distribution in ZIP Code 17057 (Middletown, PA)](home-value-distribution-17057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17057>
+- [Home Value Distribution in ZIP Code 17062 (Millerstown, PA)](home-value-distribution-17062.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17062>
+- [Home Value Distribution in ZIP Code 17063 (Milroy, PA)](home-value-distribution-17063.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17063>
+- [Home Value Distribution in ZIP Code 17065 (Mount Holly Springs, PA)](home-value-distribution-17065.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17065>
+- [Home Value Distribution in ZIP Code 17068 (New Bloomfield, PA)](home-value-distribution-17068.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17068>
+- [Home Value Distribution in ZIP Code 17073 (Newmanstown, PA)](home-value-distribution-17073.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17073>
+- [Home Value Distribution in ZIP Code 17082 (Port Royal, PA)](home-value-distribution-17082.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17082>
+- [Home Value Distribution in ZIP Code 17090 (Shermans Dale, PA)](home-value-distribution-17090.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17090>
+- [Home Value Distribution in ZIP Code 17098 (Williamstown, PA)](home-value-distribution-17098.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17098>
+- [Home Value Distribution in ZIP Code 17109 (Harrisburg, PA)](home-value-distribution-17109.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17109>
+- [Home Value Distribution in ZIP Code 17113 (Harrisburg, PA)](home-value-distribution-17113.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17113>
+- [Home Value Distribution in ZIP Code 17224 (Fort Loudon, PA)](home-value-distribution-17224.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17224>
+- [Home Value Distribution in ZIP Code 17225 (Greencastle, PA)](home-value-distribution-17225.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17225>
+- [Home Value Distribution in ZIP Code 17257 (Shippensburg, PA)](home-value-distribution-17257.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17257>
+- [Home Value Distribution in ZIP Code 17268 (Waynesboro, PA)](home-value-distribution-17268.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17268>
+- [Home Value Distribution in ZIP Code 17301 (Abbottstown, PA)](home-value-distribution-17301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17301>
+- [Home Value Distribution in ZIP Code 17304 (Aspers, PA)](home-value-distribution-17304.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17304>
+- [Home Value Distribution in ZIP Code 17309 (Brogue, PA)](home-value-distribution-17309.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17309>
+- [Home Value Distribution in ZIP Code 17316 (East Berlin, PA)](home-value-distribution-17316.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17316>
+- [Home Value Distribution in ZIP Code 17320 (Fairfield, PA)](home-value-distribution-17320.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17320>
+- [Home Value Distribution in ZIP Code 17322 (Felton, PA)](home-value-distribution-17322.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17322>
+- [Home Value Distribution in ZIP Code 17339 (Lewisberry, PA)](home-value-distribution-17339.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17339>
+- [Home Value Distribution in ZIP Code 17368 (Wrightsville, PA)](home-value-distribution-17368.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17368>
+- [Home Value Distribution in ZIP Code 17370 (York Haven, PA)](home-value-distribution-17370.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17370>
+- [Home Value Distribution in ZIP Code 17372 (York Springs, PA)](home-value-distribution-17372.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17372>
+- [Home Value Distribution in ZIP Code 17406 (York, PA)](home-value-distribution-17406.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17406>
+- [Home Value Distribution in ZIP Code 17408 (York, PA)](home-value-distribution-17408.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17408>
+- [Home Value Distribution in ZIP Code 17501 (Akron, PA)](home-value-distribution-17501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17501>
+- [Home Value Distribution in ZIP Code 17509 (Christiana, PA)](home-value-distribution-17509.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17509>
+- [Home Value Distribution in ZIP Code 17516 (Conestoga, PA)](home-value-distribution-17516.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17516>
+- [Home Value Distribution in ZIP Code 17517 (Denver, PA)](home-value-distribution-17517.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17517>
+- [Home Value Distribution in ZIP Code 17519 (East Earl, PA)](home-value-distribution-17519.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17519>
+- [Home Value Distribution in ZIP Code 17522 (Ephrata, PA)](home-value-distribution-17522.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17522>
+- [Home Value Distribution in ZIP Code 17527 (Gap, PA)](home-value-distribution-17527.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17527>
+- [Home Value Distribution in ZIP Code 17529 (Gordonville, PA)](home-value-distribution-17529.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17529>
+- [Home Value Distribution in ZIP Code 17536 (Kirkwood, PA)](home-value-distribution-17536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17536>
+- [Home Value Distribution in ZIP Code 17538 (Landisville, PA)](home-value-distribution-17538.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17538>
+- [Home Value Distribution in ZIP Code 17554 (Mountville, PA)](home-value-distribution-17554.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17554>
+- [Home Value Distribution in ZIP Code 17555 (Narvon, PA)](home-value-distribution-17555.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17555>
+- [Home Value Distribution in ZIP Code 17557 (New Holland, PA)](home-value-distribution-17557.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17557>
+- [Home Value Distribution in ZIP Code 17563 (Peach Bottom, PA)](home-value-distribution-17563.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17563>
+- [Home Value Distribution in ZIP Code 17565 (Pequea, PA)](home-value-distribution-17565.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17565>
+- [Home Value Distribution in ZIP Code 17582 (Washington Boro, PA)](home-value-distribution-17582.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17582>
+- [Home Value Distribution in ZIP Code 17701 (Williamsport, PA)](home-value-distribution-17701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17701>
+- [Home Value Distribution in ZIP Code 17702 (Williamsport, PA)](home-value-distribution-17702.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17702>
+- [Home Value Distribution in ZIP Code 17721 (Avis, PA)](home-value-distribution-17721.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17721>
+- [Home Value Distribution in ZIP Code 17740 (Jersey Shore, PA)](home-value-distribution-17740.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17740>
+- [Home Value Distribution in ZIP Code 17747 (Loganton, PA)](home-value-distribution-17747.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17747>
+- [Home Value Distribution in ZIP Code 17801 (Sunbury, PA)](home-value-distribution-17801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17801>
+- [Home Value Distribution in ZIP Code 17820 (Catawissa, PA)](home-value-distribution-17820.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17820>
+- [Home Value Distribution in ZIP Code 17842 (Middleburg, PA)](home-value-distribution-17842.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17842>
+- [Home Value Distribution in ZIP Code 17844 (Mifflinburg, PA)](home-value-distribution-17844.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17844>
+- [Home Value Distribution in ZIP Code 17845 (Millmont, PA)](home-value-distribution-17845.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17845>
+- [Home Value Distribution in ZIP Code 17859 (Orangeville, PA)](home-value-distribution-17859.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17859>
+- [Home Value Distribution in ZIP Code 17860 (Paxinos, PA)](home-value-distribution-17860.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17860>
+- [Home Value Distribution in ZIP Code 17870 (Selinsgrove, PA)](home-value-distribution-17870.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17870>
+- [Home Value Distribution in ZIP Code 17961 (Orwigsburg, PA)](home-value-distribution-17961.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17961>
+- [Home Value Distribution in ZIP Code 17965 (Port Carbon, PA)](home-value-distribution-17965.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17965>
+- [Home Value Distribution in ZIP Code 17967 (Ringtown, PA)](home-value-distribution-17967.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17967>
+- [Home Value Distribution in ZIP Code 17976 (Shenandoah, PA)](home-value-distribution-17976.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17976>
+- [Home Value Distribution in ZIP Code 17983 (Valley View, PA)](home-value-distribution-17983.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/17983>
+- [Home Value Distribution in ZIP Code 18014 (Bath, PA)](home-value-distribution-18014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18014>
+- [Home Value Distribution in ZIP Code 18015 (Bethlehem, PA)](home-value-distribution-18015.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18015>
+- [Home Value Distribution in ZIP Code 18032 (Catasauqua, PA)](home-value-distribution-18032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18032>
+- [Home Value Distribution in ZIP Code 18034 (Center Valley, PA)](home-value-distribution-18034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18034>
+- [Home Value Distribution in ZIP Code 18037 (Coplay, PA)](home-value-distribution-18037.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18037>
+- [Home Value Distribution in ZIP Code 18038 (Danielsville, PA)](home-value-distribution-18038.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18038>
+- [Home Value Distribution in ZIP Code 18040 (Easton, PA)](home-value-distribution-18040.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18040>
+- [Home Value Distribution in ZIP Code 18052 (Whitehall, PA)](home-value-distribution-18052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18052>
+- [Home Value Distribution in ZIP Code 18053 (Germansville, PA)](home-value-distribution-18053.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18053>
+- [Home Value Distribution in ZIP Code 18062 (Macungie, PA)](home-value-distribution-18062.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18062>
+- [Home Value Distribution in ZIP Code 18066 (New Tripoli, PA)](home-value-distribution-18066.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18066>
+- [Home Value Distribution in ZIP Code 18091 (Wind Gap, PA)](home-value-distribution-18091.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18091>
+- [Home Value Distribution in ZIP Code 18092 (Zionsville, PA)](home-value-distribution-18092.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18092>
+- [Home Value Distribution in ZIP Code 18106 (Allentown, PA)](home-value-distribution-18106.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18106>
+- [Home Value Distribution in ZIP Code 18109 (Allentown, PA)](home-value-distribution-18109.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18109>
+- [Home Value Distribution in ZIP Code 18201 (Hazleton, PA)](home-value-distribution-18201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18201>
+- [Home Value Distribution in ZIP Code 18202 (Hazleton, PA)](home-value-distribution-18202.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18202>
+- [Home Value Distribution in ZIP Code 18210 (Albrightsville, PA)](home-value-distribution-18210.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18210>
+- [Home Value Distribution in ZIP Code 18218 (Coaldale, PA)](home-value-distribution-18218.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18218>
+- [Home Value Distribution in ZIP Code 18222 (Drums, PA)](home-value-distribution-18222.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18222>
+- [Home Value Distribution in ZIP Code 18237 (Mcadoo, PA)](home-value-distribution-18237.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18237>
+- [Home Value Distribution in ZIP Code 18240 (Nesquehoning, PA)](home-value-distribution-18240.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18240>
+- [Home Value Distribution in ZIP Code 18252 (Tamaqua, PA)](home-value-distribution-18252.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18252>
+- [Home Value Distribution in ZIP Code 18255 (Weatherly, PA)](home-value-distribution-18255.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18255>
+- [Home Value Distribution in ZIP Code 18301 (East Stroudsburg, PA)](home-value-distribution-18301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18301>
+- [Home Value Distribution in ZIP Code 18322 (Brodheadsville, PA)](home-value-distribution-18322.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18322>
+- [Home Value Distribution in ZIP Code 18336 (Matamoras, PA)](home-value-distribution-18336.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18336>
+- [Home Value Distribution in ZIP Code 18346 (Pocono Summit, PA)](home-value-distribution-18346.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18346>
+- [Home Value Distribution in ZIP Code 18347 (Pocono Lake, PA)](home-value-distribution-18347.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18347>
+- [Home Value Distribution in ZIP Code 18353 (Saylorsburg, PA)](home-value-distribution-18353.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18353>
+- [Home Value Distribution in ZIP Code 18360 (Stroudsburg, PA)](home-value-distribution-18360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18360>
+- [Home Value Distribution in ZIP Code 18407 (Carbondale, PA)](home-value-distribution-18407.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18407>
+- [Home Value Distribution in ZIP Code 18414 (Dalton, PA)](home-value-distribution-18414.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18414>
+- [Home Value Distribution in ZIP Code 18419 (Factoryville, PA)](home-value-distribution-18419.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18419>
+- [Home Value Distribution in ZIP Code 18424 (Gouldsboro, PA)](home-value-distribution-18424.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18424>
+- [Home Value Distribution in ZIP Code 18431 (Honesdale, PA)](home-value-distribution-18431.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18431>
+- [Home Value Distribution in ZIP Code 18433 (Jermyn, PA)](home-value-distribution-18433.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18433>
+- [Home Value Distribution in ZIP Code 18438 (Lakeville, PA)](home-value-distribution-18438.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18438>
+- [Home Value Distribution in ZIP Code 18504 (Scranton, PA)](home-value-distribution-18504.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18504>
+- [Home Value Distribution in ZIP Code 18505 (Scranton, PA)](home-value-distribution-18505.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18505>
+- [Home Value Distribution in ZIP Code 18507 (Moosic, PA)](home-value-distribution-18507.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18507>
+- [Home Value Distribution in ZIP Code 18509 (Scranton, PA)](home-value-distribution-18509.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18509>
+- [Home Value Distribution in ZIP Code 18517 (Taylor, PA)](home-value-distribution-18517.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18517>
+- [Home Value Distribution in ZIP Code 18612 (Dallas, PA)](home-value-distribution-18612.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18612>
+- [Home Value Distribution in ZIP Code 18617 (Glen Lyon, PA)](home-value-distribution-18617.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18617>
+- [Home Value Distribution in ZIP Code 18621 (Hunlock Creek, PA)](home-value-distribution-18621.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18621>
+- [Home Value Distribution in ZIP Code 18629 (Mehoopany, PA)](home-value-distribution-18629.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18629>
+- [Home Value Distribution in ZIP Code 18630 (Meshoppen, PA)](home-value-distribution-18630.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18630>
+- [Home Value Distribution in ZIP Code 18634 (Nanticoke, PA)](home-value-distribution-18634.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18634>
+- [Home Value Distribution in ZIP Code 18635 (Nescopeck, PA)](home-value-distribution-18635.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18635>
+- [Home Value Distribution in ZIP Code 18660 (Wapwallopen, PA)](home-value-distribution-18660.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18660>
+- [Home Value Distribution in ZIP Code 18702 (Wilkes Barre, PA)](home-value-distribution-18702.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18702>
+- [Home Value Distribution in ZIP Code 18704 (Kingston, PA)](home-value-distribution-18704.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18704>
+- [Home Value Distribution in ZIP Code 18709 (Luzerne, PA)](home-value-distribution-18709.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18709>
+- [Home Value Distribution in ZIP Code 18801 (Montrose, PA)](home-value-distribution-18801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18801>
+- [Home Value Distribution in ZIP Code 18810 (Athens, PA)](home-value-distribution-18810.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18810>
+- [Home Value Distribution in ZIP Code 18812 (Brackney, PA)](home-value-distribution-18812.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18812>
+- [Home Value Distribution in ZIP Code 18822 (Hallstead, PA)](home-value-distribution-18822.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18822>
+- [Home Value Distribution in ZIP Code 18832 (Monroeton, PA)](home-value-distribution-18832.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18832>
+- [Home Value Distribution in ZIP Code 18834 (New Milford, PA)](home-value-distribution-18834.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18834>
+- [Home Value Distribution in ZIP Code 18837 (Rome, PA)](home-value-distribution-18837.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18837>
+- [Home Value Distribution in ZIP Code 18853 (Wyalusing, PA)](home-value-distribution-18853.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18853>
+- [Home Value Distribution in ZIP Code 18902 (Doylestown, PA)](home-value-distribution-18902.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18902>
+- [Home Value Distribution in ZIP Code 18914 (Chalfont, PA)](home-value-distribution-18914.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18914>
+- [Home Value Distribution in ZIP Code 18925 (Furlong, PA)](home-value-distribution-18925.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18925>
+- [Home Value Distribution in ZIP Code 18938 (New Hope, PA)](home-value-distribution-18938.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18938>
+- [Home Value Distribution in ZIP Code 18940 (Newtown, PA)](home-value-distribution-18940.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18940>
+- [Home Value Distribution in ZIP Code 18942 (Ottsville, PA)](home-value-distribution-18942.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18942>
+- [Home Value Distribution in ZIP Code 18960 (Sellersville, PA)](home-value-distribution-18960.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18960>
+- [Home Value Distribution in ZIP Code 18964 (Souderton, PA)](home-value-distribution-18964.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18964>
+- [Home Value Distribution in ZIP Code 18966 (Southampton, PA)](home-value-distribution-18966.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18966>
+- [Home Value Distribution in ZIP Code 18974 (Warminster, PA)](home-value-distribution-18974.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18974>
+- [Home Value Distribution in ZIP Code 18977 (Washington Crossing, PA)](home-value-distribution-18977.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/18977>
+- [Home Value Distribution in ZIP Code 19001 (Abington, PA)](home-value-distribution-19001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19001>
+- [Home Value Distribution in ZIP Code 19006 (Huntingdon Valley, PA)](home-value-distribution-19006.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19006>
+- [Home Value Distribution in ZIP Code 19012 (Cheltenham, PA)](home-value-distribution-19012.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19012>
+- [Home Value Distribution in ZIP Code 19018 (Clifton Heights, PA)](home-value-distribution-19018.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19018>
+- [Home Value Distribution in ZIP Code 19023 (Darby, PA)](home-value-distribution-19023.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19023>
+- [Home Value Distribution in ZIP Code 19044 (Horsham, PA)](home-value-distribution-19044.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19044>
+- [Home Value Distribution in ZIP Code 19064 (Springfield, PA)](home-value-distribution-19064.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19064>
+- [Home Value Distribution in ZIP Code 19066 (Merion Station, PA)](home-value-distribution-19066.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19066>
+- [Home Value Distribution in ZIP Code 19072 (Narberth, PA)](home-value-distribution-19072.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19072>
+- [Home Value Distribution in ZIP Code 19074 (Norwood, PA)](home-value-distribution-19074.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19074>
+- [Home Value Distribution in ZIP Code 19079 (Sharon Hill, PA)](home-value-distribution-19079.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19079>
+- [Home Value Distribution in ZIP Code 19083 (Havertown, PA)](home-value-distribution-19083.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19083>
+- [Home Value Distribution in ZIP Code 19087 (Wayne, PA)](home-value-distribution-19087.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19087>
+- [Home Value Distribution in ZIP Code 19104 (Philadelphia, PA)](home-value-distribution-19104.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19104>
+- [Home Value Distribution in ZIP Code 19116 (Philadelphia, PA)](home-value-distribution-19116.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19116>
+- [Home Value Distribution in ZIP Code 19119 (Philadelphia, PA)](home-value-distribution-19119.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19119>
+- [Home Value Distribution in ZIP Code 19123 (Philadelphia, PA)](home-value-distribution-19123.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19123>
+- [Home Value Distribution in ZIP Code 19125 (Philadelphia, PA)](home-value-distribution-19125.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19125>
+- [Home Value Distribution in ZIP Code 19128 (Philadelphia, PA)](home-value-distribution-19128.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19128>
+- [Home Value Distribution in ZIP Code 19132 (Philadelphia, PA)](home-value-distribution-19132.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19132>
+- [Home Value Distribution in ZIP Code 19138 (Philadelphia, PA)](home-value-distribution-19138.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19138>
+- [Home Value Distribution in ZIP Code 19153 (Philadelphia, PA)](home-value-distribution-19153.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19153>
+- [Home Value Distribution in ZIP Code 19310 (Atglen, PA)](home-value-distribution-19310.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19310>
+- [Home Value Distribution in ZIP Code 19311 (Avondale, PA)](home-value-distribution-19311.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19311>
+- [Home Value Distribution in ZIP Code 19317 (Chadds Ford, PA)](home-value-distribution-19317.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19317>
+- [Home Value Distribution in ZIP Code 19330 (Cochranville, PA)](home-value-distribution-19330.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19330>
+- [Home Value Distribution in ZIP Code 19335 (Downingtown, PA)](home-value-distribution-19335.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19335>
+- [Home Value Distribution in ZIP Code 19344 (Honey Brook, PA)](home-value-distribution-19344.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19344>
+- [Home Value Distribution in ZIP Code 19348 (Kennett Square, PA)](home-value-distribution-19348.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19348>
+- [Home Value Distribution in ZIP Code 19355 (Malvern, PA)](home-value-distribution-19355.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19355>
+- [Home Value Distribution in ZIP Code 19365 (Parkesburg, PA)](home-value-distribution-19365.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19365>
+- [Home Value Distribution in ZIP Code 19382 (West Chester, PA)](home-value-distribution-19382.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19382>
+- [Home Value Distribution in ZIP Code 19390 (West Grove, PA)](home-value-distribution-19390.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19390>
+- [Home Value Distribution in ZIP Code 19406 (King Of Prussia, PA)](home-value-distribution-19406.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19406>
+- [Home Value Distribution in ZIP Code 19422 (Blue Bell, PA)](home-value-distribution-19422.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19422>
+- [Home Value Distribution in ZIP Code 19440 (Hatfield, PA)](home-value-distribution-19440.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19440>
+- [Home Value Distribution in ZIP Code 19446 (Lansdale, PA)](home-value-distribution-19446.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19446>
+- [Home Value Distribution in ZIP Code 19454 (North Wales, PA)](home-value-distribution-19454.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19454>
+- [Home Value Distribution in ZIP Code 19473 (Schwenksville, PA)](home-value-distribution-19473.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19473>
+- [Home Value Distribution in ZIP Code 19475 (Spring City, PA)](home-value-distribution-19475.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19475>
+- [Home Value Distribution in ZIP Code 19506 (Bernville, PA)](home-value-distribution-19506.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19506>
+- [Home Value Distribution in ZIP Code 19508 (Birdsboro, PA)](home-value-distribution-19508.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19508>
+- [Home Value Distribution in ZIP Code 19512 (Boyertown, PA)](home-value-distribution-19512.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19512>
+- [Home Value Distribution in ZIP Code 19518 (Douglassville, PA)](home-value-distribution-19518.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19518>
+- [Home Value Distribution in ZIP Code 19522 (Fleetwood, PA)](home-value-distribution-19522.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19522>
+- [Home Value Distribution in ZIP Code 19525 (Gilbertsville, PA)](home-value-distribution-19525.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19525>
+- [Home Value Distribution in ZIP Code 19526 (Hamburg, PA)](home-value-distribution-19526.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19526>
+- [Home Value Distribution in ZIP Code 19529 (Kempton, PA)](home-value-distribution-19529.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19529>
+- [Home Value Distribution in ZIP Code 19530 (Kutztown, PA)](home-value-distribution-19530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19530>
+- [Home Value Distribution in ZIP Code 19533 (Leesport, PA)](home-value-distribution-19533.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19533>
+- [Home Value Distribution in ZIP Code 19539 (Mertztown, PA)](home-value-distribution-19539.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19539>
+- [Home Value Distribution in ZIP Code 19541 (Mohrsville, PA)](home-value-distribution-19541.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19541>
+- [Home Value Distribution in ZIP Code 19565 (Wernersville, PA)](home-value-distribution-19565.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19565>
+- [Home Value Distribution in ZIP Code 19604 (Reading, PA)](home-value-distribution-19604.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19604>
+- [Home Value Distribution in ZIP Code 19609 (Reading, PA)](home-value-distribution-19609.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19609>
+- [Home Value Distribution in ZIP Code 19611 (Reading, PA)](home-value-distribution-19611.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19611>
+- [Home Value Distribution in ZIP Code 19706 (Delaware City, DE)](home-value-distribution-19706.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19706>
+- [Home Value Distribution in ZIP Code 19707 (Hockessin, DE)](home-value-distribution-19707.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19707>
+- [Home Value Distribution in ZIP Code 19713 (Newark, DE)](home-value-distribution-19713.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19713>
+- [Home Value Distribution in ZIP Code 19805 (Wilmington, DE)](home-value-distribution-19805.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19805>
+- [Home Value Distribution in ZIP Code 19810 (Wilmington, DE)](home-value-distribution-19810.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19810>
+- [Home Value Distribution in ZIP Code 19934 (Camden Wyoming, DE)](home-value-distribution-19934.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19934>
+- [Home Value Distribution in ZIP Code 19940 (Delmar, DE)](home-value-distribution-19940.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19940>
+- [Home Value Distribution in ZIP Code 19943 (Felton, DE)](home-value-distribution-19943.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19943>
+- [Home Value Distribution in ZIP Code 19946 (Frederica, DE)](home-value-distribution-19946.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19946>
+- [Home Value Distribution in ZIP Code 19966 (Millsboro, DE)](home-value-distribution-19966.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19966>
+- [Home Value Distribution in ZIP Code 19970 (Ocean View, DE)](home-value-distribution-19970.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19970>
+- [Home Value Distribution in ZIP Code 19977 (Smyrna, DE)](home-value-distribution-19977.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/19977>
+- [Home Value Distribution in ZIP Code 20005 (Washington, DC)](home-value-distribution-20005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20005>
+- [Home Value Distribution in ZIP Code 20011 (Washington, DC)](home-value-distribution-20011.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20011>
+- [Home Value Distribution in ZIP Code 20016 (Washington, DC)](home-value-distribution-20016.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20016>
+- [Home Value Distribution in ZIP Code 20020 (Washington, DC)](home-value-distribution-20020.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20020>
+- [Home Value Distribution in ZIP Code 20109 (Manassas, VA)](home-value-distribution-20109.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20109>
+- [Home Value Distribution in ZIP Code 20112 (Manassas, VA)](home-value-distribution-20112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20112>
+- [Home Value Distribution in ZIP Code 20117 (Middleburg, VA)](home-value-distribution-20117.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20117>
+- [Home Value Distribution in ZIP Code 20119 (Catlett, VA)](home-value-distribution-20119.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20119>
+- [Home Value Distribution in ZIP Code 20124 (Clifton, VA)](home-value-distribution-20124.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20124>
+- [Home Value Distribution in ZIP Code 20135 (Bluemont, VA)](home-value-distribution-20135.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20135>
+- [Home Value Distribution in ZIP Code 20137 (Broad Run, VA)](home-value-distribution-20137.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20137>
+- [Home Value Distribution in ZIP Code 20151 (Chantilly, VA)](home-value-distribution-20151.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20151>
+- [Home Value Distribution in ZIP Code 20152 (Chantilly, VA)](home-value-distribution-20152.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20152>
+- [Home Value Distribution in ZIP Code 20170 (Herndon, VA)](home-value-distribution-20170.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20170>
+- [Home Value Distribution in ZIP Code 20176 (Leesburg, VA)](home-value-distribution-20176.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20176>
+- [Home Value Distribution in ZIP Code 20180 (Lovettsville, VA)](home-value-distribution-20180.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20180>
+- [Home Value Distribution in ZIP Code 20187 (Warrenton, VA)](home-value-distribution-20187.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20187>
+- [Home Value Distribution in ZIP Code 20191 (Reston, VA)](home-value-distribution-20191.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20191>
+- [Home Value Distribution in ZIP Code 20197 (Waterford, VA)](home-value-distribution-20197.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20197>
+- [Home Value Distribution in ZIP Code 20602 (Waldorf, MD)](home-value-distribution-20602.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20602>
+- [Home Value Distribution in ZIP Code 20603 (Waldorf, MD)](home-value-distribution-20603.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20603>
+- [Home Value Distribution in ZIP Code 20607 (Accokeek, MD)](home-value-distribution-20607.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20607>
+- [Home Value Distribution in ZIP Code 20622 (Charlotte Hall, MD)](home-value-distribution-20622.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20622>
+- [Home Value Distribution in ZIP Code 20636 (Hollywood, MD)](home-value-distribution-20636.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20636>
+- [Home Value Distribution in ZIP Code 20640 (Indian Head, MD)](home-value-distribution-20640.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20640>
+- [Home Value Distribution in ZIP Code 20646 (La Plata, MD)](home-value-distribution-20646.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20646>
+- [Home Value Distribution in ZIP Code 20662 (Nanjemoy, MD)](home-value-distribution-20662.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20662>
+- [Home Value Distribution in ZIP Code 20675 (Pomfret, MD)](home-value-distribution-20675.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20675>
+- [Home Value Distribution in ZIP Code 20676 (Port Republic, MD)](home-value-distribution-20676.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20676>
+- [Home Value Distribution in ZIP Code 20678 (Prince Frederick, MD)](home-value-distribution-20678.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20678>
+- [Home Value Distribution in ZIP Code 20685 (Saint Leonard, MD)](home-value-distribution-20685.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20685>
+- [Home Value Distribution in ZIP Code 20710 (Bladensburg, MD)](home-value-distribution-20710.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20710>
+- [Home Value Distribution in ZIP Code 20723 (Laurel, MD)](home-value-distribution-20723.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20723>
+- [Home Value Distribution in ZIP Code 20732 (Chesapeake Beach, MD)](home-value-distribution-20732.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20732>
+- [Home Value Distribution in ZIP Code 20733 (Churchton, MD)](home-value-distribution-20733.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20733>
+- [Home Value Distribution in ZIP Code 20736 (Owings, MD)](home-value-distribution-20736.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20736>
+- [Home Value Distribution in ZIP Code 20745 (Oxon Hill, MD)](home-value-distribution-20745.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20745>
+- [Home Value Distribution in ZIP Code 20748 (Temple Hills, MD)](home-value-distribution-20748.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20748>
+- [Home Value Distribution in ZIP Code 20751 (Deale, MD)](home-value-distribution-20751.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20751>
+- [Home Value Distribution in ZIP Code 20754 (Dunkirk, MD)](home-value-distribution-20754.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20754>
+- [Home Value Distribution in ZIP Code 20770 (Greenbelt, MD)](home-value-distribution-20770.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20770>
+- [Home Value Distribution in ZIP Code 20772 (Upper Marlboro, MD)](home-value-distribution-20772.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20772>
+- [Home Value Distribution in ZIP Code 20774 (Upper Marlboro, MD)](home-value-distribution-20774.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20774>
+- [Home Value Distribution in ZIP Code 20781 (Hyattsville, MD)](home-value-distribution-20781.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20781>
+- [Home Value Distribution in ZIP Code 20785 (Hyattsville, MD)](home-value-distribution-20785.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20785>
+- [Home Value Distribution in ZIP Code 20818 (Cabin John, MD)](home-value-distribution-20818.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20818>
+- [Home Value Distribution in ZIP Code 20837 (Poolesville, MD)](home-value-distribution-20837.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20837>
+- [Home Value Distribution in ZIP Code 20842 (Dickerson, MD)](home-value-distribution-20842.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20842>
+- [Home Value Distribution in ZIP Code 20851 (Rockville, MD)](home-value-distribution-20851.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20851>
+- [Home Value Distribution in ZIP Code 20861 (Ashton, MD)](home-value-distribution-20861.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20861>
+- [Home Value Distribution in ZIP Code 20866 (Burtonsville, MD)](home-value-distribution-20866.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20866>
+- [Home Value Distribution in ZIP Code 20879 (Gaithersburg, MD)](home-value-distribution-20879.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20879>
+- [Home Value Distribution in ZIP Code 20882 (Gaithersburg, MD)](home-value-distribution-20882.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20882>
+- [Home Value Distribution in ZIP Code 20895 (Kensington, MD)](home-value-distribution-20895.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20895>
+- [Home Value Distribution in ZIP Code 20902 (Silver Spring, MD)](home-value-distribution-20902.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20902>
+- [Home Value Distribution in ZIP Code 20903 (Silver Spring, MD)](home-value-distribution-20903.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/20903>
+- [Home Value Distribution in ZIP Code 21001 (Aberdeen, MD)](home-value-distribution-21001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21001>
+- [Home Value Distribution in ZIP Code 21014 (Bel Air, MD)](home-value-distribution-21014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21014>
+- [Home Value Distribution in ZIP Code 21028 (Churchville, MD)](home-value-distribution-21028.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21028>
+- [Home Value Distribution in ZIP Code 21029 (Clarksville, MD)](home-value-distribution-21029.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21029>
+- [Home Value Distribution in ZIP Code 21032 (Crownsville, MD)](home-value-distribution-21032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21032>
+- [Home Value Distribution in ZIP Code 21034 (Darlington, MD)](home-value-distribution-21034.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21034>
+- [Home Value Distribution in ZIP Code 21037 (Edgewater, MD)](home-value-distribution-21037.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21037>
+- [Home Value Distribution in ZIP Code 21046 (Columbia, MD)](home-value-distribution-21046.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21046>
+- [Home Value Distribution in ZIP Code 21047 (Fallston, MD)](home-value-distribution-21047.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21047>
+- [Home Value Distribution in ZIP Code 21057 (Glen Arm, MD)](home-value-distribution-21057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21057>
+- [Home Value Distribution in ZIP Code 21061 (Glen Burnie, MD)](home-value-distribution-21061.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21061>
+- [Home Value Distribution in ZIP Code 21085 (Joppa, MD)](home-value-distribution-21085.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21085>
+- [Home Value Distribution in ZIP Code 21120 (Parkton, MD)](home-value-distribution-21120.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21120>
+- [Home Value Distribution in ZIP Code 21122 (Pasadena, MD)](home-value-distribution-21122.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21122>
+- [Home Value Distribution in ZIP Code 21131 (Phoenix, MD)](home-value-distribution-21131.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21131>
+- [Home Value Distribution in ZIP Code 21132 (Pylesville, MD)](home-value-distribution-21132.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21132>
+- [Home Value Distribution in ZIP Code 21136 (Reisterstown, MD)](home-value-distribution-21136.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21136>
+- [Home Value Distribution in ZIP Code 21144 (Severn, MD)](home-value-distribution-21144.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21144>
+- [Home Value Distribution in ZIP Code 21155 (Upperco, MD)](home-value-distribution-21155.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21155>
+- [Home Value Distribution in ZIP Code 21158 (Westminster, MD)](home-value-distribution-21158.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21158>
+- [Home Value Distribution in ZIP Code 21163 (Woodstock, MD)](home-value-distribution-21163.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21163>
+- [Home Value Distribution in ZIP Code 21201 (Baltimore, MD)](home-value-distribution-21201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21201>
+- [Home Value Distribution in ZIP Code 21204 (Towson, MD)](home-value-distribution-21204.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21204>
+- [Home Value Distribution in ZIP Code 21213 (Baltimore, MD)](home-value-distribution-21213.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21213>
+- [Home Value Distribution in ZIP Code 21214 (Baltimore, MD)](home-value-distribution-21214.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21214>
+- [Home Value Distribution in ZIP Code 21217 (Baltimore, MD)](home-value-distribution-21217.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21217>
+- [Home Value Distribution in ZIP Code 21223 (Baltimore, MD)](home-value-distribution-21223.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21223>
+- [Home Value Distribution in ZIP Code 21224 (Baltimore, MD)](home-value-distribution-21224.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21224>
+- [Home Value Distribution in ZIP Code 21234 (Parkville, MD)](home-value-distribution-21234.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21234>
+- [Home Value Distribution in ZIP Code 21403 (Annapolis, MD)](home-value-distribution-21403.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21403>
+- [Home Value Distribution in ZIP Code 21409 (Annapolis, MD)](home-value-distribution-21409.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21409>
+- [Home Value Distribution in ZIP Code 21531 (Friendsville, MD)](home-value-distribution-21531.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21531>
+- [Home Value Distribution in ZIP Code 21536 (Grantsville, MD)](home-value-distribution-21536.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21536>
+- [Home Value Distribution in ZIP Code 21561 (Swanton, MD)](home-value-distribution-21561.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21561>
+- [Home Value Distribution in ZIP Code 21601 (Easton, MD)](home-value-distribution-21601.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21601>
+- [Home Value Distribution in ZIP Code 21613 (Cambridge, MD)](home-value-distribution-21613.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21613>
+- [Home Value Distribution in ZIP Code 21619 (Chester, MD)](home-value-distribution-21619.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21619>
+- [Home Value Distribution in ZIP Code 21629 (Denton, MD)](home-value-distribution-21629.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21629>
+- [Home Value Distribution in ZIP Code 21631 (East New Market, MD)](home-value-distribution-21631.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21631>
+- [Home Value Distribution in ZIP Code 21638 (Grasonville, MD)](home-value-distribution-21638.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21638>
+- [Home Value Distribution in ZIP Code 21639 (Greensboro, MD)](home-value-distribution-21639.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21639>
+- [Home Value Distribution in ZIP Code 21643 (Hurlock, MD)](home-value-distribution-21643.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21643>
+- [Home Value Distribution in ZIP Code 21655 (Preston, MD)](home-value-distribution-21655.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21655>
+- [Home Value Distribution in ZIP Code 21660 (Ridgely, MD)](home-value-distribution-21660.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21660>
+- [Home Value Distribution in ZIP Code 21668 (Sudlersville, MD)](home-value-distribution-21668.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21668>
+- [Home Value Distribution in ZIP Code 21678 (Worton, MD)](home-value-distribution-21678.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21678>
+- [Home Value Distribution in ZIP Code 21701 (Frederick, MD)](home-value-distribution-21701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21701>
+- [Home Value Distribution in ZIP Code 21704 (Frederick, MD)](home-value-distribution-21704.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21704>
+- [Home Value Distribution in ZIP Code 21750 (Hancock, MD)](home-value-distribution-21750.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21750>
+- [Home Value Distribution in ZIP Code 21755 (Jefferson, MD)](home-value-distribution-21755.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21755>
+- [Home Value Distribution in ZIP Code 21757 (Keymar, MD)](home-value-distribution-21757.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21757>
+- [Home Value Distribution in ZIP Code 21777 (Point Of Rocks, MD)](home-value-distribution-21777.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/21777>

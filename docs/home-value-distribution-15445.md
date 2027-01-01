@@ -1,0 +1,116 @@
+---
+title: "Home Value Distribution in ZIP Code 15445 (Hopwood, PA)"
+description: "In ZIP Code 15445 (Hopwood, PA), 1.2% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stan"
+---
+
+# Home Value Distribution in ZIP Code 15445 (Hopwood, PA)
+
+In ZIP Code 15445 (Hopwood, PA), 1.2% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands ou
+
+In ZIP Code 15445 (Hopwood, PA), 1.2% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out…
+
+In ZIP Code 15445 (Hopwood, PA), 1.2% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$100,000–$199,999”: 48.4%, against 15.8% nationwide.
+
+ZIP 15445 has the 389th highest share of 1,020 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 15445 1.2% Fayette County 0.4% Pennsylvania 2.1% United States 7.1%
+
+## The full picture in ZIP 15445
+
+The dark line marks the U.S. share.
+
+Under $100,000 16.8% $100,000–$199,999 48.4% $200,000–$299,999 14.7% $300,000–$399,999 13.1% $400,000–$499,999 0.7% $500,000–$749,999 5.1% $750,000–$999,999 0.0% $1 million or more 1.2% Group Owner-occupied homes Share Pennsylvania U.S.
+
+Under $100,000 197 16.8% 13.9% 11.4%
+
+$100,000–$199,999 566 48.4% 22.4% 15.8%
+
+$200,000–$299,999 172 14.7% 22.9% 17.8%
+
+$300,000–$399,999 153 13.1% 16.0% 15.2%
+
+$400,000–$499,999 8 0.7% 10.0% 11.7%
+
+$500,000–$749,999 60 5.1% 9.6% 14.2%
+
+$750,000–$999,999 0 0.0% 3.2% 6.8%
+
+$1 million or more 14 1.2% 2.1% 7.1%
+
+## Where ZIP 15445 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 15445 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,141 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.63). ZIP 15445's share of households earning $200,000 or more is 3.3%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.0%. It is 1.2%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 23.1%) Share of households earning $200,000 or more (0.5% to 45.8%) → Each dot is one of the Pennsylvania ZIP codes; 229 of 1,141 are drawn. The purple dot is ZIP 15445. Two things moving together does not mean one causes the other.
+
+## ZIP 15445's statistical twins
+
+We compared ZIP 15445 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 15332.
+
+ZIP code Residents Share of homes worth $1 million or more
+
+ZIP 15445 2,314 1.2%
+
+ZIP 15332 7,678 0.2%
+
+ZIP 15931 8,919 3.4%
+
+ZIP 15147 15,798 1.1%
+
+ZIP 17834 3,480 0.0%
+
+ZIP 15650 26,312 1.5%
+
+## What else is unusual about ZIP 15445
+
+Measure ZIP 15445 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 1.9% lower than about 99%
+
+Share of homes built since 2010 1.0% lower than about 97%
+
+Share of one-person households 46.9% higher than about 97%
+
+Median age 57.0 years higher than about 96%
+
+Share of workers in education and health care 34.8% higher than about 95%
+
+## Highest and lowest in Fayette County
+
+ZIP code Share of homes worth $1 million or more
+
+ZIP 15486 2.3%
+
+ZIP 15473 1.8%
+
+ZIP 15480 1.7%
+
+ZIP 15428 1.5%
+
+ZIP 15445 1.2%
+
+ZIP 15461 0.0%
+
+ZIP 15464 0.0%
+
+ZIP 15468 0.0%
+
+ZIP 15469 0.0%
+
+ZIP 15474 0.0%
+
+20 ZIP codes in Fayette County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/15445](https://www.aptologia.com/us/studies/home-value-distribution/15445)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
