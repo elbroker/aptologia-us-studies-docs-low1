@@ -1,0 +1,70 @@
+---
+title: "Employment and Unemployment in Hillcrest Village, TX: 3.6% Unemployed"
+description: "In Hillcrest Village, TX, 3.6% of the civilian labor force is unemployed. That is 1.6 percentage points below the U.S. share (5.2%). It also stands ou"
+---
+
+# Employment and Unemployment in Hillcrest Village, TX: 3.6% Unemployed
+
+In Hillcrest Village, TX, 3.6% of the civilian labor force is unemployed. That is 1.6 percentage points below the U.S. share (5.2%). It also stands out on…
+
+## Employment and Unemployment in Hillcrest Village, TX
+
+In Hillcrest Village, TX, 3.6% of the civilian labor force is unemployed. That is 1.6 percentage points below the U.S. share (5.2%).
+
+It also stands out on “Not in the labor force”: 48.1%, against 36.5% nationwide.
+
+Hillcrest Village has the 471st lowest share of 1,188 Texas cities and towns.
+
+## How it compares
+
+Hillcrest Village 3.6% Brazoria County 4.7% Texas 5.3% United States 5.2%
+
+## The full picture in Hillcrest Village
+
+The dark line marks the U.S. share.
+
+Employed 49.6% Unemployed 1.8% Armed forces 0.5% Not in the labor force 48.1% Group Residents Share Texas U.S.
+
+Employed 296 49.6% 61.3% 59.7%
+
+Unemployed 11 1.8% 3.4% 3.3%
+
+Armed forces 3 0.5% 0.5% 0.5%
+
+Not in the labor force 287 48.1% 34.7% 36.5%
+
+## Where Hillcrest Village falls among Texas cities and towns
+
+Each bar counts Texas cities and towns. The purple bar is where Hillcrest Village falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in Brazoria County
+
+City or town Unemployment rate
+
+Rosharon 40.0%
+
+Holiday Lakes 11.1%
+
+Oyster Creek 8.6%
+
+Clute 8.6%
+
+Richwood 8.4%
+
+Hillcrest Village 3.6%
+
+Pearland 3.3%
+
+Sweeny 2.3%
+
+Angleton 1.7%
+
+Brazoria 0.8%
+
+21 cities and towns in Brazoria County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/employment-status/hillcrest-village-tx](https://www.aptologia.com/us/studies/employment-status/hillcrest-village-tx)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
