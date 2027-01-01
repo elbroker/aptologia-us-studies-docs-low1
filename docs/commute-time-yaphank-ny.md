@@ -1,0 +1,110 @@
+---
+title: "Commute Time in Yaphank, NY: 8.7% Travel an Hour or More"
+description: "In Yaphank, NY, 8.7% of commuters travel an hour or more each way. That is about the same as the U.S. share (8.6%). It also stands out on “45–59”: 18."
+---
+
+# Commute Time in Yaphank, NY: 8.7% Travel an Hour or More
+
+In Yaphank, NY, 8.7% of commuters travel an hour or more each way. That is about the same as the U.S. share (8.6%). It also stands out on “45–59”: 18.4%…
+
+## Commute Time in Yaphank, NY
+
+In Yaphank, NY, 8.7% of commuters travel an hour or more each way. That is about the same as the U.S. share (8.6%).
+
+It also stands out on “45–59”: 18.4%, against 8.0% nationwide.
+
+Yaphank has the 381st lowest share of 767 New York cities and towns.
+
+## How it compares
+
+Yaphank 8.7% Suffolk County 14.1% New York 16.8% United States 8.6%
+
+## The full picture in Yaphank
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 2.7% 10–19 19.1% 20–29 25.8% 30–44 25.5% 45–59 18.4% 60–89 6.1% 90 or more 2.6% Group Workers Share New York U.S.
+
+Under 10 minutes 100 2.7% 10.2% 12.7%
+
+10–19 718 19.1% 22.3% 28.7%
+
+20–29 969 25.8% 18.0% 21.3%
+
+30–44 958 25.5% 22.0% 20.8%
+
+45–59 691 18.4% 10.6% 8.0%
+
+60–89 230 6.1% 11.5% 5.8%
+
+90 or more 96 2.6% 5.3% 2.7%
+
+## Where Yaphank falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Yaphank falls. The ends group the lowest and highest 1%.
+
+## Yaphank breaks a New York pattern
+
+Across 697 New York cities and towns with 1,000 or more residents, those with a higher share of renters paying $2,000 or more tend to have a higher share of commuters traveling an hour or more (correlation 0.66). Yaphank's share of renters paying $2,000 or more is 92.1%. Going by that alone, you would expect its share of commuters traveling an hour or more to be about 23.2%. It is 8.7%, much lower than expected.
+
+↑ Share of commuters traveling an hour or more (0.0% to 36.7%) Share of renters paying $2,000 or more (0.0% to 100.0%) → Each dot is one of the New York cities and towns; 233 of 697 are drawn. The purple dot is Yaphank. Two things moving together does not mean one causes the other.
+
+## Yaphank's statistical twins
+
+We compared Yaphank with 856 other New York cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Merritt Park.
+
+City or town Residents Share of commuters traveling an hour or more
+
+Yaphank 6,934 8.7%
+
+Merritt Park 1,685 24.8%
+
+Patchogue 12,396 13.9%
+
+Great River 1,899 11.2%
+
+Milton CDP (Saratoga County) 4,450 2.0%
+
+Lake Ronkonkoma 18,221 11.8%
+
+## What else is unusual about Yaphank
+
+Measure Yaphank Against U.S. cities and towns
+
+Share of renters paying $2,000 or more 92.1% higher than about 99%
+
+Share of renters spending 30% or more on rent 76.6% higher than about 99%
+
+Share of homes built since 2010 33.6% higher than about 97%
+
+## Highest and lowest in Suffolk County
+
+City or town Share of commuters traveling an hour or more
+
+Halesite 35.7%
+
+Lloyd Harbor 30.5%
+
+Eatons Neck 30.3%
+
+Eastport 29.6%
+
+Elwood 24.7%
+
+East Hampton North 5.4%
+
+Moriches 4.3%
+
+East Hampton 2.8%
+
+Stony Brook University 2.8%
+
+Springs 1.5%
+
+123 cities and towns in Suffolk County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/yaphank-ny](https://www.aptologia.com/us/studies/commute-time/yaphank-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
