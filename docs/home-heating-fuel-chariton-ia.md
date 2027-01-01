@@ -1,0 +1,88 @@
+---
+title: "Home Heating Fuel in Chariton, IA: 32.3% Heat With Electricity"
+description: "In Chariton, IA, 32.3% of homes heat with electricity. That is 8.9 percentage points below the U.S. share (41.3%). It also stands out on “Utility gas”"
+---
+
+# Home Heating Fuel in Chariton, IA: 32.3% Heat With Electricity
+
+In Chariton, IA, 32.3% of homes heat with electricity. That is 8.9 percentage points below the U.S. share (41.3%). It also stands out on “Utility gas”…
+
+## Home Heating Fuel in Chariton, IA
+
+In Chariton, IA, 32.3% of homes heat with electricity. That is 8.9 percentage points below the U.S. share (41.3%).
+
+It also stands out on “Utility gas”: 59.9%, against 46.5% nationwide.
+
+Chariton has the 47th highest share of 252 Iowa cities and towns.
+
+## How it compares
+
+Chariton 32.3% Lucas County 23.7% Iowa 24.4% United States 41.3%
+
+## The full picture in Chariton
+
+The dark line marks the U.S. share.
+
+Utility gas 59.9% Propane or bottled gas 2.3% Electricity 32.3% Fuel oil or kerosene 0.0% Coal 0.0% Wood 0.4% Solar 0.4% Other fuel 3.5% No fuel used 1.2% Group Occupied homes Share Iowa U.S.
+
+Utility gas 1,090 59.9% 60.2% 46.5%
+
+Propane or bottled gas 42 2.3% 12.6% 4.9%
+
+Electricity 589 32.3% 24.4% 41.3%
+
+Fuel oil or kerosene 0 0.0% 0.3% 3.9%
+
+Coal 0 0.0% under 0.1% 0.1%
+
+Wood 7 0.4% 1.1% 1.4%
+
+Solar 7 0.4% 0.1% 0.3%
+
+Other fuel 64 3.5% 0.7% 0.5%
+
+No fuel used 22 1.2% 0.6% 1.2%
+
+## Where Chariton falls among Iowa cities and towns
+
+Each bar counts Iowa cities and towns. The purple bar is where Chariton falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 281 Iowa cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of homes heated with electricity (correlation 0.41). Chariton's share of households that rent is 35.5%. Going by that alone, you would expect its share of homes heated with electricity to be about 27.0%. It is 32.3%.
+
+↑ Share of homes heated with electricity (7.6% to 45.4%) Share of households that rent (4.4% to 48.9%) → Each dot is one of the Iowa cities and towns; 141 of 281 are drawn. The purple dot is Chariton. Two things moving together does not mean one causes the other.
+
+## Chariton's statistical twins
+
+We compared Chariton with 280 other Iowa cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Fort Dodge.
+
+City or town Residents Share of homes heated with electricity
+
+Chariton 4,242 32.3%
+
+Fort Dodge 24,827 26.0%
+
+Fort Madison 10,133 22.7%
+
+Marshalltown 27,626 26.0%
+
+Clarinda 5,353 21.8%
+
+Waterloo 67,008 29.8%
+
+## What else is unusual about Chariton
+
+Measure Chariton Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 16.0% lower than about 99%
+
+Median home value $81,900 lower than about 99%
+
+Median rent $689 lower than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-heating-fuel/chariton-ia](https://www.aptologia.com/us/studies/home-heating-fuel/chariton-ia)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
