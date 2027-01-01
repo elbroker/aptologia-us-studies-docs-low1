@@ -1,0 +1,114 @@
+---
+title: "Home Value Distribution in ZIP Code 04537 (Boothbay, ME)"
+description: "In ZIP Code 04537 (Boothbay, ME), 2.5% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also sta"
+---
+
+# Home Value Distribution in ZIP Code 04537 (Boothbay, ME)
+
+In ZIP Code 04537 (Boothbay, ME), 2.5% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands o
+
+In ZIP Code 04537 (Boothbay, ME), 2.5% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out…
+
+In ZIP Code 04537 (Boothbay, ME), 2.5% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$300,000–$399,999”: 28.5%, against 15.2% nationwide.
+
+ZIP 04537 has the 66th highest share of 225 Maine ZIP codes.
+
+## How it compares
+
+ZIP 04537 2.5% Lincoln County 4.7% Maine 3.3% United States 7.1%
+
+## The full picture in ZIP 04537
+
+The dark line marks the U.S. share.
+
+Under $100,000 4.5% $100,000–$199,999 13.3% $200,000–$299,999 15.5% $300,000–$399,999 28.5% $400,000–$499,999 17.5% $500,000–$749,999 6.8% $750,000–$999,999 11.4% $1 million or more 2.5% Group Owner-occupied homes Share Maine U.S.
+
+Under $100,000 34 4.5% 12.3% 11.4%
+
+$100,000–$199,999 100 13.3% 17.7% 15.8%
+
+$200,000–$299,999 117 15.5% 20.6% 17.8%
+
+$300,000–$399,999 215 28.5% 17.0% 15.2%
+
+$400,000–$499,999 132 17.5% 12.5% 11.7%
+
+$500,000–$749,999 51 6.8% 11.9% 14.2%
+
+$750,000–$999,999 86 11.4% 4.7% 6.8%
+
+$1 million or more 19 2.5% 3.3% 7.1%
+
+## Where ZIP 04537 falls among Maine ZIP codes
+
+Each bar counts Maine ZIP codes. The purple bar is where ZIP 04537 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 269 Maine ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.69). ZIP 04537's share of households earning $200,000 or more is 7.5%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 2.5%. It is 2.5%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 24.3%) Share of households earning $200,000 or more (0.5% to 33.3%) → Each dot is one of the Maine ZIP codes; 135 of 269 are drawn. The purple dot is ZIP 04537. Two things moving together does not mean one causes the other.
+
+## ZIP 04537's statistical twins
+
+We compared ZIP 04537 with 269 other Maine ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 04493.
+
+ZIP code Residents Share of homes worth $1 million or more
+
+ZIP 04537 1,685 2.5%
+
+ZIP 04493 1,840 0.0%
+
+ZIP 04030 2,731 2.3%
+
+ZIP 04572 5,253 0.0%
+
+ZIP 04676 1,130 5.5%
+
+ZIP 04862 4,023 0.0%
+
+## What else is unusual about ZIP 04537
+
+Measure ZIP 04537 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 40.9% higher than about 99%
+
+Share of households with only a smartphone 1.3% lower than about 98%
+
+Share of commuters traveling an hour or more 1.7% lower than about 95%
+
+Share of vacant homes kept for seasonal use 88.9% higher than about 94%
+
+## Highest and lowest in Lincoln County
+
+ZIP code Share of homes worth $1 million or more
+
+ZIP 04538 4.8%
+
+ZIP 04543 4.6%
+
+ZIP 04578 3.4%
+
+ZIP 04348 3.0%
+
+ZIP 04555 2.9%
+
+ZIP 04539 1.9%
+
+ZIP 04342 0.9%
+
+ZIP 04353 0.0%
+
+ZIP 04553 0.0%
+
+ZIP 04572 0.0%
+
+11 ZIP codes in Lincoln County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/04537](https://www.aptologia.com/us/studies/home-value-distribution/04537)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

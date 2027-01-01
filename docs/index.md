@@ -69000,3 +69000,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Heating Fuel in Susquehanna County, PA: 17.3% Heat With Electricity](home-heating-fuel-susquehanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/susquehanna-county-pa>
 - [Home Heating Fuel in Sussex County, DE: 52.7% Heat With Electricity](home-heating-fuel-sussex-county-de.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/sussex-county-de>
 - [Home Heating Fuel in Sussex, WI: 27.6% Heat With Electricity](home-heating-fuel-sussex-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/sussex-wi>
+- [Home Heating Fuel in Sutherlin, OR: 58.1% Heat With Electricity](home-heating-fuel-sutherlin-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/sutherlin-or>
+- [Home Heating Fuel in Sutter Creek, CA: 32.8% Heat With Electricity](home-heating-fuel-sutter-creek-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/sutter-creek-ca>
+- [Home Heating Fuel in Swedeland, PA: 36.7% Heat With Electricity](home-heating-fuel-swedeland-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/swedeland-pa>
+- [Home Heating Fuel in Sweet Home, OR: 63.4% Heat With Electricity](home-heating-fuel-sweet-home-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/sweet-home-or>
+- [Home Heating Fuel in Switzerland County, IN: 52.2% Heat With Electricity](home-heating-fuel-switzerland-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/switzerland-county-in>
+- [Home Heating Fuel in Sylvania, GA: 76.5% Heat With Electricity](home-heating-fuel-sylvania-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/sylvania-ga>
+- [Home Heating Fuel in Tabor City, NC: 73.6% Heat With Electricity](home-heating-fuel-tabor-city-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tabor-city-nc>
+- [Home Heating Fuel in Talbot County, GA: 63.6% Heat With Electricity](home-heating-fuel-talbot-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/talbot-county-ga>
+- [Home Heating Fuel in Talladega County, AL: 65.4% Heat With Electricity](home-heating-fuel-talladega-county-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/talladega-county-al>
+- [Home Heating Fuel in Tallahassee, FL: 85.0% Heat With Electricity](home-heating-fuel-tallahassee-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tallahassee-fl>
+- [Home Heating Fuel in Tallapoosa County, AL: 74.3% Heat With Electricity](home-heating-fuel-tallapoosa-county-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tallapoosa-county-al>
+- [Home Heating Fuel in Tama, IA: 23.2% Heat With Electricity](home-heating-fuel-tama-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tama-ia>
+- [Home Heating Fuel in Tamalpais-Homestead Valley, CA](home-heating-fuel-tamalpais-homestead-valley-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tamalpais-homestead-valley-ca>
+- [Home Heating Fuel in Tamarac, FL: 91.1% Heat With Electricity](home-heating-fuel-tamarac-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tamarac-fl>
+- [Home Heating Fuel in Tangelo Park, FL: 91.1% Heat With Electricity](home-heating-fuel-tangelo-park-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tangelo-park-fl>
+- [Home Heating Fuel in Tano Road, NM: 12.6% Heat With Electricity](home-heating-fuel-tano-road-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tano-road-nm>
+- [Home Heating Fuel in Tarentum, PA: 8.5% Heat With Electricity](home-heating-fuel-tarentum-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tarentum-pa>
+- [Home Heating Fuel in Tarpey Village, CA: 21.1% Heat With Electricity](home-heating-fuel-tarpey-village-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tarpey-village-ca>
+- [Home Heating Fuel in Tarpon Springs, FL: 90.4% Heat With Electricity](home-heating-fuel-tarpon-springs-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tarpon-springs-fl>
+- [Home Heating Fuel in Tarrant, AL: 47.1% Heat With Electricity](home-heating-fuel-tarrant-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tarrant-al>
+- [Home Heating Fuel in Tate County, MS: 56.6% Heat With Electricity](home-heating-fuel-tate-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tate-county-ms>
+- [Home Heating Fuel in Tavernier, FL: 86.5% Heat With Electricity](home-heating-fuel-tavernier-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tavernier-fl>
+- [Home Heating Fuel in Tawas City, MI: 4.0% Heat With Electricity](home-heating-fuel-tawas-city-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tawas-city-mi>
+- [Home Heating Fuel in Taylor, AL: 95.0% Heat With Electricity](home-heating-fuel-taylor-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/taylor-al>
+- [Home Heating Fuel in Taylor County, WI: 15.4% Heat With Electricity](home-heating-fuel-taylor-county-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/taylor-county-wi>
+- [Home Heating Fuel in Taylor County, WV: 27.3% Heat With Electricity](home-heating-fuel-taylor-county-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/taylor-county-wv>
+- [Home Heating Fuel in Taylor Creek, OH: 44.9% Heat With Electricity](home-heating-fuel-taylor-creek-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/taylor-creek-oh>
+- [Home Heating Fuel in Taylor Lake Village, TX: 13.8% Heat With Electricity](home-heating-fuel-taylor-lake-village-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/taylor-lake-village-tx>
+- [Home Heating Fuel in Taylor, PA: 18.5% Heat With Electricity](home-heating-fuel-taylor-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/taylor-pa>
+- [Home Heating Fuel in Taylorsville, NC: 86.1% Heat With Electricity](home-heating-fuel-taylorsville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/taylorsville-nc>
+- [Home Heating Fuel in Tazewell, TN: 79.6% Heat With Electricity](home-heating-fuel-tazewell-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tazewell-tn>
+- [Home Heating Fuel in Tea, SD: 22.8% Heat With Electricity](home-heating-fuel-tea-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tea-sd>
+- [Home Heating Fuel in Teague, TX: 69.5% Heat With Electricity](home-heating-fuel-teague-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/teague-tx>
+- [Home Heating Fuel in Teaticket, MA: 10.7% Heat With Electricity](home-heating-fuel-teaticket-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/teaticket-ma>
+- [Home Heating Fuel in Tecumseh, MI: 20.8% Heat With Electricity](home-heating-fuel-tecumseh-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tecumseh-mi>
+- [Home Heating Fuel in Tehachapi, CA: 12.5% Heat With Electricity](home-heating-fuel-tehachapi-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tehachapi-ca>
+- [Home Heating Fuel in Tehama County, CA: 30.0% Heat With Electricity](home-heating-fuel-tehama-county-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tehama-county-ca>
+- [Home Heating Fuel in Tell City, IN: 32.0% Heat With Electricity](home-heating-fuel-tell-city-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tell-city-in>
+- [Home Heating Fuel in Ten Mile Run, NJ: 13.5% Heat With Electricity](home-heating-fuel-ten-mile-run-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ten-mile-run-nj>
+- [Home Heating Fuel in Tenafly, NJ: 8.0% Heat With Electricity](home-heating-fuel-tenafly-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tenafly-nj>
+- [Home Heating Fuel in Terrace Park, OH: 22.6% Heat With Electricity](home-heating-fuel-terrace-park-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/terrace-park-oh>
+- [Home Heating Fuel in Terrebonne, OR: 84.0% Heat With Electricity](home-heating-fuel-terrebonne-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/terrebonne-or>
+- [Home Heating Fuel in Terrell County, GA: 78.1% Heat With Electricity](home-heating-fuel-terrell-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/terrell-county-ga>
+- [Home Heating Fuel in Teton County, ID: 41.3% Heat With Electricity](home-heating-fuel-teton-county-id.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/teton-county-id>
+- [Home Heating Fuel in Teton County, MT: 12.6% Heat With Electricity](home-heating-fuel-teton-county-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/teton-county-mt>
+- [Home Heating Fuel in Teutopolis, IL: 43.2% Heat With Electricity](home-heating-fuel-teutopolis-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/teutopolis-il>
+- [Home Heating Fuel in Texarkana, TX: 52.4% Heat With Electricity](home-heating-fuel-texarkana-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/texarkana-tx>
+- [Home Heating Fuel in Texas City, TX: 59.8% Heat With Electricity](home-heating-fuel-texas-city-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/texas-city-tx>
+- [Home Heating Fuel in Texas County, MO: 46.6% Heat With Electricity](home-heating-fuel-texas-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/texas-county-mo>
+- [Home Heating Fuel in Thatcher, AZ: 42.1% Heat With Electricity](home-heating-fuel-thatcher-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thatcher-az>
+- [Home Heating Fuel in The Crossings, FL: 89.4% Heat With Electricity](home-heating-fuel-the-crossings-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/the-crossings-fl>
+- [Home Heating Fuel in The Galena Territory, IL: 3.6% Heat With Electricity](home-heating-fuel-the-galena-territory-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/the-galena-territory-il>
+- [Home Heating Fuel in The Hideout, PA: 61.1% Heat With Electricity](home-heating-fuel-the-hideout-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/the-hideout-pa>
+- [Home Heating Fuel in The Meadows, FL: 97.3% Heat With Electricity](home-heating-fuel-the-meadows-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/the-meadows-fl>
+- [Home Heating Fuel in The Village of Indian Hill, OH](home-heating-fuel-the-village-of-indian-hill-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/the-village-of-indian-hill-oh>
+- [Home Heating Fuel in The Villages, FL: 63.5% Heat With Electricity](home-heating-fuel-the-villages-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/the-villages-fl>
+- [Home Heating Fuel in Theresa, WI: 16.3% Heat With Electricity](home-heating-fuel-theresa-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/theresa-wi>
+- [Home Heating Fuel in Thermalito, CA: 25.3% Heat With Electricity](home-heating-fuel-thermalito-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thermalito-ca>
+- [Home Heating Fuel in Thiells, NY: 6.1% Heat With Electricity](home-heating-fuel-thiells-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thiells-ny>
+- [Home Heating Fuel in Thomas County, GA: 87.0% Heat With Electricity](home-heating-fuel-thomas-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thomas-county-ga>
+- [Home Heating Fuel in Thomaston, CT: 28.0% Heat With Electricity](home-heating-fuel-thomaston-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thomaston-ct>
+- [Home Heating Fuel in Thomaston, GA: 61.6% Heat With Electricity](home-heating-fuel-thomaston-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thomaston-ga>
+- [Home Heating Fuel in Thomasville, AL: 67.1% Heat With Electricity](home-heating-fuel-thomasville-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thomasville-al>
+- [Home Heating Fuel in Thomasville, NC: 78.3% Heat With Electricity](home-heating-fuel-thomasville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thomasville-nc>
+- [Home Heating Fuel in Thompson Falls, MT: 25.0% Heat With Electricity](home-heating-fuel-thompson-falls-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thompson-falls-mt>
+- [Home Heating Fuel in Thompson's Station, TN: 43.9% Heat With Electricity](home-heating-fuel-thompsons-station-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thompsons-station-tn>
+- [Home Heating Fuel in Thornville, OH: 21.4% Heat With Electricity](home-heating-fuel-thornville-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thornville-oh>
+- [Home Heating Fuel in Thornwood, NY: 9.7% Heat With Electricity](home-heating-fuel-thornwood-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thornwood-ny>
+- [Home Heating Fuel in Thorofare, NJ: 5.5% Heat With Electricity](home-heating-fuel-thorofare-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thorofare-nj>
+- [Home Heating Fuel in Thorp, WI: 12.9% Heat With Electricity](home-heating-fuel-thorp-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/thorp-wi>
+- [Home Heating Fuel in Three Forks, MT: 21.1% Heat With Electricity](home-heating-fuel-three-forks-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/three-forks-mt>
+- [Home Heating Fuel in Three Oaks, FL: 91.0% Heat With Electricity](home-heating-fuel-three-oaks-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/three-oaks-fl>
+- [Home Heating Fuel in Three Rivers, CA: 13.5% Heat With Electricity](home-heating-fuel-three-rivers-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/three-rivers-ca>
+- [Home Heating Fuel in Three Way, TN: 37.8% Heat With Electricity](home-heating-fuel-three-way-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/three-way-tn>
+- [Home Heating Fuel in Tiffin, OH: 24.0% Heat With Electricity](home-heating-fuel-tiffin-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tiffin-oh>
+- [Home Heating Fuel in Tift County, GA: 85.8% Heat With Electricity](home-heating-fuel-tift-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tift-county-ga>
+- [Home Heating Fuel in Tiki Island, TX: 94.5% Heat With Electricity](home-heating-fuel-tiki-island-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tiki-island-tx>
+- [Home Heating Fuel in Tilton, IL: 27.6% Heat With Electricity](home-heating-fuel-tilton-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tilton-il>
+- [Home Heating Fuel in Timber Pines, FL: 96.7% Heat With Electricity](home-heating-fuel-timber-pines-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/timber-pines-fl>
+- [Home Heating Fuel in Timberlane, LA: 54.6% Heat With Electricity](home-heating-fuel-timberlane-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/timberlane-la>
+- [Home Heating Fuel in Timmonsville, SC: 93.5% Heat With Electricity](home-heating-fuel-timmonsville-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/timmonsville-sc>
+- [Home Heating Fuel in Tinley Park, IL: 7.7% Heat With Electricity](home-heating-fuel-tinley-park-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tinley-park-il>
+- [Home Heating Fuel in Tioga County, PA: 7.9% Heat With Electricity](home-heating-fuel-tioga-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tioga-county-pa>
+- [Home Heating Fuel in Tipp City, OH: 30.8% Heat With Electricity](home-heating-fuel-tipp-city-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tipp-city-oh>
+- [Home Heating Fuel in Tippah County, MS: 36.8% Heat With Electricity](home-heating-fuel-tippah-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tippah-county-ms>
+- [Home Heating Fuel in Tipton, IA: 13.5% Heat With Electricity](home-heating-fuel-tipton-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tipton-ia>
+- [Home Heating Fuel in Tiptonville, TN: 55.2% Heat With Electricity](home-heating-fuel-tiptonville-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tiptonville-tn>
+- [Home Heating Fuel in Titusville, FL: 84.9% Heat With Electricity](home-heating-fuel-titusville-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/titusville-fl>
+- [Home Heating Fuel in Tobaccoville, NC: 79.7% Heat With Electricity](home-heating-fuel-tobaccoville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tobaccoville-nc>
+- [Home Heating Fuel in Todd County, SD: 47.5% Heat With Electricity](home-heating-fuel-todd-county-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/todd-county-sd>
+- [Home Heating Fuel in Tok, AK: 0.0% Heat With Electricity](home-heating-fuel-tok-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tok-ak>
+- [Home Heating Fuel in Toledo, IA: 27.8% Heat With Electricity](home-heating-fuel-toledo-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/toledo-ia>
+- [Home Heating Fuel in Toluca, IL: 17.9% Heat With Electricity](home-heating-fuel-toluca-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/toluca-il>
+- [Home Heating Fuel in Tomball, TX: 49.5% Heat With Electricity](home-heating-fuel-tomball-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tomball-tx>
+- [Home Heating Fuel in Tome, NM: 2.1% Heat With Electricity](home-heating-fuel-tome-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tome-nm>
+- [Home Heating Fuel in Tompkinsville, KY: 57.8% Heat With Electricity](home-heating-fuel-tompkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tompkinsville-ky>
+- [Home Heating Fuel in Toms River, NJ: 8.9% Heat With Electricity](home-heating-fuel-toms-river-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/toms-river-nj>
+- [Home Heating Fuel in Tonawanda, NY: 6.2% Heat With Electricity](home-heating-fuel-tonawanda-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tonawanda-ny>
+- [Home Heating Fuel in Tonawanda Town, NY: 10.0% Heat With Electricity](home-heating-fuel-tonawanda-town-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tonawanda-town-ny>
+- [Home Heating Fuel in Toombs County, GA: 88.8% Heat With Electricity](home-heating-fuel-toombs-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/toombs-county-ga>
+- [Home Heating Fuel in Topsfield, MA: 12.7% Heat With Electricity](home-heating-fuel-topsfield-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/topsfield-ma>
+- [Home Heating Fuel in Toquerville, UT: 28.4% Heat With Electricity](home-heating-fuel-toquerville-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/toquerville-ut>
+- [Home Heating Fuel in Toro Canyon, CA: 20.3% Heat With Electricity](home-heating-fuel-toro-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/toro-canyon-ca>
+- [Home Heating Fuel in Torrance, CA: 26.6% Heat With Electricity](home-heating-fuel-torrance-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/torrance-ca>
+- [Home Heating Fuel in Torrance County, NM: 15.6% Heat With Electricity](home-heating-fuel-torrance-county-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/torrance-county-nm>
+- [Home Heating Fuel in Totowa, NJ: 4.5% Heat With Electricity](home-heating-fuel-totowa-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/totowa-nj>
+- [Home Heating Fuel in Towaco, NJ: 3.7% Heat With Electricity](home-heating-fuel-towaco-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/towaco-nj>
+- [Home Heating Fuel in Towamensing Trails, PA: 50.4% Heat With Electricity](home-heating-fuel-towamensing-trails-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/towamensing-trails-pa>
+- [Home Heating Fuel in Towanda, KS: 12.4% Heat With Electricity](home-heating-fuel-towanda-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/towanda-ks>
+- [Home Heating Fuel in Tower City, PA: 19.2% Heat With Electricity](home-heating-fuel-tower-city-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tower-city-pa>
+- [Home Heating Fuel in Town and Country, MO: 27.0% Heat With Electricity](home-heating-fuel-town-and-country-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/town-and-country-mo>
+- [Home Heating Fuel in Town and Country, WA: 21.8% Heat With Electricity](home-heating-fuel-town-and-country-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/town-and-country-wa>
+- [Home Heating Fuel in Trail Creek, IN: 5.5% Heat With Electricity](home-heating-fuel-trail-creek-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trail-creek-in>
+- [Home Heating Fuel in Traill County, ND: 35.3% Heat With Electricity](home-heating-fuel-traill-county-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/traill-county-nd>
+- [Home Heating Fuel in Trappe, PA: 30.7% Heat With Electricity](home-heating-fuel-trappe-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trappe-pa>
+- [Home Heating Fuel in Traverse County, MN: 25.8% Heat With Electricity](home-heating-fuel-traverse-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/traverse-county-mn>
+- [Home Heating Fuel in Travilah, MD: 27.2% Heat With Electricity](home-heating-fuel-travilah-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/travilah-md>
+- [Home Heating Fuel in Treasure Lake, PA: 11.1% Heat With Electricity](home-heating-fuel-treasure-lake-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/treasure-lake-pa>
+- [Home Heating Fuel in Trempealeau, WI: 17.9% Heat With Electricity](home-heating-fuel-trempealeau-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trempealeau-wi>
+- [Home Heating Fuel in Trenton, FL: 94.3% Heat With Electricity](home-heating-fuel-trenton-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trenton-fl>
+- [Home Heating Fuel in Trenton, IL: 25.7% Heat With Electricity](home-heating-fuel-trenton-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trenton-il>
+- [Home Heating Fuel in Tres Arroyos, NM: 16.4% Heat With Electricity](home-heating-fuel-tres-arroyos-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tres-arroyos-nm>
+- [Home Heating Fuel in Trinidad, CO: 18.5% Heat With Electricity](home-heating-fuel-trinidad-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trinidad-co>
+- [Home Heating Fuel in Trinity County, TX: 79.4% Heat With Electricity](home-heating-fuel-trinity-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trinity-county-tx>
+- [Home Heating Fuel in Tripoli, IA: 10.2% Heat With Electricity](home-heating-fuel-tripoli-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tripoli-ia>
+- [Home Heating Fuel in Tripp County, SD: 38.2% Heat With Electricity](home-heating-fuel-tripp-county-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tripp-county-sd>
+- [Home Heating Fuel in Tropical Park, FL: 78.3% Heat With Electricity](home-heating-fuel-tropical-park-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tropical-park-fl>
+- [Home Heating Fuel in Trotwood, OH: 32.0% Heat With Electricity](home-heating-fuel-trotwood-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trotwood-oh>
+- [Home Heating Fuel in Troy, NC: 73.8% Heat With Electricity](home-heating-fuel-troy-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/troy-nc>
+- [Home Heating Fuel in Troy, TN: 61.7% Heat With Electricity](home-heating-fuel-troy-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/troy-tn>
+- [Home Heating Fuel in Troy, TX: 87.8% Heat With Electricity](home-heating-fuel-troy-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/troy-tx>
+- [Home Heating Fuel in Trumann, AR: 45.5% Heat With Electricity](home-heating-fuel-trumann-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trumann-ar>
+- [Home Heating Fuel in Trumansburg, NY: 17.3% Heat With Electricity](home-heating-fuel-trumansburg-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trumansburg-ny>
+- [Home Heating Fuel in Trumbull Center, CT: 8.6% Heat With Electricity](home-heating-fuel-trumbull-center-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/trumbull-center-ct>
+- [Home Heating Fuel in Tuckahoe, NY: 19.7% Heat With Electricity](home-heating-fuel-tuckahoe-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tuckahoe-ny>
+- [Home Heating Fuel in Tucker County, WV: 21.9% Heat With Electricity](home-heating-fuel-tucker-county-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tucker-county-wv>
+- [Home Heating Fuel in Tucson Estates, AZ: 32.0% Heat With Electricity](home-heating-fuel-tucson-estates-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tucson-estates-az>
+- [Home Heating Fuel in Tucson Mountains, AZ: 38.3% Heat With Electricity](home-heating-fuel-tucson-mountains-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tucson-mountains-az>
+- [Home Heating Fuel in Tunica Resorts, MS: 81.1% Heat With Electricity](home-heating-fuel-tunica-resorts-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tunica-resorts-ms>
+- [Home Heating Fuel in Turlock, CA: 28.4% Heat With Electricity](home-heating-fuel-turlock-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/turlock-ca>
+- [Home Heating Fuel in Turner, OR: 28.3% Heat With Electricity](home-heating-fuel-turner-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/turner-or>
+- [Home Heating Fuel in Turpin Hills, OH: 21.6% Heat With Electricity](home-heating-fuel-turpin-hills-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/turpin-hills-oh>
+- [Home Heating Fuel in Tuscaloosa, AL: 66.4% Heat With Electricity](home-heating-fuel-tuscaloosa-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tuscaloosa-al>
+- [Home Heating Fuel in Tuscarawas County, OH: 22.6% Heat With Electricity](home-heating-fuel-tuscarawas-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tuscarawas-county-oh>
+- [Home Heating Fuel in Tuttle, OK: 37.4% Heat With Electricity](home-heating-fuel-tuttle-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tuttle-ok>
+- [Home Heating Fuel in Tuxedo, NY: 25.6% Heat With Electricity](home-heating-fuel-tuxedo-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tuxedo-ny>
+- [Home Heating Fuel in Twain Harte, CA: 12.4% Heat With Electricity](home-heating-fuel-twain-harte-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/twain-harte-ca>
+- [Home Heating Fuel in Twentynine Palms, CA: 24.9% Heat With Electricity](home-heating-fuel-twentynine-palms-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/twentynine-palms-ca>
+- [Home Heating Fuel in Twin Grove, IL: 7.0% Heat With Electricity](home-heating-fuel-twin-grove-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/twin-grove-il>
+- [Home Heating Fuel in Twin Lake, MI: 1.8% Heat With Electricity](home-heating-fuel-twin-lake-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/twin-lake-mi>
+- [Home Heating Fuel in Twinsburg, OH: 10.3% Heat With Electricity](home-heating-fuel-twinsburg-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/twinsburg-oh>
+- [Home Heating Fuel in Tybee Island, GA: 96.2% Heat With Electricity](home-heating-fuel-tybee-island-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tybee-island-ga>
+- [Home Heating Fuel in Tylertown, MS: 74.0% Heat With Electricity](home-heating-fuel-tylertown-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tylertown-ms>
+- [Home Heating Fuel in Tyro, NC: 75.1% Heat With Electricity](home-heating-fuel-tyro-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tyro-nc>
+- [Home Heating Fuel in Tyrrell County, NC: 78.8% Heat With Electricity](home-heating-fuel-tyrrell-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tyrrell-county-nc>
+- [Home Heating Fuel in Tysons, VA: 62.4% Heat With Electricity](home-heating-fuel-tysons-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/tysons-va>
+- [Home Heating Fuel in Ucon, ID: 20.8% Heat With Electricity](home-heating-fuel-ucon-id.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ucon-id>
+- [Home Heating Fuel in Uintah, UT: 15.9% Heat With Electricity](home-heating-fuel-uintah-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/uintah-ut>
+- [Home Heating Fuel in Ulster County, NY: 15.5% Heat With Electricity](home-heating-fuel-ulster-county-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ulster-county-ny>
+- [Home Heating Fuel in Unadilla, NY: 25.7% Heat With Electricity](home-heating-fuel-unadilla-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/unadilla-ny>
+- [Home Heating Fuel in Unalaska, AK: 9.1% Heat With Electricity](home-heating-fuel-unalaska-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/unalaska-ak>
+- [Home Heating Fuel in Union City, MI: 16.0% Heat With Electricity](home-heating-fuel-union-city-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-city-mi>
+- [Home Heating Fuel in Union City, TN: 43.8% Heat With Electricity](home-heating-fuel-union-city-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-city-tn>
+- [Home Heating Fuel in Union County, IA: 31.1% Heat With Electricity](home-heating-fuel-union-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-county-ia>
+- [Home Heating Fuel in Union County, NJ: 10.9% Heat With Electricity](home-heating-fuel-union-county-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-county-nj>
+- [Home Heating Fuel in Union County, SC: 58.3% Heat With Electricity](home-heating-fuel-union-county-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-county-sc>
+- [Home Heating Fuel in Union County, SD: 33.4% Heat With Electricity](home-heating-fuel-union-county-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-county-sd>
+- [Home Heating Fuel in Union Gap, WA: 62.9% Heat With Electricity](home-heating-fuel-union-gap-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-gap-wa>
+- [Home Heating Fuel in Union, KY: 41.8% Heat With Electricity](home-heating-fuel-union-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-ky>
+- [Home Heating Fuel in Union Mill, VA: 36.3% Heat With Electricity](home-heating-fuel-union-mill-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-mill-va>
+- [Home Heating Fuel in Union, MO: 85.3% Heat With Electricity](home-heating-fuel-union-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-mo>
+- [Home Heating Fuel in Union, NJ: 10.7% Heat With Electricity](home-heating-fuel-union-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-nj>
+- [Home Heating Fuel in Union Park, FL: 89.1% Heat With Electricity](home-heating-fuel-union-park-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-park-fl>
+- [Home Heating Fuel in Union, SC: 52.8% Heat With Electricity](home-heating-fuel-union-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-sc>
+- [Home Heating Fuel in Union Springs, AL: 62.6% Heat With Electricity](home-heating-fuel-union-springs-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/union-springs-al>
+- [Home Heating Fuel in Uniontown, OH: 4.6% Heat With Electricity](home-heating-fuel-uniontown-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/uniontown-oh>
+- [Home Heating Fuel in Unionville, MO: 27.7% Heat With Electricity](home-heating-fuel-unionville-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/unionville-mo>
+- [Home Heating Fuel in Unionville, NC: 63.7% Heat With Electricity](home-heating-fuel-unionville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/unionville-nc>
+- [Home Heating Fuel in Universal City, TX: 58.9% Heat With Electricity](home-heating-fuel-universal-city-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/universal-city-tx>
+- [Home Heating Fuel in University CDP (Hillsborough County), FL](home-heating-fuel-university-cdp-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/university-cdp-hillsborough-county-fl>
+- [Home Heating Fuel in University CDP (Orange County), FL](home-heating-fuel-university-cdp-orange-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/university-cdp-orange-county-fl>
+- [Home Heating Fuel in University Gardens, NY: 1.8% Heat With Electricity](home-heating-fuel-university-gardens-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/university-gardens-ny>
+- [Home Heating Fuel in University Heights, IA: 39.8% Heat With Electricity](home-heating-fuel-university-heights-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/university-heights-ia>
+- [Home Heating Fuel in University Heights, OH: 10.6% Heat With Electricity](home-heating-fuel-university-heights-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/university-heights-oh>
+- [Home Heating Fuel in University of California-Davis, CA](home-heating-fuel-university-of-california-davis-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/university-of-california-davis-ca>
+- [Home Heating Fuel in University of California-Santa Barbara, CA](home-heating-fuel-university-of-california-santa-barbara-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/university-of-california-santa-barbara-ca>
+- [Home Heating Fuel in University of Virginia, VA: 79.4% Heat With Electricity](home-heating-fuel-university-of-virginia-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/university-of-virginia-va>
+- [Home Heating Fuel in Upland, PA: 26.9% Heat With Electricity](home-heating-fuel-upland-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/upland-pa>
+- [Home Heating Fuel in Upper Brookville, NY: 3.4% Heat With Electricity](home-heating-fuel-upper-brookville-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/upper-brookville-ny>
+- [Home Heating Fuel in Upper Sandusky, OH: 41.1% Heat With Electricity](home-heating-fuel-upper-sandusky-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/upper-sandusky-oh>
+- [Home Heating Fuel in Upton, WY: 21.3% Heat With Electricity](home-heating-fuel-upton-wy.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/upton-wy>
+- [Home Heating Fuel in Utica, MI: 11.1% Heat With Electricity](home-heating-fuel-utica-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/utica-mi>
+- [Home Heating Fuel in Utica, OH: 42.6% Heat With Electricity](home-heating-fuel-utica-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/utica-oh>
+- [Home Heating Fuel in Utica, SC: 69.5% Heat With Electricity](home-heating-fuel-utica-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/utica-sc>
+- [Home Heating Fuel in Vacaville, CA: 29.8% Heat With Electricity](home-heating-fuel-vacaville-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vacaville-ca>
+- [Home Heating Fuel in Vado, NM: 40.5% Heat With Electricity](home-heating-fuel-vado-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vado-nm>
+- [Home Heating Fuel in Vails Gate, NY: 23.9% Heat With Electricity](home-heating-fuel-vails-gate-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vails-gate-ny>
+- [Home Heating Fuel in Valatie, NY: 18.0% Heat With Electricity](home-heating-fuel-valatie-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/valatie-ny>
+- [Home Heating Fuel in Valley Center, KS: 31.9% Heat With Electricity](home-heating-fuel-valley-center-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/valley-center-ks>
+- [Home Heating Fuel in Valley City, ND: 54.1% Heat With Electricity](home-heating-fuel-valley-city-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/valley-city-nd>
+- [Home Heating Fuel in Valley County, ID: 44.7% Heat With Electricity](home-heating-fuel-valley-county-id.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/valley-county-id>
+- [Home Heating Fuel in Valley Grande, AL: 58.3% Heat With Electricity](home-heating-fuel-valley-grande-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/valley-grande-al>
+- [Home Heating Fuel in Valley Park, MO: 44.5% Heat With Electricity](home-heating-fuel-valley-park-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/valley-park-mo>
+- [Home Heating Fuel in Van Buren County, IA: 15.3% Heat With Electricity](home-heating-fuel-van-buren-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/van-buren-county-ia>
+- [Home Heating Fuel in Van Buren County, MI: 12.1% Heat With Electricity](home-heating-fuel-van-buren-county-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/van-buren-county-mi>
+- [Home Heating Fuel in Van Buren, ME: 9.4% Heat With Electricity](home-heating-fuel-van-buren-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/van-buren-me>
+- [Home Heating Fuel in Van, TX: 64.3% Heat With Electricity](home-heating-fuel-van-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/van-tx>
+- [Home Heating Fuel in Van Wert County, OH: 29.7% Heat With Electricity](home-heating-fuel-van-wert-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/van-wert-county-oh>
+- [Home Heating Fuel in Vanceburg, KY: 54.2% Heat With Electricity](home-heating-fuel-vanceburg-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vanceburg-ky>
+- [Home Heating Fuel in Vandalia, OH: 38.9% Heat With Electricity](home-heating-fuel-vandalia-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vandalia-oh>
+- [Home Heating Fuel in Vandenberg AFB, CA: 21.0% Heat With Electricity](home-heating-fuel-vandenberg-afb-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vandenberg-afb-ca>
+- [Home Heating Fuel in Vander, NC: 92.0% Heat With Electricity](home-heating-fuel-vander-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vander-nc>
+- [Home Heating Fuel in Vanderburgh County, IN: 37.5% Heat With Electricity](home-heating-fuel-vanderburgh-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vanderburgh-county-in>
+- [Home Heating Fuel in Varnell, GA: 92.9% Heat With Electricity](home-heating-fuel-varnell-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/varnell-ga>
+- [Home Heating Fuel in Venersborg, WA: 87.1% Heat With Electricity](home-heating-fuel-venersborg-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/venersborg-wa>
+- [Home Heating Fuel in Veneta, OR: 88.3% Heat With Electricity](home-heating-fuel-veneta-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/veneta-or>
+- [Home Heating Fuel in Venice, FL: 86.0% Heat With Electricity](home-heating-fuel-venice-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/venice-fl>
+- [Home Heating Fuel in Vermilion County, IL: 36.7% Heat With Electricity](home-heating-fuel-vermilion-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vermilion-county-il>
+- [Home Heating Fuel in Vermilion, OH: 15.6% Heat With Electricity](home-heating-fuel-vermilion-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vermilion-oh>
+- [Home Heating Fuel in Vernal, UT: 21.8% Heat With Electricity](home-heating-fuel-vernal-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vernal-ut>
+- [Home Heating Fuel in Vernon County, MO: 44.0% Heat With Electricity](home-heating-fuel-vernon-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vernon-county-mo>
+- [Home Heating Fuel in Verona, KY: 45.4% Heat With Electricity](home-heating-fuel-verona-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/verona-ky>
+- [Home Heating Fuel in Verona, VA: 60.6% Heat With Electricity](home-heating-fuel-verona-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/verona-va>
+- [Home Heating Fuel in Versailles, KY: 57.1% Heat With Electricity](home-heating-fuel-versailles-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/versailles-ky>
+- [Home Heating Fuel in Versailles, MO: 55.3% Heat With Electricity](home-heating-fuel-versailles-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/versailles-mo>
+- [Home Heating Fuel in Versailles, PA: 16.8% Heat With Electricity](home-heating-fuel-versailles-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/versailles-pa>
+- [Home Heating Fuel in Vestavia Hills, AL: 33.4% Heat With Electricity](home-heating-fuel-vestavia-hills-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vestavia-hills-al>
+- [Home Heating Fuel in Vevay, IN: 55.5% Heat With Electricity](home-heating-fuel-vevay-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vevay-in>
+- [Home Heating Fuel in Victor, ID: 54.6% Heat With Electricity](home-heating-fuel-victor-id.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/victor-id>
+- [Home Heating Fuel in Victoria County, TX: 67.9% Heat With Electricity](home-heating-fuel-victoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/victoria-county-tx>
+- [Home Heating Fuel in Victoria, MN: 9.3% Heat With Electricity](home-heating-fuel-victoria-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/victoria-mn>
+- [Home Heating Fuel in Victoria, TX: 63.2% Heat With Electricity](home-heating-fuel-victoria-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/victoria-tx>
+- [Home Heating Fuel in Victoria, VA: 69.7% Heat With Electricity](home-heating-fuel-victoria-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/victoria-va>
+- [Home Heating Fuel in Vidalia, GA: 84.5% Heat With Electricity](home-heating-fuel-vidalia-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vidalia-ga>
+- [Home Heating Fuel in Vidalia, LA: 39.3% Heat With Electricity](home-heating-fuel-vidalia-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vidalia-la>
+- [Home Heating Fuel in Vienna, IL: 42.0% Heat With Electricity](home-heating-fuel-vienna-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vienna-il>
+- [Home Heating Fuel in Villa Park, CA: 5.9% Heat With Electricity](home-heating-fuel-villa-park-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/villa-park-ca>
+- [Home Heating Fuel in Village Green, NY: 46.7% Heat With Electricity](home-heating-fuel-village-green-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/village-green-ny>
+- [Home Heating Fuel in Village of Oak Creek (Big Park), AZ](home-heating-fuel-village-of-oak-creek-big-park-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/village-of-oak-creek-big-park-az>
+- [Home Heating Fuel in Village Shires, PA: 60.6% Heat With Electricity](home-heating-fuel-village-shires-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/village-shires-pa>
+- [Home Heating Fuel in Ville Platte, LA: 70.1% Heat With Electricity](home-heating-fuel-ville-platte-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ville-platte-la>
+- [Home Heating Fuel in Villisca, IA: 18.9% Heat With Electricity](home-heating-fuel-villisca-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/villisca-ia>
+- [Home Heating Fuel in Vincent, AL: 60.2% Heat With Electricity](home-heating-fuel-vincent-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vincent-al>
+- [Home Heating Fuel in Vine Grove, KY: 60.8% Heat With Electricity](home-heating-fuel-vine-grove-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vine-grove-ky>
+- [Home Heating Fuel in Vinita Park, MO: 11.9% Heat With Electricity](home-heating-fuel-vinita-park-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vinita-park-mo>
+- [Home Heating Fuel in Violet, LA: 50.1% Heat With Electricity](home-heating-fuel-violet-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/violet-la>
+- [Home Heating Fuel in Virden, IL: 37.2% Heat With Electricity](home-heating-fuel-virden-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/virden-il>
+- [Home Heating Fuel in Virginia Beach, VA: 62.9% Heat With Electricity](home-heating-fuel-virginia-beach-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/virginia-beach-va>
+- [Home Heating Fuel in Virginia, MN: 23.7% Heat With Electricity](home-heating-fuel-virginia-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/virginia-mn>
+- [Home Heating Fuel in Vista Santa Rosa, CA: 55.7% Heat With Electricity](home-heating-fuel-vista-santa-rosa-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/vista-santa-rosa-ca>
+- [Home Heating Fuel in Voorheesville, NY: 18.7% Heat With Electricity](home-heating-fuel-voorheesville-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/voorheesville-ny>
+- [Home Heating Fuel in Wade Hampton, SC: 48.5% Heat With Electricity](home-heating-fuel-wade-hampton-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wade-hampton-sc>
+- [Home Heating Fuel in Wadesboro, NC: 54.0% Heat With Electricity](home-heating-fuel-wadesboro-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wadesboro-nc>
+- [Home Heating Fuel in Wading River, NY: 4.5% Heat With Electricity](home-heating-fuel-wading-river-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wading-river-ny>
+- [Home Heating Fuel in Wadley, GA: 78.7% Heat With Electricity](home-heating-fuel-wadley-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wadley-ga>
+- [Home Heating Fuel in Wadsworth, IL: 18.2% Heat With Electricity](home-heating-fuel-wadsworth-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wadsworth-il>
+- [Home Heating Fuel in Wagoner, OK: 28.6% Heat With Electricity](home-heating-fuel-wagoner-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wagoner-ok>
+- [Home Heating Fuel in Wahoo, NE: 37.8% Heat With Electricity](home-heating-fuel-wahoo-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wahoo-ne>
+- [Home Heating Fuel in Waimalu, HI: 54.5% Heat With Electricity](home-heating-fuel-waimalu-hi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waimalu-hi>
+- [Home Heating Fuel in Waimea CDP (Kauai County), HI](home-heating-fuel-waimea-cdp-kauai-county-hi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waimea-cdp-kauai-county-hi>
+- [Home Heating Fuel in Waipio, HI: 36.6% Heat With Electricity](home-heating-fuel-waipio-hi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waipio-hi>
+- [Home Heating Fuel in Wake Village, TX: 48.4% Heat With Electricity](home-heating-fuel-wake-village-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wake-village-tx>
+- [Home Heating Fuel in Wakefield, MI: 13.8% Heat With Electricity](home-heating-fuel-wakefield-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wakefield-mi>
+- [Home Heating Fuel in Wakulla County, FL: 91.9% Heat With Electricity](home-heating-fuel-wakulla-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wakulla-county-fl>
+- [Home Heating Fuel in Walbridge, OH: 15.2% Heat With Electricity](home-heating-fuel-walbridge-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walbridge-oh>
+- [Home Heating Fuel in Walden, NY: 15.1% Heat With Electricity](home-heating-fuel-walden-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walden-ny>
+- [Home Heating Fuel in Waldoboro, ME: 17.0% Heat With Electricity](home-heating-fuel-waldoboro-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waldoboro-me>
+- [Home Heating Fuel in Waldport, OR: 90.8% Heat With Electricity](home-heating-fuel-waldport-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waldport-or>
+- [Home Heating Fuel in Waldron, AR: 65.9% Heat With Electricity](home-heating-fuel-waldron-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waldron-ar>
+- [Home Heating Fuel in Wales, WI: 11.8% Heat With Electricity](home-heating-fuel-wales-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wales-wi>
+- [Home Heating Fuel in Walker, LA: 78.1% Heat With Electricity](home-heating-fuel-walker-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walker-la>
+- [Home Heating Fuel in Walker, MI: 9.5% Heat With Electricity](home-heating-fuel-walker-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walker-mi>
+- [Home Heating Fuel in Walla Walla East, WA: 39.4% Heat With Electricity](home-heating-fuel-walla-walla-east-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walla-walla-east-wa>
+- [Home Heating Fuel in Wallace, NC: 81.7% Heat With Electricity](home-heating-fuel-wallace-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wallace-nc>
+- [Home Heating Fuel in Wallburg, NC: 76.8% Heat With Electricity](home-heating-fuel-wallburg-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wallburg-nc>
+- [Home Heating Fuel in Waller County, TX: 68.0% Heat With Electricity](home-heating-fuel-waller-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waller-county-tx>
+- [Home Heating Fuel in Waller, TX: 86.8% Heat With Electricity](home-heating-fuel-waller-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waller-tx>
+- [Home Heating Fuel in Wallingford Center, CT: 27.8% Heat With Electricity](home-heating-fuel-wallingford-center-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wallingford-center-ct>
+- [Home Heating Fuel in Walnut, CA: 13.6% Heat With Electricity](home-heating-fuel-walnut-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walnut-ca>
+- [Home Heating Fuel in Walnut Grove, GA: 73.4% Heat With Electricity](home-heating-fuel-walnut-grove-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walnut-grove-ga>
+- [Home Heating Fuel in Walpole, MA: 14.3% Heat With Electricity](home-heating-fuel-walpole-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walpole-ma>
+- [Home Heating Fuel in Walsh County, ND: 31.3% Heat With Electricity](home-heating-fuel-walsh-county-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walsh-county-nd>
+- [Home Heating Fuel in Walthall County, MS: 67.6% Heat With Electricity](home-heating-fuel-walthall-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walthall-county-ms>
+- [Home Heating Fuel in Walton County, GA: 68.4% Heat With Electricity](home-heating-fuel-walton-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walton-county-ga>
+- [Home Heating Fuel in Walton Hills, OH: 3.6% Heat With Electricity](home-heating-fuel-walton-hills-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/walton-hills-oh>
+- [Home Heating Fuel in Wamego, KS: 33.9% Heat With Electricity](home-heating-fuel-wamego-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wamego-ks>
+- [Home Heating Fuel in Wanamassa, NJ: 21.2% Heat With Electricity](home-heating-fuel-wanamassa-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wanamassa-nj>
+- [Home Heating Fuel in Wanaque, NJ: 6.0% Heat With Electricity](home-heating-fuel-wanaque-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wanaque-nj>
+- [Home Heating Fuel in Wapello County, IA: 19.2% Heat With Electricity](home-heating-fuel-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wapello-county-ia>
+- [Home Heating Fuel in Ward, AR: 79.3% Heat With Electricity](home-heating-fuel-ward-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ward-ar>
+- [Home Heating Fuel in Wardsville, MO: 34.9% Heat With Electricity](home-heating-fuel-wardsville-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wardsville-mo>
+- [Home Heating Fuel in Ware Shoals, SC: 54.4% Heat With Electricity](home-heating-fuel-ware-shoals-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ware-shoals-sc>
+- [Home Heating Fuel in Wareham Center, MA: 19.0% Heat With Electricity](home-heating-fuel-wareham-center-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wareham-center-ma>
+- [Home Heating Fuel in Warm Springs, OR: 46.4% Heat With Electricity](home-heating-fuel-warm-springs-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warm-springs-or>
+- [Home Heating Fuel in Warren County, GA: 64.6% Heat With Electricity](home-heating-fuel-warren-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warren-county-ga>
+- [Home Heating Fuel in Warren County, MS: 61.3% Heat With Electricity](home-heating-fuel-warren-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warren-county-ms>
+- [Home Heating Fuel in Warren County, NC: 71.9% Heat With Electricity](home-heating-fuel-warren-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warren-county-nc>
+- [Home Heating Fuel in Warren County, NY: 15.6% Heat With Electricity](home-heating-fuel-warren-county-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warren-county-ny>
+- [Home Heating Fuel in Warren, IL: 11.5% Heat With Electricity](home-heating-fuel-warren-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warren-il>
+- [Home Heating Fuel in Warren, IN: 13.3% Heat With Electricity](home-heating-fuel-warren-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warren-in>
+- [Home Heating Fuel in Warren, MN: 31.9% Heat With Electricity](home-heating-fuel-warren-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warren-mn>
+- [Home Heating Fuel in Warren, PA: 14.3% Heat With Electricity](home-heating-fuel-warren-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warren-pa>
+- [Home Heating Fuel in Warrensburg, NY: 17.7% Heat With Electricity](home-heating-fuel-warrensburg-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warrensburg-ny>
+- [Home Heating Fuel in Warrenville, IL: 15.2% Heat With Electricity](home-heating-fuel-warrenville-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warrenville-il>
+- [Home Heating Fuel in Warsaw, IL: 49.5% Heat With Electricity](home-heating-fuel-warsaw-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warsaw-il>
+- [Home Heating Fuel in Warsaw, MO: 75.3% Heat With Electricity](home-heating-fuel-warsaw-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warsaw-mo>
+- [Home Heating Fuel in Warsaw, NY: 17.6% Heat With Electricity](home-heating-fuel-warsaw-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/warsaw-ny>
+- [Home Heating Fuel in Wasatch County, UT: 13.9% Heat With Electricity](home-heating-fuel-wasatch-county-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wasatch-county-ut>
+- [Home Heating Fuel in Waseca, MN: 15.6% Heat With Electricity](home-heating-fuel-waseca-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waseca-mn>
+- [Home Heating Fuel in Washburn, ND: 15.5% Heat With Electricity](home-heating-fuel-washburn-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washburn-nd>
+- [Home Heating Fuel in Washington County, FL: 88.3% Heat With Electricity](home-heating-fuel-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-fl>
+- [Home Heating Fuel in Washington County, GA: 67.2% Heat With Electricity](home-heating-fuel-washington-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-ga>
+- [Home Heating Fuel in Washington County, IL: 32.4% Heat With Electricity](home-heating-fuel-washington-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-il>
+- [Home Heating Fuel in Washington County, IN: 52.4% Heat With Electricity](home-heating-fuel-washington-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-in>
+- [Home Heating Fuel in Washington County, KY: 66.9% Heat With Electricity](home-heating-fuel-washington-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-ky>
+- [Home Heating Fuel in Washington County, NC: 66.9% Heat With Electricity](home-heating-fuel-washington-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-nc>
+- [Home Heating Fuel in Washington County, NY: 11.9% Heat With Electricity](home-heating-fuel-washington-county-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-ny>
+- [Home Heating Fuel in Washington County, PA: 21.0% Heat With Electricity](home-heating-fuel-washington-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-pa>
+- [Home Heating Fuel in Washington County, VA: 80.6% Heat With Electricity](home-heating-fuel-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-county-va>
+- [Home Heating Fuel in Washington Heights, NY: 12.1% Heat With Electricity](home-heating-fuel-washington-heights-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-heights-ny>
+- [Home Heating Fuel in Washington, IA: 34.3% Heat With Electricity](home-heating-fuel-washington-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-ia>
+- [Home Heating Fuel in Washington, IL: 19.3% Heat With Electricity](home-heating-fuel-washington-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-il>
+- [Home Heating Fuel in Washington Mills, NY: 40.1% Heat With Electricity](home-heating-fuel-washington-mills-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-mills-ny>
+- [Home Heating Fuel in Washington, PA: 24.3% Heat With Electricity](home-heating-fuel-washington-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washington-pa>
+- [Home Heating Fuel in Washougal, WA: 50.5% Heat With Electricity](home-heating-fuel-washougal-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/washougal-wa>
+- [Home Heating Fuel in Wasilla, AK: 12.7% Heat With Electricity](home-heating-fuel-wasilla-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wasilla-ak>
+- [Home Heating Fuel in Watauga County, NC: 55.1% Heat With Electricity](home-heating-fuel-watauga-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watauga-county-nc>
+- [Home Heating Fuel in Watauga, TX: 76.4% Heat With Electricity](home-heating-fuel-watauga-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watauga-tx>
+- [Home Heating Fuel in Waterbury, CT: 31.2% Heat With Electricity](home-heating-fuel-waterbury-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waterbury-ct>
+- [Home Heating Fuel in Waterbury, VT: 20.4% Heat With Electricity](home-heating-fuel-waterbury-vt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waterbury-vt>
+- [Home Heating Fuel in Waterford, CA: 14.5% Heat With Electricity](home-heating-fuel-waterford-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waterford-ca>
+- [Home Heating Fuel in Waterford, CT: 21.5% Heat With Electricity](home-heating-fuel-waterford-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waterford-ct>
+- [Home Heating Fuel in Waterford, WI: 19.4% Heat With Electricity](home-heating-fuel-waterford-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waterford-wi>
+- [Home Heating Fuel in Watergate, FL: 93.3% Heat With Electricity](home-heating-fuel-watergate-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watergate-fl>
+- [Home Heating Fuel in Waterloo, IN: 16.4% Heat With Electricity](home-heating-fuel-waterloo-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waterloo-in>
+- [Home Heating Fuel in Watertown, FL: 89.5% Heat With Electricity](home-heating-fuel-watertown-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watertown-fl>
+- [Home Heating Fuel in Waterville, ME: 12.9% Heat With Electricity](home-heating-fuel-waterville-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waterville-me>
+- [Home Heating Fuel in Waterville, NY: 20.2% Heat With Electricity](home-heating-fuel-waterville-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waterville-ny>
+- [Home Heating Fuel in Watervliet, MI: 22.0% Heat With Electricity](home-heating-fuel-watervliet-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watervliet-mi>
+- [Home Heating Fuel in Watervliet, NY: 25.0% Heat With Electricity](home-heating-fuel-watervliet-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watervliet-ny>
+- [Home Heating Fuel in Watford City, ND: 71.4% Heat With Electricity](home-heating-fuel-watford-city-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watford-city-nd>
+- [Home Heating Fuel in Wathena, KS: 15.5% Heat With Electricity](home-heating-fuel-wathena-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wathena-ks>
+- [Home Heating Fuel in Watkinsville, GA: 51.6% Heat With Electricity](home-heating-fuel-watkinsville-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watkinsville-ga>
+- [Home Heating Fuel in Watsessing, NJ: 21.4% Heat With Electricity](home-heating-fuel-watsessing-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/watsessing-nj>
+- [Home Heating Fuel in Waukesha, WI: 27.0% Heat With Electricity](home-heating-fuel-waukesha-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waukesha-wi>
+- [Home Heating Fuel in Wauna, WA: 81.7% Heat With Electricity](home-heating-fuel-wauna-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wauna-wa>
+- [Home Heating Fuel in Waunakee, WI: 21.3% Heat With Electricity](home-heating-fuel-waunakee-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waunakee-wi>
+- [Home Heating Fuel in Waupun, WI: 20.9% Heat With Electricity](home-heating-fuel-waupun-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waupun-wi>
+- [Home Heating Fuel in Wausau, WI: 25.0% Heat With Electricity](home-heating-fuel-wausau-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wausau-wi>
+- [Home Heating Fuel in Wautoma, WI: 29.5% Heat With Electricity](home-heating-fuel-wautoma-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wautoma-wi>
+- [Home Heating Fuel in Waverly, OH: 35.6% Heat With Electricity](home-heating-fuel-waverly-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waverly-oh>
+- [Home Heating Fuel in Waverly, VA: 81.2% Heat With Electricity](home-heating-fuel-waverly-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waverly-va>
+- [Home Heating Fuel in Waxhaw, NC: 33.0% Heat With Electricity](home-heating-fuel-waxhaw-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waxhaw-nc>
+- [Home Heating Fuel in Wayland, NY: 15.3% Heat With Electricity](home-heating-fuel-wayland-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayland-ny>
+- [Home Heating Fuel in Wayne County, IL: 25.4% Heat With Electricity](home-heating-fuel-wayne-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayne-county-il>
+- [Home Heating Fuel in Wayne County, IN: 29.2% Heat With Electricity](home-heating-fuel-wayne-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayne-county-in>
+- [Home Heating Fuel in Wayne County, MI: 13.9% Heat With Electricity](home-heating-fuel-wayne-county-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayne-county-mi>
+- [Home Heating Fuel in Wayne County, MS: 57.8% Heat With Electricity](home-heating-fuel-wayne-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayne-county-ms>
+- [Home Heating Fuel in Wayne County, NC: 82.0% Heat With Electricity](home-heating-fuel-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayne-county-nc>
+- [Home Heating Fuel in Wayne County, TN: 59.1% Heat With Electricity](home-heating-fuel-wayne-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayne-county-tn>
+- [Home Heating Fuel in Wayne County, WV: 45.5% Heat With Electricity](home-heating-fuel-wayne-county-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayne-county-wv>
+- [Home Heating Fuel in Wayne, WV: 47.6% Heat With Electricity](home-heating-fuel-wayne-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wayne-wv>
+- [Home Heating Fuel in Waynesboro, GA: 71.9% Heat With Electricity](home-heating-fuel-waynesboro-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waynesboro-ga>
+- [Home Heating Fuel in Waynesboro, TN: 58.4% Heat With Electricity](home-heating-fuel-waynesboro-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waynesboro-tn>
+- [Home Heating Fuel in Waynesville, OH: 23.1% Heat With Electricity](home-heating-fuel-waynesville-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/waynesville-oh>
+- [Home Heating Fuel in Weatherford, OK: 60.7% Heat With Electricity](home-heating-fuel-weatherford-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weatherford-ok>
+- [Home Heating Fuel in Weatherford, TX: 74.8% Heat With Electricity](home-heating-fuel-weatherford-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weatherford-tx>
+- [Home Heating Fuel in Weatherly, PA: 15.2% Heat With Electricity](home-heating-fuel-weatherly-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weatherly-pa>
+- [Home Heating Fuel in Weaverville, NC: 64.4% Heat With Electricity](home-heating-fuel-weaverville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weaverville-nc>
+- [Home Heating Fuel in Webb, AL: 95.3% Heat With Electricity](home-heating-fuel-webb-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/webb-al>
+- [Home Heating Fuel in Webster County, IA: 21.9% Heat With Electricity](home-heating-fuel-webster-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/webster-county-ia>
+- [Home Heating Fuel in Webster County, MO: 42.2% Heat With Electricity](home-heating-fuel-webster-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/webster-county-mo>
+- [Home Heating Fuel in Webster, FL: 97.8% Heat With Electricity](home-heating-fuel-webster-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/webster-fl>
+- [Home Heating Fuel in Webster Groves, MO: 20.1% Heat With Electricity](home-heating-fuel-webster-groves-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/webster-groves-mo>
+- [Home Heating Fuel in Webster, NY: 28.2% Heat With Electricity](home-heating-fuel-webster-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/webster-ny>
+- [Home Heating Fuel in Weddington, NC: 37.8% Heat With Electricity](home-heating-fuel-weddington-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weddington-nc>
+- [Home Heating Fuel in Wedgefield, FL: 95.8% Heat With Electricity](home-heating-fuel-wedgefield-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wedgefield-fl>
+- [Home Heating Fuel in Weedpatch, CA: 52.9% Heat With Electricity](home-heating-fuel-weedpatch-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weedpatch-ca>
+- [Home Heating Fuel in Weedsport, NY: 15.9% Heat With Electricity](home-heating-fuel-weedsport-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weedsport-ny>
+- [Home Heating Fuel in Weimar, TX: 58.6% Heat With Electricity](home-heating-fuel-weimar-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weimar-tx>
+- [Home Heating Fuel in Weirton, WV: 19.5% Heat With Electricity](home-heating-fuel-weirton-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weirton-wv>
+- [Home Heating Fuel in Weissport East, PA: 24.9% Heat With Electricity](home-heating-fuel-weissport-east-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weissport-east-pa>
+- [Home Heating Fuel in Welaka, FL: 93.3% Heat With Electricity](home-heating-fuel-welaka-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/welaka-fl>
+- [Home Heating Fuel in Welcome, NC: 71.4% Heat With Electricity](home-heating-fuel-welcome-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/welcome-nc>
+- [Home Heating Fuel in Welcome, SC: 62.2% Heat With Electricity](home-heating-fuel-welcome-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/welcome-sc>
+- [Home Heating Fuel in Weldon, CA: 19.2% Heat With Electricity](home-heating-fuel-weldon-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weldon-ca>
+- [Home Heating Fuel in Weldon Spring, MO: 24.8% Heat With Electricity](home-heating-fuel-weldon-spring-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weldon-spring-mo>
+- [Home Heating Fuel in Wellman, IA: 18.2% Heat With Electricity](home-heating-fuel-wellman-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wellman-ia>
+- [Home Heating Fuel in Wells County, ND: 43.8% Heat With Electricity](home-heating-fuel-wells-county-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wells-county-nd>
+- [Home Heating Fuel in Wells, MN: 8.9% Heat With Electricity](home-heating-fuel-wells-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wells-mn>
+- [Home Heating Fuel in Wellsville, NY: 28.6% Heat With Electricity](home-heating-fuel-wellsville-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wellsville-ny>
+- [Home Heating Fuel in Wellsville, OH: 25.4% Heat With Electricity](home-heating-fuel-wellsville-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wellsville-oh>
+- [Home Heating Fuel in Wernersville, PA: 30.2% Heat With Electricity](home-heating-fuel-wernersville-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wernersville-pa>
+- [Home Heating Fuel in Wescosville, PA: 48.2% Heat With Electricity](home-heating-fuel-wescosville-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wescosville-pa>
+- [Home Heating Fuel in Wesleyville, PA: 4.5% Heat With Electricity](home-heating-fuel-wesleyville-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wesleyville-pa>
+- [Home Heating Fuel in Wesson, MS: 61.3% Heat With Electricity](home-heating-fuel-wesson-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wesson-ms>
+- [Home Heating Fuel in West Allis, WI: 20.0% Heat With Electricity](home-heating-fuel-west-allis-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-allis-wi>
+- [Home Heating Fuel in West Bay Shore, NY: 10.3% Heat With Electricity](home-heating-fuel-west-bay-shore-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-bay-shore-ny>
+- [Home Heating Fuel in West Branch, IA: 21.5% Heat With Electricity](home-heating-fuel-west-branch-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-branch-ia>
+- [Home Heating Fuel in West Buechel, KY: 49.6% Heat With Electricity](home-heating-fuel-west-buechel-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-buechel-ky>
+- [Home Heating Fuel in West Canton, NC: 71.6% Heat With Electricity](home-heating-fuel-west-canton-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-canton-nc>
+- [Home Heating Fuel in West Carroll Parish, LA: 61.5% Heat With Electricity](home-heating-fuel-west-carroll-parish-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-carroll-parish-la>
+- [Home Heating Fuel in West Carrollton, OH: 37.8% Heat With Electricity](home-heating-fuel-west-carrollton-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-carrollton-oh>
+- [Home Heating Fuel in West Clarkston-Highland, WA: 46.8% Heat With Electricity](home-heating-fuel-west-clarkston-highland-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-clarkston-highland-wa>
+- [Home Heating Fuel in West Conshohocken, PA: 14.7% Heat With Electricity](home-heating-fuel-west-conshohocken-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-conshohocken-pa>
+- [Home Heating Fuel in West Covina, CA: 23.4% Heat With Electricity](home-heating-fuel-west-covina-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-covina-ca>
+- [Home Heating Fuel in West End-Cobb Town, AL: 54.1% Heat With Electricity](home-heating-fuel-west-end-cobb-town-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-end-cobb-town-al>
+- [Home Heating Fuel in West End, NY: 13.5% Heat With Electricity](home-heating-fuel-west-end-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-end-ny>
+- [Home Heating Fuel in West Fairview, PA: 31.8% Heat With Electricity](home-heating-fuel-west-fairview-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-fairview-pa>
+- [Home Heating Fuel in West Falmouth, MA: 9.5% Heat With Electricity](home-heating-fuel-west-falmouth-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-falmouth-ma>
+- [Home Heating Fuel in West Fork, AR: 41.3% Heat With Electricity](home-heating-fuel-west-fork-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-fork-ar>
+- [Home Heating Fuel in West Glendive, MT: 27.9% Heat With Electricity](home-heating-fuel-west-glendive-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-glendive-mt>
+- [Home Heating Fuel in West Hamburg, PA: 3.8% Heat With Electricity](home-heating-fuel-west-hamburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-hamburg-pa>
+- [Home Heating Fuel in West Hammond, NM: 9.5% Heat With Electricity](home-heating-fuel-west-hammond-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-hammond-nm>
+- [Home Heating Fuel in West Hills, NY: 4.4% Heat With Electricity](home-heating-fuel-west-hills-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-hills-ny>
+- [Home Heating Fuel in West Hurley, NY: 16.2% Heat With Electricity](home-heating-fuel-west-hurley-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-hurley-ny>
+- [Home Heating Fuel in West Islip, NY: 3.7% Heat With Electricity](home-heating-fuel-west-islip-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-islip-ny>
+- [Home Heating Fuel in West Jefferson, NC: 57.3% Heat With Electricity](home-heating-fuel-west-jefferson-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-jefferson-nc>
+- [Home Heating Fuel in West Jefferson, OH: 15.5% Heat With Electricity](home-heating-fuel-west-jefferson-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-jefferson-oh>
+- [Home Heating Fuel in West Laurel, MD: 22.0% Heat With Electricity](home-heating-fuel-west-laurel-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-laurel-md>
+- [Home Heating Fuel in West Lealman, FL: 80.1% Heat With Electricity](home-heating-fuel-west-lealman-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-lealman-fl>
+- [Home Heating Fuel in West Liberty, IA: 19.8% Heat With Electricity](home-heating-fuel-west-liberty-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-liberty-ia>
+- [Home Heating Fuel in West Liberty, OH: 34.4% Heat With Electricity](home-heating-fuel-west-liberty-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-liberty-oh>
+- [Home Heating Fuel in West Linn, OR: 30.1% Heat With Electricity](home-heating-fuel-west-linn-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-linn-or>
+- [Home Heating Fuel in West Livingston, TX: 88.6% Heat With Electricity](home-heating-fuel-west-livingston-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-livingston-tx>
+- [Home Heating Fuel in West Newton, PA: 14.2% Heat With Electricity](home-heating-fuel-west-newton-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-newton-pa>
+- [Home Heating Fuel in West Ocean City, MD: 59.4% Heat With Electricity](home-heating-fuel-west-ocean-city-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-ocean-city-md>
+- [Home Heating Fuel in West Odessa, TX: 77.9% Heat With Electricity](home-heating-fuel-west-odessa-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-odessa-tx>
+- [Home Heating Fuel in West Park, FL: 93.7% Heat With Electricity](home-heating-fuel-west-park-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-park-fl>
+- [Home Heating Fuel in West Pelzer, SC: 67.0% Heat With Electricity](home-heating-fuel-west-pelzer-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-pelzer-sc>
+- [Home Heating Fuel in West Peoria, IL: 14.9% Heat With Electricity](home-heating-fuel-west-peoria-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-peoria-il>
+- [Home Heating Fuel in West Plains, MO: 57.1% Heat With Electricity](home-heating-fuel-west-plains-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-plains-mo>
+- [Home Heating Fuel in West Point, UT: 4.0% Heat With Electricity](home-heating-fuel-west-point-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-point-ut>
+- [Home Heating Fuel in West Point, VA: 86.3% Heat With Electricity](home-heating-fuel-west-point-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-point-va>
+- [Home Heating Fuel in West Seneca, NY: 6.2% Heat With Electricity](home-heating-fuel-west-seneca-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-seneca-ny>
+- [Home Heating Fuel in West Slope, OR: 46.2% Heat With Electricity](home-heating-fuel-west-slope-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-slope-or>
+- [Home Heating Fuel in West Tawakoni, TX: 82.3% Heat With Electricity](home-heating-fuel-west-tawakoni-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-tawakoni-tx>
+- [Home Heating Fuel in West, TX: 51.1% Heat With Electricity](home-heating-fuel-west-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-tx>
+- [Home Heating Fuel in West Union, IA: 13.7% Heat With Electricity](home-heating-fuel-west-union-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-union-ia>
+- [Home Heating Fuel in West Unity, OH: 10.5% Heat With Electricity](home-heating-fuel-west-unity-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-unity-oh>
+- [Home Heating Fuel in West Vero Corridor, FL: 90.2% Heat With Electricity](home-heating-fuel-west-vero-corridor-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-vero-corridor-fl>
+- [Home Heating Fuel in West View, PA: 16.1% Heat With Electricity](home-heating-fuel-west-view-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-view-pa>
+- [Home Heating Fuel in West Wyoming, PA: 13.8% Heat With Electricity](home-heating-fuel-west-wyoming-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-wyoming-pa>
+- [Home Heating Fuel in West Yarmouth, MA: 8.6% Heat With Electricity](home-heating-fuel-west-yarmouth-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/west-yarmouth-ma>
+- [Home Heating Fuel in Westbrook Center, CT: 25.6% Heat With Electricity](home-heating-fuel-westbrook-center-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westbrook-center-ct>
+- [Home Heating Fuel in Westbrook, ME: 17.3% Heat With Electricity](home-heating-fuel-westbrook-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westbrook-me>
+- [Home Heating Fuel in Westbury, NY: 6.5% Heat With Electricity](home-heating-fuel-westbury-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westbury-ny>
+- [Home Heating Fuel in Westchester County, NY: 14.4% Heat With Electricity](home-heating-fuel-westchester-county-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westchester-county-ny>
+- [Home Heating Fuel in Westchester, IL: 7.4% Heat With Electricity](home-heating-fuel-westchester-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westchester-il>
+- [Home Heating Fuel in Westerly, RI: 20.2% Heat With Electricity](home-heating-fuel-westerly-ri.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westerly-ri>
+- [Home Heating Fuel in Western Connecticut Planning Region, CT](home-heating-fuel-western-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/western-connecticut-planning-region-ct>
+- [Home Heating Fuel in Westfield, NJ: 8.0% Heat With Electricity](home-heating-fuel-westfield-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westfield-nj>
+- [Home Heating Fuel in Westhampton Beach, NY: 15.7% Heat With Electricity](home-heating-fuel-westhampton-beach-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westhampton-beach-ny>
+- [Home Heating Fuel in Westlake Corner, VA: 86.6% Heat With Electricity](home-heating-fuel-westlake-corner-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westlake-corner-va>
+- [Home Heating Fuel in Westlake Village, CA: 24.0% Heat With Electricity](home-heating-fuel-westlake-village-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westlake-village-ca>
+- [Home Heating Fuel in Westland, MI: 15.2% Heat With Electricity](home-heating-fuel-westland-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westland-mi>
+- [Home Heating Fuel in Westmere, NY: 30.8% Heat With Electricity](home-heating-fuel-westmere-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westmere-ny>
+- [Home Heating Fuel in Westminster, CO: 28.5% Heat With Electricity](home-heating-fuel-westminster-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westminster-co>
+- [Home Heating Fuel in Westmont, CA: 28.5% Heat With Electricity](home-heating-fuel-westmont-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westmont-ca>
+- [Home Heating Fuel in Westmont, IL: 21.1% Heat With Electricity](home-heating-fuel-westmont-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westmont-il>
+- [Home Heating Fuel in Westmoreland County, PA: 16.9% Heat With Electricity](home-heating-fuel-westmoreland-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westmoreland-county-pa>
+- [Home Heating Fuel in Weston, NJ: 14.6% Heat With Electricity](home-heating-fuel-weston-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weston-nj>
+- [Home Heating Fuel in Weston, OH: 12.7% Heat With Electricity](home-heating-fuel-weston-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weston-oh>
+- [Home Heating Fuel in Westphalia, MD: 43.9% Heat With Electricity](home-heating-fuel-westphalia-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westphalia-md>
+- [Home Heating Fuel in Westvale, NY: 6.8% Heat With Electricity](home-heating-fuel-westvale-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westvale-ny>
+- [Home Heating Fuel in Westwego, LA: 64.3% Heat With Electricity](home-heating-fuel-westwego-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westwego-la>
+- [Home Heating Fuel in Westwood CDP (Cambria County), PA](home-heating-fuel-westwood-cdp-cambria-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westwood-cdp-cambria-county-pa>
+- [Home Heating Fuel in Westwood, KS: 20.0% Heat With Electricity](home-heating-fuel-westwood-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westwood-ks>
+- [Home Heating Fuel in Westwood, NJ: 8.0% Heat With Electricity](home-heating-fuel-westwood-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/westwood-nj>
+- [Home Heating Fuel in Weyers Cave, VA: 81.4% Heat With Electricity](home-heating-fuel-weyers-cave-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weyers-cave-va>
+- [Home Heating Fuel in Weymouth Town, MA: 24.1% Heat With Electricity](home-heating-fuel-weymouth-town-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/weymouth-town-ma>
+- [Home Heating Fuel in Wharton, NJ: 19.6% Heat With Electricity](home-heating-fuel-wharton-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wharton-nj>
+- [Home Heating Fuel in Wheatley Heights, NY: 14.6% Heat With Electricity](home-heating-fuel-wheatley-heights-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wheatley-heights-ny>
+- [Home Heating Fuel in Wheaton, MN: 28.9% Heat With Electricity](home-heating-fuel-wheaton-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wheaton-mn>
+- [Home Heating Fuel in Wheeler AFB, HI: 34.7% Heat With Electricity](home-heating-fuel-wheeler-afb-hi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wheeler-afb-hi>
+- [Home Heating Fuel in Wheeler County, OR: 37.3% Heat With Electricity](home-heating-fuel-wheeler-county-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wheeler-county-or>
+- [Home Heating Fuel in Wheeler County, TX: 36.5% Heat With Electricity](home-heating-fuel-wheeler-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wheeler-county-tx>
+- [Home Heating Fuel in Wheeling, IL: 23.8% Heat With Electricity](home-heating-fuel-wheeling-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wheeling-il>
+- [Home Heating Fuel in White Center, WA: 62.7% Heat With Electricity](home-heating-fuel-white-center-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-center-wa>
+- [Home Heating Fuel in White City, FL: 94.9% Heat With Electricity](home-heating-fuel-white-city-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-city-fl>
+- [Home Heating Fuel in White City metro township, UT](home-heating-fuel-white-city-metro-township-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-city-metro-township-ut>
+- [Home Heating Fuel in White City, OR: 56.6% Heat With Electricity](home-heating-fuel-white-city-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-city-or>
+- [Home Heating Fuel in White County, TN: 51.8% Heat With Electricity](home-heating-fuel-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-county-tn>
+- [Home Heating Fuel in White Horse, NJ: 11.9% Heat With Electricity](home-heating-fuel-white-horse-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-horse-nj>
+- [Home Heating Fuel in White House Station, NJ: 9.8% Heat With Electricity](home-heating-fuel-white-house-station-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-house-station-nj>
+- [Home Heating Fuel in White House, TN: 54.7% Heat With Electricity](home-heating-fuel-white-house-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-house-tn>
+- [Home Heating Fuel in White Island Shores, MA: 4.9% Heat With Electricity](home-heating-fuel-white-island-shores-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-island-shores-ma>
+- [Home Heating Fuel in White Meadow Lake, NJ: 6.0% Heat With Electricity](home-heating-fuel-white-meadow-lake-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-meadow-lake-nj>
+- [Home Heating Fuel in White Oak, TX: 69.3% Heat With Electricity](home-heating-fuel-white-oak-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-oak-tx>
+- [Home Heating Fuel in White Pigeon, MI: 12.3% Heat With Electricity](home-heating-fuel-white-pigeon-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-pigeon-mi>
+- [Home Heating Fuel in White Pine, TN: 75.5% Heat With Electricity](home-heating-fuel-white-pine-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-pine-tn>
+- [Home Heating Fuel in White Plains, NY: 16.6% Heat With Electricity](home-heating-fuel-white-plains-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-plains-ny>
+- [Home Heating Fuel in White Settlement, TX: 74.1% Heat With Electricity](home-heating-fuel-white-settlement-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/white-settlement-tx>
+- [Home Heating Fuel in Whitehall, MI: 11.1% Heat With Electricity](home-heating-fuel-whitehall-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitehall-mi>
+- [Home Heating Fuel in Whitehall, NY: 9.8% Heat With Electricity](home-heating-fuel-whitehall-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitehall-ny>
+- [Home Heating Fuel in Whitehall, WI: 33.7% Heat With Electricity](home-heating-fuel-whitehall-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitehall-wi>
+- [Home Heating Fuel in Whitehouse, OH: 19.3% Heat With Electricity](home-heating-fuel-whitehouse-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitehouse-oh>
+- [Home Heating Fuel in Whitehouse, TX: 68.6% Heat With Electricity](home-heating-fuel-whitehouse-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitehouse-tx>
+- [Home Heating Fuel in Whitesboro, NJ: 21.4% Heat With Electricity](home-heating-fuel-whitesboro-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitesboro-nj>
+- [Home Heating Fuel in Whitesboro, TX: 43.9% Heat With Electricity](home-heating-fuel-whitesboro-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitesboro-tx>
+- [Home Heating Fuel in Whitestown, IN: 51.5% Heat With Electricity](home-heating-fuel-whitestown-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitestown-in>
+- [Home Heating Fuel in Whiteville, NC: 85.7% Heat With Electricity](home-heating-fuel-whiteville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whiteville-nc>
+- [Home Heating Fuel in Whitfield, PA: 16.4% Heat With Electricity](home-heating-fuel-whitfield-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitfield-pa>
+- [Home Heating Fuel in Whiting, WI: 16.8% Heat With Electricity](home-heating-fuel-whiting-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whiting-wi>
+- [Home Heating Fuel in Whitley County, IN: 24.7% Heat With Electricity](home-heating-fuel-whitley-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitley-county-in>
+- [Home Heating Fuel in Whitley County, KY: 57.2% Heat With Electricity](home-heating-fuel-whitley-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitley-county-ky>
+- [Home Heating Fuel in Whitmore Lake, MI: 8.3% Heat With Electricity](home-heating-fuel-whitmore-lake-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitmore-lake-mi>
+- [Home Heating Fuel in Whitney, NV: 30.9% Heat With Electricity](home-heating-fuel-whitney-nv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitney-nv>
+- [Home Heating Fuel in Whitney, SC: 69.5% Heat With Electricity](home-heating-fuel-whitney-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitney-sc>
+- [Home Heating Fuel in Whittier, CA: 24.0% Heat With Electricity](home-heating-fuel-whittier-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whittier-ca>
+- [Home Heating Fuel in Whitwell, TN: 66.7% Heat With Electricity](home-heating-fuel-whitwell-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/whitwell-tn>
+- [Home Heating Fuel in Wichita Falls, TX: 53.7% Heat With Electricity](home-heating-fuel-wichita-falls-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wichita-falls-tx>
+- [Home Heating Fuel in Wichita, KS: 29.1% Heat With Electricity](home-heating-fuel-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wichita-ks>
+- [Home Heating Fuel in Wilcox County, GA: 84.9% Heat With Electricity](home-heating-fuel-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilcox-county-ga>
+- [Home Heating Fuel in Wilder, VT: 31.8% Heat With Electricity](home-heating-fuel-wilder-vt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilder-vt>
+- [Home Heating Fuel in Wilderness Rim, WA: 38.0% Heat With Electricity](home-heating-fuel-wilderness-rim-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilderness-rim-wa>
+- [Home Heating Fuel in Wildomar, CA: 22.9% Heat With Electricity](home-heating-fuel-wildomar-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wildomar-ca>
+- [Home Heating Fuel in Wildwood Lake, TN: 92.3% Heat With Electricity](home-heating-fuel-wildwood-lake-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wildwood-lake-tn>
+- [Home Heating Fuel in Wildwood, MO: 30.8% Heat With Electricity](home-heating-fuel-wildwood-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wildwood-mo>
+- [Home Heating Fuel in Wilkes County, NC: 73.5% Heat With Electricity](home-heating-fuel-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilkes-county-nc>
+- [Home Heating Fuel in Wilkesboro, NC: 85.3% Heat With Electricity](home-heating-fuel-wilkesboro-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilkesboro-nc>
+- [Home Heating Fuel in Wilkinson County, MS: 68.7% Heat With Electricity](home-heating-fuel-wilkinson-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilkinson-county-ms>
+- [Home Heating Fuel in Willard, UT: 6.7% Heat With Electricity](home-heating-fuel-willard-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willard-ut>
+- [Home Heating Fuel in Williamsburg, KY: 54.2% Heat With Electricity](home-heating-fuel-williamsburg-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/williamsburg-ky>
+- [Home Heating Fuel in Williamsport, PA: 27.3% Heat With Electricity](home-heating-fuel-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/williamsport-pa>
+- [Home Heating Fuel in Williamston, MI: 16.8% Heat With Electricity](home-heating-fuel-williamston-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/williamston-mi>
+- [Home Heating Fuel in Williamston, NC: 73.2% Heat With Electricity](home-heating-fuel-williamston-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/williamston-nc>
+- [Home Heating Fuel in Willis, TX: 86.1% Heat With Electricity](home-heating-fuel-willis-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willis-tx>
+- [Home Heating Fuel in Williston Highlands, FL: 92.6% Heat With Electricity](home-heating-fuel-williston-highlands-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/williston-highlands-fl>
+- [Home Heating Fuel in Williston, ND: 44.1% Heat With Electricity](home-heating-fuel-williston-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/williston-nd>
+- [Home Heating Fuel in Willits, CA: 16.0% Heat With Electricity](home-heating-fuel-willits-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willits-ca>
+- [Home Heating Fuel in Willow, AK: 0.5% Heat With Electricity](home-heating-fuel-willow-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willow-ak>
+- [Home Heating Fuel in Willow Grove, PA: 26.3% Heat With Electricity](home-heating-fuel-willow-grove-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willow-grove-pa>
+- [Home Heating Fuel in Willow Oak, FL: 96.2% Heat With Electricity](home-heating-fuel-willow-oak-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willow-oak-fl>
+- [Home Heating Fuel in Willow Springs, MO: 37.9% Heat With Electricity](home-heating-fuel-willow-springs-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willow-springs-mo>
+- [Home Heating Fuel in Willow Street, PA: 49.0% Heat With Electricity](home-heating-fuel-willow-street-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willow-street-pa>
+- [Home Heating Fuel in Willowick, OH: 9.1% Heat With Electricity](home-heating-fuel-willowick-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/willowick-oh>
+- [Home Heating Fuel in Wilmette, IL: 14.5% Heat With Electricity](home-heating-fuel-wilmette-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilmette-il>
+- [Home Heating Fuel in Wilmington, NC: 84.4% Heat With Electricity](home-heating-fuel-wilmington-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilmington-nc>
+- [Home Heating Fuel in Wilmington, OH: 31.2% Heat With Electricity](home-heating-fuel-wilmington-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilmington-oh>
+- [Home Heating Fuel in Wilson, NC: 62.2% Heat With Electricity](home-heating-fuel-wilson-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilson-nc>
+- [Home Heating Fuel in Wilson's Mills, NC: 90.1% Heat With Electricity](home-heating-fuel-wilsons-mills-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilsons-mills-nc>
+- [Home Heating Fuel in Wilton, CA: 42.8% Heat With Electricity](home-heating-fuel-wilton-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilton-ca>
+- [Home Heating Fuel in Wilton Manors, FL: 90.2% Heat With Electricity](home-heating-fuel-wilton-manors-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wilton-manors-fl>
+- [Home Heating Fuel in Winamac, IN: 19.4% Heat With Electricity](home-heating-fuel-winamac-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winamac-in>
+- [Home Heating Fuel in Winchester, MO: 4.2% Heat With Electricity](home-heating-fuel-winchester-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winchester-mo>
+- [Home Heating Fuel in Winchester, VA: 46.3% Heat With Electricity](home-heating-fuel-winchester-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winchester-va>
+- [Home Heating Fuel in Windber, PA: 23.7% Heat With Electricity](home-heating-fuel-windber-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/windber-pa>
+- [Home Heating Fuel in Windcrest, TX: 39.8% Heat With Electricity](home-heating-fuel-windcrest-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/windcrest-tx>
+- [Home Heating Fuel in Windermere, FL: 91.6% Heat With Electricity](home-heating-fuel-windermere-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/windermere-fl>
+- [Home Heating Fuel in Windham County, VT: 8.7% Heat With Electricity](home-heating-fuel-windham-county-vt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/windham-county-vt>
+- [Home Heating Fuel in Windham, OH: 23.5% Heat With Electricity](home-heating-fuel-windham-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/windham-oh>
+- [Home Heating Fuel in Windy Hills, KY: 34.2% Heat With Electricity](home-heating-fuel-windy-hills-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/windy-hills-ky>
+- [Home Heating Fuel in Winfield, AL: 73.6% Heat With Electricity](home-heating-fuel-winfield-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winfield-al>
+- [Home Heating Fuel in Winfield, IL: 3.0% Heat With Electricity](home-heating-fuel-winfield-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winfield-il>
+- [Home Heating Fuel in Winfield, MO: 45.2% Heat With Electricity](home-heating-fuel-winfield-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winfield-mo>
+- [Home Heating Fuel in Wingdale, NY: 26.1% Heat With Electricity](home-heating-fuel-wingdale-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wingdale-ny>
+- [Home Heating Fuel in Winn Parish, LA: 64.8% Heat With Electricity](home-heating-fuel-winn-parish-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winn-parish-la>
+- [Home Heating Fuel in Winneconne, WI: 11.2% Heat With Electricity](home-heating-fuel-winneconne-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winneconne-wi>
+- [Home Heating Fuel in Winnemucca, NV: 18.9% Heat With Electricity](home-heating-fuel-winnemucca-nv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winnemucca-nv>
+- [Home Heating Fuel in Winner, SD: 42.0% Heat With Electricity](home-heating-fuel-winner-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winner-sd>
+- [Home Heating Fuel in Winnfield, LA: 50.9% Heat With Electricity](home-heating-fuel-winnfield-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winnfield-la>
+- [Home Heating Fuel in Winnsboro, LA: 38.3% Heat With Electricity](home-heating-fuel-winnsboro-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winnsboro-la>
+- [Home Heating Fuel in Winnsboro Mills, SC: 87.3% Heat With Electricity](home-heating-fuel-winnsboro-mills-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winnsboro-mills-sc>
+- [Home Heating Fuel in Winnsboro, TX: 61.1% Heat With Electricity](home-heating-fuel-winnsboro-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winnsboro-tx>
+- [Home Heating Fuel in Winona County, MN: 23.3% Heat With Electricity](home-heating-fuel-winona-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winona-county-mn>
+- [Home Heating Fuel in Winona Lake, IN: 28.1% Heat With Electricity](home-heating-fuel-winona-lake-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winona-lake-in>
+- [Home Heating Fuel in Winslow, ME: 11.2% Heat With Electricity](home-heating-fuel-winslow-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winslow-me>
+- [Home Heating Fuel in Winsted, CT: 24.2% Heat With Electricity](home-heating-fuel-winsted-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winsted-ct>
+- [Home Heating Fuel in Winter Gardens, CA: 42.6% Heat With Electricity](home-heating-fuel-winter-gardens-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winter-gardens-ca>
+- [Home Heating Fuel in Winter Haven, FL: 91.6% Heat With Electricity](home-heating-fuel-winter-haven-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winter-haven-fl>
+- [Home Heating Fuel in Winter Park, FL: 88.9% Heat With Electricity](home-heating-fuel-winter-park-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winter-park-fl>
+- [Home Heating Fuel in Winters, CA: 32.2% Heat With Electricity](home-heating-fuel-winters-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winters-ca>
+- [Home Heating Fuel in Winters, TX: 41.2% Heat With Electricity](home-heating-fuel-winters-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winters-tx>
+- [Home Heating Fuel in Winterville, GA: 54.4% Heat With Electricity](home-heating-fuel-winterville-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winterville-ga>
+- [Home Heating Fuel in Winterville, NC: 74.8% Heat With Electricity](home-heating-fuel-winterville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/winterville-nc>
+- [Home Heating Fuel in Wisconsin Dells, WI: 24.7% Heat With Electricity](home-heating-fuel-wisconsin-dells-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wisconsin-dells-wi>
+- [Home Heating Fuel in Wisconsin Rapids, WI: 16.8% Heat With Electricity](home-heating-fuel-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wisconsin-rapids-wi>
+- [Home Heating Fuel in Withamsville, OH: 51.7% Heat With Electricity](home-heating-fuel-withamsville-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/withamsville-oh>
+- [Home Heating Fuel in Wixom, MI: 12.8% Heat With Electricity](home-heating-fuel-wixom-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wixom-mi>
+- [Home Heating Fuel in Woburn, MA: 16.6% Heat With Electricity](home-heating-fuel-woburn-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woburn-ma>
+- [Home Heating Fuel in Wolf Point, MT: 22.9% Heat With Electricity](home-heating-fuel-wolf-point-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wolf-point-mt>
+- [Home Heating Fuel in Wolf Trap, VA: 23.3% Heat With Electricity](home-heating-fuel-wolf-trap-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wolf-trap-va>
+- [Home Heating Fuel in Wolfforth, TX: 61.5% Heat With Electricity](home-heating-fuel-wolfforth-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wolfforth-tx>
+- [Home Heating Fuel in Wolfhurst, OH: 46.8% Heat With Electricity](home-heating-fuel-wolfhurst-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wolfhurst-oh>
+- [Home Heating Fuel in Wolverine Lake, MI: 8.3% Heat With Electricity](home-heating-fuel-wolverine-lake-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wolverine-lake-mi>
+- [Home Heating Fuel in Wood County, OH: 23.0% Heat With Electricity](home-heating-fuel-wood-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wood-county-oh>
+- [Home Heating Fuel in Wood River, NE: 17.2% Heat With Electricity](home-heating-fuel-wood-river-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wood-river-ne>
+- [Home Heating Fuel in Woodbine, GA: 91.4% Heat With Electricity](home-heating-fuel-woodbine-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodbine-ga>
+- [Home Heating Fuel in Woodbridge, CA: 25.2% Heat With Electricity](home-heating-fuel-woodbridge-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodbridge-ca>
+- [Home Heating Fuel in Woodbridge, NJ: 14.7% Heat With Electricity](home-heating-fuel-woodbridge-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodbridge-nj>
+- [Home Heating Fuel in Woodburn, VA: 33.4% Heat With Electricity](home-heating-fuel-woodburn-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodburn-va>
+- [Home Heating Fuel in Woodbury Center, CT: 12.0% Heat With Electricity](home-heating-fuel-woodbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodbury-center-ct>
+- [Home Heating Fuel in Woodbury, NY: 12.6% Heat With Electricity](home-heating-fuel-woodbury-ny-3682750.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodbury-ny-3682750>
+- [Home Heating Fuel in Woodcrest, CA: 24.4% Heat With Electricity](home-heating-fuel-woodcrest-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodcrest-ca>
+- [Home Heating Fuel in Woodlake, VA: 58.5% Heat With Electricity](home-heating-fuel-woodlake-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodlake-va>
+- [Home Heating Fuel in Woodland Beach, MI: 0.0% Heat With Electricity](home-heating-fuel-woodland-beach-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodland-beach-mi>
+- [Home Heating Fuel in Woodland Park, NJ: 10.8% Heat With Electricity](home-heating-fuel-woodland-park-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodland-park-nj>
+- [Home Heating Fuel in Woodlands, CA: 7.2% Heat With Electricity](home-heating-fuel-woodlands-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodlands-ca>
+- [Home Heating Fuel in Woodlawn Beach, FL: 94.0% Heat With Electricity](home-heating-fuel-woodlawn-beach-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodlawn-beach-fl>
+- [Home Heating Fuel in Woodlyn, PA: 28.5% Heat With Electricity](home-heating-fuel-woodlyn-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodlyn-pa>
+- [Home Heating Fuel in Woodlynne, NJ: 16.7% Heat With Electricity](home-heating-fuel-woodlynne-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodlynne-nj>
+- [Home Heating Fuel in Woodmere, NY: 2.6% Heat With Electricity](home-heating-fuel-woodmere-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodmere-ny>
+- [Home Heating Fuel in Woodmont, CT: 12.4% Heat With Electricity](home-heating-fuel-woodmont-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodmont-ct>
+- [Home Heating Fuel in Woodmore, MD: 31.4% Heat With Electricity](home-heating-fuel-woodmore-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodmore-md>
+- [Home Heating Fuel in Woodruff County, AR: 55.8% Heat With Electricity](home-heating-fuel-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodruff-county-ar>
+- [Home Heating Fuel in Woods County, OK: 30.7% Heat With Electricity](home-heating-fuel-woods-county-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woods-county-ok>
+- [Home Heating Fuel in Woods Hole, MA: 23.6% Heat With Electricity](home-heating-fuel-woods-hole-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woods-hole-ma>
+- [Home Heating Fuel in Woodsfield, OH: 25.9% Heat With Electricity](home-heating-fuel-woodsfield-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodsfield-oh>
+- [Home Heating Fuel in Woodson Terrace, MO: 7.5% Heat With Electricity](home-heating-fuel-woodson-terrace-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodson-terrace-mo>
+- [Home Heating Fuel in Woodstock, IL: 20.9% Heat With Electricity](home-heating-fuel-woodstock-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodstock-il>
+- [Home Heating Fuel in Woodstock, VA: 73.4% Heat With Electricity](home-heating-fuel-woodstock-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodstock-va>
+- [Home Heating Fuel in Woodville, OH: 8.4% Heat With Electricity](home-heating-fuel-woodville-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodville-oh>
+- [Home Heating Fuel in Woodville, TX: 62.0% Heat With Electricity](home-heating-fuel-woodville-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodville-tx>
+- [Home Heating Fuel in Woodway, TX: 64.4% Heat With Electricity](home-heating-fuel-woodway-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/woodway-tx>
+- [Home Heating Fuel in Worcester County, MD: 63.7% Heat With Electricity](home-heating-fuel-worcester-county-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/worcester-county-md>
+- [Home Heating Fuel in Worcester, MA: 28.7% Heat With Electricity](home-heating-fuel-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/worcester-ma>
+- [Home Heating Fuel in World Golf Village, FL: 80.9% Heat With Electricity](home-heating-fuel-world-golf-village-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/world-golf-village-fl>
+- [Home Heating Fuel in Worth County, IA: 13.6% Heat With Electricity](home-heating-fuel-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/worth-county-ia>
+- [Home Heating Fuel in Worth County, MO: 35.3% Heat With Electricity](home-heating-fuel-worth-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/worth-county-mo>
+- [Home Heating Fuel in Worth, IL: 21.1% Heat With Electricity](home-heating-fuel-worth-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/worth-il>
+- [Home Heating Fuel in Worthington, MN: 17.8% Heat With Electricity](home-heating-fuel-worthington-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/worthington-mn>
+- [Home Heating Fuel in Wrangell City and Borough, AK](home-heating-fuel-wrangell-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wrangell-city-and-borough-ak>
+- [Home Heating Fuel in Wray, CO: 23.3% Heat With Electricity](home-heating-fuel-wray-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wray-co>
+- [Home Heating Fuel in Wrens, GA: 70.4% Heat With Electricity](home-heating-fuel-wrens-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wrens-ga>
+- [Home Heating Fuel in Wright County, MO: 35.9% Heat With Electricity](home-heating-fuel-wright-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wright-county-mo>
+- [Home Heating Fuel in Wrightsville Beach, NC: 92.5% Heat With Electricity](home-heating-fuel-wrightsville-beach-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wrightsville-beach-nc>
+- [Home Heating Fuel in Wurtsboro Hills, NY: 31.0% Heat With Electricity](home-heating-fuel-wurtsboro-hills-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wurtsboro-hills-ny>
+- [Home Heating Fuel in Wurtsboro, NY: 14.4% Heat With Electricity](home-heating-fuel-wurtsboro-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wurtsboro-ny>
+- [Home Heating Fuel in Wylie, TX: 51.5% Heat With Electricity](home-heating-fuel-wylie-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wylie-tx>
+- [Home Heating Fuel in Wyndham, VA: 20.1% Heat With Electricity](home-heating-fuel-wyndham-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wyndham-va>
+- [Home Heating Fuel in Wynnewood, OK: 55.0% Heat With Electricity](home-heating-fuel-wynnewood-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wynnewood-ok>
+- [Home Heating Fuel in Wyoming, DE: 44.6% Heat With Electricity](home-heating-fuel-wyoming-de.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wyoming-de>
+- [Home Heating Fuel in Wyoming, IL: 21.8% Heat With Electricity](home-heating-fuel-wyoming-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wyoming-il>
+- [Home Heating Fuel in Wyomissing, PA: 25.9% Heat With Electricity](home-heating-fuel-wyomissing-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/wyomissing-pa>
+- [Home Heating Fuel in Yadkin County, NC: 79.2% Heat With Electricity](home-heating-fuel-yadkin-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yadkin-county-nc>
+- [Home Heating Fuel in Yale, MI: 14.0% Heat With Electricity](home-heating-fuel-yale-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yale-mi>
+- [Home Heating Fuel in Yamhill County, OR: 66.2% Heat With Electricity](home-heating-fuel-yamhill-county-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yamhill-county-or>
+- [Home Heating Fuel in Yancey County, NC: 36.8% Heat With Electricity](home-heating-fuel-yancey-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yancey-county-nc>
+- [Home Heating Fuel in Yardville, NJ: 15.6% Heat With Electricity](home-heating-fuel-yardville-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yardville-nj>
+- [Home Heating Fuel in Yarmouth Port, MA: 11.6% Heat With Electricity](home-heating-fuel-yarmouth-port-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yarmouth-port-ma>
+- [Home Heating Fuel in Yavapai County, AZ: 31.9% Heat With Electricity](home-heating-fuel-yavapai-county-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yavapai-county-az>
+- [Home Heating Fuel in Yazoo City, MS: 36.2% Heat With Electricity](home-heating-fuel-yazoo-city-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yazoo-city-ms>
+- [Home Heating Fuel in Yeagertown, PA: 21.9% Heat With Electricity](home-heating-fuel-yeagertown-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yeagertown-pa>
+- [Home Heating Fuel in Yerington, NV: 11.5% Heat With Electricity](home-heating-fuel-yerington-nv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yerington-nv>
+- [Home Heating Fuel in Yoakum County, TX: 51.7% Heat With Electricity](home-heating-fuel-yoakum-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yoakum-county-tx>
+- [Home Heating Fuel in Yolo County, CA: 32.3% Heat With Electricity](home-heating-fuel-yolo-county-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yolo-county-ca>
+- [Home Heating Fuel in Yonkers, NY: 14.9% Heat With Electricity](home-heating-fuel-yonkers-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yonkers-ny>
+- [Home Heating Fuel in York County, ME: 10.4% Heat With Electricity](home-heating-fuel-york-county-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/york-county-me>
+- [Home Heating Fuel in York County, PA: 23.9% Heat With Electricity](home-heating-fuel-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/york-county-pa>
+- [Home Heating Fuel in York, SC: 69.4% Heat With Electricity](home-heating-fuel-york-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/york-sc>
+- [Home Heating Fuel in Yorketown, NJ: 1.6% Heat With Electricity](home-heating-fuel-yorketown-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yorketown-nj>
+- [Home Heating Fuel in Yorktown Heights, NY: 12.4% Heat With Electricity](home-heating-fuel-yorktown-heights-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yorktown-heights-ny>
+- [Home Heating Fuel in Yorktown, TX: 54.3% Heat With Electricity](home-heating-fuel-yorktown-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yorktown-tx>
+- [Home Heating Fuel in Yorkville, IL: 16.6% Heat With Electricity](home-heating-fuel-yorkville-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yorkville-il>
+- [Home Heating Fuel in Yorkville, WI: 8.7% Heat With Electricity](home-heating-fuel-yorkville-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yorkville-wi>
+- [Home Heating Fuel in Yosemite Lakes, CA: 29.9% Heat With Electricity](home-heating-fuel-yosemite-lakes-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yosemite-lakes-ca>
+- [Home Heating Fuel in Young County, TX: 50.5% Heat With Electricity](home-heating-fuel-young-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/young-county-tx>
+- [Home Heating Fuel in Youngstown, NY: 6.1% Heat With Electricity](home-heating-fuel-youngstown-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/youngstown-ny>
+- [Home Heating Fuel in Youngsville, LA: 75.6% Heat With Electricity](home-heating-fuel-youngsville-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/youngsville-la>
+- [Home Heating Fuel in Youngwood, PA: 17.0% Heat With Electricity](home-heating-fuel-youngwood-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/youngwood-pa>
+- [Home Heating Fuel in Yountville, CA: 33.9% Heat With Electricity](home-heating-fuel-yountville-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yountville-ca>
+- [Home Heating Fuel in Yuba County, CA: 33.8% Heat With Electricity](home-heating-fuel-yuba-county-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yuba-county-ca>
+- [Home Heating Fuel in Yukon-Koyukuk Census Area, AK: 1.6% Heat With Electricity](home-heating-fuel-yukon-koyukuk-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yukon-koyukuk-census-area-ak>
+- [Home Heating Fuel in Yutan, NE: 41.8% Heat With Electricity](home-heating-fuel-yutan-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/yutan-ne>
+- [Home Heating Fuel in Zebulon, NC: 64.1% Heat With Electricity](home-heating-fuel-zebulon-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zebulon-nc>
+- [Home Heating Fuel in Zeigler, IL: 48.0% Heat With Electricity](home-heating-fuel-zeigler-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zeigler-il>
+- [Home Heating Fuel in Zelienople, PA: 24.7% Heat With Electricity](home-heating-fuel-zelienople-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zelienople-pa>
+- [Home Heating Fuel in Zephyrhills North, FL: 92.0% Heat With Electricity](home-heating-fuel-zephyrhills-north-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zephyrhills-north-fl>
+- [Home Heating Fuel in Zephyrhills South, FL: 92.1% Heat With Electricity](home-heating-fuel-zephyrhills-south-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zephyrhills-south-fl>
+- [Home Heating Fuel in Zephyrhills West, FL: 88.4% Heat With Electricity](home-heating-fuel-zephyrhills-west-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zephyrhills-west-fl>
+- [Home Heating Fuel in Zilwaukee, MI: 12.8% Heat With Electricity](home-heating-fuel-zilwaukee-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zilwaukee-mi>
+- [Home Heating Fuel in Zion, PA: 84.6% Heat With Electricity](home-heating-fuel-zion-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zion-pa>
+- [Home Heating Fuel in Zumbrota, MN: 20.0% Heat With Electricity](home-heating-fuel-zumbrota-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/zumbrota-mn>
+- [Home Value Distribution in ZIP Code 01020 (Chicopee, MA)](home-value-distribution-01020.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01020>
+- [Home Value Distribution in ZIP Code 01027 (Easthampton, MA)](home-value-distribution-01027.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01027>
+- [Home Value Distribution in ZIP Code 01030 (Feeding Hills, MA)](home-value-distribution-01030.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01030>
+- [Home Value Distribution in ZIP Code 01038 (Hatfield, MA)](home-value-distribution-01038.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01038>
+- [Home Value Distribution in ZIP Code 01053 (Leeds, MA)](home-value-distribution-01053.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01053>
+- [Home Value Distribution in ZIP Code 01057 (Monson, MA)](home-value-distribution-01057.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01057>
+- [Home Value Distribution in ZIP Code 01062 (Florence, MA)](home-value-distribution-01062.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01062>
+- [Home Value Distribution in ZIP Code 01068 (Oakham, MA)](home-value-distribution-01068.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01068>
+- [Home Value Distribution in ZIP Code 01069 (Palmer, MA)](home-value-distribution-01069.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01069>
+- [Home Value Distribution in ZIP Code 01073 (Southampton, MA)](home-value-distribution-01073.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01073>
+- [Home Value Distribution in ZIP Code 01080 (Three Rivers, MA)](home-value-distribution-01080.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01080>
+- [Home Value Distribution in ZIP Code 01104 (Springfield, MA)](home-value-distribution-01104.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01104>
+- [Home Value Distribution in ZIP Code 01119 (Springfield, MA)](home-value-distribution-01119.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01119>
+- [Home Value Distribution in ZIP Code 01129 (Springfield, MA)](home-value-distribution-01129.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01129>
+- [Home Value Distribution in ZIP Code 01151 (Indian Orchard, MA)](home-value-distribution-01151.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01151>
+- [Home Value Distribution in ZIP Code 01257 (Sheffield, MA)](home-value-distribution-01257.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01257>
+- [Home Value Distribution in ZIP Code 01351 (Montague, MA)](home-value-distribution-01351.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01351>
+- [Home Value Distribution in ZIP Code 01354 (Gill, MA)](home-value-distribution-01354.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01354>
+- [Home Value Distribution in ZIP Code 01360 (Northfield, MA)](home-value-distribution-01360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01360>
+- [Home Value Distribution in ZIP Code 01368 (Royalston, MA)](home-value-distribution-01368.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01368>
+- [Home Value Distribution in ZIP Code 01375 (Sunderland, MA)](home-value-distribution-01375.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01375>
+- [Home Value Distribution in ZIP Code 01432 (Ayer, MA)](home-value-distribution-01432.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01432>
+- [Home Value Distribution in ZIP Code 01436 (Baldwinville, MA)](home-value-distribution-01436.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01436>
+- [Home Value Distribution in ZIP Code 01440 (Gardner, MA)](home-value-distribution-01440.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01440>
+- [Home Value Distribution in ZIP Code 01451 (Harvard, MA)](home-value-distribution-01451.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01451>
+- [Home Value Distribution in ZIP Code 01452 (Hubbardston, MA)](home-value-distribution-01452.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01452>
+- [Home Value Distribution in ZIP Code 01453 (Leominster, MA)](home-value-distribution-01453.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01453>
+- [Home Value Distribution in ZIP Code 01460 (Littleton, MA)](home-value-distribution-01460.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01460>
+- [Home Value Distribution in ZIP Code 01463 (Pepperell, MA)](home-value-distribution-01463.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01463>
+- [Home Value Distribution in ZIP Code 01468 (Templeton, MA)](home-value-distribution-01468.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01468>
+- [Home Value Distribution in ZIP Code 01504 (Blackstone, MA)](home-value-distribution-01504.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01504>
+- [Home Value Distribution in ZIP Code 01506 (Brookfield, MA)](home-value-distribution-01506.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01506>
+- [Home Value Distribution in ZIP Code 01507 (Charlton, MA)](home-value-distribution-01507.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01507>
+- [Home Value Distribution in ZIP Code 01519 (Grafton, MA)](home-value-distribution-01519.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01519>
+- [Home Value Distribution in ZIP Code 01521 (Holland, MA)](home-value-distribution-01521.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01521>
+- [Home Value Distribution in ZIP Code 01560 (South Grafton, MA)](home-value-distribution-01560.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01560>
+- [Home Value Distribution in ZIP Code 01564 (Sterling, MA)](home-value-distribution-01564.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01564>
+- [Home Value Distribution in ZIP Code 01566 (Sturbridge, MA)](home-value-distribution-01566.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01566>
+- [Home Value Distribution in ZIP Code 01581 (Westborough, MA)](home-value-distribution-01581.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01581>
+- [Home Value Distribution in ZIP Code 01602 (Worcester, MA)](home-value-distribution-01602.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01602>
+- [Home Value Distribution in ZIP Code 01606 (Worcester, MA)](home-value-distribution-01606.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01606>
+- [Home Value Distribution in ZIP Code 01701 (Framingham, MA)](home-value-distribution-01701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01701>
+- [Home Value Distribution in ZIP Code 01721 (Ashland, MA)](home-value-distribution-01721.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01721>
+- [Home Value Distribution in ZIP Code 01740 (Bolton, MA)](home-value-distribution-01740.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01740>
+- [Home Value Distribution in ZIP Code 01754 (Maynard, MA)](home-value-distribution-01754.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01754>
+- [Home Value Distribution in ZIP Code 01775 (Stow, MA)](home-value-distribution-01775.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01775>
+- [Home Value Distribution in ZIP Code 01778 (Wayland, MA)](home-value-distribution-01778.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01778>
+- [Home Value Distribution in ZIP Code 01801 (Woburn, MA)](home-value-distribution-01801.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01801>
+- [Home Value Distribution in ZIP Code 01810 (Andover, MA)](home-value-distribution-01810.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01810>
+- [Home Value Distribution in ZIP Code 01826 (Dracut, MA)](home-value-distribution-01826.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01826>
+- [Home Value Distribution in ZIP Code 01832 (Haverhill, MA)](home-value-distribution-01832.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01832>
+- [Home Value Distribution in ZIP Code 01833 (Georgetown, MA)](home-value-distribution-01833.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01833>
+- [Home Value Distribution in ZIP Code 01860 (Merrimac, MA)](home-value-distribution-01860.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01860>
+- [Home Value Distribution in ZIP Code 01867 (Reading, MA)](home-value-distribution-01867.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01867>
+- [Home Value Distribution in ZIP Code 01879 (Tyngsboro, MA)](home-value-distribution-01879.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01879>
+- [Home Value Distribution in ZIP Code 01880 (Wakefield, MA)](home-value-distribution-01880.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01880>
+- [Home Value Distribution in ZIP Code 01886 (Westford, MA)](home-value-distribution-01886.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01886>
+- [Home Value Distribution in ZIP Code 01890 (Winchester, MA)](home-value-distribution-01890.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01890>
+- [Home Value Distribution in ZIP Code 01906 (Saugus, MA)](home-value-distribution-01906.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01906>
+- [Home Value Distribution in ZIP Code 01921 (Boxford, MA)](home-value-distribution-01921.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01921>
+- [Home Value Distribution in ZIP Code 01929 (Essex, MA)](home-value-distribution-01929.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01929>
+- [Home Value Distribution in ZIP Code 01950 (Newburyport, MA)](home-value-distribution-01950.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01950>
+- [Home Value Distribution in ZIP Code 01952 (Salisbury, MA)](home-value-distribution-01952.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01952>
+- [Home Value Distribution in ZIP Code 01960 (Peabody, MA)](home-value-distribution-01960.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01960>
+- [Home Value Distribution in ZIP Code 01969 (Rowley, MA)](home-value-distribution-01969.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01969>
+- [Home Value Distribution in ZIP Code 01982 (South Hamilton, MA)](home-value-distribution-01982.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/01982>
+- [Home Value Distribution in ZIP Code 02019 (Bellingham, MA)](home-value-distribution-02019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02019>
+- [Home Value Distribution in ZIP Code 02035 (Foxboro, MA)](home-value-distribution-02035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02035>
+- [Home Value Distribution in ZIP Code 02050 (Marshfield, MA)](home-value-distribution-02050.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02050>
+- [Home Value Distribution in ZIP Code 02052 (Medfield, MA)](home-value-distribution-02052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02052>
+- [Home Value Distribution in ZIP Code 02053 (Medway, MA)](home-value-distribution-02053.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02053>
+- [Home Value Distribution in ZIP Code 02067 (Sharon, MA)](home-value-distribution-02067.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02067>
+- [Home Value Distribution in ZIP Code 02081 (Walpole, MA)](home-value-distribution-02081.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02081>
+- [Home Value Distribution in ZIP Code 02110 (Boston, MA)](home-value-distribution-02110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02110>
+- [Home Value Distribution in ZIP Code 02113 (Boston, MA)](home-value-distribution-02113.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02113>
+- [Home Value Distribution in ZIP Code 02114 (Boston, MA)](home-value-distribution-02114.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02114>
+- [Home Value Distribution in ZIP Code 02116 (Boston, MA)](home-value-distribution-02116.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02116>
+- [Home Value Distribution in ZIP Code 02119 (Roxbury, MA)](home-value-distribution-02119.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02119>
+- [Home Value Distribution in ZIP Code 02122 (Dorchester, MA)](home-value-distribution-02122.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02122>
+- [Home Value Distribution in ZIP Code 02124 (Dorchester Center, MA)](home-value-distribution-02124.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02124>
+- [Home Value Distribution in ZIP Code 02126 (Mattapan, MA)](home-value-distribution-02126.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02126>
+- [Home Value Distribution in ZIP Code 02129 (Charlestown, MA)](home-value-distribution-02129.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02129>
+- [Home Value Distribution in ZIP Code 02134 (Allston, MA)](home-value-distribution-02134.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02134>
+- [Home Value Distribution in ZIP Code 02140 (Cambridge, MA)](home-value-distribution-02140.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02140>
+- [Home Value Distribution in ZIP Code 02143 (Somerville, MA)](home-value-distribution-02143.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02143>
+- [Home Value Distribution in ZIP Code 02144 (Somerville, MA)](home-value-distribution-02144.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02144>
+- [Home Value Distribution in ZIP Code 02149 (Everett, MA)](home-value-distribution-02149.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02149>
+- [Home Value Distribution in ZIP Code 02171 (Quincy, MA)](home-value-distribution-02171.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02171>
+- [Home Value Distribution in ZIP Code 02188 (Weymouth, MA)](home-value-distribution-02188.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02188>
+- [Home Value Distribution in ZIP Code 02215 (Boston, MA)](home-value-distribution-02215.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02215>
+- [Home Value Distribution in ZIP Code 02332 (Duxbury, MA)](home-value-distribution-02332.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02332>
+- [Home Value Distribution in ZIP Code 02333 (East Bridgewater, MA)](home-value-distribution-02333.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02333>
+- [Home Value Distribution in ZIP Code 02338 (Halifax, MA)](home-value-distribution-02338.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02338>
+- [Home Value Distribution in ZIP Code 02339 (Hanover, MA)](home-value-distribution-02339.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02339>
+- [Home Value Distribution in ZIP Code 02347 (Lakeville, MA)](home-value-distribution-02347.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02347>
+- [Home Value Distribution in ZIP Code 02351 (Abington, MA)](home-value-distribution-02351.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02351>
+- [Home Value Distribution in ZIP Code 02356 (North Easton, MA)](home-value-distribution-02356.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02356>
+- [Home Value Distribution in ZIP Code 02360 (Plymouth, MA)](home-value-distribution-02360.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02360>
+- [Home Value Distribution in ZIP Code 02420 (Lexington, MA)](home-value-distribution-02420.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02420>
+- [Home Value Distribution in ZIP Code 02421 (Lexington, MA)](home-value-distribution-02421.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02421>
+- [Home Value Distribution in ZIP Code 02458 (Newton, MA)](home-value-distribution-02458.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02458>
+- [Home Value Distribution in ZIP Code 02464 (Newton Upper Falls, MA)](home-value-distribution-02464.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02464>
+- [Home Value Distribution in ZIP Code 02465 (West Newton, MA)](home-value-distribution-02465.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02465>
+- [Home Value Distribution in ZIP Code 02466 (Auburndale, MA)](home-value-distribution-02466.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02466>
+- [Home Value Distribution in ZIP Code 02467 (Chestnut Hill, MA)](home-value-distribution-02467.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02467>
+- [Home Value Distribution in ZIP Code 02468 (Waban, MA)](home-value-distribution-02468.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02468>
+- [Home Value Distribution in ZIP Code 02474 (Arlington, MA)](home-value-distribution-02474.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02474>
+- [Home Value Distribution in ZIP Code 02481 (Wellesley Hills, MA)](home-value-distribution-02481.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02481>
+- [Home Value Distribution in ZIP Code 02493 (Weston, MA)](home-value-distribution-02493.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02493>
+- [Home Value Distribution in ZIP Code 02554 (Nantucket, MA)](home-value-distribution-02554.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02554>
+- [Home Value Distribution in ZIP Code 02571 (Wareham, MA)](home-value-distribution-02571.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02571>
+- [Home Value Distribution in ZIP Code 02632 (Centerville, MA)](home-value-distribution-02632.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02632>
+- [Home Value Distribution in ZIP Code 02633 (Chatham, MA)](home-value-distribution-02633.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02633>
+- [Home Value Distribution in ZIP Code 02635 (Cotuit, MA)](home-value-distribution-02635.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02635>
+- [Home Value Distribution in ZIP Code 02646 (Harwich Port, MA)](home-value-distribution-02646.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02646>
+- [Home Value Distribution in ZIP Code 02648 (Marstons Mills, MA)](home-value-distribution-02648.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02648>
+- [Home Value Distribution in ZIP Code 02660 (South Dennis, MA)](home-value-distribution-02660.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02660>
+- [Home Value Distribution in ZIP Code 02664 (South Yarmouth, MA)](home-value-distribution-02664.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02664>
+- [Home Value Distribution in ZIP Code 02717 (East Freetown, MA)](home-value-distribution-02717.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02717>
+- [Home Value Distribution in ZIP Code 02724 (Fall River, MA)](home-value-distribution-02724.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02724>
+- [Home Value Distribution in ZIP Code 02743 (Acushnet, MA)](home-value-distribution-02743.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02743>
+- [Home Value Distribution in ZIP Code 02745 (New Bedford, MA)](home-value-distribution-02745.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02745>
+- [Home Value Distribution in ZIP Code 02764 (North Dighton, MA)](home-value-distribution-02764.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02764>
+- [Home Value Distribution in ZIP Code 02813 (Charlestown, RI)](home-value-distribution-02813.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02813>
+- [Home Value Distribution in ZIP Code 02827 (Greene, RI)](home-value-distribution-02827.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02827>
+- [Home Value Distribution in ZIP Code 02828 (Greenville, RI)](home-value-distribution-02828.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02828>
+- [Home Value Distribution in ZIP Code 02835 (Jamestown, RI)](home-value-distribution-02835.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02835>
+- [Home Value Distribution in ZIP Code 02840 (Newport, RI)](home-value-distribution-02840.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02840>
+- [Home Value Distribution in ZIP Code 02852 (North Kingstown, RI)](home-value-distribution-02852.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02852>
+- [Home Value Distribution in ZIP Code 02857 (North Scituate, RI)](home-value-distribution-02857.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02857>
+- [Home Value Distribution in ZIP Code 02865 (Lincoln, RI)](home-value-distribution-02865.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02865>
+- [Home Value Distribution in ZIP Code 02882 (Narragansett, RI)](home-value-distribution-02882.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02882>
+- [Home Value Distribution in ZIP Code 02888 (Warwick, RI)](home-value-distribution-02888.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02888>
+- [Home Value Distribution in ZIP Code 02893 (West Warwick, RI)](home-value-distribution-02893.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02893>
+- [Home Value Distribution in ZIP Code 02906 (Providence, RI)](home-value-distribution-02906.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02906>
+- [Home Value Distribution in ZIP Code 02917 (Smithfield, RI)](home-value-distribution-02917.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02917>
+- [Home Value Distribution in ZIP Code 02919 (Johnston, RI)](home-value-distribution-02919.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02919>
+- [Home Value Distribution in ZIP Code 02921 (Cranston, RI)](home-value-distribution-02921.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/02921>
+- [Home Value Distribution in ZIP Code 03052 (Litchfield, NH)](home-value-distribution-03052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03052>
+- [Home Value Distribution in ZIP Code 03053 (Londonderry, NH)](home-value-distribution-03053.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03053>
+- [Home Value Distribution in ZIP Code 03054 (Merrimack, NH)](home-value-distribution-03054.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03054>
+- [Home Value Distribution in ZIP Code 03103 (Manchester, NH)](home-value-distribution-03103.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03103>
+- [Home Value Distribution in ZIP Code 03110 (Bedford, NH)](home-value-distribution-03110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03110>
+- [Home Value Distribution in ZIP Code 03217 (Ashland, NH)](home-value-distribution-03217.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03217>
+- [Home Value Distribution in ZIP Code 03221 (Bradford, NH)](home-value-distribution-03221.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03221>
+- [Home Value Distribution in ZIP Code 03223 (Campton, NH)](home-value-distribution-03223.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03223>
+- [Home Value Distribution in ZIP Code 03229 (Contoocook, NH)](home-value-distribution-03229.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03229>
+- [Home Value Distribution in ZIP Code 03230 (Danbury, NH)](home-value-distribution-03230.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03230>
+- [Home Value Distribution in ZIP Code 03234 (Epsom, NH)](home-value-distribution-03234.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03234>
+- [Home Value Distribution in ZIP Code 03237 (Gilmanton, NH)](home-value-distribution-03237.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03237>
+- [Home Value Distribution in ZIP Code 03246 (Laconia, NH)](home-value-distribution-03246.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03246>
+- [Home Value Distribution in ZIP Code 03258 (Chichester, NH)](home-value-distribution-03258.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03258>
+- [Home Value Distribution in ZIP Code 03266 (Rumney, NH)](home-value-distribution-03266.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03266>
+- [Home Value Distribution in ZIP Code 03268 (Salisbury, NH)](home-value-distribution-03268.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03268>
+- [Home Value Distribution in ZIP Code 03269 (Sanbornton, NH)](home-value-distribution-03269.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03269>
+- [Home Value Distribution in ZIP Code 03278 (Warner, NH)](home-value-distribution-03278.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03278>
+- [Home Value Distribution in ZIP Code 03290 (Nottingham, NH)](home-value-distribution-03290.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03290>
+- [Home Value Distribution in ZIP Code 03304 (Bow, NH)](home-value-distribution-03304.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03304>
+- [Home Value Distribution in ZIP Code 03307 (Loudon, NH)](home-value-distribution-03307.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03307>
+- [Home Value Distribution in ZIP Code 03431 (Keene, NH)](home-value-distribution-03431.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03431>
+- [Home Value Distribution in ZIP Code 03440 (Antrim, NH)](home-value-distribution-03440.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03440>
+- [Home Value Distribution in ZIP Code 03446 (Swanzey, NH)](home-value-distribution-03446.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03446>
+- [Home Value Distribution in ZIP Code 03455 (Marlborough, NH)](home-value-distribution-03455.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03455>
+- [Home Value Distribution in ZIP Code 03465 (Troy, NH)](home-value-distribution-03465.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03465>
+- [Home Value Distribution in ZIP Code 03580 (Franconia, NH)](home-value-distribution-03580.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03580>
+- [Home Value Distribution in ZIP Code 03585 (Lisbon, NH)](home-value-distribution-03585.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03585>
+- [Home Value Distribution in ZIP Code 03588 (Milan, NH)](home-value-distribution-03588.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03588>
+- [Home Value Distribution in ZIP Code 03598 (Whitefield, NH)](home-value-distribution-03598.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03598>
+- [Home Value Distribution in ZIP Code 03768 (Lyme, NH)](home-value-distribution-03768.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03768>
+- [Home Value Distribution in ZIP Code 03774 (North Haverhill, NH)](home-value-distribution-03774.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03774>
+- [Home Value Distribution in ZIP Code 03809 (Alton, NH)](home-value-distribution-03809.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03809>
+- [Home Value Distribution in ZIP Code 03816 (Center Tuftonboro, NH)](home-value-distribution-03816.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03816>
+- [Home Value Distribution in ZIP Code 03818 (Conway, NH)](home-value-distribution-03818.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03818>
+- [Home Value Distribution in ZIP Code 03826 (East Hampstead, NH)](home-value-distribution-03826.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03826>
+- [Home Value Distribution in ZIP Code 03827 (East Kingston, NH)](home-value-distribution-03827.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03827>
+- [Home Value Distribution in ZIP Code 03830 (East Wakefield, NH)](home-value-distribution-03830.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03830>
+- [Home Value Distribution in ZIP Code 03844 (Hampton Falls, NH)](home-value-distribution-03844.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03844>
+- [Home Value Distribution in ZIP Code 03855 (New Durham, NH)](home-value-distribution-03855.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03855>
+- [Home Value Distribution in ZIP Code 03857 (Newmarket, NH)](home-value-distribution-03857.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03857>
+- [Home Value Distribution in ZIP Code 03862 (North Hampton, NH)](home-value-distribution-03862.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03862>
+- [Home Value Distribution in ZIP Code 03869 (Rollinsford, NH)](home-value-distribution-03869.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03869>
+- [Home Value Distribution in ZIP Code 03873 (Sandown, NH)](home-value-distribution-03873.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03873>
+- [Home Value Distribution in ZIP Code 03874 (Seabrook, NH)](home-value-distribution-03874.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03874>
+- [Home Value Distribution in ZIP Code 03884 (Strafford, NH)](home-value-distribution-03884.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03884>
+- [Home Value Distribution in ZIP Code 03902 (Cape Neddick, ME)](home-value-distribution-03902.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03902>
+- [Home Value Distribution in ZIP Code 03909 (York, ME)](home-value-distribution-03909.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/03909>
+- [Home Value Distribution in ZIP Code 04005 (Biddeford, ME)](home-value-distribution-04005.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04005>
+- [Home Value Distribution in ZIP Code 04047 (Parsonsfield, ME)](home-value-distribution-04047.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04047>
+- [Home Value Distribution in ZIP Code 04048 (Limerick, ME)](home-value-distribution-04048.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04048>
+- [Home Value Distribution in ZIP Code 04071 (Raymond, ME)](home-value-distribution-04071.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04071>
+- [Home Value Distribution in ZIP Code 04076 (Shapleigh, ME)](home-value-distribution-04076.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04076>
+- [Home Value Distribution in ZIP Code 04079 (Harpswell, ME)](home-value-distribution-04079.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04079>
+- [Home Value Distribution in ZIP Code 04084 (Standish, ME)](home-value-distribution-04084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04084>
+- [Home Value Distribution in ZIP Code 04086 (Topsham, ME)](home-value-distribution-04086.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04086>
+- [Home Value Distribution in ZIP Code 04087 (Waterboro, ME)](home-value-distribution-04087.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04087>
+- [Home Value Distribution in ZIP Code 04090 (Wells, ME)](home-value-distribution-04090.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04090>
+- [Home Value Distribution in ZIP Code 04102 (Portland, ME)](home-value-distribution-04102.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04102>
+- [Home Value Distribution in ZIP Code 04107 (Cape Elizabeth, ME)](home-value-distribution-04107.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04107>
+- [Home Value Distribution in ZIP Code 04217 (Bethel, ME)](home-value-distribution-04217.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04217>
+- [Home Value Distribution in ZIP Code 04220 (Buckfield, ME)](home-value-distribution-04220.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04220>
+- [Home Value Distribution in ZIP Code 04222 (Durham, ME)](home-value-distribution-04222.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04222>
+- [Home Value Distribution in ZIP Code 04250 (Lisbon, ME)](home-value-distribution-04250.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04250>
+- [Home Value Distribution in ZIP Code 04252 (Lisbon Falls, ME)](home-value-distribution-04252.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04252>
+- [Home Value Distribution in ZIP Code 04256 (Mechanic Falls, ME)](home-value-distribution-04256.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04256>
+- [Home Value Distribution in ZIP Code 04258 (Minot, ME)](home-value-distribution-04258.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04258>
+- [Home Value Distribution in ZIP Code 04259 (Monmouth, ME)](home-value-distribution-04259.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04259>
+- [Home Value Distribution in ZIP Code 04260 (New Gloucester, ME)](home-value-distribution-04260.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04260>
+- [Home Value Distribution in ZIP Code 04263 (Leeds, ME)](home-value-distribution-04263.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04263>
+- [Home Value Distribution in ZIP Code 04270 (Oxford, ME)](home-value-distribution-04270.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04270>
+- [Home Value Distribution in ZIP Code 04282 (Turner, ME)](home-value-distribution-04282.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04282>
+- [Home Value Distribution in ZIP Code 04290 (Peru, ME)](home-value-distribution-04290.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04290>
+- [Home Value Distribution in ZIP Code 04348 (Jefferson, ME)](home-value-distribution-04348.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04348>
+- [Home Value Distribution in ZIP Code 04349 (Kents Hill, ME)](home-value-distribution-04349.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04349>
+- [Home Value Distribution in ZIP Code 04351 (Manchester, ME)](home-value-distribution-04351.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04351>
+- [Home Value Distribution in ZIP Code 04353 (Whitefield, ME)](home-value-distribution-04353.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04353>
+- [Home Value Distribution in ZIP Code 04354 (Palermo, ME)](home-value-distribution-04354.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04354>
+- [Home Value Distribution in ZIP Code 04357 (Richmond, ME)](home-value-distribution-04357.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04357>
+- [Home Value Distribution in ZIP Code 04358 (South China, ME)](home-value-distribution-04358.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04358>
+- [Home Value Distribution in ZIP Code 04364 (Winthrop, ME)](home-value-distribution-04364.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04364>
+- [Home Value Distribution in ZIP Code 04418 (Greenbush, ME)](home-value-distribution-04418.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04418>
+- [Home Value Distribution in ZIP Code 04428 (Eddington, ME)](home-value-distribution-04428.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04428>
+- [Home Value Distribution in ZIP Code 04429 (Holden, ME)](home-value-distribution-04429.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04429>
+- [Home Value Distribution in ZIP Code 04443 (Guilford, ME)](home-value-distribution-04443.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04443>
+- [Home Value Distribution in ZIP Code 04472 (Orland, ME)](home-value-distribution-04472.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04472>
+- [Home Value Distribution in ZIP Code 04496 (Winterport, ME)](home-value-distribution-04496.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04496>
+- [Home Value Distribution in ZIP Code 04530 (Bath, ME)](home-value-distribution-04530.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04530>
+- [Home Value Distribution in ZIP Code 04537 (Boothbay, ME)](home-value-distribution-04537.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04537>
+- [Home Value Distribution in ZIP Code 04538 (Boothbay Harbor, ME)](home-value-distribution-04538.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04538>
+- [Home Value Distribution in ZIP Code 04539 (Bristol, ME)](home-value-distribution-04539.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04539>
+- [Home Value Distribution in ZIP Code 04543 (Damariscotta, ME)](home-value-distribution-04543.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04543>
+- [Home Value Distribution in ZIP Code 04555 (Nobleboro, ME)](home-value-distribution-04555.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04555>
+- [Home Value Distribution in ZIP Code 04574 (Washington, ME)](home-value-distribution-04574.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04574>
+- [Home Value Distribution in ZIP Code 04578 (Wiscasset, ME)](home-value-distribution-04578.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04578>
+- [Home Value Distribution in ZIP Code 04614 (Blue Hill, ME)](home-value-distribution-04614.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04614>
+- [Home Value Distribution in ZIP Code 04619 (Calais, ME)](home-value-distribution-04619.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04619>
+- [Home Value Distribution in ZIP Code 04627 (Deer Isle, ME)](home-value-distribution-04627.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04627>
+- [Home Value Distribution in ZIP Code 04652 (Lubec, ME)](home-value-distribution-04652.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04652>
+- [Home Value Distribution in ZIP Code 04680 (Steuben, ME)](home-value-distribution-04680.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04680>
+- [Home Value Distribution in ZIP Code 04736 (Caribou, ME)](home-value-distribution-04736.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04736>
+- [Home Value Distribution in ZIP Code 04742 (Fort Fairfield, ME)](home-value-distribution-04742.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04742>
+- [Home Value Distribution in ZIP Code 04743 (Fort Kent, ME)](home-value-distribution-04743.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04743>
+- [Home Value Distribution in ZIP Code 04756 (Madawaska, ME)](home-value-distribution-04756.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04756>
+- [Home Value Distribution in ZIP Code 04765 (Patten, ME)](home-value-distribution-04765.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04765>
+- [Home Value Distribution in ZIP Code 04785 (Van Buren, ME)](home-value-distribution-04785.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04785>
+- [Home Value Distribution in ZIP Code 04843 (Camden, ME)](home-value-distribution-04843.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04843>
+- [Home Value Distribution in ZIP Code 04847 (Hope, ME)](home-value-distribution-04847.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04847>
+- [Home Value Distribution in ZIP Code 04849 (Lincolnville, ME)](home-value-distribution-04849.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04849>
+- [Home Value Distribution in ZIP Code 04856 (Rockport, ME)](home-value-distribution-04856.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04856>
+- [Home Value Distribution in ZIP Code 04858 (South Thomaston, ME)](home-value-distribution-04858.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04858>
+- [Home Value Distribution in ZIP Code 04860 (Tenants Harbor, ME)](home-value-distribution-04860.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04860>
+- [Home Value Distribution in ZIP Code 04863 (Vinalhaven, ME)](home-value-distribution-04863.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04863>
+- [Home Value Distribution in ZIP Code 04910 (Albion, ME)](home-value-distribution-04910.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04910>
+- [Home Value Distribution in ZIP Code 04927 (Clinton, ME)](home-value-distribution-04927.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04927>
+- [Home Value Distribution in ZIP Code 04928 (Corinna, ME)](home-value-distribution-04928.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04928>
+- [Home Value Distribution in ZIP Code 04930 (Dexter, ME)](home-value-distribution-04930.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04930>
+- [Home Value Distribution in ZIP Code 04947 (Kingfield, ME)](home-value-distribution-04947.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04947>
+- [Home Value Distribution in ZIP Code 04965 (Palmyra, ME)](home-value-distribution-04965.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04965>
+- [Home Value Distribution in ZIP Code 04971 (Saint Albans, ME)](home-value-distribution-04971.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04971>
+- [Home Value Distribution in ZIP Code 04989 (Vassalboro, ME)](home-value-distribution-04989.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/04989>
+- [Home Value Distribution in ZIP Code 05001 (White River Junction, VT)](home-value-distribution-05001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05001>
+- [Home Value Distribution in ZIP Code 05089 (Windsor, VT)](home-value-distribution-05089.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05089>
+- [Home Value Distribution in ZIP Code 05091 (Woodstock, VT)](home-value-distribution-05091.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05091>
+- [Home Value Distribution in ZIP Code 05345 (Newfane, VT)](home-value-distribution-05345.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05345>
+- [Home Value Distribution in ZIP Code 05443 (Bristol, VT)](home-value-distribution-05443.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05443>
+- [Home Value Distribution in ZIP Code 05444 (Cambridge, VT)](home-value-distribution-05444.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05444>
+- [Home Value Distribution in ZIP Code 05450 (Enosburg Falls, VT)](home-value-distribution-05450.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05450>
+- [Home Value Distribution in ZIP Code 05454 (Fairfax, VT)](home-value-distribution-05454.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05454>
+- [Home Value Distribution in ZIP Code 05461 (Hinesburg, VT)](home-value-distribution-05461.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05461>
+- [Home Value Distribution in ZIP Code 05473 (North Ferrisburgh, VT)](home-value-distribution-05473.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05473>
+- [Home Value Distribution in ZIP Code 05495 (Williston, VT)](home-value-distribution-05495.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05495>
+- [Home Value Distribution in ZIP Code 05651 (East Montpelier, VT)](home-value-distribution-05651.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05651>
+- [Home Value Distribution in ZIP Code 05661 (Morrisville, VT)](home-value-distribution-05661.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05661>
+- [Home Value Distribution in ZIP Code 05663 (Northfield, VT)](home-value-distribution-05663.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05663>
+- [Home Value Distribution in ZIP Code 05679 (Williamstown, VT)](home-value-distribution-05679.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05679>
+- [Home Value Distribution in ZIP Code 05753 (Middlebury, VT)](home-value-distribution-05753.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05753>
+- [Home Value Distribution in ZIP Code 05764 (Poultney, VT)](home-value-distribution-05764.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05764>
+- [Home Value Distribution in ZIP Code 05765 (Proctor, VT)](home-value-distribution-05765.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05765>
+- [Home Value Distribution in ZIP Code 05777 (West Rutland, VT)](home-value-distribution-05777.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05777>
+- [Home Value Distribution in ZIP Code 05855 (Newport, VT)](home-value-distribution-05855.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05855>
+- [Home Value Distribution in ZIP Code 05857 (Newport Center, VT)](home-value-distribution-05857.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/05857>
+- [Home Value Distribution in ZIP Code 06001 (Avon, CT)](home-value-distribution-06001.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06001>
+- [Home Value Distribution in ZIP Code 06019 (Canton, CT)](home-value-distribution-06019.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06019>
+- [Home Value Distribution in ZIP Code 06027 (East Hartland, CT)](home-value-distribution-06027.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06027>
+- [Home Value Distribution in ZIP Code 06032 (Farmington, CT)](home-value-distribution-06032.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06032>
+- [Home Value Distribution in ZIP Code 06033 (Glastonbury, CT)](home-value-distribution-06033.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06033>
+- [Home Value Distribution in ZIP Code 06035 (Granby, CT)](home-value-distribution-06035.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06035>
+- [Home Value Distribution in ZIP Code 06052 (New Britain, CT)](home-value-distribution-06052.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06052>
+- [Home Value Distribution in ZIP Code 06062 (Plainville, CT)](home-value-distribution-06062.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06062>
+- [Home Value Distribution in ZIP Code 06066 (Vernon Rockville, CT)](home-value-distribution-06066.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06066>
+- [Home Value Distribution in ZIP Code 06067 (Rocky Hill, CT)](home-value-distribution-06067.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06067>
+- [Home Value Distribution in ZIP Code 06069 (Sharon, CT)](home-value-distribution-06069.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06069>
+- [Home Value Distribution in ZIP Code 06071 (Somers, CT)](home-value-distribution-06071.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06071>
+- [Home Value Distribution in ZIP Code 06073 (South Glastonbury, CT)](home-value-distribution-06073.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06073>
+- [Home Value Distribution in ZIP Code 06084 (Tolland, CT)](home-value-distribution-06084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06084>
+- [Home Value Distribution in ZIP Code 06105 (Hartford, CT)](home-value-distribution-06105.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06105>
+- [Home Value Distribution in ZIP Code 06108 (East Hartford, CT)](home-value-distribution-06108.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06108>
+- [Home Value Distribution in ZIP Code 06110 (West Hartford, CT)](home-value-distribution-06110.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06110>
+- [Home Value Distribution in ZIP Code 06111 (Newington, CT)](home-value-distribution-06111.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06111>
+- [Home Value Distribution in ZIP Code 06112 (Hartford, CT)](home-value-distribution-06112.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06112>
+- [Home Value Distribution in ZIP Code 06114 (Hartford, CT)](home-value-distribution-06114.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06114>
+- [Home Value Distribution in ZIP Code 06118 (East Hartford, CT)](home-value-distribution-06118.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06118>
+- [Home Value Distribution in ZIP Code 06120 (Hartford, CT)](home-value-distribution-06120.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06120>
+- [Home Value Distribution in ZIP Code 06226 (Willimantic, CT)](home-value-distribution-06226.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06226>
+- [Home Value Distribution in ZIP Code 06247 (Hampton, CT)](home-value-distribution-06247.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06247>
+- [Home Value Distribution in ZIP Code 06248 (Hebron, CT)](home-value-distribution-06248.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06248>
+- [Home Value Distribution in ZIP Code 06250 (Mansfield Center, CT)](home-value-distribution-06250.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06250>
+- [Home Value Distribution in ZIP Code 06254 (North Franklin, CT)](home-value-distribution-06254.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06254>
+- [Home Value Distribution in ZIP Code 06259 (Pomfret Center, CT)](home-value-distribution-06259.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06259>
+- [Home Value Distribution in ZIP Code 06334 (Bozrah, CT)](home-value-distribution-06334.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06334>
+- [Home Value Distribution in ZIP Code 06340 (Groton, CT)](home-value-distribution-06340.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06340>
+- [Home Value Distribution in ZIP Code 06355 (Mystic, CT)](home-value-distribution-06355.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06355>
+- [Home Value Distribution in ZIP Code 06382 (Uncasville, CT)](home-value-distribution-06382.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06382>
+- [Home Value Distribution in ZIP Code 06384 (Voluntown, CT)](home-value-distribution-06384.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06384>
+- [Home Value Distribution in ZIP Code 06385 (Waterford, CT)](home-value-distribution-06385.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06385>
+- [Home Value Distribution in ZIP Code 06422 (Durham, CT)](home-value-distribution-06422.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06422>
+- [Home Value Distribution in ZIP Code 06423 (East Haddam, CT)](home-value-distribution-06423.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06423>
+- [Home Value Distribution in ZIP Code 06457 (Middletown, CT)](home-value-distribution-06457.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06457>
+- [Home Value Distribution in ZIP Code 06461 (Milford, CT)](home-value-distribution-06461.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06461>
+- [Home Value Distribution in ZIP Code 06469 (Moodus, CT)](home-value-distribution-06469.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06469>
+- [Home Value Distribution in ZIP Code 06472 (Northford, CT)](home-value-distribution-06472.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06472>
+- [Home Value Distribution in ZIP Code 06473 (North Haven, CT)](home-value-distribution-06473.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06473>
+- [Home Value Distribution in ZIP Code 06479 (Plantsville, CT)](home-value-distribution-06479.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06479>
+- [Home Value Distribution in ZIP Code 06482 (Sandy Hook, CT)](home-value-distribution-06482.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06482>
+- [Home Value Distribution in ZIP Code 06514 (Hamden, CT)](home-value-distribution-06514.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06514>
+- [Home Value Distribution in ZIP Code 06515 (New Haven, CT)](home-value-distribution-06515.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06515>
+- [Home Value Distribution in ZIP Code 06519 (New Haven, CT)](home-value-distribution-06519.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/06519>

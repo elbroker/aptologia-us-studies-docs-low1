@@ -1,0 +1,110 @@
+---
+title: "Home Value Distribution in ZIP Code 03234 (Epsom, NH)"
+description: "In ZIP Code 03234 (Epsom, NH), 0.7% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands"
+---
+
+# Home Value Distribution in ZIP Code 03234 (Epsom, NH)
+
+In ZIP Code 03234 (Epsom, NH), 0.7% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out
+
+In ZIP Code 03234 (Epsom, NH), 0.7% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…
+
+In ZIP Code 03234 (Epsom, NH), 0.7% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$300,000–$399,999”: 30.2%, against 15.2% nationwide.
+
+ZIP 03234 has the 47th lowest share of 173 New Hampshire ZIP codes.
+
+## How it compares
+
+ZIP 03234 0.7% Merrimack County 1.7% New Hampshire 4.1% United States 7.1%
+
+## The full picture in ZIP 03234
+
+The dark line marks the U.S. share.
+
+Under $100,000 9.2% $100,000–$199,999 11.1% $200,000–$299,999 18.1% $300,000–$399,999 30.2% $400,000–$499,999 22.2% $500,000–$749,999 7.2% $750,000–$999,999 1.4% $1 million or more 0.7% Group Owner-occupied homes Share New Hampshire U.S.
+
+Under $100,000 155 9.2% 5.8% 11.4%
+
+$100,000–$199,999 187 11.1% 7.7% 15.8%
+
+$200,000–$299,999 306 18.1% 16.1% 17.8%
+
+$300,000–$399,999 510 30.2% 19.9% 15.2%
+
+$400,000–$499,999 374 22.2% 18.8% 11.7%
+
+$500,000–$749,999 122 7.2% 20.7% 14.2%
+
+$750,000–$999,999 23 1.4% 6.8% 6.8%
+
+$1 million or more 11 0.7% 4.1% 7.1%
+
+## Where ZIP 03234 falls among New Hampshire ZIP codes
+
+Each bar counts New Hampshire ZIP codes. The purple bar is where ZIP 03234 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 199 New Hampshire ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of homes worth $1 million or more (correlation 0.53). ZIP 03234's share of adults with a bachelor's degree is 40.6%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 4.4%. It is 0.7%.
+
+↑ Share of homes worth $1 million or more (0.0% to 36.1%) Share of adults with a bachelor's degree (12.6% to 87.0%) → Each dot is one of the New Hampshire ZIP codes. The purple dot is ZIP 03234. Two things moving together does not mean one causes the other.
+
+## ZIP 03234's statistical twins
+
+We compared ZIP 03234 with 198 other New Hampshire ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 03045.
+
+ZIP code Residents Share of homes worth $1 million or more
+
+ZIP 03234 4,939 0.7%
+
+ZIP 03045 14,080 0.1%
+
+ZIP 03047 1,730 1.2%
+
+ZIP 03440 2,661 0.0%
+
+ZIP 03809 3,680 2.5%
+
+ZIP 03275 12,205 0.0%
+
+## What else is unusual about ZIP 03234
+
+Measure ZIP 03234 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 71.2% higher than about 99%
+
+Income gap between owners and renters 3.47 times higher than about 97%
+
+## Highest and lowest in Merrimack County
+
+ZIP code Share of homes worth $1 million or more
+
+ZIP 03257 14.6%
+
+ZIP 03255 6.3%
+
+ZIP 03216 5.0%
+
+ZIP 03304 4.4%
+
+ZIP 03221 3.3%
+
+ZIP 03235 0.0%
+
+ZIP 03263 0.0%
+
+ZIP 03268 0.0%
+
+ZIP 03275 0.0%
+
+ZIP 03307 0.0%
+
+23 ZIP codes in Merrimack County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/03234](https://www.aptologia.com/us/studies/home-value-distribution/03234)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
