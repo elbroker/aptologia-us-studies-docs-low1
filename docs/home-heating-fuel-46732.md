@@ -1,0 +1,102 @@
+---
+title: "Home Heating Fuel in ZIP Code 46732 (Cromwell, IN)"
+description: "In ZIP Code 46732 (Cromwell, IN), 14.6% of homes heat with electricity. That is less than half the U.S. share (41.3%). It also stands out on “Propane "
+---
+
+# Home Heating Fuel in ZIP Code 46732 (Cromwell, IN)
+
+In ZIP Code 46732 (Cromwell, IN), 14.6% of homes heat with electricity. That is less than half the U.S. share (41.3%). It also stands out on “Propane or…
+
+In ZIP Code 46732 (Cromwell, IN), 14.6% of homes heat with electricity. That is less than half the U.S. share (41.3%).
+
+It also stands out on “Propane or bottled gas”: 19.1%, against 4.9% nationwide.
+
+ZIP 46732 has the 86th lowest share of 544 Indiana ZIP codes.
+
+## How it compares
+
+ZIP 46732 14.6% Noble County 25.4% Indiana 31.2% United States 41.3%
+
+## The full picture in ZIP 46732
+
+The dark line marks the U.S. share.
+
+Utility gas 53.9% Propane or bottled gas 19.1% Electricity 14.6% Fuel oil or kerosene 1.5% Coal 0.0% Wood 7.5% Solar 0.0% Other fuel 1.0% No fuel used 2.4% Group Occupied homes Share Indiana U.S.
+
+Utility gas 491 53.9% 58.6% 46.5%
+
+Propane or bottled gas 174 19.1% 7.2% 4.9%
+
+Electricity 133 14.6% 31.2% 41.3%
+
+Fuel oil or kerosene 14 1.5% 0.5% 3.9%
+
+Coal 0 0.0% 0.1% 0.1%
+
+Wood 68 7.5% 1.5% 1.4%
+
+Solar 0 0.0% 0.1% 0.3%
+
+Other fuel 9 1.0% 0.4% 0.5%
+
+No fuel used 22 2.4% 0.5% 1.2%
+
+## Where ZIP 46732 falls among Indiana ZIP codes
+
+Each bar counts Indiana ZIP codes. The purple bar is where ZIP 46732 falls. The ends group the lowest and highest 1%.
+
+## ZIP 46732's statistical twins
+
+We compared ZIP 46732 with 589 other Indiana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 47371.
+
+ZIP code Residents Share of homes heated with electricity
+
+ZIP 46732 2,231 14.6%
+
+ZIP 47371 12,424 26.2%
+
+ZIP 46514 42,389 14.6%
+
+ZIP 46394 11,894 9.3%
+
+ZIP 46970 23,020 22.1%
+
+ZIP 46738 8,533 26.1%
+
+## What else is unusual about ZIP 46732
+
+Measure ZIP 46732 Against U.S. ZIP codes
+
+Share of workers in management, science and arts 14.8% lower than about 99%
+
+Share of households with only a smartphone 25.7% higher than about 97%
+
+Share of commuters who leave before 6 a.m. 30.6% higher than about 96%
+
+Share of households earning $200,000 or more 1.2% lower than about 95%
+
+## Highest and lowest in Noble County
+
+ZIP code Share of homes heated with electricity
+
+ZIP 46755 32.1%
+
+ZIP 46701 27.4%
+
+ZIP 46767 23.5%
+
+ZIP 46710 21.9%
+
+ZIP 46763 17.3%
+
+ZIP 46732 14.6%
+
+ZIP 46784 7.7%
+
+7 ZIP codes in Noble County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-heating-fuel/46732](https://www.aptologia.com/us/studies/home-heating-fuel/46732)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
