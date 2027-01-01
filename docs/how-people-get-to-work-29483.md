@@ -1,0 +1,102 @@
+---
+title: "How People Get to Work in ZIP Code 29483 (Summerville, SC)"
+description: "In ZIP Code 29483 (Summerville, SC), 12.4% of workers work from home. That is 2.7 percentage points below the U.S. share (15.1%). It is the highest of"
+---
+
+# How People Get to Work in ZIP Code 29483 (Summerville, SC)
+
+In ZIP Code 29483 (Summerville, SC), 12.4% of workers work from home. That is 2.7 percentage points below the U.S. share (15.1%). It is the highest of the
+
+In ZIP Code 29483 (Summerville, SC), 12.4% of workers work from home. That is 2.7 percentage points below the U.S. share (15.1%). It is the highest of the 7…
+
+In ZIP Code 29483 (Summerville, SC), 12.4% of workers work from home. That is 2.7 percentage points below the U.S. share (15.1%).
+
+It is the highest of the 7 ZIP codes measured in Dorchester County.
+
+It also stands out on “Drive alone”: 75.4%, against 68.8% nationwide.
+
+ZIP 29483 has the 74th highest share of 340 South Carolina ZIP codes.
+
+## How it compares
+
+ZIP 29483 12.4% Dorchester County 11.2% South Carolina 11.5% United States 15.1%
+
+## The full picture in ZIP 29483
+
+The dark line marks the U.S. share.
+
+Drive alone 75.4% Carpool 9.4% Public transit under 0.1% Walk 0.6% Bicycle 0.1% Taxi, motorcycle or other 2.2% Work from home 12.4% Group Workers Share South Carolina U.S.
+
+Drive alone 20,931 75.4% 76.3% 68.8%
+
+Carpool 2,597 9.4% 8.5% 8.5%
+
+Public transit 3 under 0.1% 0.4% 3.2%
+
+Walk 164 0.6% 1.6% 2.4%
+
+Bicycle 18 0.1% 0.2% 0.4%
+
+Taxi, motorcycle or other 597 2.2% 1.5% 1.5%
+
+Work from home 3,437 12.4% 11.5% 15.1%
+
+## Where ZIP 29483 falls among South Carolina ZIP codes
+
+Each bar counts South Carolina ZIP codes. The purple bar is where ZIP 29483 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 346 South Carolina ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers who work from home (correlation 0.72). ZIP 29483's share of adults with a bachelor's degree is 28.2%. Going by that alone, you would expect its share of workers who work from home to be about 9.9%. It is 12.4%.
+
+↑ Share of workers who work from home (0.0% to 32.9%) Share of adults with a bachelor's degree (4.5% to 67.8%) → Each dot is one of the South Carolina ZIP codes; 173 of 346 are drawn. The purple dot is ZIP 29483. Two things moving together does not mean one causes the other.
+
+## ZIP 29483's statistical twins
+
+We compared ZIP 29483 with 352 other South Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 29485.
+
+ZIP code Residents Share of workers who work from home
+
+ZIP 29483 59,186 12.4%
+
+ZIP 29485 58,507 11.2%
+
+ZIP 29461 43,816 11.4%
+
+ZIP 29369 16,503 11.0%
+
+ZIP 29073 53,156 9.2%
+
+ZIP 29410 21,314 12.1%
+
+## What else is unusual about ZIP 29483
+
+Measure ZIP 29483 Against U.S. ZIP codes
+
+Share of homes built since 2010 25.7% higher than about 95%
+
+## Highest and lowest in Dorchester County
+
+ZIP code Share of workers who work from home
+
+ZIP 29483 12.4%
+
+ZIP 29420 12.3%
+
+ZIP 29485 11.2%
+
+ZIP 29472 9.4%
+
+ZIP 29477 4.4%
+
+ZIP 29448 2.5%
+
+ZIP 29437 1.8%
+
+7 ZIP codes in Dorchester County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/29483](https://www.aptologia.com/us/studies/how-people-get-to-work/29483)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

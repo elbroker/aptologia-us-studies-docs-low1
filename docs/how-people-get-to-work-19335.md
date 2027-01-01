@@ -1,0 +1,116 @@
+---
+title: "How People Get to Work in ZIP Code 19335 (Downingtown, PA)"
+description: "In ZIP Code 19335 (Downingtown, PA), 28.9% of workers work from home. That is 13.8 percentage points above the U.S. share (15.1%). It is higher than i"
+---
+
+# How People Get to Work in ZIP Code 19335 (Downingtown, PA)
+
+In ZIP Code 19335 (Downingtown, PA), 28.9% of workers work from home. That is 13.8 percentage points above the U.S. share (15.1%). It is higher than in abo
+
+In ZIP Code 19335 (Downingtown, PA), 28.9% of workers work from home. That is 13.8 percentage points above the U.S. share (15.1%). It is higher than in about…
+
+In ZIP Code 19335 (Downingtown, PA), 28.9% of workers work from home. That is 13.8 percentage points above the U.S. share (15.1%).
+
+It is higher than in about 96% of U.S. ZIP codes.
+
+It also stands out on “Drive alone”: 61.3%, against 68.8% nationwide.
+
+ZIP 19335 has the 57th highest share of 1,125 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 19335 28.9% Chester County 24.1% Pennsylvania 15.6% United States 15.1%
+
+## The full picture in ZIP 19335
+
+The dark line marks the U.S. share.
+
+Drive alone 61.3% Carpool 6.3% Public transit 1.5% Walk 0.7% Bicycle under 0.1% Taxi, motorcycle or other 1.1% Work from home 28.9% Group Workers Share Pennsylvania U.S.
+
+Drive alone 18,075 61.3% 68.2% 68.8%
+
+Carpool 1,870 6.3% 7.5% 8.5%
+
+Public transit 456 1.5% 3.6% 3.2%
+
+Walk 220 0.7% 3.3% 2.4%
+
+Bicycle 5 under 0.1% 0.4% 0.4%
+
+Taxi, motorcycle or other 329 1.1% 1.4% 1.5%
+
+Work from home 8,513 28.9% 15.6% 15.1%
+
+## Where ZIP 19335 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 19335 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,147 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers who work from home (correlation 0.76). ZIP 19335's share of adults with a bachelor's degree is 62.2%. Going by that alone, you would expect its share of workers who work from home to be about 24.7%. It is 28.9%.
+
+↑ Share of workers who work from home (1.3% to 36.7%) Share of adults with a bachelor's degree (8.2% to 79.2%) → Each dot is one of the Pennsylvania ZIP codes; 230 of 1,147 are drawn. The purple dot is ZIP 19335. Two things moving together does not mean one causes the other.
+
+## ZIP 19335's statistical twins
+
+We compared ZIP 19335 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 19460.
+
+ZIP code Residents Share of workers who work from home
+
+ZIP 19335 53,629 28.9%
+
+ZIP 19460 45,423 29.2%
+
+ZIP 16066 33,873 26.0%
+
+ZIP 19426 43,460 31.2%
+
+ZIP 19382 54,127 22.4%
+
+ZIP 19438 25,438 21.7%
+
+## What else is unusual about ZIP 19335
+
+Measure ZIP 19335 Against U.S. ZIP codes
+
+Share of homes with nine or more rooms 28.9% higher than about 95%
+
+Share of homeowners with no mortgage 25.3% lower than about 95%
+
+Median household income $143,249 higher than about 95%
+
+Share of households without internet 1.5% lower than about 95%
+
+Share of adults with a bachelor's degree 62.2% higher than about 94%
+
+## Highest and lowest in Chester County
+
+ZIP code Share of workers who work from home
+
+ZIP 19425 39.6%
+
+ZIP 19301 36.5%
+
+ZIP 19355 32.2%
+
+ZIP 19312 32.2%
+
+ZIP 19475 30.0%
+
+ZIP 19320 13.7%
+
+ZIP 19365 13.3%
+
+ZIP 19363 12.8%
+
+ZIP 19383 10.0%
+
+ZIP 19362 8.6%
+
+30 ZIP codes in Chester County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/19335](https://www.aptologia.com/us/studies/how-people-get-to-work/19335)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

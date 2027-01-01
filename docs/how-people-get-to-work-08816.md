@@ -1,0 +1,110 @@
+---
+title: "How People Get to Work in ZIP Code 08816 (East Brunswick, NJ)"
+description: "In ZIP Code 08816 (East Brunswick, NJ), 24.7% of workers work from home. That is 9.6 percentage points above the U.S. share (15.1%). It is higher than"
+---
+
+# How People Get to Work in ZIP Code 08816 (East Brunswick, NJ)
+
+In ZIP Code 08816 (East Brunswick, NJ), 24.7% of workers work from home. That is 9.6 percentage points above the U.S. share (15.1%). It is higher than in…
+
+In ZIP Code 08816 (East Brunswick, NJ), 24.7% of workers work from home. That is 9.6 percentage points above the U.S. share (15.1%).
+
+It is higher than in about 92% of U.S. ZIP codes.
+
+It also stands out on “Drive alone”: 59.0%, against 68.8% nationwide.
+
+ZIP 08816 has the 108th highest share of 527 New Jersey ZIP codes.
+
+## How it compares
+
+ZIP 08816 24.7% Middlesex County 18.1% New Jersey 16.8% United States 15.1%
+
+## The full picture in ZIP 08816
+
+The dark line marks the U.S. share.
+
+Drive alone 59.0% Carpool 5.3% Public transit 7.1% Walk 0.8% Bicycle 0.2% Taxi, motorcycle or other 3.0% Work from home 24.7% Group Workers Share New Jersey U.S.
+
+Drive alone 14,022 59.0% 62.2% 68.8%
+
+Carpool 1,257 5.3% 7.7% 8.5%
+
+Public transit 1,680 7.1% 8.1% 3.2%
+
+Walk 182 0.8% 2.6% 2.4%
+
+Bicycle 39 0.2% 0.3% 0.4%
+
+Taxi, motorcycle or other 716 3.0% 2.3% 1.5%
+
+Work from home 5,870 24.7% 16.8% 15.1%
+
+## Where ZIP 08816 falls among New Jersey ZIP codes
+
+Each bar counts New Jersey ZIP codes. The purple bar is where ZIP 08816 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 528 New Jersey ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers who work from home (correlation 0.88). ZIP 08816's share of adults with a bachelor's degree is 58.4%. Going by that alone, you would expect its share of workers who work from home to be about 22.0%. It is 24.7%.
+
+↑ Share of workers who work from home (2.4% to 37.4%) Share of adults with a bachelor's degree (8.9% to 85.9%) → Each dot is one of the New Jersey ZIP codes; 176 of 528 are drawn. The purple dot is ZIP 08816. Two things moving together does not mean one causes the other.
+
+## ZIP 08816's statistical twins
+
+We compared ZIP 08816 with 528 other New Jersey ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 08840.
+
+ZIP code Residents Share of workers who work from home
+
+ZIP 08816 49,360 24.7%
+
+ZIP 08840 18,206 24.6%
+
+ZIP 08844 44,463 25.1%
+
+ZIP 08807 39,560 26.1%
+
+ZIP 07748 28,633 18.9%
+
+ZIP 07446 14,805 22.6%
+
+## What else is unusual about ZIP 08816
+
+Measure ZIP 08816 Against U.S. ZIP codes
+
+Share of households earning $200,000 or more 34.4% higher than about 96%
+
+Share of homes with four or more bedrooms 43.1% higher than about 94%
+
+Share of households without internet 1.7% lower than about 94%
+
+## Highest and lowest in Middlesex County
+
+ZIP code Share of workers who work from home
+
+ZIP 08536 37.4%
+
+ZIP 08820 33.9%
+
+ZIP 08831 27.2%
+
+ZIP 08904 26.4%
+
+ZIP 08852 26.0%
+
+ZIP 08872 9.1%
+
+ZIP 08832 8.1%
+
+ZIP 07064 7.0%
+
+ZIP 08882 6.7%
+
+ZIP 08861 5.3%
+
+36 ZIP codes in Middlesex County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/08816](https://www.aptologia.com/us/studies/how-people-get-to-work/08816)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

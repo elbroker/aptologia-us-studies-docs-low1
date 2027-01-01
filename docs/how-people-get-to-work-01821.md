@@ -1,0 +1,106 @@
+---
+title: "How People Get to Work in ZIP Code 01821 (Billerica, MA): 20.1% Work From Home"
+description: "In ZIP Code 01821 (Billerica, MA), 20.1% of workers work from home. That is 5.0 percentage points above the U.S. share (15.1%). ZIP 01821 has the 186t"
+---
+
+# How People Get to Work in ZIP Code 01821 (Billerica, MA): 20.1% Work From Home
+
+In ZIP Code 01821 (Billerica, MA), 20.1% of workers work from home. That is 5.0 percentage points above the U.S. share (15.1%). ZIP 01821 has the 186th…
+
+## How People Get to Work in ZIP Code 01821 (Billerica, MA)
+
+In ZIP Code 01821 (Billerica, MA), 20.1% of workers work from home. That is 5.0 percentage points above the U.S. share (15.1%).
+
+ZIP 01821 has the 186th highest share of 465 Massachusetts ZIP codes.
+
+## How it compares
+
+ZIP 01821 20.1% Middlesex County 24.7% Massachusetts 18.6% United States 15.1%
+
+## The full picture in ZIP 01821
+
+The dark line marks the U.S. share.
+
+Drive alone 69.3% Carpool 7.2% Public transit 1.2% Walk 1.2% Bicycle 0.0% Taxi, motorcycle or other 1.1% Work from home 20.1% Group Workers Share Massachusetts U.S.
+
+Drive alone 12,196 69.3% 61.2% 68.8%
+
+Carpool 1,271 7.2% 7.0% 8.5%
+
+Public transit 208 1.2% 6.5% 3.2%
+
+Walk 204 1.2% 4.1% 2.4%
+
+Bicycle 0 0.0% 0.8% 0.4%
+
+Taxi, motorcycle or other 187 1.1% 1.8% 1.5%
+
+Work from home 3,535 20.1% 18.6% 15.1%
+
+## Where ZIP 01821 falls among Massachusetts ZIP codes
+
+Each bar counts Massachusetts ZIP codes. The purple bar is where ZIP 01821 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 463 Massachusetts ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers who work from home (correlation 0.84). ZIP 01821's share of adults with a bachelor's degree is 40.2%. Going by that alone, you would expect its share of workers who work from home to be about 15.4%. It is 20.1%.
+
+↑ Share of workers who work from home (3.8% to 43.1%) Share of adults with a bachelor's degree (14.5% to 89.4%) → Each dot is one of the Massachusetts ZIP codes; 232 of 463 are drawn. The purple dot is ZIP 01821. Two things moving together does not mean one causes the other.
+
+## ZIP 01821's statistical twins
+
+We compared ZIP 01821 with 466 other Massachusetts ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 01876.
+
+ZIP code Residents Share of workers who work from home
+
+ZIP 01821 30,143 20.1%
+
+ZIP 01876 31,004 15.5%
+
+ZIP 01923 27,991 19.3%
+
+ZIP 01824 26,650 26.0%
+
+ZIP 02766 19,240 19.0%
+
+ZIP 01887 23,336 19.7%
+
+## What else is unusual about ZIP 01821
+
+Measure ZIP 01821 Against U.S. ZIP codes
+
+Median household income $149,042 higher than about 96%
+
+Median rent $2,346 higher than about 94%
+
+## Highest and lowest in Middlesex County
+
+ZIP code Share of workers who work from home
+
+ZIP 01770 49.1%
+
+ZIP 01773 43.1%
+
+ZIP 01741 38.5%
+
+ZIP 02421 38.4%
+
+ZIP 02468 38.4%
+
+ZIP 01826 11.5%
+
+ZIP 02149 10.5%
+
+ZIP 01854 8.6%
+
+ZIP 01850 5.6%
+
+ZIP 01474 5.1%
+
+80 ZIP codes in Middlesex County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/01821](https://www.aptologia.com/us/studies/how-people-get-to-work/01821)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
