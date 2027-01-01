@@ -1,0 +1,106 @@
+---
+title: "Home Value Distribution in ZIP Code 28515 (Bayboro, NC)"
+description: "In ZIP Code 28515 (Bayboro, NC), 2.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stan"
+---
+
+# Home Value Distribution in ZIP Code 28515 (Bayboro, NC)
+
+In ZIP Code 28515 (Bayboro, NC), 2.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands ou
+
+In ZIP Code 28515 (Bayboro, NC), 2.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out…
+
+In ZIP Code 28515 (Bayboro, NC), 2.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$100,000–$199,999”: 41.4%, against 15.8% nationwide.
+
+ZIP 28515 has the 195th highest share of 626 North Carolina ZIP codes.
+
+## How it compares
+
+ZIP 28515 2.3% Pamlico County 1.6% North Carolina 3.3% United States 7.1%
+
+## The full picture in ZIP 28515
+
+The dark line marks the U.S. share.
+
+Under $100,000 22.7% $100,000–$199,999 41.4% $200,000–$299,999 22.6% $300,000–$399,999 3.0% $400,000–$499,999 2.2% $500,000–$749,999 4.0% $750,000–$999,999 1.7% $1 million or more 2.3% Group Owner-occupied homes Share North Carolina U.S.
+
+Under $100,000 158 22.7% 12.7% 11.4%
+
+$100,000–$199,999 288 41.4% 18.8% 15.8%
+
+$200,000–$299,999 157 22.6% 20.5% 17.8%
+
+$300,000–$399,999 21 3.0% 16.7% 15.2%
+
+$400,000–$499,999 15 2.2% 11.6% 11.7%
+
+$500,000–$749,999 28 4.0% 11.9% 14.2%
+
+$750,000–$999,999 12 1.7% 4.4% 6.8%
+
+$1 million or more 16 2.3% 3.3% 7.1%
+
+## Where ZIP 28515 falls among North Carolina ZIP codes
+
+Each bar counts North Carolina ZIP codes. The purple bar is where ZIP 28515 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 676 North Carolina ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.68). ZIP 28515's share of households earning $200,000 or more is 3.5%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 0.6%. It is 2.3%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 25.5%) Share of households earning $200,000 or more (0.0% to 38.9%) → Each dot is one of the North Carolina ZIP codes; 226 of 676 are drawn. The purple dot is ZIP 28515. Two things moving together does not mean one causes the other.
+
+## ZIP 28515's statistical twins
+
+We compared ZIP 28515 with 690 other North Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 27828.
+
+ZIP code Residents Share of homes worth $1 million or more
+
+ZIP 28515 2,822 2.3%
+
+ZIP 27828 7,909 0.6%
+
+ZIP 27892 13,262 0.0%
+
+ZIP 28513 10,573 0.0%
+
+ZIP 28472 16,780 under 0.1%
+
+ZIP 27886 18,381 1.6%
+
+## What else is unusual about ZIP 28515
+
+Measure ZIP 28515 Against U.S. ZIP codes
+
+Median household income $31,715 lower than about 99%
+
+Median rent $591 lower than about 99%
+
+Income gap between owners and renters 3.48 times higher than about 97%
+
+Share of households that moved in since 2020 10.0% lower than about 95%
+
+Share of adults with a bachelor's degree 10.3% lower than about 94%
+
+Share of one-person households 41.7% higher than about 94%
+
+## Highest and lowest in Pamlico County
+
+ZIP code Share of homes worth $1 million or more
+
+ZIP 28571 4.4%
+
+ZIP 28515 2.3%
+
+ZIP 28510 0.0%
+
+ZIP 28529 0.0%
+
+4 ZIP codes in Pamlico County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/28515](https://www.aptologia.com/us/studies/home-value-distribution/28515)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,110 @@
+---
+title: "Home Value Distribution in ZIP Code 23420 (Painter, VA)"
+description: "In ZIP Code 23420 (Painter, VA), 0.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stan"
+---
+
+# Home Value Distribution in ZIP Code 23420 (Painter, VA)
+
+In ZIP Code 23420 (Painter, VA), 0.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands ou
+
+In ZIP Code 23420 (Painter, VA), 0.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out…
+
+In ZIP Code 23420 (Painter, VA), 0.3% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$100,000–$199,999”: 43.5%, against 15.8% nationwide.
+
+ZIP 23420 has the 133rd lowest share of 552 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 23420 0.3% Accomack County 1.7% Virginia 7.2% United States 7.1%
+
+## The full picture in ZIP 23420
+
+The dark line marks the U.S. share.
+
+Under $100,000 20.7% $100,000–$199,999 43.5% $200,000–$299,999 8.2% $300,000–$399,999 16.9% $400,000–$499,999 10.4% $500,000–$749,999 0.0% $750,000–$999,999 0.0% $1 million or more 0.3% Group Owner-occupied homes Share Virginia U.S.
+
+Under $100,000 145 20.7% 7.6% 11.4%
+
+$100,000–$199,999 304 43.5% 11.5% 15.8%
+
+$200,000–$299,999 57 8.2% 17.2% 17.8%
+
+$300,000–$399,999 118 16.9% 16.4% 15.2%
+
+$400,000–$499,999 73 10.4% 13.3% 11.7%
+
+$500,000–$749,999 0 0.0% 17.6% 14.2%
+
+$750,000–$999,999 0 0.0% 9.2% 6.8%
+
+$1 million or more 2 0.3% 7.2% 7.1%
+
+## Where ZIP 23420 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 23420 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 629 Virginia ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.75). ZIP 23420's share of households earning $200,000 or more is 8.0%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 2.2%. It is 0.3%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 63.2%) Share of households earning $200,000 or more (0.0% to 57.0%) → Each dot is one of the Virginia ZIP codes; 210 of 629 are drawn. The purple dot is ZIP 23420. Two things moving together does not mean one causes the other.
+
+## ZIP 23420's statistical twins
+
+We compared ZIP 23420 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 22827.
+
+ZIP code Residents Share of homes worth $1 million or more
+
+ZIP 23420 2,673 0.3%
+
+ZIP 22827 10,529 2.1%
+
+ZIP 24426 13,872 0.1%
+
+ZIP 24555 2,123 4.6%
+
+ZIP 23421 4,290 2.4%
+
+ZIP 24301 13,567 1.5%
+
+## What else is unusual about ZIP 23420
+
+Measure ZIP 23420 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 26.6% lower than about 99%
+
+Share of workers in management, science and arts 19.0% lower than about 97%
+
+Share of commuters traveling an hour or more 1.3% lower than about 97%
+
+Share of one-person households 44.4% higher than about 96%
+
+Share of households with only a smartphone 22.9% higher than about 94%
+
+## Highest and lowest in Accomack County
+
+ZIP code Share of homes worth $1 million or more
+
+ZIP 23417 6.0%
+
+ZIP 23421 2.4%
+
+ZIP 23336 0.4%
+
+ZIP 23420 0.3%
+
+ZIP 23308 0.0%
+
+ZIP 23356 0.0%
+
+ZIP 23410 0.0%
+
+7 ZIP codes in Accomack County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/23420](https://www.aptologia.com/us/studies/home-value-distribution/23420)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
